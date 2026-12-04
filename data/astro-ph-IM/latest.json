@@ -3,229 +3,445 @@
   "status": "ok",
   "source": "arxiv-catchup",
   "category": "astro-ph.IM",
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T22:37:12.925Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T01:55:32.828Z",
   "figuresStatus": "complete",
   "figureCounts": {
-    "processed": 5,
-    "total": 5,
-    "found": 4
+    "processed": 9,
+    "total": 9,
+    "found": 9
   },
   "counts": {
-    "new": 2,
+    "new": 5,
     "cross": 3,
-    "repl": 0
+    "repl": 1
   },
   "papersBySection": {
     "new": [
       {
-        "absId": "2612.00035",
-        "title": "A Radial-Velocity Error in NOVAS Stellar Epoch Propagation",
-        "summary": "Star catalogs such as Gaia list each star's position at a reference date and its motion; astronomical software uses them to compute positions at other dates. The widely used US Naval Observatory library NOVAS (C and Fortran 3.1) and its fork SuperNOVAS (1.5.0, 1.7.2 and 1.8.0) mishandle a small light-travel-time effect for stars moving toward or away from us. They correctly convert the catalog motion into the star's true motion, but apply it over the time elapsed at the observer instead of at the star. Stars with radial velocity $v_r$ therefore drift too fast or too slow by a fraction $v_r/c$ of their proper motion. The IAU SOFA library is not affected. For an example star with moderate motion, the error is 0.05 mas over 20 years, below typical Gaia uncertainties; for Barnard's Star however it reaches 38 mas in 10 years.",
-        "published": "2026-12-02T00:00:00.000Z",
+        "absId": "2612.04426",
+        "title": "LensAudit: Auditing Scientific AI Agents for Confidently Wrong Answers",
+        "summary": "AI agents are beginning to carry out scientific analyses end to end, and they are mostly evaluated by whether their output fits the data. In an inverse problem with degenerate parameters this is not enough: a fit can be perfect while the quantity of interest is undetermined. We present LensAudit, an audit benchmark built on such cases in strong gravitational lens modelling. The mass-sheet transformation (MST) leaves the image unchanged while rescaling the convergence, the radial density slope and the time delays, and an incomplete mass model can absorb an unmodelled perturber into its other parameters. A solver that reports these quantities with tight error bars and a good reduced chi-squared is then confidently wrong. LensAudit contains 400 simulated lens systems with exactly known truth, in four tiers (clean control, low signal-to-noise, MST trap, model mismatch) and two instrument settings, and a scorer that re-renders every submission and reports calibration and a confidently-wrong rate. A classical elliptical power-law pipeline is calibrated on the control tier (0% confidently wrong) but confidently wrong on 98% of MST-trap systems, with a median reduced chi-squared of 0.999 and 1% coverage of the convergence at the Einstein radius. Refitting hides perturbations that change the image by Delta chi^2 ~ 10^3. With lax sampling settings the same pipeline is already confidently wrong on 30% of control systems. An oracle solver given the true model family is confidently wrong on 0% of MST-trap systems, with intervals 4.5-8.6 times wider. No LLM agent is evaluated in this version; the failure belongs to the fit-based evaluation criterion that agents inherit. The same design applies to any scientific inverse problem in which agents are deployed.",
+        "published": "2026-12-04T00:00:00.000Z",
         "updated": null,
-        "link": "https://arxiv.org/abs/2612.00035",
-        "htmlUrl": "https://arxiv.org/html/2612.00035v1",
+        "link": "https://arxiv.org/abs/2612.04426",
+        "htmlUrl": "https://arxiv.org/html/2612.04426v1",
         "authors": [
-          "Mike Kretlow"
+          "Guancheng Chen",
+          "Yeyu Wang"
         ],
         "categories": [
-          "astro-ph.IM"
+          "astro-ph.IM",
+          "cs.AI",
+          "cs.LG"
         ],
-        "catchupDate": "2026-12-02"
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.04426v1/examples.png",
+            "caption": "One system per tier (columns) and instrument setting (rows), with an arcsinh stretch. T2 examples use the largest core ( θ c / θ E = 15 \\theta_{c}/\\theta_{\\rm E}=15 ). Without the truth they cannot be distinguished from T0.",
+            "captionLatex": "One system per tier (columns) and instrument setting (rows), with an arcsinh stretch. T2 examples use the largest core ( $\\theta_{c}/\\theta_{\\rm E}=15$ ). Without the truth they cannot be distinguished from T0."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04426v1/mst_pair.png",
+            "caption": "An HST-like T2 system with θ c / θ E = 15 \\theta_{c}/\\theta_{\\rm E}=15 . Left to right: noiseless image of the true (mass-sheet-transformed) lens; image of the untransformed EPL lens; their difference in units of the noise; and the azimuthally averaged convergence profiles. The images differ by Δ ​ χ 2 \\Delta\\chi^{2} of a few over 10 4 10^{4} pixels, while κ E \\kappa_{\\rm E} differs by about 10% and the time delays by 1 − λ 1-\\lambda (8–25% across the tier).",
+            "captionLatex": "An HST-like T2 system with $\\theta_{c}/\\theta_{\\rm E}=15$ . Left to right: noiseless image of the true (mass-sheet-transformed) lens; image of the untransformed EPL lens; their difference in units of the noise; and the azimuthally averaged convergence profiles. The images differ by $\\Delta\\chi^{2}$ of a few over $10^{4}$ pixels, while $\\kappa_{\\rm E}$ differs by about 10% and the time delays by $1-\\lambda$ (8–25% across the tier)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.04426v1/examples.png",
+        "thumbnailAlt": "One system per tier (columns) and instrument setting (rows), with an arcsinh stretch. T2 examples use the largest core ( θ c / θ E = 15 \\theta_{c}/\\theta_{\\rm E}=15 ). Without the truth they cannot be distinguished from T0.",
+        "catchupDate": "2026-12-04"
       },
       {
-        "absId": "2612.00087",
-        "title": "LensFusion: Joint Pixelated Reconstruction of Strong Lens Mass, Light and Sources with Diffusion Priors",
-        "summary": "Joint reconstruction of source brightness, lens convergence and lens light from strong-lensing images at the per-pixel level is an ill-posed inverse problem due to non-linearity and degeneracies among the inferred fields. We present \\ourmodel, a guided diffusion framework for joint non-parametric reconstruction of all three fields. A source prior learned from Hubble Space Telescope COSMOS images and a coupled mass--light prior learned from IllustrisTNG galaxy simulation data are combined with a differentiable lensing model using Decoupled Annealing Posterior Sampling and Plug-and-Play Diffusion Models. We test the framework on 5000 mock systems with 10 independent reconstructions per system. Across these systems, the Einstein radius is recovered within 10 per cent for 95.9 per cent of systems, while for 70.0 per cent we obtain a reconstruction that recovers both the Einstein radius and source half-light radius within 10 per cent of the ground truth without introducing excess source fragmentation. Application of this method to 37 real SLACS lenses produces joint reconstructions for all but one system, with a median absolute paired Einstein-radius difference of $0.021$ arcsec from Etherington et al. (2022) estimates and generally consistent effective position angles. A batch of 100 SLACS reconstructions takes approximately 2.5 hours on a single NVIDIA RTX 4090 GPU. These results establish joint non-parametric reconstruction on real lensing data, enabling exploration of mass structure beyond prescribed parametric profiles, including radial variations in orientation and density slope, at a computational cost compatible with future samples of thousands of lenses.",
-        "published": "2026-12-02T00:00:00.000Z",
+        "absId": "2612.04431",
+        "title": "Synthetic Training Sets No Easier Than the Survey: Difficulty-Calibrated TESS Light Curves for Machine Learning",
+        "summary": "Machine-learned period and class estimators for variable stars are trained and evaluated on catalogue labels produced by earlier period searches, so they learn the errors of those searches and the evaluation cannot reveal them. Synthetic light curves have exact periods, but a model trained on synthetic data that is easier than the survey can learn shortcuts, and its measured accuracy can overstate its accuracy on real data. We therefore require each synthetic class to be no easier than the same class in the survey. We measure fold quality, residual scatter, noise-to-amplitude and period recoverability for each class from a cohort of 68,818 periodic TESS light curves at two-minute cadence. The 63,458 prior-eligible objects define the fold-quality and residual-scatter targets; noise-to-amplitude is matched through the donor window, and period recoverability sets the upper limit. Our generator places light-curve shapes fitted to real stars onto real TESS observing windows, and a search confirmed on an independent draw sets its parameters so that every class clears the floors and recovery constraint. The delivered set of 165,000 labelled curves passes the same test, with median fold quality within 2.3% of its calibrated value. We train one period regressor on this set and one on the same curves with the calibrated mechanisms switched off, and test both on real held-out stars. Without using any catalogue label, the calibrated model's period folds the star more cleanly on 60% of the stars where the two models disagree. Against catalogue periods, it recovers a pooled 73% against 61%.",
+        "published": "2026-12-04T00:00:00.000Z",
         "updated": null,
-        "link": "https://arxiv.org/abs/2612.00087",
-        "htmlUrl": "https://arxiv.org/html/2612.00087v1",
+        "link": "https://arxiv.org/abs/2612.04431",
+        "htmlUrl": "https://arxiv.org/html/2612.04431v1",
         "authors": [
-          "Brian C. K. Wan",
-          "Tsang Keung Chan",
-          "Samuel C. Lange",
-          "Otto A. Hannuksela"
+          "Tejas Lohia",
+          "Ashish Mahabal"
+        ],
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.SR",
+          "cs.LG"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.04431v1/templates.png",
+            "caption": "Template selection. (a) Median blocked CV along the Fourier ladder, relative to each class’s best order, 150 objects per class, with smooth classes dashed. (b) Order selected by blocked CV (adopted), interleaved CV, and BIC on the formal errors. (c) Winning candidate over all 64,812 curves. (d–f) Real folds with the order-2, order-16 and GP fits, each panel labelled with its CV below. A narrow detached eclipse, drawn from the 16% of detached eclipsers where the GP halves the held-out error. A rotator where order 16 oscillates across the phase gap a held-out block leaves. A δ \\delta Scuti star where every candidate reaches CV ≈ 1 \\mathrm{CV}\\approx 1 .",
+            "captionLatex": "Template selection. (a) Median blocked CV along the Fourier ladder, relative to each class’s best order, 150 objects per class, with smooth classes dashed. (b) Order selected by blocked CV (adopted), interleaved CV, and BIC on the formal errors. (c) Winning candidate over all 64,812 curves. (d–f) Real folds with the order-2, order-16 and GP fits, each panel labelled with its CV below. A narrow detached eclipse, drawn from the 16% of detached eclipsers where the GP halves the held-out error. A rotator where order 16 oscillates across the phase gap a held-out block leaves. A $\\delta$ Scuti star where every candidate reaches $\\mathrm{CV}\\approx 1$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04431v1/examples.png",
+            "caption": "Real (top) and synthetic (bottom) light curves folded over two cycles; grey: two-minute measurements; line: 180-bin phase median. Each real object is drawn from the 20 nearest the class median amplitude among the 300 nearest the class median θ \\theta , excluding objects that fold better at a harmonic. Each synthetic curve is drawn from the ten class members nearest that object in θ \\theta and amplitude, at an independently drawn period. Magnitude scale shared down each column.",
+            "captionLatex": "Real (top) and synthetic (bottom) light curves folded over two cycles; grey: two-minute measurements; line: 180-bin phase median. Each real object is drawn from the 20 nearest the class median amplitude among the 300 nearest the class median $\\theta$ , excluding objects that fold better at a harmonic. Each synthetic curve is drawn from the ten class members nearest that object in $\\theta$ and amplitude, at an independently drawn period. Magnitude scale shared down each column."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.04431v1/templates.png",
+        "thumbnailAlt": "Template selection. (a) Median blocked CV along the Fourier ladder, relative to each class’s best order, 150 objects per class, with smooth classes dashed. (b) Order selected by blocked CV (adopted), interleaved CV, and BIC on the formal errors. (c) Winning candidate over all 64,812 curves. (d–f) Re",
+        "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.04532",
+        "title": "ContrAst: Factorized Representation Learning for Multimodal Astronomical Data",
+        "summary": "ContrAst is a self-supervised framework for multimodal astronomical survey data that uses information-theoretic principles and astronomy-aware augmentations to factorize the latent space into shared and non-shared components with respect to the input modalities. We demonstrate the potential advantages of the factorized ContrAst embeddings compared to those from the multimodal astrophysics foundation model AION-1 on several downstream tasks using galaxy images & spectra. For morphology classification, using ContrAst private image embeddings and shared spectrum embeddings improve k-NN accuracy over AION-1, while linear probe and MLP performance is comparable. For redshift estimation, using ContrAst shared image embeddings improves k-NN and MLP performance while matching linear probe performance, and the spectrum embeddings match the near-saturated AION-1 baseline. These results suggest that shaping how information is organized across different modalities can make task-relevant information more accessible. More work is needed to understand when using the ContrAst factorized embeddings leads to the greatest performance gains.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.04532",
+        "htmlUrl": "https://arxiv.org/html/2612.04532v1",
+        "authors": [
+          "Radha Mastandrea",
+          "Tom Hehir",
+          "Carolina Cuesta-Lazaro",
+          "Mariel Pettee"
         ],
         "categories": [
           "astro-ph.IM",
           "astro-ph.CO",
-          "astro-ph.GA"
+          "cs.LG"
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2612.00087v1/lensfusion_framework.png",
-            "caption": "Overview of the diffusion priors and guided sampling procedure in LensFusion . A source diffusion prior learned from HST COSMOS images and a coupled mass–light prior learned from IllustrisTNG guide the joint pixelated reconstruction of source brightness S S , lens convergence κ \\kappa , and lens light L L . Decoupled Annealing Posterior Sampling (DAPS) ( Zhang et al., 2025 ) provides initial reconstructions, followed by refinement using Plug-and-Play Diffusion Models (PnP-DM) ( Wu et al., 2024 ) . The forward model 𝒜 ⁡ ( 𝒙 ) \\mathcal{A}(\\boldsymbol{x}) predicts the observed image 𝒚 \\boldsymbol{y} from the reconstructed fields, with likelihood guidance enforcing image-plane consistency during both stages. The displayed likelihood is schematic, with the pixelwise noise-weighted expression given in Section 2.1 .",
-            "captionLatex": "Overview of the diffusion priors and guided sampling procedure in LensFusion . A source diffusion prior learned from HST COSMOS images and a coupled mass–light prior learned from IllustrisTNG guide the joint pixelated reconstruction of source brightness $S$ , lens convergence $\\kappa$ , and lens light $L$ . Decoupled Annealing Posterior Sampling (DAPS) ( Zhang et al., 2025 ) provides initial reconstructions, followed by refinement using Plug-and-Play Diffusion Models (PnP-DM) ( Wu et al., 2024 ) . The forward model $\\mathcal{A}(\\boldsymbol{x})$ predicts the observed image $\\boldsymbol{y}$ from the reconstructed fields, with likelihood guidance enforcing image-plane consistency during both stages. The displayed likelihood is schematic, with the pixelwise noise-weighted expression given in Section 2.1 ."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00087v1/mock5000_recovery_overview.png",
-            "caption": "Recovery of source half-light radius and Einstein radius in the 5000 mocks, using one selected reconstruction per system under the criteria in Section 3.5 . Upper panels show reconstructed versus true values, with binned medians and 16th–84th percentiles. Lower panels show fractional errors relative to truth. Dashed horizontal lines mark the 10 10 per cent recovery boundaries. Grey histograms show the number of systems in each bin, and hatched regions mark bins containing fewer than 1 per cent of the total systems.",
-            "captionLatex": "Recovery of source half-light radius and Einstein radius in the 5000 mocks, using one selected reconstruction per system under the criteria in Section 3.5 . Upper panels show reconstructed versus true values, with binned medians and 16th–84th percentiles. Lower panels show fractional errors relative to truth. Dashed horizontal lines mark the $10$ per cent recovery boundaries. Grey histograms show the number of systems in each bin, and hatched regions mark bins containing fewer than 1 per cent of the total systems."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00087v1/mock5000_ranked_reconstruction_gallery.png",
-            "caption": "Mock reconstructions spanning the image-fit residual ranking across all 5000 mock systems, rather than only the successful-recovery category. Each row shows a run selected using the recovery criteria in Section 3.5 . Paired columns compare the true and reconstructed source brightness, lens convergence and lens light. The remaining columns show the mock observation and predicted image, the true and reconstructed lensed-source emission, and the normalized image residual. The left labels give approximate percentiles of | χ 2 − ν | |\\chi^{2}-\\nu| , where ν = N valid \\nu=N_{\\rm valid} counts the fitted pixels rather than formal degrees of freedom. Residuals are ( y − 𝒜 ) / σ (y-\\mathcal{A})/\\sigma , displayed over [ − 5 , 5 ] [-5,5] . Brightness maps use logarithmic relative-intensity scales. PSNR values are given in dB, following the definition in Appendix C.3 .",
-            "captionLatex": "Mock reconstructions spanning the image-fit residual ranking across all 5000 mock systems, rather than only the successful-recovery category. Each row shows a run selected using the recovery criteria in Section 3.5 . Paired columns compare the true and reconstructed source brightness, lens convergence and lens light. The remaining columns show the mock observation and predicted image, the true and reconstructed lensed-source emission, and the normalized image residual. The left labels give approximate percentiles of $|\\chi^{2}-\\nu|$ , where $\\nu=N_{\\rm valid}$ counts the fitted pixels rather than formal degrees of freedom. Residuals are $(y-\\mathcal{A})/\\sigma$ , displayed over $[-5,5]$ . Brightness maps use logarithmic relative-intensity scales. PSNR values are given in dB, following the definition in Appendix C.3 ."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00087v1/mock5000_effective_epl_calibration.png",
-            "caption": "Recovery of effective mass parameters for the 3500 selected mock reconstructions satisfying all three joint recovery criteria, measured by elliptical power-law (EPL) fits to the ground-truth and reconstructed convergence maps over the nominal 0.5 0.5 – 1.5 ​ θ E 1.5\\theta_{\\rm E} annulus. Upper panels compare reconstructed and true values, showing the one-to-one line, conditional medians and 16th–84th percentiles. Lower panels show the signed differences, x rec − x GT x_{\\rm rec}-x_{\\rm GT} (note the maximum position angle difference is 90 ∘ 90^{\\circ} due to rotational symmetry). Grey histograms show the number of systems in each ground-truth parameter bin. All parameters require converged EPL fits for both the true and reconstructed maps, and position angles additionally require q < 0.85 q<0.85 . Hatched regions mark bins containing fewer than 1 per cent of the systems.",
-            "captionLatex": "Recovery of effective mass parameters for the 3500 selected mock reconstructions satisfying all three joint recovery criteria, measured by elliptical power-law (EPL) fits to the ground-truth and reconstructed convergence maps over the nominal $0.5$ – $1.5\\theta_{\\rm E}$ annulus. Upper panels compare reconstructed and true values, showing the one-to-one line, conditional medians and 16th–84th percentiles. Lower panels show the signed differences, $x_{\\rm rec}-x_{\\rm GT}$ (note the maximum position angle difference is $90^{\\circ}$ due to rotational symmetry). Grey histograms show the number of systems in each ground-truth parameter bin. All parameters require converged EPL fits for both the true and reconstructed maps, and position angles additionally require $q<0.85$ . Hatched regions mark bins containing fewer than 1 per cent of the systems."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00087v1/slacs_representative_examples.png",
-            "caption": "Representative reconstructions for three different SLACS systems: J0157-0056, J0252+0039 and J1032+5322. Columns (left to right) show the reconstructed source brightness, lens convergence, lens light, PSF-convolved lensed-source emission, predicted observation, normalized residual (between predicted and real observation) and real observation. Residuals are ( 𝒜 − y ) / σ (\\mathcal{A}-y)/\\sigma , with the displayed range limited to [ − 5 , 5 ] [-5,5] . White regions in the residual maps and their corresponding black regions in the observation indicate pixels excluded from the likelihood via the contaminant mask. Other maps use individual logarithmic scales. Blue curves show the tangential critical curve (convergence column) and its source-plane caustic (source column). The source and lens-plane fields of view are selected separately for each system. The full collection of representative reconstructions and pixelwise median maps is presented in Appendix D .",
-            "captionLatex": "Representative reconstructions for three different SLACS systems: J0157-0056, J0252+0039 and J1032+5322. Columns (left to right) show the reconstructed source brightness, lens convergence, lens light, PSF-convolved lensed-source emission, predicted observation, normalized residual (between predicted and real observation) and real observation. Residuals are $(\\mathcal{A}-y)/\\sigma$ , with the displayed range limited to $[-5,5]$ . White regions in the residual maps and their corresponding black regions in the observation indicate pixels excluded from the likelihood via the contaminant mask. Other maps use individual logarithmic scales. Blue curves show the tangential critical curve (convergence column) and its source-plane caustic (source column). The source and lens-plane fields of view are selected separately for each system. The full collection of representative reconstructions and pixelwise median maps is presented in Appendix D ."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00087v1/epl_finite_grid_central_emission.png",
-            "caption": "Analytical and pixelated EPL lensing for an example COSMOS source. Panels show the source, analytical lensed image, image calculated from the 128 × 128 128\\times 128 convergence map and their central surface-brightness difference (pixelated minus analytical). The first three panels share a logarithmic brightness scale normalized to the source peak; the difference uses a symmetric linear scale. Insets and the residual panel show the central ± 0.3 ′′ \\pm 0.3^{\\prime\\prime} region, with dashed circles marking the central aperture of radius four image pixels. Images are shown before PSF convolution, without lens light or added noise.",
-            "captionLatex": "Analytical and pixelated EPL lensing for an example COSMOS source. Panels show the source, analytical lensed image, image calculated from the $128\\times 128$ convergence map and their central surface-brightness difference (pixelated minus analytical). The first three panels share a logarithmic brightness scale normalized to the source peak; the difference uses a symmetric linear scale. Insets and the residual panel show the central $\\pm 0.3^{\\prime\\prime}$ region, with dashed circles marking the central aperture of radius four image pixels. Images are shown before PSF convolution, without lens light or added noise."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00087v1/mock5000_qc_joint_scalar_recovery.png",
-            "caption": "Mock examples satisfying both the Einstein-radius and source-size recovery criteria. The upper three rows pass the excess-fragmentation condition, and the lower three fail it, with increasing Δ ​ f frag \\Delta f_{\\rm frag} . These groups contain 3500 and 118 systems, respectively, in the full mock population. Row labels report signed fractional Einstein-radius and source-size errors (percent) and the fragmentation difference Δ ​ f frag \\Delta f_{\\rm frag} . Columns and display conventions follow Figure 3 .",
-            "captionLatex": "Mock examples satisfying both the Einstein-radius and source-size recovery criteria. The upper three rows pass the excess-fragmentation condition, and the lower three fail it, with increasing $\\Delta f_{\\rm frag}$ . These groups contain 3500 and 118 systems, respectively, in the full mock population. Row labels report signed fractional Einstein-radius and source-size errors (percent) and the fragmentation difference $\\Delta f_{\\rm frag}$ . Columns and display conventions follow Figure 3 ."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00087v1/mock5000_qc_source_size_mismatch.png",
-            "caption": "Mock examples satisfying the Einstein-radius criterion but failing the source-size criterion. The upper three rows pass the excess-fragmentation condition, and the lower three fail it. These groups contain 985 and 194 systems, respectively. Within each group, examples are ordered by increasing absolute source-size error. Row labels and display conventions follow Figure 13 ."
+            "url": "https://arxiv.org/html/2612.04532v1/schematic.png",
+            "caption": ": ContrAst schematic as applied to the pre-trained embeddings from the AION-1 model ( Parker et al., 2025 ) . We include several terms to maximize (black) and minimize (gray) the mutual information (MI) between shared and private embeddings to encourage factorization as well as astronomy-aware augmentations to learn useful single-modality embeddings."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2612.00087v1/lensfusion_framework.png",
-        "thumbnailAlt": "Overview of the diffusion priors and guided sampling procedure in LensFusion . A source diffusion prior learned from HST COSMOS images and a coupled mass–light prior learned from IllustrisTNG guide the joint pixelated reconstruction of source brightness S S , lens convergence κ \\kappa , and lens lig",
-        "catchupDate": "2026-12-02"
+        "thumbnailUrl": "https://arxiv.org/html/2612.04532v1/schematic.png",
+        "thumbnailAlt": ": ContrAst schematic as applied to the pre-trained embeddings from the AION-1 model ( Parker et al., 2025 ) . We include several terms to maximize (black) and minimize (gray) the mutual information (MI) between shared and private embeddings to encourage factorization as well as astronomy-aware augme",
+        "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.04541",
+        "title": "Conditional latent factorisation for equation discovery: Discovering interpretable stellar mass equations from representations of galaxy spectra",
+        "summary": "Representations from self-supervised learning are increasingly used as low-dimensional features of data in astronomy. Such representations reflect underlying physical properties of observed objects, making them useful for various downstream tasks such as parameter inference and outlier detection. This work examines representations of galaxy spectra, a particularly well-studied area for representation learning in astronomy, and uses them to develop a framework for automatic and physically motivated equation discovery. We take pre-trained representations and produce conditional representations, a novel method which allows us to repress redshift and (later) other conditional information and thus discover interpretable equations for predicting stellar mass automatically using a symbolic regression framework. We jointly fit redshift and the conditional latent, and discover equations with an interpretable and physically relevant form that align with theoretical expectations. We extend the analysis by conditioning on the spectral normalisation factor, a flux-related quantity used to normalise each spectrum before encoding. Comparison with the redshift-conditioned results suggests that properties associated with flux-limited survey selection contribute substantially to stellar-mass prediction. We find that the discovered equations learn a combination of conditional latent variables that aligns with a galaxy's position on the colour-magnitude diagram and distinguishes between red-sequence and blue-cloud galaxies. The methodology developed in this work, using conditional representations with symbolic regression, can provide insight into representations which are often not easily interpretable, as well as automating equation discovery using both known and unknown factors of variation.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.04541",
+        "htmlUrl": "https://arxiv.org/html/2612.04541v1",
+        "authors": [
+          "Brian Rogers",
+          "Deaglan J. Bartlett",
+          "Chris J. Lintott",
+          "Peter Melchior",
+          "Steve Croft",
+          "Micah Bowles"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.04541v1/equation_anatomy_by_seed.png",
+            "caption": "a + b ​ F ​ ( z ) a+bF(z) plotted with s = 0 , ± 1 , ± 2 s=0,\\pm 1,\\pm 2 for each seed; we use the first-order approximation for seeds 43 and 44. The envelope traces the contraction of the observable mass range expected from the flux-limited sample. Each catalogue stellar mass is coloured by its value of s s , as found in Equation 20 .",
+            "captionLatex": "$a+bF(z)$ plotted with $s=0,\\pm 1,\\pm 2$ for each seed; we use the first-order approximation for seeds 43 and 44. The envelope traces the contraction of the observable mass range expected from the flux-limited sample. Each catalogue stellar mass is coloured by its value of $s$ , as found in Equation 20 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04541v1/cmd_latent_all_gr_seed42.png",
+            "caption": "Left : The colour-magnitude diagram (CMD) shaded by number density of galaxies using kernel density estimation [ 36 ] ; the red-sequence fit and the blue edge of the red sequence from [ 27 ] are plotted on top. Right : The CMD binned and coloured by the average value of s s : we can observe a distinct separation between red galaxies and the blue cloud. s s uses the seed 42 values from the L = 24 L=24 expression.",
+            "captionLatex": "Left : The colour-magnitude diagram (CMD) shaded by number density of galaxies using kernel density estimation [ 36 ] ; the red-sequence fit and the blue edge of the red sequence from [ 27 ] are plotted on top. Right : The CMD binned and coloured by the average value of $s$ : we can observe a distinct separation between red galaxies and the blue cloud. $s$ uses the seed 42 values from the $L=24$ expression."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04541v1/norm_sequence.png",
+            "caption": "Five randomly selected test spectra (grey) and spectra generated by varying the normalisation supplied to the flow while holding each object’s inferred conditional latent fixed. The colour bar shows relative normalisation N / N ref N/N_{\\rm ref} , where N ref N_{\\rm ref} is the object’s measured normalisation; the curve at N / N ref = 1 N/N_{\\rm ref}=1 is the flow round-trip reconstruction at the observed normalisation. We use 100 midpoint steps for these generated examples. Left : direct decoder outputs in normalised flux units, without additional normalisation. Right : the same decoder outputs multiplied by the requested normalisation. The restored amplitude is obtained by multiplying each decoded ‘counterfactual’ normalised spectrum by its requested normalisation factor. The resemblance of spectral features provides a qualitative check that conditioning aligns successfully with what we would expect.",
+            "captionLatex": "Five randomly selected test spectra (grey) and spectra generated by varying the normalisation supplied to the flow while holding each object’s inferred conditional latent fixed. The colour bar shows relative normalisation $N/N_{\\rm ref}$ , where $N_{\\rm ref}$ is the object’s measured normalisation; the curve at $N/N_{\\rm ref}=1$ is the flow round-trip reconstruction at the observed normalisation. We use 100 midpoint steps for these generated examples. Left : direct decoder outputs in normalised flux units, without additional normalisation. Right : the same decoder outputs multiplied by the requested normalisation. The restored amplitude is obtained by multiplying each decoded ‘counterfactual’ normalised spectrum by its requested normalisation factor. The resemblance of spectral features provides a qualitative check that conditioning aligns successfully with what we would expect."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04541v1/norm_cmd_full.png",
+            "caption": "Colour–magnitude diagram for all matched spectra with valid photometry across the training, validation and test splits. Left: filled grey kernel density estimate for 60,000 of these galaxies with contours enclosing 10, 30, 50, 70 and 90% of the estimated probability mass. Right: mean normalised latent score S ′ S^{\\prime} from the seed 42 normalisation-conditioned expression of L = 15 L=15 . Dashed and dotted lines show the blue edge and ridge of the red sequence from [ 27 ] . The panels use catalogue g − r g-r colours and the same magnitude convention as Figure 4 .",
+            "captionLatex": "Colour–magnitude diagram for all matched spectra with valid photometry across the training, validation and test splits. Left: filled grey kernel density estimate for 60,000 of these galaxies with contours enclosing 10, 30, 50, 70 and 90% of the estimated probability mass. Right: mean normalised latent score $S^{\\prime}$ from the seed 42 normalisation-conditioned expression of $L=15$ . Dashed and dotted lines show the blue edge and ridge of the red sequence from [ 27 ] . The panels use catalogue $g-r$ colours and the same magnitude convention as Figure 4 ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.04541v1/equation_anatomy_by_seed.png",
+        "thumbnailAlt": "a + b ​ F ​ ( z ) a+bF(z) plotted with s = 0 , ± 1 , ± 2 s=0,\\pm 1,\\pm 2 for each seed; we use the first-order approximation for seeds 43 and 44. The envelope traces the contraction of the observable mass range expected from the flux-limited sample. Each catalogue stellar mass is coloured by its val",
+        "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.04548",
+        "title": "Persistence in Linear-mode Avalanche Photodiodes",
+        "summary": "Linear-mode avalanche photodiodes (LmAPDs) are emerging large format infrared arrays designed for very low-flux astronomy, with potential applications in exoplanet spectroscopy with the Habitable Worlds Observatory. Like most infrared detectors, LmAPDs exhibit persistence, a transient detector background following illumination that can contaminate subsequent exposures. It can compromise faint-signal measurements and, in particular, prospective photon counting operations. Here, we present laboratory measurements of persistence in science-grade $1k\\times1k$ LmAPD arrays from Leonardo UK. We find that the persistence signal in these devices follows a multi-exponential decay, consistent with charge trapping models of other HgCdTe arrays in the literature. We report that the persistence amplitude is below one percent of the previously integrated illumination signal and that it has a timescale of an hour with a small longer-term component. Importantly, we find that persistence is amplified with avalanche gain, resulting in photon-like signals in the low readout noise regime. We also identify a dependence on wavelength and no clear dependence on operating temperature between 55 and 85 K. These observations constrain the electron release mechanisms of persistence and their location. They are consistent with trap-assisted tunneling as the main contributor, with defects in the absorber or at its interfaces as the candidate trapping sites. The longer-term component could be the result of atomic bond breaking.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.04548",
+        "htmlUrl": "https://arxiv.org/html/2612.04548v1",
+        "authors": [
+          "Guillaume Huber",
+          "Michael Bottom",
+          "Shane Jacobson",
+          "Ian Baker",
+          "Dan Owton",
+          "Matthew Hicks",
+          "Chris Maxey",
+          "Tracy Rook",
+          "Charles-Antoine Claveau",
+          "Pavaman Bilgi"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.04548v1/Avalanche_process.png",
+            "caption": "Operating principle of LmAPDs. Left : Potential energy diagram illustrating the avalanche process. Right : LmAPD structure illustrating the conversion of a photon into a photoelectron in the HgCdTe absorber (green) and then its multiplication in the amplification region (orange). The bottom yellow feature are the indium bumps connecting the photodiodes to the multiplexer. (Original figure courtesy Leonardo)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04548v1/last_illumination_frame_rings.png",
+            "caption": "Final illumination frame at 75 K and 10 V bias under 1300 nm illumination, with signal expressed in electrons. Colored circles mark the 5-pixel-wide annuli used to extract median illumination and persistence signals at different distances from the illumination center. Dark edges correspond to the masked region which does not receive any light."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04548v1/dark_stress_persistence_rings_v2.png",
+            "caption": "Baseline dark, illumination, and post-illumination persistence ramps at 75 K and 10 V under 1300 nm illumination. Curves show median signals within the concentric annuli indicated in the illumination image from Fig. 3 , with matching colors identifying each annulus. The small discrepancy between the baseline darks or different annuli is due to longer-term persistence discussed in Sec. 4.6 . Saturation of some illumination ramps is relevant to practical astronomical observations and is not expected to affect the persistence measurements, provided the photodiodes remain fully depleted."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04548v1/dark_corrected_persistence_rings_fit.png",
+            "caption": "Dark-corrected persistence (corresponding to the persistence ramps minus the baseline dark ramps in Fig. 4 ) at 75 K and 10 V following 1300 nm illumination. Top : accumulated persistence signals in concentric annuli. Colors identify the annuli; black curves show triple-exponential fits. Bottom : corresponding residuals, expressed as data minus fit."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04548v1/paper_dark_corrected_persistence_and_gain_vs_BV_fit_covariance.png",
+            "caption": "Dependence of persistence on detector bias at 70 K under constant 1500nm illumination. Left : output-referred persistence signals within a 100 × 100 100\\times 100 pixel region uniformly illuminated, shown as spatial medians. Colors indicate bias voltage; black curves show triple-exponential fits. Right : total fitted persistence amplitude versus bias voltage (black line, colored circles; left axis), compared with the independently measured conversion gain (squares; right axis). The dashed curve shows a fit of the LmAPD gain model to the conversion gain measurements at 6–12 V. The logarithmic vertical axes have equal multiplicative spans, with their relative normalization chosen for visual comparison. Error bars represent 1 ​ σ 1\\sigma uncertainties from the fit covariance and decrease at higher bias as the SNR improves, despite increasing asymmetry in the pixel-level persistence distribution (see text).",
+            "captionLatex": "Dependence of persistence on detector bias at 70 K under constant 1500nm illumination. Left : output-referred persistence signals within a $100\\times 100$ pixel region uniformly illuminated, shown as spatial medians. Colors indicate bias voltage; black curves show triple-exponential fits. Right : total fitted persistence amplitude versus bias voltage (black line, colored circles; left axis), compared with the independently measured conversion gain (squares; right axis). The dashed curve shows a fit of the LmAPD gain model to the conversion gain measurements at 6–12 V. The logarithmic vertical axes have equal multiplicative spans, with their relative normalization chosen for visual comparison. Error bars represent $1\\sigma$ uncertainties from the fit covariance and decrease at higher bias as the SNR improves, despite increasing asymmetry in the pixel-level persistence distribution (see text)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04548v1/persistence_1700nm_temperature_comparison_ring0.png",
+            "caption": "Temperature dependence of persistence at 10 V following the same 1700 nm illumination. Curves show spatial-median persistence signals in the inner-most ring. Colors indicate detector temperature from 55 to 85 K. The persistence signals exhibit similar amplitudes and temporal evolution over this temperature range."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04548v1/dark_1000nm_three_disk_comparison.png",
+            "caption": "Dark signal distributions in three detector regions at 70 K and a detector bias of 12 V, at least 12 hours after the preceding illumination. Left : final dark frame in electrons from a one hour baseline dark, displayed on a logarithmic color scale. Colored circles mark three 35-pixel-radius regions: the center disk is centered on the illumination centroid, and the top and bottom ones are under the mask, which blocks the illumination. We select two separate regions under the mask, to show that the dark signal does not vary significantly across the array. Right : corresponding dark-signal histograms, estimated per pixel from the last-minus-first frame difference divided by the elapsed time. Dashed lines indicate the medians; legend entries also give the number of ”hot pixels” exceeding the median by more than 5 ​ σ 5\\sigma .",
+            "captionLatex": "Dark signal distributions in three detector regions at 70 K and a detector bias of 12 V, at least 12 hours after the preceding illumination. Left : final dark frame in electrons from a one hour baseline dark, displayed on a logarithmic color scale. Colored circles mark three 35-pixel-radius regions: the center disk is centered on the illumination centroid, and the top and bottom ones are under the mask, which blocks the illumination. We select two separate regions under the mask, to show that the dark signal does not vary significantly across the array. Right : corresponding dark-signal histograms, estimated per pixel from the last-minus-first frame difference divided by the elapsed time. Dashed lines indicate the medians; legend entries also give the number of ”hot pixels” exceeding the median by more than $5\\sigma$ ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.04548v1/Avalanche_process.png",
+        "thumbnailAlt": "Operating principle of LmAPDs. Left : Potential energy diagram illustrating the avalanche process. Right : LmAPD structure illustrating the conversion of a photon into a photoelectron in the HgCdTe absorber (green) and then its multiplication in the amplification region (orange). The bottom yellow f",
+        "catchupDate": "2026-12-04"
       }
     ],
     "cross": [
       {
-        "absId": "2612.00007",
-        "title": "Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis",
-        "summary": "Deep-learning emulators of planetary atmospheres are usually evaluated under conditions similar to those used for training, but their generalization to different climate regimes is largely untested. Early Mars provides a useful test case, as its obliquity varied by tens of degrees and produced distinct climate regimes that can be reproduced with a global climate model. We evaluate Mars 2.0, a HEALPix U-Net surrogate of the Generic Planetary Climate Model in an early-Mars configuration, under four test cases: in-domain, interpolation to a withheld obliquity, extrapolation beyond the training range, and transfer to present-day Mars by fine-tuning on the OpenMARS reanalysis. In-domain, autoregressive rollout error is comparable to the GCM's own internal-variability level, while the model also generalizes well when interpolating and extrapolating across different obliquity-driven climate regimes, with surface-temperature seasonal damping emerging as the primary out-of-distribution error. Fine-tuning on reanalysis equivalent to 8% of the pretraining data produces stable rollouts for nearly six held-out Mars years and reproduces the annual surface-temperature cycle to 1% in amplitude and 0.4° in phase.",
-        "published": "2026-12-02T00:00:00.000Z",
+        "absId": "2612.04399",
+        "title": "Can We Regress Periods from Differential Representations?",
+        "summary": "Periodicity is a recurring structure in natural signals, motion, and video. Yet estimating a period is commonly formulated as a search over candidate values, with the resolution of the estimate determined by the candidate grid. We ask whether a period can instead be inferred directly from the structure of the observations. Our starting observation is that pairs of measurements separated by an integer multiple of the period tend to exhibit similar values. Collecting pairwise time differences and value differences into a two-dimensional dm-dt image makes this repetition visible as a sequence of bands. On a logarithmic time-gap axis, changing the period shifts the bands while preserving their arrangement, turning period estimation into a spatial pattern-recognition problem. We use a hybrid convolutional-transformer architecture to regress the period from this image. Since periods measured from real recordings inherit the errors of the methods used to obtain them, we train on synthetic signals with exact periods, constructed using the shapes, sampling patterns, and noise of real observations. The model outperforms existing methods on synthetic data. Across additional domains, the same representation and network count repeated actions in video, recover stellar periods, assess periodicity in tide-gauge records, and detect circadian rhythms in gene-expression data. Finally, attribution and deletion experiments on synthetic signals show that period prediction relies primarily on the spatial regions corresponding to the expected bands.",
+        "published": "2026-12-04T00:00:00.000Z",
         "updated": null,
-        "link": "https://arxiv.org/abs/2612.00007",
-        "htmlUrl": "https://arxiv.org/html/2612.00007v1",
+        "link": "https://arxiv.org/abs/2612.04399",
+        "htmlUrl": "https://arxiv.org/html/2612.04399v1",
         "authors": [
-          "Kartik Karpenko",
-          "Karthik Kashinath",
-          "Thorsten Kurth",
-          "James W. Head III"
+          "Tejas Lohia",
+          "Matthew Graham",
+          "Pavlos Protopapas",
+          "Ashish Mahabal"
         ],
         "categories": [
-          "cs.LG",
+          "cs.CV",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.04399v1/Figures/dmdt/Cepheids_02_tic301703541_dmdt.png",
+            "caption": ": Example dm-dt image of a Cepheid with MAD-normalized Δ ​ m \\Delta m . The spread of Δ ​ m \\Delta m contracts at lags near multiples of the period, which gives bands along the logarithmic lag axis.",
+            "captionLatex": ": Example dm-dt image of a Cepheid with MAD-normalized $\\Delta m$ . The spread of $\\Delta m$ contracts at lags near multiples of the period, which gives bands along the logarithmic lag axis."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04399v1/Figures/architecture_overview.png",
+            "caption": ": Architecture overview. The dm-dt image is encoded by a convolutional stem and a transformer. The [PERIOD] token is decoded by a distributional head over log-period bins, while [CLS] carries auxiliary losses used only in training."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04399v1/supp_gal_dmdt.png",
+            "caption": ": Density channel H 0 H^{0} of one real hold-out recording per class, shown as p ⁡ ( Δ ​ m ∣ Δ ​ t ) \\sqrt{p(\\Delta m\\mid\\Delta t)} as in the main paper. Triangles mark P ∗ P^{*} , 2 ​ P ∗ 2P^{*} and 3 ​ P ∗ 3P^{*} of the reference period. Every class places its bands at the triangles, from smooth pulsations to eclipses and quasi-periodic signals.",
+            "captionLatex": ": Density channel $H^{0}$ of one real hold-out recording per class, shown as $\\sqrt{p(\\Delta m\\mid\\Delta t)}$ as in the main paper. Triangles mark $P^{*}$ , $2P^{*}$ and $3P^{*}$ of the reference period. Every class places its bands at the triangles, from smooth pulsations to eclipses and quasi-periodic signals."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04399v1/supp_gal_channels.png",
+            "caption": ": Recording (left), density channel H 0 H^{0} (middle) and wavelet channel H 1 H^{1} (right) for four real recordings. H 1 H^{1} is shown per column on the cells that hold pairs. Triangles mark multiples of the reference period.",
+            "captionLatex": ": Recording (left), density channel $H^{0}$ (middle) and wavelet channel $H^{1}$ (right) for four real recordings. $H^{1}$ is shown per column on the cells that hold pairs. Triangles mark multiples of the reference period."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04399v1/supp_gal_refine.png",
+            "caption": ": Real recordings with many cycles folded at the first-stage period (left), after the second stage (middle) and at the reference period (right), with θ \\theta in each panel. Colour gives observation time, so a drifting fold appears as a colour gradient across phase. In these examples the second stage removes the drift and folds at least as tightly as the reference.",
+            "captionLatex": ": Real recordings with many cycles folded at the first-stage period (left), after the second stage (middle) and at the reference period (right), with $\\theta$ in each panel. Colour gives observation time, so a drifting fold appears as a colour gradient across phase. In these examples the second stage removes the drift and folds at least as tightly as the reference."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04399v1/supp_gal_embed.png",
+            "caption": ": Joint t-SNE of the supervised contrastive embedding of the class token for synthetic test series (left) and real hold-out recordings (right), with the other set in grey. Real recordings fall in the regions of their synthetic classes."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.04399v1/Figures/dmdt/Cepheids_02_tic301703541_dmdt.png",
+        "thumbnailAlt": ": Example dm-dt image of a Cepheid with MAD-normalized Δ ​ m \\Delta m . The spread of Δ ​ m \\Delta m contracts at lags near multiples of the period, which gives bands along the logarithmic lag axis.",
+        "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.04523",
+        "title": "Mapping Systematic Biases in Gravitational-Wave Parameter Estimation",
+        "summary": "As gravitational-wave detector sensitivities improve, small discrepancies between waveform models and true signals can produce systematic biases in inferred source properties. However, waveform differences do not necessarily translate into parameter biases. We perform a large-scale study of zero-noise binary black hole injections using Dingo, comparing phenomenological and effective-one-body waveform families against numerical relativity surrogate baselines across both aligned-spin and spin-precessing regimes. We quantify multidimensional bias with the empirically calibrated squared Mahalanobis distance, a covariance-aware parameter-space metric, and compare it with the standard indistinguishability criterion. At high aligned spin and asymmetric mass ratio, both waveform families exceed the calibrated bias threshold for the majority of injections. In both the aligned-spin and precessing sets, roughly half of the recoveries flagged by the standard indistinguishability criterion remain below this threshold. These results motivate evaluating waveform models with calibrated, covariance-aware parameter-bias diagnostics alongside waveform mismatch to identify where modeling errors compromise source inference.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.04523",
+        "htmlUrl": "https://arxiv.org/html/2612.04523v1",
+        "authors": [
+          "Samuel Clyne",
+          "Michael Pürrer",
+          "Nihar Gupte",
+          "Stephen R. Green",
+          "Lorenzo Pompili",
+          "Annalena Kofler"
+        ],
+        "categories": [
+          "gr-qc",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.04523v1/maha_bias_threshold_zero_noise_jspass_HM.png",
+            "caption": "Mahalanobis-distance heatmaps for aligned-spin models across the parameter grid. The top row displays results for moderate spins ( χ 1 , 2 = 0.5 \\chi_{1,2}=0.5 ), while the bottom row shows high spins ( χ 1 , 2 = 0.8 \\chi_{1,2}=0.8 ). The NRHybSur3dq8 panels show the same-model control comparison, in which NRHybSur3dq8 is used for both injection and recovery. This control distribution defines the empirical 90th-percentile threshold η cal = 7.61 \\eta_{\\rm cal}=7.61{} . The remaining panels show recoveries of the NRHybSur3dq8 injections with IMRPhenomXHM and SEOBNRv5HM . Each panel maps D M 2 D^{2}_{M} as a function of inverse mass ratio and inclination. Gray squares mark retained recoveries exceeding η cal \\eta_{\\rm cal} . Light-gray cells with an × \\mathbf{\\times} mark recoveries that fail both the effective-sample-size requirement ( n eff ≥ 5000 n_{\\mathrm{eff}}\\geq 5000 ) and the JS clipping-pass criterion. Hatching marks cells retained by the individual model but outside the grid retained by all three models. Colors show D M 2 D_{M}^{2} using a symmetric-logarithmic normalization, linear below the calibrated threshold D M 2 = 7.61 D_{M}^{2}=7.61{} and logarithmic above it.",
+            "captionLatex": "Mahalanobis-distance heatmaps for aligned-spin models across the parameter grid. The top row displays results for moderate spins ( $\\chi_{1,2}=0.5$ ), while the bottom row shows high spins ( $\\chi_{1,2}=0.8$ ). The NRHybSur3dq8 panels show the same-model control comparison, in which NRHybSur3dq8 is used for both injection and recovery. This control distribution defines the empirical 90th-percentile threshold $\\eta_{\\rm cal}=7.61{}$ . The remaining panels show recoveries of the NRHybSur3dq8 injections with IMRPhenomXHM and SEOBNRv5HM . Each panel maps $D^{2}_{M}$ as a function of inverse mass ratio and inclination. Gray squares mark retained recoveries exceeding $\\eta_{\\rm cal}$ . Light-gray cells with an $\\mathbf{\\times}$ mark recoveries that fail both the effective-sample-size requirement ( $n_{\\mathrm{eff}}\\geq 5000$ ) and the JS clipping-pass criterion. Hatching marks cells retained by the individual model but outside the grid retained by all three models. Colors show $D_{M}^{2}$ using a symmetric-logarithmic normalization, linear below the calibrated threshold $D_{M}^{2}=7.61{}$ and logarithmic above it."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04523v1/precessing_systematic_map_a1_0p5.png",
+            "caption": "Precessing-grid squared Mahalanobis distance at a 1 = 0.5 a_{1}=0.5 . Rows give the injected precession parameter χ p = a 1 sin θ 1 \\chi_{p}=a_{1}\\sin\\theta_{1} ; columns give the recovery model. Each panel resolves the four inclinations and four inverse mass ratios. The colorbar is normalized using retained a 1 = 0.5 a_{1}=0.5 recoveries, with a linear region through the calibrated threshold η cal = 17.48 \\eta_{\\rm cal}=17.48{} and logarithmic scaling above it. Gray squares mark retained recoveries above this threshold. A black × \\times on a light-gray cell marks a recovery excluded by the sampling-quality cut. Hatching marks a cell retained by the displayed model but absent from the common grid. The common grid contains 59 of 64 configurations.",
+            "captionLatex": "Precessing-grid squared Mahalanobis distance at $a_{1}=0.5$ . Rows give the injected precession parameter $\\chi_{p}=a_{1}\\sin\\theta_{1}$ ; columns give the recovery model. Each panel resolves the four inclinations and four inverse mass ratios. The colorbar is normalized using retained $a_{1}=0.5$ recoveries, with a linear region through the calibrated threshold $\\eta_{\\rm cal}=17.48{}$ and logarithmic scaling above it. Gray squares mark retained recoveries above this threshold. A black $\\times$ on a light-gray cell marks a recovery excluded by the sampling-quality cut. Hatching marks a cell retained by the displayed model but absent from the common grid. The common grid contains 59 of 64 configurations."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04523v1/precessing_systematic_map_a1_0p9.png",
+            "caption": "Precessing-grid squared Mahalanobis distance at a 1 = 0.9 a_{1}=0.9 , with the same axes, color scheme, threshold, and markers as Fig. 8 . Its colorbar is normalized independently using retained a 1 = 0.9 a_{1}=0.9 recoveries. The high-spin grid has 28 of 64 configurations retained by all three models. Light-gray cells show model-specific exclusions; hatching identifies recoveries retained by the displayed model but excluded from the common grid.",
+            "captionLatex": "Precessing-grid squared Mahalanobis distance at $a_{1}=0.9$ , with the same axes, color scheme, threshold, and markers as Fig. 8 . Its colorbar is normalized independently using retained $a_{1}=0.9$ recoveries. The high-spin grid has 28 of 64 configurations retained by all three models. Light-gray cells show model-specific exclusions; hatching identifies recoveries retained by the displayed model but excluded from the common grid."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.04523v1/maha_bias_threshold_zero_noise_jspass_HM.png",
+        "thumbnailAlt": "Mahalanobis-distance heatmaps for aligned-spin models across the parameter grid. The top row displays results for moderate spins ( χ 1 , 2 = 0.5 \\chi_{1,2}=0.5 ), while the bottom row shows high spins ( χ 1 , 2 = 0.8 \\chi_{1,2}=0.8 ). The NRHybSur3dq8 panels show the same-model control comparison, i",
+        "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.04525",
+        "title": "Inferring the Size of Directly-Imaged Exoplanets Using Solar System Phase Curves",
+        "summary": "Inferring an exoplanet's size from direct imaging observations in reflected light can be challenging due to a degeneracy between planetary radius and reflectivity -- small, reflective worlds can appear equally as bright as large, absorptive worlds. However, a retrieved radius need not be fully degenerate with reflectivity due to the physical bounds on, and prior measurements of, planetary reflectance. We explore using a curated dataset of the phase-dependent reflectance of all solar system planets as well as Titan to create a true statistical prior that can be applied when inferring a planetary size from phase-dependent brightness measurements. As a simple test case, we use a median solar system phase curve to show how well the radius of solar system bodies could be inferred from a brightness measurement at a known planet-star separation. As a more robust experiment, we fit the phase-dependent solar system data with a log-normal distribution to generate a statistical prior and, then, use this prior to explore radius inferences for modeled Jupiter- and Neptune-like exoplanets in scenarios where the brightness and orbit measurements are realistically uncertain. We find that the inferred radii are typically 10%-40% within the true value. Furthermore, these experiments show that confidence intervals on the inferred radius are dominated by the solar system prior even when the flux ratio and orbital distance measurements have large (20%) uncertainty. Our solar system phase curve prior could be adopted into reflected light retrieval tools and provides a complementary solution to the challenging \"radius-albedo degeneracy.\"",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.04525",
+        "htmlUrl": "https://arxiv.org/html/2612.04525v1",
+        "authors": [
+          "Gabrielle Suissa",
+          "Tyler D. Robinson",
+          "Eric Agol",
+          "Mark S. Marley",
+          "L. C. Mayorga",
+          "Daniel D. Wenkert"
+        ],
+        "categories": [
           "astro-ph.EP",
           "astro-ph.IM"
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2612.00007v1/fig_obliquity_trajectories.png",
-            "caption": "Global-mean surface temperature (top) and near-surface zonal wind (bottom) over the five evaluated Mars years at all five obliquities: GCM truth (black), the perturbed GCM realization (gray), and the Mars 2.0 rollout (orange for T surf T_{\\mathrm{surf}} , blue for u u ). The damped T surf T_{\\mathrm{surf}} seasonal amplitude at 37.75 ∘ and 42 ∘ is visible in the top row.",
-            "captionLatex": "Global-mean surface temperature (top) and near-surface zonal wind (bottom) over the five evaluated Mars years at all five obliquities: GCM truth (black), the perturbed GCM realization (gray), and the Mars 2.0 rollout (orange for $T_{\\mathrm{surf}}$ , blue for $u$ ). The damped $T_{\\mathrm{surf}}$ seasonal amplitude at 37.75 ∘ and 42 ∘ is visible in the top row."
+            "url": "https://arxiv.org/html/2612.04525v1/neptune.png",
+            "caption": ": Left panel: Voyager 2 broadband phase curve of Neptune from Pearl and Conrath [71] scaled to Voyager 1 measurements in the Green filter from Wenkert [91] . We use this phase curve for our study. Center panel: Voyager 2 broadband phase curve from Pearl and Conrath [71] scaled to Voyager 1 measurements in the Clear filter from Wenkert [91] . Right panel: Phase curve of Uranus from Irwin et al. [43] against Voyager 1 measurements of Uranus in the Green filter from Wenkert [91] ."
           },
           {
-            "url": "https://arxiv.org/html/2612.00007v1/fig_bridge.png",
-            "caption": "5.97 Mars years (MY27–32) of global-mean surface temperature and near-surface zonal wind for the model fine-tuned on 1.68 Mars years (orange for T surf T_{\\mathrm{surf}} , blue for u u ) against OpenMARS (black). Heavy lines are running means over a tenth of a Mars year, the raw series is faded, dashed lines show model error, and observation gaps are in gray. The rollout repeats the climatological seasonal cycle without drift, but it cannot reproduce dust-driven interannual variability, and misses the MY28 global dust storm.",
-            "captionLatex": "5.97 Mars years (MY27–32) of global-mean surface temperature and near-surface zonal wind for the model fine-tuned on 1.68 Mars years (orange for $T_{\\mathrm{surf}}$ , blue for $u$ ) against OpenMARS (black). Heavy lines are running means over a tenth of a Mars year, the raw series is faded, dashed lines show model error, and observation gaps are in gray. The rollout repeats the climatological seasonal cycle without drift, but it cannot reproduce dust-driven interannual variability, and misses the MY28 global dust storm."
+            "url": "https://arxiv.org/html/2612.04525v1/solarsystem_agphi_fade.png",
+            "caption": ": Collection of A g ​ Φ A_{\\rm g}\\Phi phase curves close to V-band for different solar system bodies. Faded regions represent regions of phase angles where data is extrapolated.",
+            "captionLatex": ": Collection of $A_{\\rm g}\\Phi$ phase curves close to V-band for different solar system bodies. Faded regions represent regions of phase angles where data is extrapolated."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04525v1/median-vs-mean.png",
+            "caption": ": Comparison of the average A g ​ Φ A_{\\rm g}\\Phi against the median A g ​ Φ A_{\\rm g}\\Phi of our dataset. The standard deviation is highlighted in gray. Dotted line represents the average solar system geometric albedo multiplied by the Lambertian phase function.",
+            "captionLatex": ": Comparison of the average $A_{\\rm g}\\Phi$ against the median $A_{\\rm g}\\Phi$ of our dataset. The standard deviation is highlighted in gray. Dotted line represents the average solar system geometric albedo multiplied by the Lambertian phase function."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04525v1/median_agphi_logandlinear.png",
+            "caption": ": Left panel: Planetary radii calculated from using the median solar system reflectivity for a range of planet-to-star flux ratios (black line), assuming a planet-star separation of 1 AU and a phase angle of 90 ∘ . Symbols represent the radii and flux ratios of solar system bodies, calculated using their true reflectivity at 90 ∘ and assuming they all have a planet-star separation of 1 AU. Right panel: Same as left panel but in log-log space."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04525v1/median_agphi_grid_loglog.png",
+            "caption": ": Solid line represents planetary radii calculated from using the median solar system reflectivity for a range of planet-to-star flux ratios, this time assuming varying planet-star separations of 1 AU and 5 AU, and observed phase angles ranging from 60 ∘ to 120 ∘ . Symbols represent the radii and flux ratios of solar system bodies, calculated using their true reflectivity at each specified phase angle and planet-star separation. Dotted line represents planetary radii calculated using average solar system geometric albedo multiplied by the Lambertian phase curve."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04525v1/precision_1AU_median.png",
+            "caption": ": The fractional error of the radius predicted using the median solar system A g ​ Φ A_{\\rm g}\\Phi compared to the true radius for each solar system body, across different phase angles, when assuming the planet-star separation is 1 AU. The dotted line represents the average fractional error of our dataset, and the gray region highlights the ± 1 ​ σ \\pm 1\\sigma range of fractional errors in our dataset. Given that the median phase function is independent of orbital distance, and given that we have not modified the atmospheres of the planets based on their orbital distance, the inferred solar system planetary radius fractional errors are independent of orbital distance.",
+            "captionLatex": ": The fractional error of the radius predicted using the median solar system $A_{\\rm g}\\Phi$ compared to the true radius for each solar system body, across different phase angles, when assuming the planet-star separation is 1 AU. The dotted line represents the average fractional error of our dataset, and the gray region highlights the $\\pm 1\\sigma$ range of fractional errors in our dataset. Given that the median phase function is independent of orbital distance, and given that we have not modified the atmospheres of the planets based on their orbital distance, the inferred solar system planetary radius fractional errors are independent of orbital distance."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04525v1/cahoy-spectra.png",
+            "caption": ": Reflected light spectra converted from Cahoy et al. [11] albedo spectra of Jupiters and Neptunes observed at 90 ∘ at varying semi-major axes. The simulated Jupiters have metallicities of 3 × \\times ; the simulated Neptunes have metallicities of 30 × \\times .",
+            "captionLatex": ": Reflected light spectra converted from Cahoy et al. [11] albedo spectra of Jupiters and Neptunes observed at 90 ∘ at varying semi-major axes. The simulated Jupiters have metallicities of 3 $\\times$ ; the simulated Neptunes have metallicities of 30 $\\times$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04525v1/montecarlo-grid.png",
+            "caption": ": Distributions of inferred radii resulting from our Monte Carlo experiments, which sample from a lognormal A g ​ Φ A_{\\rm g}\\Phi distribution and assume 10% errors on the photometric flux, phase angle, and planet-star separation. All cases assume a phase angle of 90 degrees. Annotated radii values are the median and 16%-84% confidence intervals of our posteriors. Dotted lines represent the true radii of Jupiter or Neptune.",
+            "captionLatex": ": Distributions of inferred radii resulting from our Monte Carlo experiments, which sample from a lognormal $A_{\\rm g}\\Phi$ distribution and assume 10% errors on the photometric flux, phase angle, and planet-star separation. All cases assume a phase angle of 90 degrees. Annotated radii values are the median and 16%-84% confidence intervals of our posteriors. Dotted lines represent the true radii of Jupiter or Neptune."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2612.00007v1/fig_obliquity_trajectories.png",
-        "thumbnailAlt": "Global-mean surface temperature (top) and near-surface zonal wind (bottom) over the five evaluated Mars years at all five obliquities: GCM truth (black), the perturbed GCM realization (gray), and the Mars 2.0 rollout (orange for T surf T_{\\mathrm{surf}} , blue for u u ). The damped T surf T_{\\mathrm",
-        "catchupDate": "2026-12-02"
-      },
-      {
-        "absId": "2612.00155",
-        "title": "Elementary, My Dear Transit: Limb Darkened Transits of Oblate Planets as Elementary Functions",
-        "summary": "The calculation of high-accuracy transit light curves of planets in front of limb darkened stars necessitates an integration over the occulted region of the stellar disk. Previous work has shown how Green's theorem can convert these integrals into 1D form, but these are typically still solved numerically or contain elliptic integrals. Accordingly, no known limb darkening law yields transits in terms of purely elementary functions, whilst also being sufficiently accurate to describe real stars. Here, we show that the even-powers of a polynomial limb darkening law yield a purely elementary solution, even for oblate exoplanets. However, we argue this even-law is a mere curiosity as it lacks the flexibility to describe real stars. Instead, we reverse-engineer a new class of limb darkening law designed to produce elementary transits. Composed of double-poles and higher order poles, it effectively turns on near the limb, thereby allowing us to capture realistically sharp profiles there. Fused with the even-law, a hybrid of these two elementary solutions can deliver both accuracy and speed. Whilst this work lays out the mathematical arguments for a generalized hybrid law, our companion paper proposes three explicit realizations of it (hybrid2, hybrid4 & hybrid5) along with tabulated coefficients calibrated to stellar atmosphere models. Of these, our two-parameter hybrid2 law matches the popular quadratic law in accuracy, and likewise our four-parameter hybrid4 law matches the popular non-linear law. We provide code which implements these in C++, Python, IDL, Julia and Fortran, with tests and examples of usage.",
-        "published": "2026-12-02T00:00:00.000Z",
-        "updated": null,
-        "link": "https://arxiv.org/abs/2612.00155",
-        "htmlUrl": "https://arxiv.org/html/2612.00155v1",
-        "authors": [
-          "David Kipping"
-        ],
-        "categories": [
-          "astro-ph.EP",
-          "astro-ph.IM"
-        ],
-        "figures": [
-          {
-            "url": "https://arxiv.org/html/2612.00155v1/setup.png",
-            "caption": "Cartoon depicting the system geometry. The blocked region 𝒪 \\mathcal{O} (grey) is where the planet’s ellipse ℰ \\mathcal{E} (hatched) intersects the star’s disk 𝒮 \\mathcal{S} . In this particular configuration, the region is bounded by an arc of the planet’s ellipse lying inside the star (red) and an arc of the stellar limb lying inside the planet (blue). Green’s theorem allows us to turn the blocked flux into an integral around this boundary.",
-            "captionLatex": "Cartoon depicting the system geometry. The blocked region $\\mathcal{O}$ (grey) is where the planet’s ellipse $\\mathcal{E}$ (hatched) intersects the star’s disk $\\mathcal{S}$ . In this particular configuration, the region is bounded by an arc of the planet’s ellipse lying inside the star (red) and an arc of the stellar limb lying inside the planet (blue). Green’s theorem allows us to turn the blocked flux into an integral around this boundary."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00155v1/roots.png",
-            "caption": "Location of the real roots of T ⁡ ( t ) T(t) for the limb-darkening law I ⁡ ( μ ) ∝ 1 / ( μ 2 + ε ) 2 I(\\mu)\\propto 1/(\\mu^{2}+\\varepsilon)^{2} , where p = 1 + ε p=1+\\varepsilon . The limb-darkening law diverges on the circle r = p r=\\sqrt{p} (dashed line), just outside the stellar disk. The planet’s edge crosses this circle at two points (open circles), which are the real roots of T T . The ellipse arc we integrate (red) runs between the limb crossings t n , 1 t_{n,1} and t n , 2 t_{n,2} and lies inside the star, so it never meets a root of T T , thereby avoiding divergences.",
-            "captionLatex": "Location of the real roots of $T(t)$ for the limb-darkening law $I(\\mu)\\propto 1/(\\mu^{2}+\\varepsilon)^{2}$ , where $p=1+\\varepsilon$ . The limb-darkening law diverges on the circle $r=\\sqrt{p}$ (dashed line), just outside the stellar disk. The planet’s edge crosses this circle at two points (open circles), which are the real roots of $T$ . The ellipse arc we integrate (red) runs between the limb crossings $t_{n,1}$ and $t_{n,2}$ and lies inside the star, so it never meets a root of $T$ , thereby avoiding divergences."
-          }
-        ],
-        "thumbnailUrl": "https://arxiv.org/html/2612.00155v1/setup.png",
-        "thumbnailAlt": "Cartoon depicting the system geometry. The blocked region 𝒪 \\mathcal{O} (grey) is where the planet’s ellipse ℰ \\mathcal{E} (hatched) intersects the star’s disk 𝒮 \\mathcal{S} . In this particular configuration, the region is bounded by an arc of the planet’s ellipse lying inside the star (red) and ",
-        "catchupDate": "2026-12-02"
-      },
-      {
-        "absId": "2612.00177",
-        "title": "Differentiable forward modelling for field-level inference in Stage IV weak lensing surveys",
-        "summary": "Field-level inference extracts the full information content of the cosmological fields, including the non-Gaussian features that the two-point function cannot capture. To fully exploit the non-Gaussian information in cosmic shear analysis, we need a forward model that resolves non-linear scales over a full survey volume. Such differentiable forward models exist, but they simulate only small volumes and produce flat-sky projections. In this work, we present a differentiable hierarchical forward model for Stage IV cosmic shear, built on JaxPM and jaxDecomp, which we extend to a distributed gravity solver with a spherical lightcone and a lensing model through jax-healpy. A full lightcone simulation on a $4096^3$ mesh runs in under 80 s on 512 GPUs. We compare our forward model against the CosmoGridV1 simulations used in the DES Y3 simulation-based analysis. Our forward model reproduces the convergence power spectra of the second and third DES Y3 source bins within 8% up to $\\ell \\approx 225$ and 300. We also demonstrate this forward model on the reconstruction of initial conditions over a $1200^3$ initial density mesh, with DES Y3-like convergence maps as the observable. Through this work, we provide a forward model that can be used for inference from real Stage IV survey data, with the performance and scalability that these surveys require. The model is differentiable end-to-end and compatible with gradient-based samplers such as NUTS and MCLMC. The code is publicly available at this https URL .",
-        "published": "2026-12-02T00:00:00.000Z",
-        "updated": null,
-        "link": "https://arxiv.org/abs/2612.00177",
-        "htmlUrl": "https://arxiv.org/html/2612.00177v1",
-        "authors": [
-          "Wassim Kabalan",
-          "François Lanusse",
-          "Alexandre Boucaud",
-          "Natalia Porqueres"
-        ],
-        "categories": [
-          "astro-ph.CO",
-          "astro-ph.IM"
-        ],
-        "figures": [
-          {
-            "url": "https://arxiv.org/html/2612.00177v1/pipeline.png",
-            "caption": ": The forward model from the priors to the observable. In the Prior box, a cosmology is drawn from P ⁡ ( 𝛀 ) P(\\bm{\\Omega}) and an initial density field from P ⁡ ( δ ic ) P(\\delta_{\\rm ic}) , as white noise coloured by the power spectrum at that cosmology, to form one realisation of the initial conditions. In the Forward box, the initial conditions are evolved with the particle-mesh N N -body solver and painted onto lightcone shells around the observer. In the Observable box, the shells are integrated along the line of sight in the Born approximation to obtain the tomographic convergence κ \\kappa and shear γ \\gamma maps, with survey properties matching those of Euclid or Rubin. Every step is differentiable, so the gradient of the maps with respect to the initial conditions propagates back along the chain.",
-            "captionLatex": ": The forward model from the priors to the observable. In the Prior box, a cosmology is drawn from $P(\\bm{\\Omega})$ and an initial density field from $P(\\delta_{\\rm ic})$ , as white noise coloured by the power spectrum at that cosmology, to form one realisation of the initial conditions. In the Forward box, the initial conditions are evolved with the particle-mesh $N$ -body solver and painted onto lightcone shells around the observer. In the Observable box, the shells are integrated along the line of sight in the Born approximation to obtain the tomographic convergence $\\kappa$ and shear $\\gamma$ maps, with survey properties matching those of Euclid or Rubin. Every step is differentiable, so the gradient of the maps with respect to the initial conditions propagates back along the chain."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00177v1/lightcone.png",
-            "caption": ": The past lightcone of an observer (red dot), drawn in comoving distance χ \\chi . The cone is split into concentric shells, each coloured by the redshift of its centre (colour bar), and each shell approximates the matter density at the time at which light crosses that shell. One shell is outlined, and the arrow along the upper edge follows the light from the sources to the observer. The shells are uniform in χ \\chi for illustration. The depth of the DES Y3 source bins in this geometry is shown in Figure 1 .",
-            "captionLatex": ": The past lightcone of an observer (red dot), drawn in comoving distance $\\chi$ . The cone is split into concentric shells, each coloured by the redshift of its centre (colour bar), and each shell approximates the matter density at the time at which light crosses that shell. One shell is outlined, and the arrow along the upper edge follows the light from the sources to the observer. The shells are uniform in $\\chi$ for illustration. The depth of the DES Y3 source bins in this geometry is shown in Figure 1 ."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00177v1/observer_views.png",
-            "caption": ": Position of the observer (red dot) in the box, and the observed sky (yellow) out to a comoving distance of 2500 ​ Mpc / h 2500\\,{\\rm Mpc}/h , the depth of the first three DES Y3 source bins. The two boxes are drawn at the same scale. On the left, the observer is placed at the centre of a cubic box of side 5000 ​ Mpc / h 5000\\,{\\rm Mpc}/h and observes the full sky. On the right, the observer is placed off centre, at ( 0.1 , 0.5 , 0.9 ) (0.1,0.5,0.9) of the cubic box, and the lightcone requires only a box of 3000 × 5000 × 3000 ​ Mpc / h 3000\\times 5000\\times 3000\\,{\\rm Mpc}/h , and the observed sky is reduced to a region with f sky = 0.35 f_{\\rm sky}=0.35 , where f sky f_{\\rm sky} is the fraction of the sky covered. This region still contains the entire DES Y3 footprint (orange), so a smaller box covers 100 % 100\\% of the survey area.",
-            "captionLatex": ": Position of the observer (red dot) in the box, and the observed sky (yellow) out to a comoving distance of $2500\\,{\\rm Mpc}/h$ , the depth of the first three DES Y3 source bins. The two boxes are drawn at the same scale. On the left, the observer is placed at the centre of a cubic box of side $5000\\,{\\rm Mpc}/h$ and observes the full sky. On the right, the observer is placed off centre, at $(0.1,0.5,0.9)$ of the cubic box, and the lightcone requires only a box of $3000\\times 5000\\times 3000\\,{\\rm Mpc}/h$ , and the observed sky is reduced to a region with $f_{\\rm sky}=0.35$ , where $f_{\\rm sky}$ is the fraction of the sky covered. This region still contains the entire DES Y3 footprint (orange), so a smaller box covers $100\\%$ of the survey area."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00177v1/redshift_assignment.png",
-            "caption": ": The redshift assigned to each particle when the lightcone is painted, drawn on a wedge of one particle cloud in the plane of the box, with the observer at the origin, so that the radius is the comoving distance and the colour the assigned redshift. The rows are uniform scale-factor spacing (top) and equal-volume spacing (bottom), each with the shell edges of its own run. The columns show ten shells with one redshift per shell, the same ten shells with the drift on the lightcone, and 30 30 shells with one redshift per shell. In the drifted column, each particle is coloured by the redshift of its own comoving distance, which is the redshift assigned by the drift. The illustration is a 256 3 256^{3} run in the 5000 ​ Mpc / h 5000\\,{\\rm Mpc}/h box, painted over [ 80 , 2450 ] ​ Mpc / h [80,2450]\\,{\\rm Mpc}/h . With ten equal-volume shells, every particle out to 1160 ​ Mpc / h 1160\\,{\\rm Mpc}/h has the same redshift, whereas the bands of the uniform scale-factor spacing are 165 165 to 358 ​ Mpc / h 358\\,{\\rm Mpc}/h wide. The drifted column is the same in both rows, because the drifted assignment depends on the geometry alone, and with 30 30 shells the assignment with one redshift per shell approaches it.",
-            "captionLatex": ": The redshift assigned to each particle when the lightcone is painted, drawn on a wedge of one particle cloud in the plane of the box, with the observer at the origin, so that the radius is the comoving distance and the colour the assigned redshift. The rows are uniform scale-factor spacing (top) and equal-volume spacing (bottom), each with the shell edges of its own run. The columns show ten shells with one redshift per shell, the same ten shells with the drift on the lightcone, and $30$ shells with one redshift per shell. In the drifted column, each particle is coloured by the redshift of its own comoving distance, which is the redshift assigned by the drift. The illustration is a $256^{3}$ run in the $5000\\,{\\rm Mpc}/h$ box, painted over $[80,2450]\\,{\\rm Mpc}/h$ . With ten equal-volume shells, every particle out to $1160\\,{\\rm Mpc}/h$ has the same redshift, whereas the bands of the uniform scale-factor spacing are $165$ to $358\\,{\\rm Mpc}/h$ wide. The drifted column is the same in both rows, because the drifted assignment depends on the geometry alone, and with $30$ shells the assignment with one redshift per shell approaches it."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00177v1/ghost_zone.png",
-            "caption": ": Power of the density shells and width of the halo region against the mesh, for the 2000 ​ Mpc / h 2000\\,{\\rm Mpc}/h box with ten shells painted at N side = 512 N_{\\rm side}=512 , under slab and pencil decompositions, with the number of GPUs on the upper axis. (a) Ratio of the ( 2 ​ ℓ + 1 ) (2\\ell+1) -weighted sums of the measured angular power of each shell beyond 400 ​ Mpc / h 400\\,{\\rm Mpc}/h and of the Limber prediction for its number counts, including the pixel window of N side = 512 N_{\\rm side}=512 , over ℓ ∈ [ 270,330 ] \\ell\\in[270,330] , minus one. (b) Width of the halo region, half a subdomain along each split axis, against the threshold of 2 ​ σ 1 ​ D 2\\,\\sigma_{\\rm 1D} at z = 0 z=0 , with σ 1 ​ D \\sigma_{\\rm 1D} from Equation ( 1 ). At 2560 3 2560^{3} and 3072 3 3072^{3} the slab halo region is below the threshold and every shell loses power, whereas the pencil halo region exceeds the threshold. The halo region must be tuned to the decomposition to avoid artefacts on the large scales of the simulation.",
-            "captionLatex": ": Power of the density shells and width of the halo region against the mesh, for the $2000\\,{\\rm Mpc}/h$ box with ten shells painted at $N_{\\rm side}=512$ , under slab and pencil decompositions, with the number of GPUs on the upper axis. (a) Ratio of the $(2\\ell+1)$ -weighted sums of the measured angular power of each shell beyond $400\\,{\\rm Mpc}/h$ and of the Limber prediction for its number counts, including the pixel window of $N_{\\rm side}=512$ , over $\\ell\\in[270,330]$ , minus one. (b) Width of the halo region, half a subdomain along each split axis, against the threshold of $2\\,\\sigma_{\\rm 1D}$ at $z=0$ , with $\\sigma_{\\rm 1D}$ from Equation ( 1 ). At $2560^{3}$ and $3072^{3}$ the slab halo region is below the threshold and every shell loses power, whereas the pencil halo region exceeds the threshold. The halo region must be tuned to the decomposition to avoid artefacts on the large scales of the simulation."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00177v1/map_final.png",
-            "caption": ": Truth (left), reconstruction (middle), and their difference (right) for the 1200 3 1200^{3} mock with DES Y3 shape noise, after 400 400 steps of Adam. The upper row shows the initial conditions projected on the sky with the lensing efficiency of each source bin and averaged over the two bins, for the directions from the observer at the centre of the box through one face. The two lower rows show the convergence of the second and third source bins in Mollweide projection. In each row, the truth and the reconstruction share one colour scale, set from the truth, and the difference has its own scale, symmetric about zero. The reconstruction recovers the large-scale structure, and the residual contains the small scales.",
-            "captionLatex": ": Truth (left), reconstruction (middle), and their difference (right) for the $1200^{3}$ mock with DES Y3 shape noise, after $400$ steps of Adam. The upper row shows the initial conditions projected on the sky with the lensing efficiency of each source bin and averaged over the two bins, for the directions from the observer at the centre of the box through one face. The two lower rows show the convergence of the second and third source bins in Mollweide projection. In each row, the truth and the reconstruction share one colour scale, set from the truth, and the difference has its own scale, symmetric about zero. The reconstruction recovers the large-scale structure, and the residual contains the small scales."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.00177v1/starlet_response.png",
-            "caption": ": Starlet decomposition of the convergence of the third source bin at N side = 512 N_{\\rm side}=512 . The upper row shows the coefficient maps over a 15 ∘ 15^{\\circ} field, from the finest scale ( 0 0 ) to the coarsest ( 4 4 ). The lower row shows the squared multipole response of each scale, measured on a white-noise map. Scale 0 0 is a high-pass above ℓ ≈ 700 \\ell\\approx 700 , and scales 1 1 to 3 3 are band-passes peaking near ℓ = 228 \\ell=228 , 114 114 , and 57 57 .",
-            "captionLatex": ": Starlet decomposition of the convergence of the third source bin at $N_{\\rm side}=512$ . The upper row shows the coefficient maps over a $15^{\\circ}$ field, from the finest scale ( $0$ ) to the coarsest ( $4$ ). The lower row shows the squared multipole response of each scale, measured on a white-noise map. Scale $0$ is a high-pass above $\\ell\\approx 700$ , and scales $1$ to $3$ are band-passes peaking near $\\ell=228$ , $114$ , and $57$ ."
-          }
-        ],
-        "thumbnailUrl": "https://arxiv.org/html/2612.00177v1/pipeline.png",
-        "thumbnailAlt": ": The forward model from the priors to the observable. In the Prior box, a cosmology is drawn from P ⁡ ( 𝛀 ) P(\\bm{\\Omega}) and an initial density field from P ⁡ ( δ ic ) P(\\delta_{\\rm ic}) , as white noise coloured by the power spectrum at that cosmology, to form one realisation of the initial con",
-        "catchupDate": "2026-12-02"
+        "thumbnailUrl": "https://arxiv.org/html/2612.04525v1/neptune.png",
+        "thumbnailAlt": ": Left panel: Voyager 2 broadband phase curve of Neptune from Pearl and Conrath [71] scaled to Voyager 1 measurements in the Green filter from Wenkert [91] . We use this phase curve for our study. Center panel: Voyager 2 broadband phase curve from Pearl and Conrath [71] scaled to Voyager 1 measureme",
+        "catchupDate": "2026-12-04"
       }
     ],
-    "repl": []
+    "repl": [
+      {
+        "absId": "2608.21520",
+        "title": "On the performance of pre-trained vision transformers for supernova spectral classification using different spectral representations",
+        "summary": "The spectroscopic classification of supernovae is a key component of time-domain astronomy and plays an important role in the identification of Type Ia events. The increasing volume and diversity of spectroscopic data motivate the development of automated classification approaches. In this work, we explore the use of Transformer-based vision models for supernova spectral classification, focusing on how different visual representations of spectra and fine-tuning strategies affect classification performance when image-based architectures are applied to intrinsically one-dimensional data. We consider a dataset of 4,011 supernova spectra, augmented and rebalanced into three astrophysically motivated classes: normal Type Ia, other Type Ia subtypes, and core-collapse supernovae. Spectra are encoded as line-plot images using direct flux-wavelength visualizations as well as alternative flux-difference versus wavelength-difference heatmap representations designed to emphasize differential spectral structure. We evaluate several pre-trained Transformer architectures, including Vision Transformers (ViT), Swin Transformers, and a DINOv3-pretrained ViT, and examine the effects of fine-tuning depth, visual representation, and hyperparameter choices. We find that a plain flux-wavelength line plot outperforms the purpose-built maps on average, though log-scale maps remain competitive for specific architecture and fine-tuning combinations. On the held-out test set, our best model (\\texttt{vitb-p16}) reaches a macro-F1 score of 86.3%, with per-class F1 scores of 94% for normal Ia, 77% for other Ia subtypes, and 88% for core-collapse supernovae. The dominant misclassification arises from confusion between Ia-91T and normal Ia spectra. These results demonstrate that Transformer-based vision models can provide competitive performance for single-spectrum supernova spectral classification.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2608.21520",
+        "htmlUrl": "https://arxiv.org/html/2608.21520v2",
+        "authors": [
+          "J. Serrano Bell",
+          "P. Gálvez Molina",
+          "V. Contreras Rojas",
+          "W. Fox Fortino",
+          "M. Rojas",
+          "P. Protopapas",
+          "F. Bianco"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2608.21520v2/img/sn05kc_0_0_12.187_3455.png",
+            "caption": ": Sample spectral visualization used for training and testing, illustrating the spectrum of type Iax SN 2005kc at a spectral phase of 12.187 days. This figure is further discussed in subsubsection 2.3.1 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.21520v2/img/maps/sn05kc_0_0_12.187_2081_m_20x20n.png",
+            "caption": "20 × \\times 20 (natural scale)",
+            "captionLatex": "20 $\\times$ 20 (natural scale)"
+          },
+          {
+            "url": "https://arxiv.org/html/2608.21520v2/img/maps/sn05kc_0_0_12.187_2081_m_50x50n.png",
+            "caption": "50 × \\times 50 (natural scale)",
+            "captionLatex": "50 $\\times$ 50 (natural scale)"
+          },
+          {
+            "url": "https://arxiv.org/html/2608.21520v2/img/maps/sn05kc_0_0_12.187_2081_m_224x56n.png",
+            "caption": "224 × \\times 56 (natural scale)",
+            "captionLatex": "224 $\\times$ 56 (natural scale)"
+          },
+          {
+            "url": "https://arxiv.org/html/2608.21520v2/img/maps/sn05kc_0_0_12.187_2081_m_224x112n.png",
+            "caption": "224 × \\times 112 (natural scale)",
+            "captionLatex": "224 $\\times$ 112 (natural scale)"
+          },
+          {
+            "url": "https://arxiv.org/html/2608.21520v2/img/maps/sn05kc_0_0_12.187_2081_m_224x224n.png",
+            "caption": "224 × \\times 224 (natural scale)",
+            "captionLatex": "224 $\\times$ 224 (natural scale)"
+          },
+          {
+            "url": "https://arxiv.org/html/2608.21520v2/img/maps/sn05kc_0_0_12.187_2081_m_20x20.png",
+            "caption": "20 × \\times 20 (log scale)",
+            "captionLatex": "20 $\\times$ 20 (log scale)"
+          },
+          {
+            "url": "https://arxiv.org/html/2608.21520v2/img/maps/sn05kc_0_0_12.187_2081_m_50x50.png",
+            "caption": "50 × \\times 50 (log scale)",
+            "captionLatex": "50 $\\times$ 50 (log scale)"
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2608.21520v2/img/sn05kc_0_0_12.187_3455.png",
+        "thumbnailAlt": ": Sample spectral visualization used for training and testing, illustrating the spectrum of type Iax SN 2005kc at a spectral phase of 12.187 days. This figure is further discussed in subsubsection 2.3.1 .",
+        "catchupDate": "2026-12-04"
+      }
+    ]
   }
 }
