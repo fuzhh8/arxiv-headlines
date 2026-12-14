@@ -1,0 +1,1013 @@
+{
+  "schemaVersion": 1,
+  "status": "ok",
+  "source": "arxiv-catchup",
+  "category": "astro-ph.EP",
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T15:29:20.177Z",
+  "figuresStatus": "complete",
+  "figureCounts": {
+    "processed": 19,
+    "total": 19,
+    "found": 15
+  },
+  "counts": {
+    "new": 9,
+    "cross": 5,
+    "repl": 8
+  },
+  "papersBySection": {
+    "new": [
+      {
+        "absId": "2612.17542",
+        "title": "The Disintegrating Planet BD+05 4868 A b: Constraints on Planetary Mass, Companions, Escaping Gas, and Stellar Obliquity",
+        "summary": "We present high-resolution optical spectroscopy of BD+05 4868 A, the brightest known star with a disintegrating planet. The star's brightness makes possible several forms of spectroscopic characterization that have been difficult for the other objects in this class. From radial-velocity monitoring, we place a 5-sigma upper limit of 4.8 Earth masses on the planet's mass. We also identify a tentative 2.6-day signal that, if planetary, corresponds to a minimum mass of about 5.4 Earth masses and a near-2:1 commensurability with the disintegrating planet. During transits, the escaping dust cloud produces a Rossiter-McLaughlin anomaly, from which we infer a sky-projected obliquity of -6 +/- 33 degrees. We search for transit-specific absorption in the Na I D doublet, the Ca II near-infrared triplet, Fe I at 4377 Å, Mg I at 4572 Å, and O I at 7774 Å, but detect no excess absorption. The nondetections of Na I and Ca II are in tension with a simple photoionization-limited steady-state model based on the previously estimated rate of dust emission. A plausible explanation, though not unique, is that radiation pressure broadens the range of velocities in the gas, hindering spectroscopic detection.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.17542",
+        "htmlUrl": "https://arxiv.org/html/2612.17542v1",
+        "authors": [
+          "Tait W. Oberg",
+          "Juan I. Espinoza-Retamal",
+          "Marc Hon",
+          "Joshua N. Winn"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.17542v1/phase_plot_with_light_curve_v2.png",
+            "caption": "Dates and orbital phases of the NEID observations. The green and red vertical features are the densely sampled transit observations in November 2024 and June 2025. The shaded region marks the adopted phase window ( − 0.1 -0.1 to + 0.4 +0.4 ) used to classify spectra as in or out of transit when searching for transit-specific absorption (Section IV ). This region is where the flux deficit in the phase-folded mean TESS light curve (right) is at least 5% below its peak value.",
+            "captionLatex": "Dates and orbital phases of the NEID observations. The green and red vertical features are the densely sampled transit observations in November 2024 and June 2025. The shaded region marks the adopted phase window ( $-0.1$ to $+0.4$ ) used to classify spectra as in or out of transit when searching for transit-specific absorption (Section IV ). This region is where the flux deficit in the phase-folded mean TESS light curve (right) is at least 5% below its peak value."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.17542v1/phase_plot_with_light_curve_v2.png",
+        "thumbnailAlt": "Dates and orbital phases of the NEID observations. The green and red vertical features are the densely sampled transit observations in November 2024 and June 2025. The shaded region marks the adopted phase window ( − 0.1 -0.1 to + 0.4 +0.4 ) used to classify spectra as in or out of transit when sear",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.17665",
+        "title": "Transit Least Squares 2.0 with simultaneous GP detrending: A fast and sensitive transit search",
+        "summary": "Transit searches in stellar light curves are limited by stellar variability. Detrending filters applied before the search absorb part of the transit signal. Jointly modelling the variability and the transit avoids this loss, but has been considered too expensive for routine use. Our goal is a transit search that marginalises over stellar variability as fast as a conventional search on CPUs and GPUs, benchmarked against existing algorithms. We model the light curve as a Gaussian process (GP) baseline, a limb-darkened transit of free depth, and white noise, and evaluate the likelihood-ratio periodogram with the GP integrated out. With celerite-type kernels, we whiten data and templates in O(N) operations, derive the post-transit contribution of each transit from an explicit formula, and combine single events on the period and duration grids of Transit Least Squares (TLS). We use the simulated PLATO light curves of Talens et al. (2026). TLS 2.0 with simultaneous GP detrending recovers 62.7% of the 4000 injected planets (of 0.5-2 Earth radii, many of them too shallow to be found even without stellar variability), outperforming every single-configuration method, matching the six-window union of CETRA (62.6%), and approaching the unpublished umbra union (65.5%). Our algorithm is also the fastest tested. A two-year, 25 s PLATO light curve ($2.5\\times10^6$ points) takes 81 s on one CPU core, 13 s on 16 cores, and about 2.5 s on a consumer GPU, compared to 12 min for CETRA, 13 min for BLS, 2 h for umbra, and years for nuance. The first year of the first PLATO long-pointing field can thus be searched in less than a day on one consumer GPU. Marginalising over stellar variability during a transit search is no longer computationally prohibitive. Both CPU and GPU implementations are released in TLS 2.0.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.17665",
+        "htmlUrl": "https://arxiv.org/html/2612.17665v1",
+        "authors": [
+          "Michael Hippke",
+          "René Heller"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.IM"
+        ],
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.17747",
+        "title": "A Prograde and Aligned Orbit for the Disintegrating sub-Martian Exoplanet BD+05 4868 Ab",
+        "summary": "The smallest detectable exoplanets are disintegrating planets: rocky worlds less massive than Mars orbiting so close to their stars that they shed comet-like tails of dust that obscure large fractions of the stellar surface. However, these worlds are short-lived, with mass-loss rates that are predicted to destroy them within a few million years, making them rare relative to intact planets. Only four disintegrating planets have been discovered thus far and their origin is still largely shrouded in mystery. Do these planets form quiescently like other close-in, rocky exoplanets? Or do they have more dynamically turbulent origin, beginning their lives at greater distances only to be launched inward via interactions with other planets? The tilt angle between the planet orbit and the stellar equator can discriminate between these possibilities, but this angle has never been measured for a disintegrating planet. Here, we report contemporaneous Keck Planet Finder radial velocities and CHEOPS photometry of three transits of the disintegrating planet BD+05 4868 Ab, from which we measure a projected orbital tilt of $\\lambda = 14 ^\\circ$ $^{+22}_{-23}$. Our measurement is consistent with alignment and excludes polar and retrograde orbits, favoring a relatively quiescent origin. BD+05 4868 Ab is the lowest-mass exoplanet with a measurement of orbital tilt to date.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.17747",
+        "htmlUrl": "https://arxiv.org/html/2612.17747v1",
+        "authors": [
+          "Steven Giacalone",
+          "Andrew W. Howard",
+          "Morgan Saidel",
+          "Heather A. Knutson",
+          "Lauren A. Sgro",
+          "Erik A. Meier Valdés",
+          "Gregory J. Gilbert",
+          "Luke B. Handley",
+          "Howard Isaacson",
+          "Konstantin Batygin",
+          "Eric Gaidos",
+          "Thomas M. Esposito",
+          "Frank Marchis",
+          "Michael Beddo",
+          "Mario Billiani",
+          "Randall Blake",
+          "Felipe Braga-Ribas",
+          "Kevin Cross",
+          "Karen Fischer",
+          "Keiichi Fukui",
+          "Francois Gagnon",
+          "Evante Garza-Licudine",
+          "Patrice Girard",
+          "David Goodey",
+          "Tateki Goto",
+          "Bruno Guillet",
+          "David Havell",
+          "Andre Katterfeld",
+          "Scott Kardel",
+          "Vamshi Kesireddy",
+          "Rachel Knight",
+          "Jericho Kuehl",
+          "Ryuichi Kukita",
+          "Petri Kuossari",
+          "Scott Lancelle",
+          "Alain Lambert",
+          "Stephen Lawrence",
+          "Liouba Leroux",
+          "Steeve Loisel",
+          "Chelsey Logan",
+          "Gaël Lombart-Bidault",
+          "Margaret A. Loose",
+          "Nicola Meneghelli",
+          "Mike Mitchell",
+          "Jacques Molne",
+          "Wataru Ono",
+          "Bruce Parker",
+          "John W. Pickering",
+          "Davin Potts",
+          "Michael Primm",
+          "Darren A. Rivett",
+          "Van Ruckman",
+          "Matthew Ryno",
+          "Fadi Saibi",
+          "Sophie Saibi",
+          "Robert Savonnet",
+          "Jean-Pierre Schulz",
+          "Masao Shimizu",
+          "Georges Simard",
+          "Marcelo de Oliveira Souza",
+          "David Swalander",
+          "Lydia Tamez",
+          "Bryan Tobias",
+          "Ian Transom",
+          "Ivan Venzor",
+          "Aad Verveen",
+          "Andrew Wendelborn"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.17747v1/fig0_obliquity_schematic_single.png",
+            "caption": "Schematic of the sky-projected orbital tilt λ \\lambda . The stellar disk is shaded by the line-of-sight Doppler velocity produced by stellar rotation (blue: the approaching, blueshifted limb; red: the receding, redshifted limb), split by the sky-projected stellar spin axis (vertical line, with a circular arrow marking the rotation sense at the near pole). The planet transit chord (diagonal line, with an arrowhead marking the direction of orbital motion) crosses the stellar disk at angle λ \\lambda from the stellar equator (dashed). λ = 0 ∘ \\lambda=0^{\\circ} corresponds to an orbit aligned with the stellar equator and λ = 90 ∘ \\lambda=90^{\\circ} to a polar orbit.",
+            "captionLatex": "Schematic of the sky-projected orbital tilt $\\lambda$ . The stellar disk is shaded by the line-of-sight Doppler velocity produced by stellar rotation (blue: the approaching, blueshifted limb; red: the receding, redshifted limb), split by the sky-projected stellar spin axis (vertical line, with a circular arrow marking the rotation sense at the near pole). The planet transit chord (diagonal line, with an arrowhead marking the direction of orbital motion) crosses the stellar disk at angle $\\lambda$ from the stellar equator (dashed). $\\lambda=0^{\\circ}$ corresponds to an orbit aligned with the stellar equator and $\\lambda=90^{\\circ}$ to a polar orbit."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17747v1/figS1_cheops_reduction.png",
+            "caption": "Reduction of the three CHEOPS visits. ( Top ) Median-normalized CHEOPS photometry (blue) with the best-fit linear systematics model plus flexible cubic B-spline (black), fit simultaneously. All data are shown, including the points subsequently rejected as outliers. ( Bottom ) The corrected light curves used in the joint fit, with the systematics model and out-of-transit baseline removed and outliers rejected. For display, the visit 3 light curve is shifted upward by 0.25 ppt so that its out-of-transit baseline lies at zero; a constant offset does not affect the joint fit, which includes a free flux offset for each visit. Visit 3 spanned two consecutive transits; only the second (visit 3b), which is used in the joint fit, is shown, although the systematics model was fit to the full visit."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17747v1/unistellar_grid_2x2.png",
+            "caption": "Contemporaneous Unistellar eVscope observations. The three events observed with CHEOPS and KPF (plus an additional event on 2025-08-22) were also observed by the Unistellar Citizen Science Network. Each color indicates a different telescope. The blue squares are the binned data points and the red lines are the best-fit models The data was reduced and fit using the procedure outlined in the Methods section. These data were not used in our joint fit, but provided a way of forecasting the potential of using ground-based, small telescope networks for characterizing disintegrating planet transits. The eVscope observations detected the transits, but the analysis produced depths that are inconsistent with our more precise CHEOPS observations at the 1 ​ σ 1\\sigma level. This highlights the need for precise, space-based observations when characterizing the morphologies of these events.",
+            "captionLatex": "Contemporaneous Unistellar eVscope observations. The three events observed with CHEOPS and KPF (plus an additional event on 2025-08-22) were also observed by the Unistellar Citizen Science Network. Each color indicates a different telescope. The blue squares are the binned data points and the red lines are the best-fit models The data was reduced and fit using the procedure outlined in the Methods section. These data were not used in our joint fit, but provided a way of forecasting the potential of using ground-based, small telescope networks for characterizing disintegrating planet transits. The eVscope observations detected the transits, but the analysis produced depths that are inconsistent with our more precise CHEOPS observations at the $1\\sigma$ level. This highlights the need for precise, space-based observations when characterizing the morphologies of these events."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.17747v1/fig0_obliquity_schematic_single.png",
+        "thumbnailAlt": "Schematic of the sky-projected orbital tilt λ \\lambda . The stellar disk is shaded by the line-of-sight Doppler velocity produced by stellar rotation (blue: the approaching, blueshifted limb; red: the receding, redshifted limb), split by the sky-projected stellar spin axis (vertical line, with a cir",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.17879",
+        "title": "Stardust: small dust grain dynamics in debris discs",
+        "summary": "Debris discs are belts of planetesimals (asteroids and/or comets) undergoing collisional cascades that grind down into dust grains. Stellar radiation heats these grains, producing detectable thermal infrared emission. Radiation pressure pushes grains away from their production region, while the Poynting--Robertson effect drives inward migration. Here we present a 1-D dynamical and radiative transfer model, Stardust, that incorporates size and composition, comparing the Poynting--Robertson timescale against the collisional grain lifetime to predict spatial distributions and then determine the thermal emission. Stardust explicitly models collisional grooming, grain blow-out, and the competing effects of radiation pressure and Poynting--Robertson drag across distinct stellar types. We ran Stardust across different archetypal debris discs around A-, F-, and M-type stars. In these systems, the size-distribution exponent $q$ emerges as the most sensitive parameter, governing both the spectral energy distribution (SED) shape and the inferred collisional and dynamical state of the disc. We benchmark and validate Stardust against the JWST/MIRI observations of the Fomalhaut system. Coupled with Markov chain Monte Carlo (MCMC) methods, Stardust can efficiently constrain key disc parameters, including the minimum grain size, the size-distribution power-law exponent, and the dust mass, from observed spectral energy distributions. Stardust represents a significant step toward physically self-consistent modelling of debris disc structure, grain dynamics, collisional evolution, and observable thermal emission. It provides a powerful new tool for the study of resolved debris disc systems now accessible to ALMA and JWST, with the SED generated in under a second once the grain dynamics have been computed.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.17879",
+        "htmlUrl": "https://arxiv.org/html/2612.17879v1",
+        "authors": [
+          "Shane Hengst",
+          "Tim D. Pearce",
+          "Jonty P. Marshall",
+          "Max Sommer",
+          "Jonti Horner",
+          "Stephen C. Marsden"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.17879v1/Combined_prob_od_AStar.png",
+            "caption": "Probability density (left panels) and optical depth (right panels) distributions grain size as a function of stellar radial distance from the host star for A-, F-, and M-type stars at 100 Myr (top, middle, bottom rows respectively). The probability distributions show the fraction of orbital time grains spend at each radius, while optical depth reflects the column density weighted by grain cross-sections with a power law exponent of q q = 3.5 without collisional grooming. The probability density plots reveal the increasing importance of small grains in outer regions for hot stars (A and F).",
+            "captionLatex": "Probability density (left panels) and optical depth (right panels) distributions grain size as a function of stellar radial distance from the host star for A-, F-, and M-type stars at 100 Myr (top, middle, bottom rows respectively). The probability distributions show the fraction of orbital time grains spend at each radius, while optical depth reflects the column density weighted by grain cross-sections with a power law exponent of $q$ = 3.5 without collisional grooming. The probability density plots reveal the increasing importance of small grains in outer regions for hot stars (A and F)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17879v1/Comb_prob_od_v57_HD216956_Coll_sm_dfrac_q_lf.png",
+            "caption": "Geometric optical depth profiles of Fomalhaut as fitted by Stardust . Top: The optical depth summed over all grains as a function of radial distance. Bottom: Heatmap of optical depth for grains from the minimum grain size to the maximum grain size of 10 000 μ \\mu m. This produces a similar shape to the radial profile as seen in Figure 7 of Sommer et al. (2025) but our model here includes radiation pressure affected grains.",
+            "captionLatex": "Geometric optical depth profiles of Fomalhaut as fitted by Stardust . Top: The optical depth summed over all grains as a function of radial distance. Bottom: Heatmap of optical depth for grains from the minimum grain size to the maximum grain size of 10 000 $\\mu$ m. This produces a similar shape to the radial profile as seen in Figure 7 of Sommer et al. (2025) but our model here includes radiation pressure affected grains."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.17879v1/Combined_prob_od_AStar.png",
+        "thumbnailAlt": "Probability density (left panels) and optical depth (right panels) distributions grain size as a function of stellar radial distance from the host star for A-, F-, and M-type stars at 100 Myr (top, middle, bottom rows respectively). The probability distributions show the fraction of orbital time gra",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.18249",
+        "title": "The Mass Distributions and Metallicity Dependence of Sub-Neptunes and Super-Earths",
+        "summary": "The origin of the radius valley separating rocky super-Earths from lower-density sub-Neptunes remains a central question in planet formation. It is still unclear whether planets on either side of the radius valley exhibit distinct mass distributions and how their masses depend on stellar metallicity. We compile a sample of 65 planets with reliable masses from radial velocity measurements and the stellar parameters are extracted from the SWEET-Cat homogeneous sample. We find that sub-Neptunes have systematically higher characteristic planet-to-star mass ratios than super-Earths at a significance of about 4.5 sigma, after accounting for the dependence on stellar metallicity. Our analyses also reveal tentative evidence for a positive correlation between the stellar metallicity and the planet-to-star mass ratios of sub-Neptunes, with a confidence level of about 3.1 sigma. In a conservative robustness test that simultaneously excludes hot Neptunes and potentially problematic planets, the statistical significances of the characteristic mass difference and the mass-metallicity correlation reduce to about 3.0 sigma and 1.7 sigma, indicating that larger samples are needed to better constrain these findings. The systematically higher characteristic masses of sub-Neptunes, together with the tentative mass-metallicity trend, suggest that they may represent stalled giant-planet cores whose runaway gas accretion was interrupted or the products of giant impacts.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.18249",
+        "htmlUrl": "https://arxiv.org/html/2612.18249v1",
+        "authors": [
+          "Di-Chang Chen",
+          "Fei Dai",
+          "Bo Ma",
+          "Shang-Fei Liu",
+          "Cong Yu"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.18249v1/Planetmass_radius_period_SNSEsel.png",
+            "caption": "The orbital periods vs. planetary radii (Top) and masses (Bottom) coloured by the metallicities of host stars from SWEET-Cat homogenous sample for the selected planets with reliable mass measurements. Sub-Neptunes and Super-Earths are plotted as solid points and triangles. The dashed lines denotes the centre of radius valley when stellar mass is equal to 1 ​ M ⊙ 1\\,M_{\\odot} .",
+            "captionLatex": "The orbital periods vs. planetary radii (Top) and masses (Bottom) coloured by the metallicities of host stars from SWEET-Cat homogenous sample for the selected planets with reliable mass measurements. Sub-Neptunes and Super-Earths are plotted as solid points and triangles. The dashed lines denotes the centre of radius valley when stellar mass is equal to $1\\,M_{\\odot}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18249v1/MpMs_distribution0.png",
+            "caption": "Top: The cumulative distributions of the planet-to-star mass ratio M p M ∗ \\frac{M_{\\rm p}}{M_{*}} for the selected sub-Neptunes (brown) and super-Earths (green) with reliable masses derived from RV measurements. In the bottom-right corner, we print the p − p- values of AD test. Bottom: The probability distributions of characteristic median mass ratios M p M ∗ 0 \\frac{M_{\\rm p}}{M_{*}}_{0} for the selected sub-Neptunes (brown) and super-Earths (green) after accounting for the dependence on stellar metallicity, and the effects of measurement uncertainties and intrinsic scatter. The dotted lines represent the results after excluding hot Neptunes.",
+            "captionLatex": "Top: The cumulative distributions of the planet-to-star mass ratio $\\frac{M_{\\rm p}}{M_{*}}$ for the selected sub-Neptunes (brown) and super-Earths (green) with reliable masses derived from RV measurements. In the bottom-right corner, we print the $p-$ values of AD test. Bottom: The probability distributions of characteristic median mass ratios $\\frac{M_{\\rm p}}{M_{*}}_{0}$ for the selected sub-Neptunes (brown) and super-Earths (green) after accounting for the dependence on stellar metallicity, and the effects of measurement uncertainties and intrinsic scatter. The dotted lines represent the results after excluding hot Neptunes."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18249v1/MpMs_FeH_RVPlanets.png",
+            "caption": "The planet-to-star mass ratio M p M ∗ \\frac{M_{\\rm p}}{M_{*}} as a function of stellar metallicity [ Fe / H ] \\rm[Fe/H] from SWEET-Cat homogenous dataset for the selected sub-Neptunes (Top) and super-Earths (Bottom) with reliable masses derived from RV measurements. Hot Neptunes are plotted as solid red points. The solid lines and shaded regions indicate the best-fit relations and their 1 ​ σ 1\\sigma region for the full selected sample. The dotted lines show the best-fit relations after excluding the hot Neptunes (solid red points).",
+            "captionLatex": "The planet-to-star mass ratio $\\frac{M_{\\rm p}}{M_{*}}$ as a function of stellar metallicity $\\rm[Fe/H]$ from SWEET-Cat homogenous dataset for the selected sub-Neptunes (Top) and super-Earths (Bottom) with reliable masses derived from RV measurements. Hot Neptunes are plotted as solid red points. The solid lines and shaded regions indicate the best-fit relations and their $1\\sigma$ region for the full selected sample. The dotted lines show the best-fit relations after excluding the hot Neptunes (solid red points)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18249v1/MpMs_distribution1.png",
+            "caption": "Similar to Figure 2 but after excluding potentially problematic planets."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18249v1/MpMs_FeH_RVPlanets1.png",
+            "caption": "Similar to Figure 3 but excluding the potentially problematic planets (open circles). Hot Neptunes are plotted as solid red points. Note that K2-100 b belongs to both categories and is therefore represented by a solid red point with an open-circle overlay. The solid lines and shaded regions indicate the best-fit relations and their 1 ​ σ 1\\sigma region for the selected sample after removing the potentially problematic planets (open circles). The dotted lines show the best-fit relations after excluding both the potentially problematic planets (open circles) and hot Neptunes (solid red points).",
+            "captionLatex": "Similar to Figure 3 but excluding the potentially problematic planets (open circles). Hot Neptunes are plotted as solid red points. Note that K2-100 b belongs to both categories and is therefore represented by a solid red point with an open-circle overlay. The solid lines and shaded regions indicate the best-fit relations and their $1\\sigma$ region for the selected sample after removing the potentially problematic planets (open circles). The dotted lines show the best-fit relations after excluding both the potentially problematic planets (open circles) and hot Neptunes (solid red points)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.18249v1/Planetmass_radius_period_SNSEsel.png",
+        "thumbnailAlt": "The orbital periods vs. planetary radii (Top) and masses (Bottom) coloured by the metallicities of host stars from SWEET-Cat homogenous sample for the selected planets with reliable mass measurements. Sub-Neptunes and Super-Earths are plotted as solid points and triangles. The dashed lines denotes t",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.18427",
+        "title": "The Spitzer Hot Jupiter Phase Curve Population in the Context of a Large GCM Grid",
+        "summary": "Thermal phase curves serve as a powerful observational tool to characterize the global heat distribution of exoplanets, especially when applied to high signal-to-noise targets like hot Jupiters. Together with predictions from 3D general circulation models, they allow us to extract information on planets' climates from a very simple measurement: flux versus time. However, a number of processes have competing or degenerate effects on a planet's flux, and so leveraging population studies allows us to start disentangling such effects. This is especially the case when we have both large datasets and large model grids together. We perform data reductions of phase curves with the Spitzer Space Telescope for 30 hot Jupiters, and for the first time compare the results with large sets of models across multiple GCMs. We find that the models can broadly describe hot Jupiters without need for including confounding physical processes. However, the additional complexities of real atmospheres serve as a significant challenge to making individual planet comparisons, both when applying large grids and personalized simulations. We show that, although metallicity serves as a key factor for the properties of model phase curves, using measured metallicities from observations does little to improve data-model fits. We also identify specific groups of planets whose phase curve measurables are not replicable by the GCMs regardless of parameter choices, as well as highlight key focus areas for moving forward in an era of increasingly precise phase-resolved observations.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.18427",
+        "htmlUrl": "https://arxiv.org/html/2612.18427v1",
+        "authors": [
+          "Brian Davenport",
+          "E.M. May",
+          "Thomas D. Kennedy",
+          "Emily Rauscher",
+          "Elize M.-R. Kempton",
+          "Kevin B. Stevenson",
+          "Jacob L. Bean",
+          "Megan Weiner Mansfield",
+          "Hayley Beltz"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.18427v1/Consistency_Scores.png",
+            "caption": "Comparison of the POET results against those from Dang et al. (2025) (D25) and Swain et al. (2025) . Consistency scores are calculated from the method in Decocq et al. (2026) , essentially denoting the number of σ \\sigma away each measured value is from that from a different reduction. We see no systematic disagreement with one method against the other two, but note that the two hottest planets (KELT-9 b and WASP-33 b) have differing results across all three works, and that the two planets fit with POET using a fixed BLISS map (WASP-43 b and WASP-76 b) strongly disagree, driven primarily by the unusually small uncertainties in these data.",
+            "captionLatex": "Comparison of the POET results against those from Dang et al. (2025) (D25) and Swain et al. (2025) . Consistency scores are calculated from the method in Decocq et al. (2026) , essentially denoting the number of $\\sigma$ away each measured value is from that from a different reduction. We see no systematic disagreement with one method against the other two, but note that the two hottest planets (KELT-9 b and WASP-33 b) have differing results across all three works, and that the two planets fit with POET using a fixed BLISS map (WASP-43 b and WASP-76 b) strongly disagree, driven primarily by the unusually small uncertainties in these data."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18427v1/Ohmic_Dissipation.png",
+            "caption": "Top: Degree of radius inflation versus measured phase curve offset, in order to evaluate for evidence of Ohmic dissipation (as a source for inflation) imprinted on evolved planet dynamics. A slight negative trend is preferred by BIC, but this is consistent with a flat line within 1 σ \\sigma . The trend also vanishes when considering only ultra-hot ( > 2000 \\textgreater{2000} K) Jupiters, where magnetic effects on phase curve offset are expected to be more prominent. Bottom: Testing a separate prediction from Ohmic dissipation, where model populations exhibit a gaussian trend in equilibrium temperature versus offset. We show here that such a trend is not supported by the Spitzer data.",
+            "captionLatex": "Top: Degree of radius inflation versus measured phase curve offset, in order to evaluate for evidence of Ohmic dissipation (as a source for inflation) imprinted on evolved planet dynamics. A slight negative trend is preferred by BIC, but this is consistent with a flat line within 1 $\\sigma$ . The trend also vanishes when considering only ultra-hot ( $\\textgreater{2000}$ K) Jupiters, where magnetic effects on phase curve offset are expected to be more prominent. Bottom: Testing a separate prediction from Ohmic dissipation, where model populations exhibit a gaussian trend in equilibrium temperature versus offset. We show here that such a trend is not supported by the Spitzer data."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18427v1/Metallicity_Gradient_ch2_update.png",
+            "caption": "A comparison of the amplitudes and offsets of the observed Spitzer population (black points) with the full grid of GCM models by Roth et al. (2024) (Roth Grid) at the 4.5 µm \\micron bandpass. Each blue line represents model planets where all parameters are kept the same, varying only equilibrium temperature. Darker shading represents higher metallicity. Here we highlight the Roth et al. (2024) prediction that, at higher metallicities, the photosphere sits at lower pressures and manifests in larger amplitudes and lower offsets. We add here a visualization of the full scatter in possible values, which is significant at low-to-moderate temperatures. We see that this scatter encompasses that of the observed population. In this work we explore further whether observed metallicities motivate the range in measured amplitudes and offsets in the same manner as the Roth Grid.",
+            "captionLatex": "A comparison of the amplitudes and offsets of the observed Spitzer population (black points) with the full grid of GCM models by Roth et al. (2024) (Roth Grid) at the 4.5 $\\micron$ bandpass. Each blue line represents model planets where all parameters are kept the same, varying only equilibrium temperature. Darker shading represents higher metallicity. Here we highlight the Roth et al. (2024) prediction that, at higher metallicities, the photosphere sits at lower pressures and manifests in larger amplitudes and lower offsets. We add here a visualization of the full scatter in possible values, which is significant at low-to-moderate temperatures. We see that this scatter encompasses that of the observed population. In this work we explore further whether observed metallicities motivate the range in measured amplitudes and offsets in the same manner as the Roth Grid."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18427v1/Metallicity_CO.png",
+            "caption": "Left: Comparison of measured metallicities (with uncertainties) from Table 4 to those used in the Roth Grid, along with measured gravities and equilibrium temperatures. Per Roth et al. (2024) , increasing values for each of these three parameters are each expected to reduce a planet’s radiative timescale and thus increase amplitude and decrease offset. In the data we see significant scatter across all parameters, and also see difficulty matching planet metallicities to those in the grid due to large uncertainties and to a sub-solar population. Right: Comparison of measured C/O from Table 4 to value used for all Roth Grid models. We see significant scatter and large uncertainties in the C/O measurements, in addition to several planets with values inconsistent with solar. This may be as similarly impactful as bulk metallicity when considering the 4.5 µmobservations, which overlap with both CO and CO 2 absorption features."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18427v1/Model_vs_Grid_Best_Fit_Sigma_Plot_updated.png",
+            "caption": "Measures of the difference (in σ \\sigma ) between the results of the observed phase curves and the most closely matching models within the Roth Grid. Each observation is compared against the grid models which most closely match the planet’s equilibirum temperature, gravity, and period. For the green points, the drag, presence of TiO/VO, and metallicity are left as free parameters in the models. For the brown points, metallicity is fixed at the value closest to constraints from observations as shown in Table 4 (when present). While in a few cases (green outlined in brown), the observed metallicity matches the best-fit value, in most cases applying a metallicity constraint makes the fit worse .",
+            "captionLatex": "Measures of the difference (in $\\sigma$ ) between the results of the observed phase curves and the most closely matching models within the Roth Grid. Each observation is compared against the grid models which most closely match the planet’s equilibirum temperature, gravity, and period. For the green points, the drag, presence of TiO/VO, and metallicity are left as free parameters in the models. For the brown points, metallicity is fixed at the value closest to constraints from observations as shown in Table 4 (when present). While in a few cases (green outlined in brown), the observed metallicity matches the best-fit value, in most cases applying a metallicity constraint makes the fit worse ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18427v1/Model_vs_Dat_Amp_and_Offset_only.png",
+            "caption": "Differences (in σ \\sigma ) between the calculated amplitude (red) and offset (blue) from the observations versus those from the closest Roth Grid point for each planet in the Spitzer population. Each comparison is done for the subset of models with the most closely matching period, equilibrium temperature, and gravity, varying only metallicity, drag, and the presence or absence of TiO/VO.",
+            "captionLatex": "Differences (in $\\sigma$ ) between the calculated amplitude (red) and offset (blue) from the observations versus those from the closest Roth Grid point for each planet in the Spitzer population. Each comparison is done for the subset of models with the most closely matching period, equilibrium temperature, and gravity, varying only metallicity, drag, and the presence or absence of TiO/VO."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18427v1/Amp_vs_Off_ch2_update.png",
+            "caption": "Amplitude versus offset for the observations (in black), as well as for the Roth Grid (shaded by metallicity), the RM-GCM results (with and without clouds), and two additional grids from literature ( Roman et al. 2021 ; Parmentier et al. 2021 ) . The various models reveal an expansive, overlapping coverage of the parameter space. They all roughly agree on a cutoff above which model planets cannot exhibit both high amplitude and high offset."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18427v1/Amp_vs_off_plots_update.png",
+            "caption": "Left: Amplitude versus offset showing the same points as Figure 7 , but color-coded by temperature. Right: Highlighting in amplitude versus offset space which observed planets are inconsistent by at least 1 σ \\sigma with any GCM result. The planets exhibiting westward offsets cannot be fit by the GCMs used in these grids, although they can with other models that consider induced magnetic fields or novel dynamical regimes (e.g., Rogers and Komacek (2014) ; Rogers (2017) ; Hardy et al. (2025) ; Böning et al. (2025) ; Dietrich and Wicht (2025) ). The high-amplitude, high-offset cases in the top right of the figure, though, represent results not predicted by theory and warrant follow-up to confirm.",
+            "captionLatex": "Left: Amplitude versus offset showing the same points as Figure 7 , but color-coded by temperature. Right: Highlighting in amplitude versus offset space which observed planets are inconsistent by at least 1 $\\sigma$ with any GCM result. The planets exhibiting westward offsets cannot be fit by the GCMs used in these grids, although they can with other models that consider induced magnetic fields or novel dynamical regimes (e.g., Rogers and Komacek (2014) ; Rogers (2017) ; Hardy et al. (2025) ; Böning et al. (2025) ; Dietrich and Wicht (2025) ). The high-amplitude, high-offset cases in the top right of the figure, though, represent results not predicted by theory and warrant follow-up to confirm."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.18427v1/Consistency_Scores.png",
+        "thumbnailAlt": "Comparison of the POET results against those from Dang et al. (2025) (D25) and Swain et al. (2025) . Consistency scores are calculated from the method in Decocq et al. (2026) , essentially denoting the number of σ \\sigma away each measured value is from that from a different reduction. We see no sys",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.18527",
+        "title": "No recent long-lived habitable states on Venus due to spin-climate interaction",
+        "summary": "Venus could have been habitable with surface liquid water for up to four billion years if it always had a slow rotation that promoted strong cloud cover. However, atmospheric evolution can affect spin through the atmospheric thermal tide, and past habitable periods could therefore drive Venus into a spin state different from that observed today. This coupling between climate and rotation rate has not been considered in previous studies of Venus's habitability history. Here we show using a coupled atmospheric tide and spin evolution model that the strong atmospheric thermal tide generated by a habitable atmosphere pushes the planet into a rapidly rotating regime with weak cloud cover, inducing a runaway greenhouse. In the model, the duration of the habitable state decreases the later it begins, as a brighter Sun requires progressively slower rotation to maintain habitability. The maximum duration is 300 million years if Venus's initial rotation rate was slow and habitability started soon after formation. Only planets with initial rotation periods longer than 4 days reached a modern Venus spin state within the age of the Solar System, suggesting a giant impact slowed Venus's rotation during formation. Our results suggest that if Venus had a habitable state, it was early in its history and short-lived. They also imply that Venus-like exoplanets around Sun-like stars are unlikely to be observed in a habitable state.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.18527",
+        "htmlUrl": "https://arxiv.org/html/2612.18527v1",
+        "authors": [
+          "Andrea M. Salazar",
+          "Robin Wordsworth"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.18527v1/Figure_1.png",
+            "caption": "Coupled spin-climate evolution model. a) Tidal bulges created from the thermal tide (blue ellipse) and the gravitational tide (brown ellipse). Thermal inertia in the atmosphere creates a lag between the orientation of pressure bulge and the planet-star axis. Energy dissipation in the planet’s interior creates a lag between the solid body bulge and the planet-star axis. The gravity of the star provides opposing torques on each bulge. b) Atmospheric evolution of Venus. Planet begins in a steam atmosphere stage with high atmospheric opacity and a negligible thermal tide. In the habitable state, the thermal tide is strong, driven by strong day-night side circulation driven by surface heating. In the modern Venus atmospheric state, the thermal tide is weak due to high atmospheric opacity. c) Final spin states at the end of 4.6 Gyr integration."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18527v1/Figure_2.png",
+            "caption": "Dependence of final spin state on initial spin state and duration of steam atmosphere state. The top panel shows solutions that began with obliquity less than 90 ∘ (prograde) and the bottom panel shows solutions that began with obliquity higher than 90 ∘ (retrograde). Red circled dots were never habitable due to their rapid initial rotation rate. Orange dots represent solutions that end in the same spin state observed on modern Venus, enlarged for emphasis."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.18527v1/Figure_1.png",
+        "thumbnailAlt": "Coupled spin-climate evolution model. a) Tidal bulges created from the thermal tide (blue ellipse) and the gravitational tide (brown ellipse). Thermal inertia in the atmosphere creates a lag between the orientation of pressure bulge and the planet-star axis. Energy dissipation in the planet’s interi",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.18684",
+        "title": "When stellar density traces age: Protoplanetary discs in Orion, Sco-Cen and Taurus",
+        "summary": "Protoplanetary discs are often rarer where young stars are crowded, and this is read as a sign that close encounters or the ultraviolet light of massive stars destroy them. But associations are mixtures of populations of different ages, and disc fractions fall steeply with age. With Gaia DR4 densities relative to each star's surroundings in three dimensions and infrared disc censuses, we find that the correlation between relative density and disc occurrence reverses sign between regions: discs are rarer in the dense parts of Orion, whose dense cores are older, and commoner in those of Sco-Cen, whose dense parts are its youngest. To tell age from environment we ask which relation, measured in one region, predicts the discs of another. The age dependence of disc fraction measured in Orion, transferred to Sco-Cen with its slope fixed in a test specified before the Sco-Cen disc data were examined, improves the predictions for 24 of its 29 subgroups. It persists in a check made afterwards that excludes Upper Scorpius (17 of the remaining 20 subgroups). Orion's relative-density dependence, transferred in the same way, makes the predictions worse across Sco-Cen. In Taurus, whose tested subgroups are only 1.3-3.4 Myr old, Orion's age slope is too steep. In Orion and Upper Scorpius, where environmental histories can be reconstructed, none of the quantities tested (present and past densities, encounter rates and far-ultraviolet doses) predicts the loss of strong inner discs. These results concern strong inner discs after gas expulsion; they do not exclude disc loss in the embedded phase, or environmental effects on disc masses, sizes and outer discs. Apparent environmental effects on discs, as on planetary systems, can be the age structure of the populations compared, and transferring a relation from one region to another is a simple test that tells the two apart.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.18684",
+        "htmlUrl": "https://arxiv.org/html/2612.18684v1",
+        "authors": [
+          "Jesus Salgado"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.SR"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.18684v1/disc_regions.png",
+            "caption": "The three regions on the sky, over colour images from the Second Digitized Sky Survey (DSS2). Members are coloured by the age of their subgroup (Sco-Cen, Ratzenböck et al. 2023a ; Orion, Kounkel et al. 2018 , grey where a star belongs to none of their subgroups; Taurus, Krolikowski et al. 2021 ); white circles mark stars with discs (WISE strong discs in Sco-Cen and Orion, the census of Esplin & Luhman 2019 in Taurus). In Sco-Cen the discs gather in the young subgroups near the clouds, ρ \\rho Oph, Lupus, Chamaeleon and Corona Australis, which are also its densest parts; in Orion they are scarce in the older population of 25 Ori.",
+            "captionLatex": "The three regions on the sky, over colour images from the Second Digitized Sky Survey (DSS2). Members are coloured by the age of their subgroup (Sco-Cen, Ratzenböck et al. 2023a ; Orion, Kounkel et al. 2018 , grey where a star belongs to none of their subgroups; Taurus, Krolikowski et al. 2021 ); white circles mark stars with discs (WISE strong discs in Sco-Cen and Orion, the census of Esplin & Luhman 2019 in Taurus). In Sco-Cen the discs gather in the young subgroups near the clouds, $\\rho$ Oph, Lupus, Chamaeleon and Corona Australis, which are also its densest parts; in Orion they are scarce in the older population of 25 Ori."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.18684v1/disc_regions.png",
+        "thumbnailAlt": "The three regions on the sky, over colour images from the Second Digitized Sky Survey (DSS2). Members are coloured by the age of their subgroup (Sco-Cen, Ratzenböck et al. 2023a ; Orion, Kounkel et al. 2018 , grey where a star belongs to none of their subgroups; Taurus, Krolikowski et al. 2021 ); wh",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.18720",
+        "title": "Evolution of Bennu from a closed aqueous-multiphase system: A thermochemical model of carbonaceous parent-asteroid chemistry",
+        "summary": "Asteroid Bennu samples comprised of lithological domains with distinct mineralogy and composition, provide insights into aqueous processing that is unique to small bodies. A thermochemical model based on an immiscible aqueous multiphase system (AMPS) that provides a self-consistent description of the parent body processes, conditions and the reported petrology of the Bennu samples, is proposed. The model, while enabling the characterization of the asteroidal thermodynamic setting and the aqueous phenomena, predicts elemental partitioning within an AMPS, which subsequently led to the mineral assemblages reported in hummocky, angular and mottled particles. Among its predictions, a particularly notable example is the elucidation of the observed partitioning of the rare earth elements (REE) across particle types. The C-rich and C-poor immiscible aqueous-system primarily driven by CO2-ice reproduces the equilibrium REE-partitioning as well as its correlation to other elements such as phosphorus. Similarly, within the closed system framework, the calculated Eh-pH diagrams of the fluids of the AMPS revealed the conditions for the precipitation of the major mineralogy of the samples. While serpentinization - evidenced by the formation of serpentine and magnetite - anchors a reducing and alkaline environment, the mineralization can be described to proceed from Eh(pH) -0.25 V (~8) to -0.5 V (~12). The model also predicts inhomogeneous evolution of total inorganic carbon (and total inorganic orthophosphate) across different fluid types within the AMPS, indicating a heterogeneous distribution of measured organic matter. This proof-of-AMPS model emphasizes the behavior that led to the reported complex texture and mineralogy of the returned samples in a qualitative way.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.18720",
+        "htmlUrl": null,
+        "authors": [
+          "V.R. Manga",
+          "M.K. Kontogiannis",
+          "M.C. Benner",
+          "L.M. Chaves",
+          "B.S. Prince",
+          "N. Kerrison",
+          "P. Haenecour",
+          "S.A. Eckley",
+          "A.J. Ryan",
+          "Z. Gainsforth",
+          "A. J. King",
+          "N.V. Almeida",
+          "P-M. Zanetta",
+          "J.A. Nuth",
+          "L.P. Keller",
+          "D. Hogan",
+          "D. Loy",
+          "R. Maier",
+          "S.S. Russell",
+          "T.J. Zega"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "catchupDate": "2026-12-14"
+      }
+    ],
+    "cross": [
+      {
+        "absId": "2612.17662",
+        "title": "Assessing the Robustness of Polluted White Dwarf Analyses I: A new look at SDSS J0738+1835 and GD 424",
+        "summary": "We present revised atmospheric parameters and elemental abundances for two highly polluted helium-dominated white dwarfs, GD 424 and SDSS J0738+1835, using new observations to assess the robustness of previous analyses. For SDSS J0738+1835, previously studied before the availability of Gaia parallaxes, we combine Gaia astrometry with new Keck HIRES spectroscopy to reassess its atmospheric parameters and chemical composition. For GD 424, new Keck HIRES and HST/COS. We show that including GALEX ultraviolet photometry significantly reduces the uncertainties on Teff for both stars, providing essential temperature constraints that optical photometry alone cannot supply. Despite substantial revisions to the atmospheric parameters, the relative abundance patterns remain largely consistent with previous determinations, supporting the robustness of the inferred chemical patterns. The HST/COS spectrum of GD 424 reveals C, P, and S, bringing the total number of detected metals to 16. The exceptionally low carbon abundance in GD 424 implies that the accreted parent body was strongly carbon-depleted and the abundance can be explained entirely by convective dredge-up during the DB-to-DQ transition, in which case the accreted material would be even more carbon-poor. An optical-ultraviolet discrepancy in the oxygen abundance nevertheless limits our assessment of the parent body's water content. For SDSS J0738+1835, the updated estimates of the mass mixed within the stellar envelope almost double, firmly establishing the mass in the minor planet range. These results illustrate the stability of relative abundance patterns while highlighting the sensitivity of inferred accreted masses and geological interpretations to the adopted stellar parameters.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.17662",
+        "htmlUrl": "https://arxiv.org/html/2612.17662v1",
+        "authors": [
+          "Érika Le Bourdais",
+          "Laura K. Rogers",
+          "Patrick Dufour",
+          "Andrew M. Buchan",
+          "Beth L. Klein",
+          "Loïc Albert",
+          "Carl Melis",
+          "Siyi Xu",
+          "Amy Bonsor",
+          "Marc G. Brouwers",
+          "John Debes",
+          "Markus Kissler-Patig",
+          "Sabrina Poulsen"
+        ],
+        "categories": [
+          "astro-ph.SR",
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.17662v1/sdss_u-field_annotated.png",
+            "caption": "Extracted u u -band (top) and g g -band (bottom) images of the field surrounding GD 424, highlighting the doubling of all the targets in the u u frame (lower right corner of the image). The cutout of GD 424 shows the shape of the star (green contours) in the exposures used to extract the magnitudes. The black column on the left side of the image is the edge of the original frame.",
+            "captionLatex": "Extracted $u$ -band (top) and $g$ -band (bottom) images of the field surrounding GD 424, highlighting the doubling of all the targets in the $u$ frame (lower right corner of the image). The cutout of GD 424 shows the shape of the star (green contours) in the exposures used to extract the magnitudes. The black column on the left side of the image is the edge of the original frame."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17662v1/Photometry_GD424_noFitH.png",
+            "caption": "Photometric fit for GD 424 (top) using SDSS g ​ r ​ i ​ z griz + GALEX, and SDSS J0738+1835 (bottom) using SDSS u ​ g ​ r ​ i ​ z ugriz + GALEX. The photometric data is plotted as error bars. Our best-fit model (gray diamonds) is compared to a pure helium model (open circles). The data excluded from the fit are colored in red.",
+            "captionLatex": "Photometric fit for GD 424 (top) using SDSS $griz$ + GALEX, and SDSS J0738+1835 (bottom) using SDSS $ugriz$ + GALEX. The photometric data is plotted as error bars. Our best-fit model (gray diamonds) is compared to a pure helium model (open circles). The data excluded from the fit are colored in red."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17662v1/J0738_Fig_3100-3700.png",
+            "caption": "Best-fit model spectrum (orange) overlaid on the smoothed (five-point average window) HIRES spectrum (black) of SDSS J0738+1835. The feature at 3630 Å is a data reduction artifact. For this figure, all the unlabeled lines are Fe."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17662v1/J0738_Fig_3700-4500.png",
+            "caption": "continued."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17662v1/J0738_Fig_4500-6750.png",
+            "caption": "continued. The last panel shows the unsmoothed MagE data with our best fit model."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17662v1/GD424_Fig_1130-1430_smooth.png",
+            "caption": "Best-fit model spectrum (orange) overlaid on the smoothed co-added HST/COS spectra (black) of GD 424. The unlabeled lines are Fe."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17662v1/GD424_Fig_3100-3700.png",
+            "caption": "Best-fit model spectrum (orange) overlaid on the unsmoothed HIRES spectrum (black) of GD 424. The feature at 3630 Å is a data reduction artifact."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17662v1/GD424_Fig_3700-4500.png",
+            "caption": "continued."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.17662v1/sdss_u-field_annotated.png",
+        "thumbnailAlt": "Extracted u u -band (top) and g g -band (bottom) images of the field surrounding GD 424, highlighting the doubling of all the targets in the u u frame (lower right corner of the image). The cutout of GD 424 shows the shape of the star (green contours) in the exposures used to extract the magnitudes.",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.17708",
+        "title": "A Multi-Component Calibration Framework for the Long-Term Stability of MAROON-X",
+        "summary": "The detection of Earth analogues with the radial velocity technique requires pushing wavelength calibration to new levels of stability. In principle, Laser Frequency Combs (LFCs) provide a stable and accurate source of wavelength calibration and therefore offer a path toward the required level of calibration. Despite their advantages, LFCs as applied to astronomical spectrographs are prone to reliability issues, instabilities, and systematic effects that require detailed analysis. These issues benefit from cross-validation against independent wavelength calibration sources. Here, we characterize the two wavelength calibration sources used by MAROON-X, a Fabry-Pérot etalon and an LFC. The etalon has near-zero downtime and is highly stable on short timescales, whereas the LFC provides greater stability over longer baselines but more significant short-term variations. We therefore develop a calibration framework that uses the LFC to track and correct the long-term drift of the etalon. Our analysis identifies three primary contributions to the etalon drift: an achromatic bulk drift due to shrinkage of the spacer ($\\sim$1.6 cm s$^{-1}$ d$^{-1}$), a chromatic drift arising from the etalon coatings, and a primarily achromatic temperature-dependent drift ($\\sim-12$ m s$^{-1}$ $^\\circ$C$^{-1}$). The achromatic bulk and chromatic drifts are qualitatively consistent with theoretical predictions. We demonstrate this new calibration framework using observations of the chromospherically quiet star HD 3651, obtaining temperature-decorrelated residual RMS values of $78$ and $77$ cm s$^{-1}$ in the red and blue arms of MAROON-X, respectively, comparable to contemporaneous measurements from other EPRV instruments such as NEID. Our tests also reveal several fiber-dependent systematics that highlight the need for further improvements in the calibration framework.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.17708",
+        "htmlUrl": "https://arxiv.org/html/2612.17708v1",
+        "authors": [
+          "Ritvik Basant",
+          "Andreas Seifahrt",
+          "Jacob L. Bean",
+          "Tanya Das",
+          "Dane Zielinski-Nicolson",
+          "Julian Stürmer",
+          "Christian Schwab",
+          "Ze'ev Vladimir",
+          "Rafael Luque",
+          "Lily L. Zhao",
+          "David Kasper"
+        ],
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.17708v1/FWHM.png",
+            "caption": ": Order and time-resolved change in the mean FWHM of the LFC lines in the red arm, computed as a difference with respect to the first frame in a sequence of 30 exposures. Left: Line-width for the LFC lines in fiber 3. Right: Line-width for the etalon lines in fiber 5."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17708v1/Wobble_Plot_2025-04-08.png",
+            "caption": ": LFC telemetry showing the coupling parameters of the free-space beam into the PCF over the same time span as shown in Figure 3 . From top to bottom: X position, X angle, Y position, and Y angle of the beam injection, followed by the output intensity over the visible part of the comb spectrum. For the first 26 minutes, the LFC held the position of the beam injection constant and optimized the injection angle; at 17:22 it locked the angle and optimized the position. Despite much larger intensity variations over time, the impact on the measured comb spectrum only occurred during the second half of this time period."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17708v1/Fiber2+3+4-RawRVs-pass2.png",
+            "caption": ": Fiber-averaged RVs of each spectral order, tracing the drift of the etalon relative to the LFC between April and September 2025. The top and bottom panels show the red and blue arms, respectively. Each point is the RV of one exposure in a single order, after subtracting the median RV of that order and averaging over fibers 2, 3, and 4 with inverse-variance weights based on the photon-noise RV uncertainties; different shades of red and blue distinguish the orders. Yellow points show the inverse-variance weighted mean over all orders for each exposure, with error bars showing its photon-noise uncertainty."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17708v1/Temp-Res_scatter_fit_cms_mcmc_jitter.png",
+            "caption": ": Correlation between the drift-corrected RVs and the etalon temperature. The RVs are obtained by subtracting the fitted linear drift and averaging over all orders and over fibers 2, 3, and 4, with each point weighted by its jitter-inflated uncertainty. The top and bottom panels show the red and blue arms, respectively. Individual RVs have been color-coded as per their observation date. Dark error bars show the photon-noise uncertainties (not visible since smaller than the point size) and pale error bars the uncertainties including the fitted jitter. The dark green line shows the median of the posterior of a linear fit, and the light green lines show random posterior draws."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17708v1/Fiber2+3+4-Residuals-pass2-jitter-inflated_errors.png",
+            "caption": ": Per-order residual RVs after subtracting the final model (Equation 5 ), i.e., the linear drift and the linear dependence on the etalon temperature, averaged over fibers 2, 3, and 4. The top and bottom panels show the red and blue arms, respectively. The color scheme follows Figure 6 . Colored error bars show the photon-noise uncertainties and gray bars denote the jitter-inflated errors. Yellow points show the weighted mean over all orders and fibers, for each exposure, with each order weighted by the inverse square of its jitter-inflated uncertainty."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17708v1/rv_trend_orders_rows_fibers_cols_3x3_jitter_overlay.png",
+            "caption": ": Fiber-wise comparison of the etalon-drift and etalon temperature decorrelation models for three representative spectral orders: 70, 79, and 90. The blue points show the raw RVs for each order and fiber. The red curves show the median fitted model, with a subset of posterior draws overplotted in a lighter shade."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.17708v1/FWHM.png",
+        "thumbnailAlt": ": Order and time-resolved change in the mean FWHM of the LFC lines in the red arm, computed as a difference with respect to the first frame in a sequence of 30 exposures. Left: Line-width for the LFC lines in fiber 3. Right: Line-width for the etalon lines in fiber 5.",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.17811",
+        "title": "An Imaging Benchmark for Gaia DR4 Recovery of Close Stellar Companions",
+        "summary": "High-resolution imaging has long been the standard method for finding close stellar companions, but each new Gaia data release resolves pairs at smaller separations. We measure how often the Gaia DR4 main catalog lists a close companion as a separate source using 4300 companions from three imaging samples: the Robo-AO and SOAR surveys of Kepler and TESS planet candidate hosts, and SOAR speckle measurements of nearby binaries made in 2016-2018, close to the DR4 epoch. DR4 resolves companions at least two to three times closer than DR2 did. About half of companions are recovered at 0.18\" for near-equal-brightness pairs, 0.27\" at a magnitude difference of 3, and 0.64\" at 5, following $\\theta_{50} = 0.184'' + (\\Delta m/6.35)^{3.27}$. This limit predicts the recoveries in each sample, and in an independent sample of stars within 25 pc, to within 4%, with no significant dependence on primary brightness between G ~ 6 and 16. Below 0.15\", however, DR4 recovers only 12 of 983 SOAR companions, none closer than 0.12\", although most are near-equal-brightness pairs, and its other source tables add only nine. Around stars brighter than G = 6, DR4 recovers only 52 of 174 speckle pairs and 4 of 17 known companions within 25 pc, where 83 and 16 are expected. Nearly all hosts of unrecovered, mostly near-equal companions within 0.2\" show excess astrometric noise. DR4 is therefore a powerful tool for finding wider companions, but it does not replace high-resolution imaging for the closest companions, at roughly 25-160 au for stars 130-900 pc away, or for the brightest stars.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.17811",
+        "htmlUrl": "https://arxiv.org/html/2612.17811v1",
+        "authors": [
+          "Carl Ziegler",
+          "Christoph Baranec",
+          "Maïssa Salama",
+          "César Briceño",
+          "Reed Riddle"
+        ],
+        "categories": [
+          "astro-ph.SR",
+          "astro-ph.EP",
+          "astro-ph.GA",
+          "astro-ph.IM"
+        ],
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.18637",
+        "title": "Physics-Based Modeling and Simulation Framework for Variable-Topology Planetary Aerobot Analyses",
+        "summary": "This paper presents the models and analyses for dynamic modeling and performance evaluation of future Venus aerobot systems at the Jet Propulsion Laboratory. This effort led to a novel flight mechanics simulation capability for scalable engineering analyses and design that captures full flight-chain dynamics, including inflated balloon envelopes, multiple tethered suspension configurations, multiple types of tether-suspended gondolas, towed instrumentation, and variable topology elements such as attaching/re-attaching drones. This framework enables comparative assessments of aerobot autonomous behavior in uncertain planetary atmospheric environments, from short-tethered payloads to multi-kilometer towed-body configurations. Two complementary tether dynamics approaches were implemented: the Lumped-Mass method and the recursive Decoupled Natural Orthogonal Complement (DeNOC) formulation. Aerodynamic effects are modeled for all components, and a stochastic wind environment represents atmospheric variability at the aerobot scale. Numerical studies validated the multi-tether framework by reproducing the dominant torsional frequency of Mojave Desert flight data to within about 20%. Furthermore, for compatible single-tether configurations, the complementary DeNOC approach reduces computational complexity from $O(n^3)$ to $O(n)$ without compromising accuracy. Additional contributions include a preliminary demonstration of trajectory-control feasibility using actuated aerodynamic surfaces on towed bodies and the feasibility of in-flight rendezvous between the gondola and attaching/re-attaching drones used to sample the atmosphere.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.18637",
+        "htmlUrl": "https://arxiv.org/html/2612.18637v1",
+        "authors": [
+          "Pierluigi Vergari",
+          "Matteo De Matteis",
+          "Riccardo Apa",
+          "Stefano Aliberti",
+          "Marco B. Quadrelli",
+          "James Cutts",
+          "Jacob Izraelevitz",
+          "Ashish Goel",
+          "Leonard Dorsky",
+          "Eloise Marteau",
+          "Richard Blomquist",
+          "Federico Rossi",
+          "Marcello Romano"
+        ],
+        "categories": [
+          "cs.RO",
+          "astro-ph.EP",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.18637v1/fig01_Pumped_Helium_Aerobot.jpg",
+            "caption": ": Pumped Helium reference architecture and operation, reproduced with author permission from [ 20 ] ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18637v1/fig03_Kelvin_Voigt_Tether.png",
+            "caption": ": Kelvin-Voigt tether scheme [ 19 ] ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18637v1/fig04_Aerobot_Lumped_Mass.png",
+            "caption": ": Aerobot Lumped-Mass modeling [ 19 ] ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18637v1/fig05_Aerobot_DeNOC.png",
+            "caption": ": Aerobot DeNOC modeling."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18637v1/fig06a_Trajectory_Lumped_Mass.png",
+            "caption": "(a) Lumped-Mass"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18637v1/fig06b_Trajectory_DeNOC.png",
+            "caption": "(b) DeNOC"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18637v1/fig08_Sail_System.png",
+            "caption": ": Scheme of the system used for changing the balloon trajectory."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.18637v1/fig09_Sail_Flight_Mechanics.png",
+            "caption": ": Sail flight mechanics."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.18637v1/fig01_Pumped_Helium_Aerobot.jpg",
+        "thumbnailAlt": ": Pumped Helium reference architecture and operation, reproduced with author permission from [ 20 ] .",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.18653",
+        "title": "A Star Disguised as a Planet: Gaia DR4 Weighs the Jupiter-sized Transiting Companion of the Triple TIC 317801367",
+        "summary": "The F-type star TIC 317801367 ($G=13.09$) dims by 1.15% for 3.74 h every 11.62 d in eight TESS sectors from 2018 to 2026. The transiting body, Ab, has a radius of $1.41\\pm0.08\\,R_\\mathrm{J}$ (plus a systematic 8%), possible for a giant planet, a brown dwarf or a very-low-mass star. I weigh it with the epoch data of Gaia Data Release 4. The 64 epoch radial velocities vary with the period and phase of the transits with a semi-amplitude of $7.86\\pm1.32$ km/s (false-alarm probability at most 1.7% against 120 control stars), which gives Ab $0.102\\pm0.019\\,M_\\odot$ for a circular orbit; the catalogue's spectroscopic orbit, found without the transits, has a period within 2.0 standard deviations of the TESS period. With its radius, Ab is a star with a probability above 95% under every age prior tried. The epoch astrometry shows a 790-day orbit of the photocentre, stronger than in any of 600 control stars: a third body, B, most probably an M dwarf of $0.263\\pm0.012\\,M_\\odot$ at 1.96 au. Gaia also observed a transit in 2017. The orbits are inclined to each other by at least $14.1\\pm1.3^\\circ$, so the inner orbit precesses with a period of 1130-1410 yr in three-body integrations, and the transits are a passing phase. This case shows how Gaia DR4 epoch velocities, with the period and phase fixed by the transits, can tell stellar companions from planets among Jupiter-sized transiting bodies of stars as faint as $G\\approx13$.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.18653",
+        "htmlUrl": null,
+        "authors": [
+          "Arda Tuğsat"
+        ],
+        "categories": [
+          "astro-ph.SR",
+          "astro-ph.EP"
+        ],
+        "catchupDate": "2026-12-14"
+      }
+    ],
+    "repl": [
+      {
+        "absId": "2607.23781",
+        "title": "A uniform transit search of 461 TESS M-dwarf TOI hosts: validation on known planets, follow-up of the planet candidates, and new candidates",
+        "summary": "We present a uniform, end-to-end transit search and vetting of 461 M-dwarf hosts of confirmed and candidate TESS Objects of Interest (TOIs). For each star, the chain combines a full-baseline transit-least-squares search with a segmented search, then applies a transit-timing test against stellar variability folded through observing gaps, flux-level false-alarm tests, Bayesian false-positive vetting, and Gaia DR3 verification. It recovers 95.1% of the confirmed planets in its 0.5-100 d period range, and 88.4% of those that the vetting can analyze pass the whole chain. By contrast, only two of the 24 analyzable TOIs retired as false positives or false alarms pass (8.3%). The false-alarm tests, chosen on the search hosts, keep only two of the 74 signals of the flux-inverted light curves of separate control hosts, which contain no transit. The chain assigns 138 planet candidates to the observation that would settle them, high-resolution imaging or radial velocities, and for 47 of them ExoFOP lists no such observation yet. Two planet candidates pass the thresholds of a statistical validation: TOI-4898.01, independently validated in the literature, and TOI-7688.01, which still awaits high-resolution imaging. Of the 975 signals that match no TOI, eight small planet candidates (0.88-2.16 R_Earth, 1.96-7.35 d) survive every stage and our inspection, each in a system with another planet or planet candidate. Five are first reported here, and we provide their ephemerides for follow-up.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2607.23781",
+        "htmlUrl": "https://arxiv.org/html/2607.23781v4",
+        "authors": [
+          "Yohann Tschudi"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2609.24898",
+        "title": "Feeding the Circumplanetary Disk: 3D Simulations of Dust Filtration and Accretion in PDS 70 c",
+        "summary": "How circumplanetary disks (CPDs) capture and retain solids is central to constraining the timescale for formation of satellites and interpreting submillimeter continuum observations around giant planets. Here, we investigate the transport of gas and dust from the circumstellar disk into the CPD, using PDS~70 as our fiducial example. Based on observation-driven parameters, we perform high-resolution 3D adaptive mesh refinement (AMR) hydrodynamic simulations, including a multifluid dust component, to study dust accretion onto planets with masses of 1 $M_\\mathrm{J}$ and 2.5 $M_\\mathrm{J}$. We find that the pressure maximum at the gap edge imposes strong, size-dependent dust filtration, drastically lowering the solid content of the accreting flow. The net dust-to-gas mass ratio of the material accreting onto the planet is reduced by roughly two orders of magnitude relative to that of the outer disk. Only small grains ($\\lesssim 61 \\mu$m for the 1 $M_\\mathrm{J}$ case and $\\lesssim 10 \\mu$m for the 2.5 $M_\\mathrm{J}$ case) are able to accrete efficiently onto the CPD. Despite this filtering effect, we show that a continuous inflow of small grains can still deliver sufficient mass to build the observed PDS~70~c CPD or a Galilean-like satellite system within $\\sim10^{5}-10^{6}$ years. Because more massive planets more effectively prevent the accretion of large grains, the dust that reaches the CPD is dominated by small particles with low millimeter-wave opacities. Consequently, in the absence of grain growth, interpreting millimeter continuum measurements of CPDs around massive giant planets may require invoking larger total dust masses than typically assumed.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2609.24898",
+        "htmlUrl": "https://arxiv.org/html/2609.24898v2",
+        "authors": [
+          "Charles H. Gardner",
+          "Andrea Isella",
+          "Hui Li",
+          "Shengtai Li",
+          "Gennaro D'Angelo",
+          "Adam M. Dempsey"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2609.24898v2/Full_Plot_rho.png",
+            "caption": ": Top: Slice of gas density along the disk midplane in the 1 M J M_{\\mathrm{J}} 3D simulations, after 1000 orbits at 34 au. The left panel shows the entire disk, while the right shows a zoom-in on ± 2 ​ R H \\pm 2R_{\\mathrm{H}} . The white ring in the right panel denotes 1 / 3 ​ R H 1/3R_{\\mathrm{H}} , while the white-filled circle denotes the sink radius. Bottom: The same as the top, but for a vertical slice along ϕ = π \\phi=\\pi , where the planet is located. All panels show the meshblock grid used in the simulations. See Section II.1 for details about the mesh refinement.",
+            "captionLatex": ": Top: Slice of gas density along the disk midplane in the 1 $M_{\\mathrm{J}}$ 3D simulations, after 1000 orbits at 34 au. The left panel shows the entire disk, while the right shows a zoom-in on $\\pm 2R_{\\mathrm{H}}$ . The white ring in the right panel denotes $1/3R_{\\mathrm{H}}$ , while the white-filled circle denotes the sink radius. Bottom: The same as the top, but for a vertical slice along $\\phi=\\pi$ , where the planet is located. All panels show the meshblock grid used in the simulations. See Section II.1 for details about the mesh refinement."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.24898v2/Global_Disk_Mdot.png",
+            "caption": ": Global disk accretion rate as a function of radial distance from the star. The planet extracts material at 1 R p R_{\\mathrm{p}} , producing a discontinuity between the inner and outer disk. The accretion rate outside the planet’s orbit equals the sum of the material removed by the planet and the accretion rate inside its orbit. The outer disk continues to evolve because it has not yet completed a full viscous timescale. However, as time progresses, the subsequent changes in the M ˙ \\dot{M} profile get smaller and smaller.",
+            "captionLatex": ": Global disk accretion rate as a function of radial distance from the star. The planet extracts material at 1 $R_{\\mathrm{p}}$ , producing a discontinuity between the inner and outer disk. The accretion rate outside the planet’s orbit equals the sum of the material removed by the planet and the accretion rate inside its orbit. The outer disk continues to evolve because it has not yet completed a full viscous timescale. However, as time progresses, the subsequent changes in the $\\dot{M}$ profile get smaller and smaller."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.24898v2/combined_image_gas.png",
+            "caption": "Figure 3 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2609.24898v2/combined_image_total_dust.png",
+            "caption": "Figure 4 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2609.24898v2/combined_image_d2g.png",
+            "caption": "Figure 5 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2609.24898v2/Global_D2G.png",
+            "caption": ": Left: Dust-to-gas mass ratio of each individual dust species and of the total dust population in the 1 M J M_{\\mathrm{J}} model, shown as a function of radius in the global disk. Most of the dust mass in the dust trap resides in the largest grains, while only the smallest grains are able to pass through the gap. Right: Same as in the left panel, but the ratio is plotted as a function of height above the midplane in terms of gas scale heights, H g H_{\\mathrm{g}} . The radial location used for the calculation of H g H_{\\mathrm{g}} is where the dust-to-gas mass ratio reaches it maximum, R = 1.5 R p R_{\\mathrm{p}} . Large grains remain confined to the midplane, whereas small grains extend to higher altitudes in the disk.",
+            "captionLatex": ": Left: Dust-to-gas mass ratio of each individual dust species and of the total dust population in the 1 $M_{\\mathrm{J}}$ model, shown as a function of radius in the global disk. Most of the dust mass in the dust trap resides in the largest grains, while only the smallest grains are able to pass through the gap. Right: Same as in the left panel, but the ratio is plotted as a function of height above the midplane in terms of gas scale heights, $H_{\\mathrm{g}}$ . The radial location used for the calculation of $H_{\\mathrm{g}}$ is where the dust-to-gas mass ratio reaches it maximum, R = 1.5 $R_{\\mathrm{p}}$ . Large grains remain confined to the midplane, whereas small grains extend to higher altitudes in the disk."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.24898v2/CPD_Quantity.png",
+            "caption": ": Left: Azimuthally averaged surface density of gas (red) and total dust (blue) within R H R_{\\mathrm{H}} for the 1 M J M_{\\mathrm{J}} model. The dust density is multiplied by 1000 to match the gas on the same scale. Right: Azimuthally averaged specific angular momentum of the gas at the disk midplane. The angular momentum is normalized to that of a Keplerian orbit around a 1 M J M_{\\mathrm{J}} planet at the CPD radius. This radius is calculated as the point where the gas angular momentum turns over ( ∼ 0.36 ​ R H \\sim 0.36R_{\\mathrm{H}} ). Thus, the R CPD R_{\\mathrm{CPD}} line and the Keplerian line intersect at an ℓ z / ℓ Kep , CPD \\ell_{\\mathrm{z}}/\\ell_{\\mathrm{Kep,CPD}} value of 1. Within this radius, the angular momentum remains sub-Keplerian, indicating gas pressure support. In both panels, the black hatched region covers area interior to the sink radius.",
+            "captionLatex": ": Left: Azimuthally averaged surface density of gas (red) and total dust (blue) within $R_{\\mathrm{H}}$ for the 1 $M_{\\mathrm{J}}$ model. The dust density is multiplied by 1000 to match the gas on the same scale. Right: Azimuthally averaged specific angular momentum of the gas at the disk midplane. The angular momentum is normalized to that of a Keplerian orbit around a 1 $M_{\\mathrm{J}}$ planet at the CPD radius. This radius is calculated as the point where the gas angular momentum turns over ( $\\sim 0.36R_{\\mathrm{H}}$ ). Thus, the $R_{\\mathrm{CPD}}$ line and the Keplerian line intersect at an $\\ell_{\\mathrm{z}}/\\ell_{\\mathrm{Kep,CPD}}$ value of 1. Within this radius, the angular momentum remains sub-Keplerian, indicating gas pressure support. In both panels, the black hatched region covers area interior to the sink radius."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.24898v2/4_Panel_Non_Keplerian.png",
+            "caption": ": Top: Gas density in the midplane (left) and in the vertical slice (right) within 1 R H R_{\\mathrm{H}} of the planet. Bottom Left: Planet centered radial gas velocity in the midplane (color), we plot - v r v_{\\mathrm{r}} so that positive values corresponds to flow directed toward the planet, in accordance with our definition of M ˙ \\dot{M} . Bottom Right: Vertical gas velocity (color), where positive v z v_{\\mathrm{z}} indicates motion toward the midplane. The gray lines depict velocity streamlines projected onto the XY and XZ planes. The filled circle marks the sink radius, and the black ring has a radius of 1 / 3 1/3 R H R_{\\mathrm{H}} .",
+            "captionLatex": ": Top: Gas density in the midplane (left) and in the vertical slice (right) within 1 $R_{\\mathrm{H}}$ of the planet. Bottom Left: Planet centered radial gas velocity in the midplane (color), we plot - $v_{\\mathrm{r}}$ so that positive values corresponds to flow directed toward the planet, in accordance with our definition of $\\dot{M}$ . Bottom Right: Vertical gas velocity (color), where positive $v_{\\mathrm{z}}$ indicates motion toward the midplane. The gray lines depict velocity streamlines projected onto the XY and XZ planes. The filled circle marks the sink radius, and the black ring has a radius of $1/3$ $R_{\\mathrm{H}}$ ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2609.24898v2/Full_Plot_rho.png",
+        "thumbnailAlt": ": Top: Slice of gas density along the disk midplane in the 1 M J M_{\\mathrm{J}} 3D simulations, after 1000 orbits at 34 au. The left panel shows the entire disk, while the right shows a zoom-in on ± 2 ​ R H \\pm 2R_{\\mathrm{H}} . The white ring in the right panel denotes 1 / 3 ​ R H 1/3R_{\\mathrm{H}}",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2611.12655",
+        "title": "Testing Models of Disc Formation and Gravito-Viscous Evolution Against Observations of Young Protoplanetary Discs",
+        "summary": "Young protoplanetary discs have received increasing attention in recent years, due to observations revealing the presence of substructures in discs younger than 1 Myr, suggesting that planet formation may begin earlier than previously thought. Other recent observations have provided new insights into the evolution of gas and dust in these early stages, enabling comparisons with evolved Class II discs. Yet the physical processes governing the earliest stages of disc evolution remain poorly understood. In this paper, we present two-dimensional thin-disc hydrodynamical simulations of the formation and early evolution of protoplanetary discs, underthe influence of self-gravity and turbulent viscosity alone. We explore various properties of discs forming from the collapse of clouds with a range of initial masses and we compare our results with surveys of protoplanetary discs across multiple evolutionary stages. Our simulations broadly reproduce key observational constraints, including the mm fluxes of Class 0 discs and the dust disc radii of later stages. However, our models do not explain the observed gas and dust disc masses of Class I and II discs: while they account for the most massive observed discs, they fail to reproduce the least massive ones. We discuss that simulations incorporating the influence of the starforming environment might be needed to resolve this discrepancy",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.12655",
+        "htmlUrl": "https://arxiv.org/html/2611.12655v2",
+        "authors": [
+          "Fabiola Antonietta Gerosa",
+          "Paola Pinilla",
+          "Eduard I. Vorobyov",
+          "James McKevitt"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.12655v2/Figures/Evolution_gas.png",
+            "caption": "Snapshots of the gas disc surface density at different times for two simulations: M0.40 (left panels) and M2.40 (right panels). The panels also show the gas radius of each disc and the gas mass it contains."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.12655v2/Figures/Evolution_dust.png",
+            "caption": "Snapshots of the dust disc surface density (for large dust) at different times for two simulations: M0.40 (left panels) and M2.40 (right panel). The panels also show the dust radius of each disc and the large dust mass it contains."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.12655v2/Mass_evol.png",
+            "caption": "Time evolution of cloud mass (upper left), star mass (upper right), gas disc mass (lower left) and dust disc mass (lower right) for 5 simulations with different values of the initial cloud mass. The darkest color represents the least massive simulation (M0.40), while the lightest represents the most massive (M2.40). The vertical lines are showing the start of Stage 0 (dotted line), of Stage I (dashed line) and of Stage II (dash-dotted line) for two different simulation, and the color is again associated with the corresponding initial cloud mass. In particular, we show the Stage definitions for M0.40 (blue) and M2.40 (yellow)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.12655v2/Rad_evol.png",
+            "caption": "Same as Fig. 3 but for the gas disc radius (left panel) and the dust disc radius (right panel)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.12655v2/EXO_ALMA.png",
+            "caption": "Distribution of different properties of simulated Stage II discs vs. Class II discs in the exoALMA sample. From left to right, the quantities shown are: Upper panels: dust disc mass, gas disc mass, gas-to-dust mass ratio; Lower panels: dust disc radius, gas disc radius, gas-to-dust size ratio. The observed dust disc masses have been taken from Curone et al. (2025) , the observed gas disc masses from Longarini et al. (2025) , the observed dust disc radii from Curone et al. (2025) , and the observed gas disc radii from Galloway-Sprietsma et al. (2025) . The circles show the data points, while the stars and squares show the medians, for the simulated and observed discs, respectively. The circles reporting the observations data are color coded by the approximate YSO age, though age estimates are highly uncertain. In the upper central and right panels, the error bars on the observed data show the estimated gas mass from Trapman et al. (2025a) and the corresponding gas-to-dust mass ratio. For the simulated discs, the error bars represent the boundaries of our Stage II definition for three representative data points. In the upper central and lower left panels, the marker size has been reduced so that the error bars can be noticed"
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.12655v2/Figures/Evolution_gas.png",
+        "thumbnailAlt": "Snapshots of the gas disc surface density at different times for two simulations: M0.40 (left panels) and M2.40 (right panels). The panels also show the gas radius of each disc and the gas mass it contains.",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2611.14330",
+        "title": "OrbitSift Archival Survey: multi-opposition orbits of 401 candidate outer Solar System objects from public archival images",
+        "summary": "Public Dark Energy Camera (DECam) exposures, many taken without a cadence designed for linking, record trans-Neptunian objects on scattered single nights. I link such detections into multi-opposition orbits, measure the recall on known objects, and release a catalogue. I searched the NOIRLab Source Catalog DR2 (2012-2019) and my own extraction of 149,421 exposures of 2020-2026 with single-season linkers and a multi-year linker modelled on the Dark Energy Survey (DES) searches, frozen before its held-out tests and run on shifted-sky controls. Later CFHT linkers have no measured recall or false rate; five candidates rest only on Subaru data. All channels recover 36.2% of 931 secure known objects; the multi-year rule recovers 68% of held-out DES objects brighter than r=23.5, and its controls, bounding pure chance alignments only, return no candidate. The catalogue has 401 undesignated candidates with image-verified positions in two or more oppositions; 41 of the 186 that were already in tier A in an earlier version are detected on two or more nights unused by their fits. The total number of false objects is not estimated. Five are candidate L4 Neptune Trojans (three tested for libration only on earlier orbits), two are retrograde candidates and eleven have a>150 au. Archival images yield candidate multi-opposition orbits and earlier arcs for recent discoveries. Without follow-up or a selection function, no population is inferred. Astrometry of 181 objects is at the Minor Planet Center; other positions are available on request until it has processed them.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.14330",
+        "htmlUrl": "https://arxiv.org/html/2611.14330v5",
+        "authors": [
+          "Gioele Cerati"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.14330v5/coverage_F1.png",
+            "caption": "DECam coverage of NSC DR2 (2012–2019) and d25 (2020–2026) on HEALPix pixels of 0.21 deg 2 (equatorial coordinates). Top: median 5 ​ σ 5\\sigma depth of the exposures of a pixel, r r -equivalent. Bottom: number of distinct nights; pixels with fewer than four nights are red. Black: DES footprint. Blue: sky searched by at least one search run (27,114 deg 2 ). Dash-dotted: sky observed by Rubin in the public record (a lower bound). Dashed: ecliptic. Dotted: Galactic plane. No catalogue object is shown.",
+            "captionLatex": "DECam coverage of NSC DR2 (2012–2019) and d25 (2020–2026) on HEALPix pixels of 0.21 deg 2 (equatorial coordinates). Top: median $5\\sigma$ depth of the exposures of a pixel, $r$ -equivalent. Bottom: number of distinct nights; pixels with fewer than four nights are red. Black: DES footprint. Blue: sky searched by at least one search run (27,114 deg 2 ). Dash-dotted: sky observed by Rubin in the public record (a lower bound). Dashed: ecliptic. Dotted: Galactic plane. No catalogue object is shown."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.14330v5/orbits_v3.png",
+            "caption": "Eccentricity (left) and inclination (right) against barycentric semimajor axis for the 401 tier-A candidates and for the 20 designated objects of Table 13 with two or more oppositions. Filled symbols: secure class; open symbols: class not secure. Grey: the 8,583 objects with a > 25 a>25 au in the MPC list of distant objects, for orientation only. The inclination axis is linear below 50° and logarithmic above.",
+            "captionLatex": "Eccentricity (left) and inclination (right) against barycentric semimajor axis for the 401 tier-A candidates and for the 20 designated objects of Table 13 with two or more oppositions. Filled symbols: secure class; open symbols: class not secure. Grey: the 8,583 objects with $a>25$ au in the MPC list of distant objects, for orientation only. The inclination axis is linear below 50° and logarithmic above."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.14330v5/coverage_F1.png",
+        "thumbnailAlt": "DECam coverage of NSC DR2 (2012–2019) and d25 (2020–2026) on HEALPix pixels of 0.21 deg 2 (equatorial coordinates). Top: median 5 ​ σ 5\\sigma depth of the exposures of a pixel, r r -equivalent. Bottom: number of distinct nights; pixels with fewer than four nights are red. Black: DES footprint. Blue:",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.16517",
+        "title": "Modeling scattered and thermal emission light curves of exoplanets with Saturn-like rings: Implications for direct-imaging detection",
+        "summary": "Despite the ubiquity of planetary rings in the Solar System, robust detections of exoplanetary rings (exorings) remain elusive. Direct-imaging facilities, such as the recently launched Nancy Grace Roman Space Telescope (Roman), the Habitable Worlds Observatory (HWO), and future mid-infrared space missions like the Large Interferometer For Exoplanets (LIFE), offer an opportunity to discover and characterize exorings across optical to thermal infrared wavelengths. We develop a semi-analytical framework that models, within a common geometry, both the scattered light and thermal emission light curves of exoplanets with Saturn-like rings. The scattered light model treats the ring particles as Lambert spheres and includes their mutual shadowing, while the infrared thermal emission model accounts for radiative heating from both the host star and the planet. We find that the ring contribution to the total flux is larger in thermal emission than in scattered light for mature, temperate giant planets with rocky ring particles in most cases. Using the modeled light curves, we evaluate two diagnostics to infer the presence of exorings: the asymmetry between the two quadrature phases, and a $\\chi^2$ test against the best-fit ringless model with ten observational epochs. For broadly distributed spin axes, the detection probabilities depend only weakly on orbital inclination, except for full-orbit sampling in scattered light, for which they increase toward edge-on orbits. When spin--orbit alignment is favored, they decrease toward edge-on orbits because of the smaller projected ring area, except for full-orbit sampling in scattered light, for which the decrease is compensated by the stronger scattering by the ring particles at the small phase angles reached only in inclined orbits. These models aid in interpreting direct-imaging observations and assessing the detectability of exorings.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.16517",
+        "htmlUrl": "https://arxiv.org/html/2612.16517v2",
+        "authors": [
+          "Toshi Suganuma",
+          "Yuka Fujii",
+          "Taichi Uyama"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.16517v2/params.png",
+            "caption": "Parameter dependence of ringed planet light curves. The axes are defined as in figure 3 , representing orbital longitude φ \\varphi and normalized flux. The left and right columns show the results for the optical and infrared bands, respectively. From top to bottom, the rows illustrate the variations due to inclination i i , spin azimuth λ \\lambda , obliquity ζ \\zeta , optical depth τ \\tau , and ring particle albedo a r a_{\\mathrm{r}} (from 0.1 to 0.5). The color of each curve is scaled to the parameter value indicated by the color bar. For parameters not being varied, the values are fixed to the fiducial set: ζ = 30 ∘ \\zeta=30^{\\circ} , i = 45 ∘ i=45^{\\circ} , λ = 0 ∘ \\lambda=0^{\\circ} , τ = 1 \\tau=1 , and a r = 0.1 a_{\\mathrm{r}}=0.1 .",
+            "captionLatex": "Parameter dependence of ringed planet light curves. The axes are defined as in figure 3 , representing orbital longitude $\\varphi$ and normalized flux. The left and right columns show the results for the optical and infrared bands, respectively. From top to bottom, the rows illustrate the variations due to inclination $i$ , spin azimuth $\\lambda$ , obliquity $\\zeta$ , optical depth $\\tau$ , and ring particle albedo $a_{\\mathrm{r}}$ (from 0.1 to 0.5). The color of each curve is scaled to the parameter value indicated by the color bar. For parameters not being varied, the values are fixed to the fiducial set: $\\zeta=30^{\\circ}$ , $i=45^{\\circ}$ , $\\lambda=0^{\\circ}$ , $\\tau=1$ , and $a_{\\mathrm{r}}=0.1$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16517v2/map.png",
+            "caption": "Significance of the ring signal as a function of the spin orientation for τ = 1 \\tau=1 and a r = 0.1 a_{\\mathrm{r}}=0.1 , shown in the Equal Earth projection with the spin azimuth λ \\lambda as the longitude and the obliquity ζ \\zeta as the polar angle; the bottom and top edges correspond to ζ = 90 ∘ \\zeta=90^{\\circ} and 0 ∘ 0^{\\circ} , respectively. The top and bottom blocks show i = 30 ∘ i=30^{\\circ} and i = 60 ∘ i=60^{\\circ} cases. Within each block, left and right columns show scattered light and thermal emission, and upper and lower rows show S quad S_{\\mathrm{quad}} and S LC S_{\\mathrm{LC}} , respectively. Colors indicate the significance S S , with contours at S = 1 S=1 , 3, 5, 7, and 9; we regard S > 5 S>5 as a detection. The noise level σ d \\sigma_{d} is chosen separately for each diagnostic and wavelength range (section 2.4 ), and the value of 1 / σ d 1/\\sigma_{d} is given at the upper right of each panel.",
+            "captionLatex": "Significance of the ring signal as a function of the spin orientation for $\\tau=1$ and $a_{\\mathrm{r}}=0.1$ , shown in the Equal Earth projection with the spin azimuth $\\lambda$ as the longitude and the obliquity $\\zeta$ as the polar angle; the bottom and top edges correspond to $\\zeta=90^{\\circ}$ and $0^{\\circ}$ , respectively. The top and bottom blocks show $i=30^{\\circ}$ and $i=60^{\\circ}$ cases. Within each block, left and right columns show scattered light and thermal emission, and upper and lower rows show $S_{\\mathrm{quad}}$ and $S_{\\mathrm{LC}}$ , respectively. Colors indicate the significance $S$ , with contours at $S=1$ , 3, 5, 7, and 9; we regard $S>5$ as a detection. The noise level $\\sigma_{d}$ is chosen separately for each diagnostic and wavelength range (section 2.4 ), and the value of $1/\\sigma_{d}$ is given at the upper right of each panel."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.16517v2/params.png",
+        "thumbnailAlt": "Parameter dependence of ringed planet light curves. The axes are defined as in figure 3 , representing orbital longitude φ \\varphi and normalized flux. The left and right columns show the results for the optical and infrared bands, respectively. From top to bottom, the rows illustrate the variations",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2608.10061",
+        "title": "Mysterious Transients in the Palomar Observatory Sky Survey (POSS-1) as profound manifestation of the Dark Matter physics",
+        "summary": "Transient star-like objects of unknown origin have been identified in the first Palomar Observatory Sky Survey (POSS-1) as part of the Vanishing and Appearing Sources during a Century of Observations (VASCO) project. The source of the transients recorded by POSS-1 remains unknown, which is the warrant to coin the observed phenomena as Mysterious Transients (MT). We advocate an idea that the dark matter (DM) in form of the axion quark nuggets (AQN) made of standard model quarks (or antiquarks) and gluons, similar to the old idea of the Witten's strangelets, could {\\it simultaneously} explain {\\it all } the observed MT signals (including very short time scale for flash itself, association with nuclear test timing, observed alignments of several MT events, correlation with UAP reports, etc) collected or recorded for many years. Essentially we argue that the MT is a cousin of Ball Lightning (BL) events, also observed for centuries, without commonly accepted physics explanation. The basic parameters of this model (such as the typical baryon charge of the nuggets) had been fixed long ago by explaining the observed excess of radiation at variety of scales: from galactic to the solar, to local Earth's environments. In this work we use the same framework with the same set of parameters to study the observed MT phenomena. We also suggest several tests which substantiate or refute our proposal. We also present some suggestions on type of instruments required to study this specific (and well defined) type of the UAP events representing the cousins of BL and MT events in the AQN framework.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2608.10061",
+        "htmlUrl": "https://arxiv.org/html/2608.10061v2",
+        "authors": [
+          "Ariel Zhitnitsky"
+        ],
+        "categories": [
+          "hep-ph",
+          "astro-ph.CO",
+          "astro-ph.EP"
+        ],
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.03619",
+        "title": "Gaia Data Release 4: High-accuracy dynamics of the nearest stars",
+        "summary": "Gaia DR4 epoch astrometry of the nearest stars offers the opportunity to determine extremely accurate astrometric parameters and study their dynamics (space and orbital motion, presence of exoplanets, etc.) in exquisite detail. We present a study of the astrometric properties of the stellar population within 10 pc of the Sun. Our goal is to highlight the potential of Gaia DR4 for studying single stars and multiple stellar systems, as well as for the detection and characterisation of exoplanets. We determined the astrometric parameters while accounting for second-order effects and incorporating the Hipparcos position when available. We fitted three displacement models to individual stars: linear uniform motion, constant acceleration, and jerk (variable acceleration). We also applied Keplerian orbital models to spatially resolved binary and triple systems. The determined astrometric parameters of the nearest stars exhibit an outstanding accuracy, including for faint stars (brown dwarfs) and multiple stars. As an illustration, the tangential velocity of Proxima Centauri was determined to within +/- 33 cm/s. We determined model-independent mass ratios of resolved binary systems down to sub-percent accuracy. Photocentric orbital motion compatible with the presence of an exoplanet was detected in 18 single stars of the sample, including Proxima, epsilon Eri, TZ Ari, GJ 832, IL Aqr, and GJ 3512. Indications of long-period orbital perturbations were found for four additional single stars. The very high accuracy and broad time coverage of the Gaia DR4 epoch astrometry combined with the proximity of the studied stars resulted in very tight constraints on their space motion. We detected the presence of orbital perturbations in several cases, and we show that the interpretation of the data sometimes depends on the inclusion of usually subtle effects, such as light travel time.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.03619",
+        "htmlUrl": "https://arxiv.org/html/2612.03619v2",
+        "authors": [
+          "Gaia Collaboration",
+          "P. Kervella",
+          "P. Panuzzo",
+          "F. Arenou",
+          "L. Lindegren",
+          "F. Thévenin",
+          "S.A. Klioner",
+          "C. Babusiaux",
+          "J.-B. Delisle",
+          "D. Ségransan",
+          "A. Sozzetti",
+          "M. Pinamonti",
+          "F. Mignard",
+          "A.G.A. Brown",
+          "A. Vallenari",
+          "J. Sahlmann",
+          "J.H.J. de Bruijne",
+          "T. Prusti",
+          "J. Bakker",
+          "A. Barbier",
+          "M. Biermann",
+          "O.L. Creevey",
+          "C. Ducourant",
+          "D.W. Evans",
+          "L. Eyer",
+          "C. Jordi",
+          "U. Lammers",
+          "X. Luri",
+          "S. Randich",
+          "P. Sartoretti",
+          "R. Smiljanic",
+          "P. Tanga",
+          "D. Teyssier",
+          "N.A. Walton",
+          "C. Aerts",
+          "C.A.L. Bailer-Jones",
+          "U. Bastian",
+          "M. Cropper",
+          "R. Drimmel",
+          "A. Hutton",
+          "F. Jansen",
+          "D. Katz",
+          "M.G. Lattanzi",
+          "C. Nicolas",
+          "C. Soubiran",
+          "F. van Leeuwen",
+          "R. Andrae",
+          "M. Audard",
+          "R. Blomme",
+          "J. Castañeda",
+          "F. De Angeli",
+          "C. Fabricius",
+          "M. Fouesneau",
+          "Y. Frémat",
+          "L. Galluccio",
+          "A. Guerrier",
+          "U. Heiter",
+          "E. Masana",
+          "R. Messineo",
+          "K. Nienartowicz",
+          "F. Pailler",
+          "W. Roux",
+          "G.M. Seabroke",
+          "R. Sordo",
+          "G. Gracia-Abril",
+          "A. Mora",
+          "J. Portell",
+          "M. Altmann",
+          "K. Benson",
+          "J. Berthier",
+          "P.W. Burgess",
+          "D. Busonero",
+          "G. Busso",
+          "H. Cánovas",
+          "J.M. Carrasco",
+          "B. Carry",
+          "A. Cellino",
+          "N. Cheek",
+          "G. Clementini",
+          "Y. Damerdji",
+          "M. Davidson",
+          "P. de Teodoro",
+          "L. Delchambre",
+          "A. Dell'Oro",
+          "E. Fraile Garcia",
+          "D. Garabato",
+          "P. García-Lario",
+          "N. Garralda Torres",
+          "P. Gavras",
+          "R. Haigron",
+          "N.C. Hambly",
+          "D.L. Harrison",
+          "D. Hatzidimitriou",
+          "J. Hernández",
+          "S.T. Hodgkin",
+          "B. Holl",
+          "S. Jamal",
+          "G. Jevardat de Fombelle",
+          "S. Jordan",
+          "A. Krone-Martins"
+        ],
+        "categories": [
+          "astro-ph.SR",
+          "astro-ph.EP",
+          "astro-ph.GA"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.03619v2/x2.png",
+            "caption": "Linear uniform displacement model of Proxima. Top left: Sky trajectory including the parallactic wobble (as seen from the Earth). The HST data by Libralato et al. (2026) are shown as pink diamonds. Top right: Parallactic ellipse with the Gaia and HST epochs. Bottom left: Hipparcos and HST residuals compared to the linear uniform astrometric model prediction. Bottom right: Residuals of the Gaia epoch astrometry."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.03619v2/043_GJ_1245_B_AC_triple.png",
+            "caption": "Astrometric model of the low-mass triple system GJ 1245 B(AC). Top left: Sky trajectory of the system (as observed from the Solar System barycentre). Bottom left: Residuals of the epoch astrometry with respect to the best-fit model. Top right: Orbit of component GJ 1245 B and the GJ 1245 AC pair. Bottom right: Orbit of components GJ 1245 A and C."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.03619v2/x4.png",
+            "caption": "Photocentric orbital model of Proxima. Top-left panel: Periodogram of the χ 2 \\chi^{2} contrast for a circular face-on orbital fit. Centre-left panel: Window function of the epoch astrometry. Top-right panel: Best-fit model of a circular orbit of the photocentre. The star symbol marks its position at epoch J2017.5. Bottom panel: Residuals of the epoch astrometry with respect to the best-fit model.",
+            "captionLatex": "Photocentric orbital model of Proxima. Top-left panel: Periodogram of the $\\chi^{2}$ contrast for a circular face-on orbital fit. Centre-left panel: Window function of the epoch astrometry. Top-right panel: Best-fit model of a circular orbit of the photocentre. The star symbol marks its position at epoch J2017.5. Bottom panel: Residuals of the epoch astrometry with respect to the best-fit model."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.03619v2/x5.png",
+            "caption": "Photocentric orbital model of ϵ \\epsilon Eridani. The panels are the same as in Fig. 12 .",
+            "captionLatex": "Photocentric orbital model of $\\epsilon$ Eridani. The panels are the same as in Fig. 12 ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.03619v2/x2.png",
+        "thumbnailAlt": "Linear uniform displacement model of Proxima. Top left: Sky trajectory including the parallactic wobble (as seen from the Earth). The HST data by Libralato et al. (2026) are shown as pink diamonds. Top right: Parallactic ellipse with the Gaia and HST epochs. Bottom left: Hipparcos and HST residuals ",
+        "catchupDate": "2026-12-14"
+      },
+      {
+        "absId": "2612.15671",
+        "title": "The Rubin Observatory and the emerging moral economy of data abundance",
+        "summary": "The Vera C. Rubin Observatory's Legacy Survey of Space and Time (LSST) provides an unprecedented window onto the universe. This should not be seen merely as a technical achievement, but a sociotechnical one. Rubin LSST embodies a shift in astronomy's moral economy from competitive, exclusive telescope access to large datasets made available to thousands of astronomers simultaneously. This era of data abundance is heralded for its potential to democratize science, but that outcome is not preordained. We describe policies, practices, and infrastructures intended to broaden the accessibility and usability of Rubin LSST data, and highlight concerns that these efforts may yet not be sufficient for leveling the scientific playing field. Rubin LSST offers lessons across disciplines for managing science's moral economy in the age of data abundance.",
+        "published": "2026-12-14T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.15671",
+        "htmlUrl": null,
+        "authors": [
+          "Anissa Tanweer",
+          "Will Sutherland",
+          "Federica B. Bianco",
+          "Jana Diesner",
+          "Jarita Holbrook",
+          "Kathryn V. Johnston",
+          "Johan H. Knapen",
+          "Erin Leahey",
+          "J.L. Sokoloski",
+          "Andrew Sturner",
+          "Christopher Theissen",
+          "Lois Trautvetter",
+          "Joaquin Vieira"
+        ],
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.CO",
+          "astro-ph.EP",
+          "astro-ph.GA",
+          "astro-ph.SR"
+        ],
+        "catchupDate": "2026-12-14"
+      }
+    ]
+  }
+}
