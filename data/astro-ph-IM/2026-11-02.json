@@ -1,0 +1,1335 @@
+{
+  "schemaVersion": 1,
+  "status": "ok",
+  "source": "arxiv-catchup",
+  "category": "astro-ph.IM",
+  "date": "2026-11-02",
+  "generatedAt": "2026-12-22T23:16:50.657Z",
+  "figuresStatus": "complete",
+  "figureCounts": {
+    "processed": 23,
+    "total": 23,
+    "found": 22
+  },
+  "counts": {
+    "new": 9,
+    "cross": 7,
+    "repl": 9
+  },
+  "papersBySection": {
+    "new": [
+      {
+        "absId": "2610.40685",
+        "title": "Agentic Systems for Calibrating Cosmological Simulations",
+        "summary": "Calibrating a cosmological simulation is an expensive, high-dimensional parameter optimization task. Previous works employ Bayesian optimization for automation, which treats the simulator as a black box and precludes the incorporation of human domain knowledge or workflow into the selection policy. We propose AgenticTuner, an agentic calibration pipeline with a present-day large language model serving as the optimizer who proposes the next parameter trial. We show that these agents can achieve competitive calibration performance at a fraction of the CPU cost when they are given informal, human-readable priors (such as codebase, documentation, and heuristic guides that seasoned scientists may possess). We hope this work serves as an early step toward AI scientists that can carry out complex, long-horizon scientific tasks.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.40685",
+        "htmlUrl": "https://arxiv.org/html/2610.40685v1",
+        "authors": [
+          "Chaipat Tirapongprasert",
+          "Matthew Ho"
+        ],
+        "categories": [
+          "astro-ph.IM",
+          "cs.CL"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.40685v1/Untitled_presentation_cropped.png",
+            "caption": ": Overview of AgenticTuner . At each step t t , the agent can observe the workspace o t , i o_{t,i} or run a low-resolution probe before submitting θ t + 1 \\theta_{t+1} to the simulator ℳ \\mathcal{M} . If the trial converges, the loop terminates; otherwise, the agent’s context is cleared, and the loop restarts with the updated 𝒟 t \\mathcal{D}_{t} .",
+            "captionLatex": ": Overview of AgenticTuner . At each step $t$ , the agent can observe the workspace $o_{t,i}$ or run a low-resolution probe before submitting $\\theta_{t+1}$ to the simulator $\\mathcal{M}$ . If the trial converges, the loop terminates; otherwise, the agent’s context is cleared, and the loop restarts with the updated $\\mathcal{D}_{t}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40685v1/fig_h1h5_convergence_progress.svg",
+            "caption": ": Reduced- χ ~ 2 \\tilde{\\chi}^{2} vs. trial number for AgenticTuner (teal) and BO baseline (orange). We present ten representative runs from our 20 experiments for legibility. To stress test our algorithm, we reduced the allowed CPU budget for both methods in the bottom row, which explains the total lack of convergence in BO runs.",
+            "captionLatex": ": Reduced- $\\tilde{\\chi}^{2}$ vs. trial number for AgenticTuner (teal) and BO baseline (orange). We present ten representative runs from our 20 experiments for legibility. To stress test our algorithm, we reduced the allowed CPU budget for both methods in the bottom row, which explains the total lack of convergence in BO runs."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40685v1/fig_action_sequence_timeline.svg",
+            "caption": ": Per-invocation timeline of AgenticTuner ’s reasoning and tool calls, early vs. late in the run (pooled over independent runs; five shown per panel to save space). Actions are fetched and classified from the saved traces; Other covers miscellaneous sanity-check code. Legend percentages (early/late) give each action’s total share across all runs."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40685v1/fig_recovery_trajectory.svg",
+            "caption": ": Per-trial parameter-recovery error | θ − θ fid | / ( hi − lo ) |\\theta-\\theta_{\\rm fid}|/({\\rm hi}-{\\rm lo}) across two representative converged AgenticTuner runs; colored curves are the parameters the agent chose to tune.",
+            "captionLatex": ": Per-trial parameter-recovery error $|\\theta-\\theta_{\\rm fid}|/({\\rm hi}-{\\rm lo})$ across two representative converged AgenticTuner runs; colored curves are the parameters the agent chose to tune."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.40685v1/Untitled_presentation_cropped.png",
+        "thumbnailAlt": ": Overview of AgenticTuner . At each step t t , the agent can observe the workspace o t , i o_{t,i} or run a low-resolution probe before submitting θ t + 1 \\theta_{t+1} to the simulator ℳ \\mathcal{M} . If the trial converges, the loop terminates; otherwise, the agent’s context is cleared, and the lo",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.41052",
+        "title": "Machine Learning Sensor Fusion for Water Vapor Radiometry based Tropospheric Delay Calibration",
+        "summary": "The next-generation Very Large Array (ngVLA) intends to use 22 GHz water vapor radiometry (WVR) to correct for tropospheric phase fluctuations in its high-frequency bands. However, current delay-retrieval methods do not reach the required accuracy and reliability. As a remedy, we propose a machine-learning based retrieval concept and a preliminary architecture, framed as heterogeneous, multi-rate sensor fusion. Atmospheric reanalysis profiles and surface weather set the context in which per-antenna WVR spectra are used to estimate excess path by a Kalman filter whose parameters are learned from high-cadence calibrator phases. The method is being developed, with planned first validation on the 183 GHz WVR system of the Atacama Large Millimeter/submillimeter Array (ALMA).",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.41052",
+        "htmlUrl": null,
+        "authors": [
+          "T. K. Sridharan",
+          "Yoshiharu Asaki",
+          "Brian E. Svoboda"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.41071",
+        "title": "An Assessment of Water Vapor Radiometry Landscape in ngVLA Context",
+        "summary": "The ngVLA intends to utilize Water Vapor Radiometry (WVR) as an approach to lower calibration overheads for tropospheric phase fluctuation correction in its high frequency bands (5 \\& 6; 30.5-116 GHz) to levels below those feasible with fast switched reference gain calibration. As a stepping stone to an eventual ngVLA WVR system, the JVLA/ngVLA teams pursued an effort to develop and install a set of MMIC based compact water vapor radiometers (CWVR) and carry out on-sky testing. Most recent tests found that the CWVRs installed on the VLA antennas under this effort were non-functional in tracking visibility phases. As part of the program to develop a WVR system for the ngVLA, this memo summarizes the current landscape of water vapor radiometry experience, the situation with the CWVRs, how they relate to the ngVLA WVR requirements, and the work needed to operationalize the CWVRs as useful test systems and to make broader progress. We currently lack statistically relevant WVR correction data to understand their expected performance for the ngVLA sites. We also discuss parallel additional approaches alternative and/or complementary to the CWVRs. A path involving tests to establish the functionality, stability, sensitivity, and switched power cal/data synchronism of the CWVR system in the lab and on antenna, followed by on-sky tests, and a parallel effort to assess the utility of autocorrelation outputs of the VLA K-band receivers for delay estimation is recommended. Potential paths going beyond traditional excess path estimation methods which may be necessary to meet ngVLA requirements and goals are touched upon.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.41071",
+        "htmlUrl": "https://arxiv.org/html/2610.41071v1",
+        "authors": [
+          "T. K. Sridharan"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.41071v1/NGVLA_logo.jpg",
+            "caption": "Figure 1 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41071v1/PdBIPhaseImprovementBremerRawAndCorrectedTKNotes.png",
+            "caption": ": NOEMA WVR performance in the 3-mm band. The distribution of raw uncorrected phases (top row) and that of WVR corrected phases (bottom row) are shown for different PWV conditions. The computed coherence factor per baseline for the median phase error is listed in red in each panel. The bottom row includes the coherence factor after correction, the achieved improvement in the coherence factor, and the fraction of data that gained improvement. The left column corresponds to PWV conditions similar to those applicable to the ngVLA sites for observations in bands 5 & 6 (adapted from Bremer 2 ; text in red are our additions)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41071v1/WVRLandscapeFig.png",
+            "caption": ": A graphical summary of the performance of operational and experimental test WVR systems and ngVLA WVR requirements. The comparison is shown on a lab stability test plot of the prototype CWVR (Allan Standard Deviation; σ \\sigma normalized by mean power μ \\mu for WVR channel i i ), adapted from [ 10 ] . A T s ​ y ​ s T_{sys} of 100 K and a 22 GHz water line strength to excess path length due to water vapor ratio of 0.3 K/mm have been assumed to plot the NOEMA performance and the CWVR performance. See text for more discussion.",
+            "captionLatex": ": A graphical summary of the performance of operational and experimental test WVR systems and ngVLA WVR requirements. The comparison is shown on a lab stability test plot of the prototype CWVR (Allan Standard Deviation; $\\sigma$ normalized by mean power $\\mu$ for WVR channel $i$ ), adapted from [ 10 ] . A $T_{sys}$ of 100 K and a 22 GHz water line strength to excess path length due to water vapor ratio of 0.3 K/mm have been assumed to plot the NOEMA performance and the CWVR performance. See text for more discussion."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41071v1/AcknowledgementLogos.png",
+            "caption": "Figure 4 from the paper"
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.41071v1/NGVLA_logo.jpg",
+        "thumbnailAlt": "Figure 1 from the paper",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.41092",
+        "title": "Spectral Information Content of Diffraction-Limited Images",
+        "summary": "High-resolution optical imaging is fundamentally limited by diffraction, which imprints wavelength-dependent structure onto the point spread function (PSF) of the optical system. This intrinsic chromaticity implies that in addition to spatial structure, images encode spectral information. We develop the theory of this spectral information content and provide strategies for its optimal extraction with calculations of Fisher information. We show that polychromatic PSF formation can be expressed as a convolution in logarithmic coordinates and define the corresponding spectral transfer function. We derive this function for the Airy disk and find algebraic decay in spectral log-frequency, implying the existence of arbitrarily fine spectral structure in the ideal, noiseless PSF. We use a differentiable forward model to numerically construct the spectral information eigenbasis and quantify the spectroscopic capability of diffraction-limited imaging across a range of noise and detector systematics. We demonstrate injection and recovery of the constrained spectral modes in a realistic simulated example and compare these results with previously reported methods. Our information-theoretic framework provides a generalisable method for spectral characterisation of PSFs spanning a variety of imaging contexts.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.41092",
+        "htmlUrl": "https://arxiv.org/html/2610.41092v1",
+        "authors": [
+          "Milo Langker",
+          "Hayden Greer",
+          "Benjamin Pope",
+          "Peter Tuthill"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.41092v1/intro_figure_jatis.png",
+            "caption": "Illustration of the conceptual schema of this work, where we consider the spectral flux distribution of a polychromatic PSF recorded with a single broadband sensor. The inverse observed information gives the posterior variance under our assumptions of a negligible prior curvature."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41092v1/airy_kernels_jatis.svg",
+            "caption": "The convolutional kernel for the polychromatic Airy disk in r r and its Fourier magnitude in ω \\omega . (a) The normalised real-space kernel K K and its asymptotic envelope as a function of radius r r . (b) The normalised magnitude of the Fourier kernel K ^ \\widehat{K} and its asymptotic as a function of spectral log-frequency ω \\omega , with corresponding effective spectral resolution R eff . R_{\\mathrm{eff.}} also annotated.",
+            "captionLatex": "The convolutional kernel for the polychromatic Airy disk in $r$ and its Fourier magnitude in $\\omega$ . (a) The normalised real-space kernel $K$ and its asymptotic envelope as a function of radius $r$ . (b) The normalised magnitude of the Fourier kernel $\\widehat{K}$ and its asymptotic as a function of spectral log-frequency $\\omega$ , with corresponding effective spectral resolution $R_{\\mathrm{eff.}}$ also annotated."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41092v1/goodfig_jatis.png",
+            "caption": "Eigenmodes of the spectrum in wavelength space (a) and spectral-frequency space (b). Note that here ‘spectral frequency’ means frequency of the spectral mode, not any individual temporal frequency or spatial wavenumber of a particular wavelength."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41092v1/eigenmode_jacobian_jatis.png",
+            "caption": "Jacobians of eigenmodes 0-7 of the Airy disk, with the corresponding eigenmode plotted below each image. Note the colour bar and fourth-root scaling."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41092v1/4plots_jatis.png",
+            "caption": "Constrained modes N N and subsequent spectral resolution R R dependence on flux and field of view. (a) N N and R R dependence on flux for a selected sample of fields of view. (b) Selected fields of view (boxes delimited by 4 different linetypes) in the focal plane. Inset is an enlargement of the PSF core. (c) N N and R R values for a matrix of logarithmically spaced fluxes and fields of view. (d) N N and R R scaling and fitted power law with field of view for the maximum sampled flux value of 10 10 10^{10} photons. Note that the horizontal and vertical axes of (a) and (d) respectively share their values with (c).",
+            "captionLatex": "Constrained modes $N$ and subsequent spectral resolution $R$ dependence on flux and field of view. (a) $N$ and $R$ dependence on flux for a selected sample of fields of view. (b) Selected fields of view (boxes delimited by 4 different linetypes) in the focal plane. Inset is an enlargement of the PSF core. (c) $N$ and $R$ values for a matrix of logarithmically spaced fluxes and fields of view. (d) $N$ and $R$ scaling and fitted power law with field of view for the maximum sampled flux value of $10^{10}$ photons. Note that the horizontal and vertical axes of (a) and (d) respectively share their values with (c)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41092v1/read_nyquist_jatis.svg",
+            "caption": "Number of constrainable modes N N and spectral resolution R R attainable at a range of fields of view, as functions of (a) read noise density, and (b) undersampling factor, for a circular aperture and flat octave bandpass, with a fixed flux of 10 6 10^{6} photons. Note that a Poissonian likelihood was used in (b), while (a) employed the Gaussian approximation with per-pixel variance equal to the sum of the Poisson shot-noise and detector read-noise variances.",
+            "captionLatex": "Number of constrainable modes $N$ and spectral resolution $R$ attainable at a range of fields of view, as functions of (a) read noise density, and (b) undersampling factor, for a circular aperture and flat octave bandpass, with a fixed flux of $10^{6}$ photons. Note that a Poissonian likelihood was used in (b), while (a) employed the Gaussian approximation with per-pixel variance equal to the sum of the Poisson shot-noise and detector read-noise variances."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41092v1/filter_Rs_jatis.svg",
+            "caption": "Spectral resolution R R scaling with number of integrations N int N_{\\mathrm{int}} for (a) representative Webb /NIRCam short- and long-wavelength channel filters and (b) three Hubble /WFC3 UVIS wide-band filters.",
+            "captionLatex": "Spectral resolution $R$ scaling with number of integrations $N_{\\mathrm{int}}$ for (a) representative Webb /NIRCam short- and long-wavelength channel filters and (b) three Hubble /WFC3 UVIS wide-band filters."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41092v1/hubble_webb_psfs_jatis.png",
+            "caption": "Hubble and Webb apertures and relevant PSFs. (a) The Hubble /WFC3 aperture (left), monochromatic PSF across the entire subarray field of view (middle), and the corresponding polychromatic PSF in F606W (right). (b) The Webb /NIRCam aperture (left), monochromatic PSF in the long-wavelength channel across the entire field of view, and the corresponding polychromatic PSF in F444W (right)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.41092v1/intro_figure_jatis.png",
+        "thumbnailAlt": "Illustration of the conceptual schema of this work, where we consider the spectral flux distribution of a polychromatic PSF recorded with a single broadband sensor. The inverse observed information gives the posterior variance under our assumptions of a negligible prior curvature.",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.41481",
+        "title": "Cryogenic Optical Characteristics of S-FPL51 and S-LAH71: Refractive index, Transmission and Thermal expansion",
+        "summary": "Several near-infrared instruments on upcoming extremely large telescopes use a combination of OHARA S-FPL51 and S-LAH71 glass prisms to correct for the atmospheric differential refraction. Because large parts of these instruments are contained within a vessel cooled to liquid nitrogen temperatures, the changes in optical and mechanical properties should be considered during the design phase. In this report, we provide an update to our continuing efforts to characterize the S-FPL51 and S-LAH71 glass under cryogenic conditions. These efforts include a measurement of the refractive index (293 K, 100 K and 80 K), transmission measurements (293 K, 77 K and 43 K) and a determination of the coefficient of thermal expansion (between 293 K and 45 K). We will describe the cryogenic test setups that we have used to obtain our results, and provide summarizing equations of these material properties. This characterization will prove useful for conceptual design trade-offs, mechanical interface solutions and detailed optical design for future near-infrared instrumentation on large telescopes.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.41481",
+        "htmlUrl": "https://arxiv.org/html/2610.41481v1",
+        "authors": [
+          "J.A. van den Born",
+          "E. Elswijk",
+          "E. Dijkstra",
+          "P. van Nijnatten",
+          "A.W. Janssen",
+          "R. Navarro"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.41481v1/mdr_schematic.svg",
+            "caption": ": A schematic representation of the used test setup to measure the cryogenic refraction. The FTS contains both the detector and the light source. The light is focused to a focal plane where a slit can be found. The light that passed through the slit is collimated and reflected from the backside of a prism located in the test environment (the cryostat). Then the light returns towards the slit, where only the light with a wavelength such that eq. ( 2 ) is satisfied can pass through. This then results in a peak in the spectrum measured by the FTS."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41481v1/SPIE_refractive_index_as_measured_S-FPL51.svg",
+            "caption": ": The measured refractive index of S-FPL51 (left) and S-LAH71 (right) at 293 K (red dashed line), 100 K (green dash-dot-dashed line) and 80 K (blue dotted line). For reference, also the curve provided in the data sheet is shown in black [ 10 , 11 ] . The bottom panel shows the difference with respect to the data sheet curves. Figure previously presented in Ref. [ 17 ] . A tabulated version of the two top panels is provided in Appendix A ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41481v1/Figures/CRiSP_outside.jpg",
+            "caption": ": Picture showing CRiSP before being placed inside the sample compartment of the Varian FT7000e spectrometer at NOVA. Two light tunnels are visible on the the lower half of the cryostat."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41481v1/Figures/CRiSP_inside.jpg",
+            "caption": ": Picture of the sample wheel within CRiSP. The wheel contains notches to stabilize the position at the sample location. The motor axis connected to the worm gear is visible in the top right."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41481v1/transmission_roomtemp.svg",
+            "caption": ": The transmission profile of S-FPL51 is shown in blue. The red line shows the transmission of S-LAH71. The left panel shows the measured transmission, without compensation for any reflection losses of the uncoated samples. With a good anti-reflection coating, a transmission curve more similar to the right panel may be observed. Effectively, the internal transmission is shown in there."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41481v1/cold_transmission_sfpl51_with_lossessmoothed.svg",
+            "caption": ": The measured transmission profile of S-FPL51 at 293 K (red), 77 K (green) and 43 K (blue). The black dashed curve provides the data as specified by OHARA. No significant changes in the transmission as a function of temperature can be observed. The amplitude variation is more likely due to the instability of the light source in the spectrometer. The original unsmoothed data is shown at low opacity in the background."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41481v1/cold_transmission_slah71_with_lossessmoothed.svg",
+            "caption": ": The measured transmission profile of S-LAH71 at 293 K (red), 77 K (green) and 43 K (blue). The black dashed curve provides the data as specified by OHARA. No significant changes in the transmission as a function of temperature can be observed. The amplitude variation is more likely due to the instability of the light source in the spectrometer. The original unsmoothed data is shown at low opacity in the background."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41481v1/Figures/cte_setup_2.jpg",
+            "caption": ": This picture shows the method in which the samples were placed in the sample holder. The axis on the left only has the reflection mirror and acts as a reference."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.41481v1/mdr_schematic.svg",
+        "thumbnailAlt": ": A schematic representation of the used test setup to measure the cryogenic refraction. The FTS contains both the detector and the light source. The light is focused to a focal plane where a slit can be found. The light that passed through the slit is collimated and reflected from the backside of a",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.41535",
+        "title": "Demographics and growth of the astronomy and astrophysics community",
+        "summary": "This paper presents the demographics and growth of the astronomy and astrophysics community over the past ~200 years based on data provided by the Astrophysics Data System. The analysis suggests that 59940 authors signed at least one paper in 2025, while about 40% of the community did not publish any papers, resulting in an estimated community size of roughly 100000 astronomers in 2025. About 38% of the community is hosted in Europe, followed by Asia (29%), North America (26%), South America (4%), Oceania (2%) and Africa (1%). Large variations exist among the countries in the number of astronomers, astronomers per capita of country population and astronomers per country gross domestic product (GDP). Overall, the community is dominated by early career scientists, with 50% of the authors publishing papers for seven years or less. This dominance is readily explained by a steady and exponential growth of the community of 4.3% per year over the last 50 years, implying that the community-size doubled every 16 years. The growth rate of the community exceeds that of the number of papers or paper pages, implying that the annual number of papers or pages published per astronomer is on decline. Over the last decade, the exponential growth of the community has accelerated to 5.1% per year, owing in particular to countries like China (13% per year) and India (10% per year). For almost all countries in the world, growth rates in authors, authors per capita and authors per GDP are positive. The growth in astronomy is not an exception, as the growth rates of the earth sciences and physics communities are even larger. If the past tendencies continue, Chinese and Indian astronomers will be first and second largest communities in the world by 2029 and 2043, respectively.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.41535",
+        "htmlUrl": "https://arxiv.org/html/2610.41535v1",
+        "authors": [
+          "Jürgen Knödlseder"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.41535v1/author_database.svg",
+            "caption": "Number of authors, papers and paper pages ( a ) and fraction of affiliated authors ( b ) since the year 1800 in the ADS database. Black crosses represent the number of authors given by Davoust and Schmadel (1987) , green circles are those given by Jaschek (1991) . Major geopolitical periods are indicated by light green vertical bands."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41535v1/author_maps.svg",
+            "caption": "World maps showing the number of authors ( a , logarithmic scale), the number of authors per million people ( b ) and the number of authors per billion ( 10 9 10^{9} ) GDP in international 2021 US dollars ( c ) per country.",
+            "captionLatex": "World maps showing the number of authors ( a , logarithmic scale), the number of authors per million people ( b ) and the number of authors per billion ( $10^{9}$ ) GDP in international 2021 US dollars ( c ) per country."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41535v1/author_category_maps.png",
+            "caption": "World maps of the percentage of authors in difference categories for the year 2025. For space agencies, the colour scale was clipped at 8% for a better visualisation of the variations. Countries with less than 100 authors in 2025 are shown in black to avoid spurious results due to small number statistics."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41535v1/author_non_publishing.svg",
+            "caption": "Fraction f f of non-publishing astronomers as function of year. The drop after 2015 (shown in grey) is an artefact of the maximum activity gap of 10 years that is applied in the post-processing of the database. Periods of the two world wars are indicated by green vertical bands.",
+            "captionLatex": "Fraction $f$ of non-publishing astronomers as function of year. The drop after 2015 (shown in grey) is an artefact of the maximum activity gap of 10 years that is applied in the post-processing of the database. Periods of the two world wars are indicated by green vertical bands."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41535v1/author_professional_age.svg",
+            "caption": "Professional age of the authors that were publishing in 2025. Panel ( a ) gives the fraction of authors as function of their professional age, panel ( b ) gives the cumulative fraction of authors that have at most a given professional age."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41535v1/author_age_classes.svg",
+            "caption": "Fraction of authors in four different professional age classes as function of year ( a ), fraction of authors that signed their first paper in a given year ( b ), and fraction of authors that signed their last paper in a given year ( c ). The parts of the fractions that are affected by the cut-off of the database in the year 2025 and the choice of a maximum activity gap of ten years are shown as shaded lines. Periods of the ‘Great Depression’, the ‘Space race’, of increased funding provided by the United States National Defense Education Act (NDEA), and of the two world wars are indicated by green vertical bands."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41535v1/author_publications.svg",
+            "caption": "Average number of papers signed by an author in 2025 ( a ), average number of co-authors on those papers ( b ) and contributed papers and pages per author ( c ) as function of the professional age of the authors. To avoid statistical noise, the horizontal binning of the data was adjusted by requiring at least 200 authors in each bin."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41535v1/author_evolution.svg",
+            "caption": "Evolution of the number of authors in the world and in some selected countries since 1975. The dashed black line shows the evolution of the number of affiliated authors. The dip in the number of authors for selected countries for the year 1996 results from missing author affiliation information in ADS for this year."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.41535v1/author_database.svg",
+        "thumbnailAlt": "Number of authors, papers and paper pages ( a ) and fraction of affiliated authors ( b ) since the year 1800 in the ADS database. Black crosses represent the number of authors given by Davoust and Schmadel (1987) , green circles are those given by Jaschek (1991) . Major geopolitical periods are indi",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.41586",
+        "title": "HWP-synchronous signal induced by misalignment of the sapphire crystal axis",
+        "summary": "We investigate the optical response of a rotating sapphire half-wave plate (HWP) with optic axis misalignment, defined as a deviation of the optic axis from the ideal a-cut orientation. We extend the transfer-matrix formalism for calculating the modulated transmittance of multi-layer wave plates with optic axis misalignment and oblique incidence. Using this formalism, we compute the modulated response of a rotating HWP with an optic axis misalignment to linearly polarized incident light. We experimentally validate the model at 90 GHz using sapphire wave plates with intentionally introduced optic axis misalignments of up to 30 degrees. Additional even harmonics are observed for oblique incidence and optic axis misalignment, with odd harmonics appearing when both effects are present. The measured modulation signals are in good agreement with the model predictions. We also evaluate the potential impact of a illustrative small optic axis misalignment of 3 degrees on precision polarimetry. For the configuration considered, the model predicts odd-harmonic amplitudes at the percent level for a single-layer HWP and up to 8% at individual frequencies for a five-layer achromatic HWP.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.41586",
+        "htmlUrl": "https://arxiv.org/html/2610.41586v1",
+        "authors": [
+          "Yurika Hoshino",
+          "Ryota Takaku",
+          "Tomotake Matsumura",
+          "Yuki Sakurai",
+          "Nobuhiko Katayama",
+          "Makoto Tashiro",
+          "Yukikatsu Terada",
+          "Kosuke Sato",
+          "Satoru Katsuda",
+          "Tommaso Ghigna",
+          "Kunimoto Komatsu",
+          "Shinya Sugiyama"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.41586v1/figure/polarimetry_diagram.png",
+            "caption": "Schematic definition of the optic axis misalignment angle ψ \\psi . The ideal a-cut HWP has its optic axis in the wave-plate plane ( ψ = 0 ∘ \\psi=0^{\\circ} ), while the c-cut corresponds to ψ = 90 ∘ \\psi=90^{\\circ} . The red dotted line indicates the in-plane reference direction for ψ \\psi .",
+            "captionLatex": "Schematic definition of the optic axis misalignment angle $\\psi$ . The ideal a-cut HWP has its optic axis in the wave-plate plane ( $\\psi=0^{\\circ}$ ), while the c-cut corresponds to $\\psi=90^{\\circ}$ . The red dotted line indicates the in-plane reference direction for $\\psi$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41586v1/figure/wave_misalignment.png",
+            "caption": "Schematic image of the optic axis misalignment angle ψ \\psi .",
+            "captionLatex": "Schematic image of the optic axis misalignment angle $\\psi$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41586v1/figure/diagram_caltransmittance3.png",
+            "caption": "Wave propagation through a birefringent multi-layer medium with an arbitrarily oriented optic axis. The i = 0 i=0 and i = N + 1 i=N+1 layer are vacuum, while the intermediate layers are birefringent materials.",
+            "captionLatex": "Wave propagation through a birefringent multi-layer medium with an arbitrarily oriented optic axis. The $i=0$ and $i=N+1$ layer are vacuum, while the intermediate layers are birefringent materials."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41586v1/figure/20230526_eta.png",
+            "caption": "Refractive index ellipsoid for the extraordinary wave. The angle η \\eta is defined between the optic axis 𝝃 \\bm{\\xi} and the extraordinary-wave vector 𝒌 e \\bm{k}_{e} .",
+            "captionLatex": "Refractive index ellipsoid for the extraordinary wave. The angle $\\eta$ is defined between the optic axis $\\bm{\\xi}$ and the extraordinary-wave vector $\\bm{k}_{e}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41586v1/Figure_used/Modulation_example_TEmode.png",
+            "caption": "Simulation of the modulation signals for different configurations of ( θ 0 , ψ ) (\\theta_{0},\\psi) at 90 GHz. The calculation assumes TM-polarized incidence, ( n o , n e ) = ( 3.059 , 3.397 ) (n_{o},n_{e})=(3.059,3.397) [ 15 ] , and a wave plate thickness of 5 mm.",
+            "captionLatex": "Simulation of the modulation signals for different configurations of $(\\theta_{0},\\psi)$ at 90 GHz. The calculation assumes TM-polarized incidence, $(n_{o},n_{e})=(3.059,3.397)$ [ 15 ] , and a wave plate thickness of 5 mm."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41586v1/Figure_used/Modulation_fit_example.png",
+            "caption": "Amplitudes of the first six harmonic terms as a function of the optic axis misalignment angle ψ \\psi . The blue and red curves correspond to TM-polarized incidence at 0 ∘ 0^{\\circ} and 30 ∘ 30^{\\circ} , respectively. The material properties and frequency are the same as in Fig. 5 .",
+            "captionLatex": "Amplitudes of the first six harmonic terms as a function of the optic axis misalignment angle $\\psi$ . The blue and red curves correspond to TM-polarized incidence at $0^{\\circ}$ and $30^{\\circ}$ , respectively. The material properties and frequency are the same as in Fig. 5 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41586v1/figure/measurementsetup_CW2.png",
+            "caption": "Schematic diagram of the experimental setup."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41586v1/Figure_used/Modulation_raw.png",
+            "caption": "The measured modulation signals with the model predictions for Samples 1–4. The red points show the measurements, the blue solid lines show the predictions, and the shaded regions indicate the 1 ​ σ 1\\sigma prediction uncertainties from the sample thickness, refractive indices and optic axis orientation listed in Tab. 1 . The lower panels show the absolute values of residuals between the measurements and predictions.",
+            "captionLatex": "The measured modulation signals with the model predictions for Samples 1–4. The red points show the measurements, the blue solid lines show the predictions, and the shaded regions indicate the $1\\sigma$ prediction uncertainties from the sample thickness, refractive indices and optic axis orientation listed in Tab. 1 . The lower panels show the absolute values of residuals between the measurements and predictions."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.41586v1/figure/polarimetry_diagram.png",
+        "thumbnailAlt": "Schematic definition of the optic axis misalignment angle ψ \\psi . The ideal a-cut HWP has its optic axis in the wave-plate plane ( ψ = 0 ∘ \\psi=0^{\\circ} ), while the c-cut corresponds to ψ = 90 ∘ \\psi=90^{\\circ} . The red dotted line indicates the in-plane reference direction for ψ \\psi .",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.41775",
+        "title": "First Light with the Dark100 Array of PANOSETI Telescopes at Palomar Observatory",
+        "summary": "Dark100 is the first phase of an extensive array of Panoramic SETI (PANOSETI) telescopes at Palomar Observatory, California. PANOSETI telescopes are small, 0.5-m Fresnel lens telescopes instrumented with 1024-pixel silicon photomultiplier (SiPM) cameras. The telescopes were originally designed to search for ultra-fast optical transients, but they also function as cost-effective imaging atmospheric Cherenkov telescopes (IACTs). Dark100 will use seven of these widely separated IACTs to map the ultra-high-energy (UHE) gamma-ray sources on the Galactic Plane at high resolution. Dark100 will also leverage the IACT technique to search for evidence of ultra-heavy dark matter in a mass range that extends beyond 100 TeV. Deployment of the first four telescopes and enclosures was completed in December 2025, and commissioning of the next three is scheduled to finish by the end of 2026. The array has so far collected more than 100 hours of 3-telescope data on sources including the Crab Nebula and Markarian 421. Here we present the current status of Dark100.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.41775",
+        "htmlUrl": "https://arxiv.org/html/2610.41775v1",
+        "authors": [
+          "Nikolas Korzoun",
+          "Aaron Brown",
+          "Stephen Fegan",
+          "Luca Fiedler",
+          "Benjamin Godfrey",
+          "Jamie Holder",
+          "Paul Horowitz",
+          "Andrew W. Howard",
+          "Alyssa Johnson",
+          "Wei Liu",
+          "Jérôme Maire",
+          "Yuriy Popovych",
+          "Elisa Pueschel",
+          "Nicolas Rault-Wang",
+          "Sruthiranjani Ravikularaman",
+          "Dan Werthimer",
+          "Shelley A. Wright"
+        ],
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.HE"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.41775v1/palomar_array.png",
+            "caption": "Schematic diagram of the Dark100 array of PANOSETI telescopes at Palomar Observatory. The Fern, Heli, Winter, and Gattini telescopes have completed commissioning. Construction is ongoing at the Antler, Tower, and Vent sites. Maps Data: Google, ©2025 Airbus."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41775v1/Figures/AngularResolution_Multiplicity.png",
+            "caption": "Simulated angular resolution for the full Dark100 array of seven PANOSETI telescopes. A range of telescope multiplicities are tested. Gamma/hadron selection cuts are not applied."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41775v1/Figures/EffectiveArea_Multiplicity.png",
+            "caption": "Simulated effective area for the full Dark100 array of seven PANOSETI telescopes. A range of telescope multiplicities are tested. Gamma/hadron selection cuts are not applied."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41775v1/widths_sidebyside.png",
+            "caption": "Distribution of image widths at different camera focal positions. The camera focuser was adjusted from \"red-focus\" to \"blue-focus\" in increments of 500 steps (2 mm), and was exposed for 10 minutes at each increment. The total number of recorded events ( N N ), the distribution mean ( μ \\mu ), and standard deviation ( σ \\sigma ) are listed for each tested focal position.",
+            "captionLatex": "Distribution of image widths at different camera focal positions. The camera focuser was adjusted from \"red-focus\" to \"blue-focus\" in increments of 500 steps (2 mm), and was exposed for 10 minutes at each increment. The total number of recorded events ( $N$ ), the distribution mean ( $\\mu$ ), and standard deviation ( $\\sigma$ ) are listed for each tested focal position."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41775v1/Figures/sigmap.png",
+            "caption": "Significance map of the 50 hours, 3-telescope Crab Nebula dataset. The position of the Crab Nebula is marked with a white ’ + + ’. At the position of the Crab Nebula, the measured significance is 2.03 σ \\sigma .",
+            "captionLatex": "Significance map of the 50 hours, 3-telescope Crab Nebula dataset. The position of the Crab Nebula is marked with a white ’ $+$ ’. At the position of the Crab Nebula, the measured significance is 2.03 $\\sigma$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41775v1/Figures/sigdist.png",
+            "caption": "Distribution of significances shown in the map in Figure 5 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41775v1/event.png",
+            "caption": "An example of an event recorded in the latest July 2026 dataset which triggered 3 PANOSETI telescopes in coincidence. The left column shows the raw images recorded by each telescope. The right column shows the same event after image cleaning."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.41775v1/palomar_array.png",
+        "thumbnailAlt": "Schematic diagram of the Dark100 array of PANOSETI telescopes at Palomar Observatory. The Fern, Heli, Winter, and Gattini telescopes have completed commissioning. Construction is ongoing at the Antler, Tower, and Vent sites. Maps Data: Google, ©2025 Airbus.",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.41934",
+        "title": "An exploration of in-band spectral index techniques for extended radio sources with EMU",
+        "summary": "Spectral indices are an effective way of differentiating between thermal and nonthermal sources of radio emission. Most often, spectral indices are determined using flux measurements taken over multiple observations with different instruments. Since these data are not always available, determining spectral indices from a single telescope observation is desirable. The reliability of these in-band spectral indices has not been well studied, particularly for extended sources. Here, we explore three different techniques for finding in-band spectral indices with the Evolutionary Map of the Universe (EMU), a radio southern sky survey being conducted with the Australian Square Kilometre Array Pathfinder (ASKAP). These methods include: (1) integrating fluxes in sub-bands, (2) temperature-temperature (T-T) plots, and (3) using the ratio of the Taylor terms produced in the imaging process. We apply these techniques to a selection of extended sources of radio emission, primarily supernova remnants (SNRs) and HII regions, and assess if the indices produced through these methods agree with the expected values. For the SNRs, we also compare the in-band results to broadband spectral indices determined using flux values obtained from published works. We examine whether and when the in-band techniques can differentiate between thermal and nonthermal sources. In general, we find the T-T plot method to be the most reliable across the range of source sizes and brightnesses studied for both SNRs and HII regions. The sub-band and Taylor term methods can be useful under certain conditions but cannot be considered as broadly reliable for extended sources.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.41934",
+        "htmlUrl": "https://arxiv.org/html/2610.41934v1",
+        "authors": [
+          "B. D. Ball",
+          "R. Kothes",
+          "E. Rosolowsky",
+          "J. L. West",
+          "W. Raja",
+          "M. D. Filipovic",
+          "A. M. Hopkins",
+          "S. Lazarevic",
+          "D. Leahy",
+          "S. F. Rahman",
+          "Z. J. Smeaton",
+          "S. Taziaux"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.41934v1/RG309.7+1.7_specindex_lit.svg",
+            "caption": "Figure 1 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41934v1/images/RG309.7+1.7_tt.png",
+            "caption": "Figure 2 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41934v1/RG309.7+1.7.png",
+            "caption": "Images of Cen B. Here we show Stokes I from EMU at 943 MHz (left), the sub-band spectral index map (middle), and the Taylor term spectral index map (right)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41934v1/Hiis.png",
+            "caption": "Sample sub-band spectral index maps for six of the H II regions studied. We can see a mix of optically thin (flat) components and optically thick (steep positive) components. We often find small bright optically thick cores surrounded by optically thin emission. These sources will have overall indices that are an average of these components. Steep negative edges can be seen in some of the sources, corresponding with regions where the emission becomes fainter and the indices are less reliable."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41934v1/images/H297.3-0.3_tt.png",
+            "caption": "Figure 5 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41934v1/images/H342.1+0.4_tt.png",
+            "caption": "Figure 6 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41934v1/compare_sz_hii.svg",
+            "caption": "Figure 7 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41934v1/compare_SB_hii.svg",
+            "caption": "Figure 8 from the paper"
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.41934v1/RG309.7+1.7_specindex_lit.svg",
+        "thumbnailAlt": "Figure 1 from the paper",
+        "catchupDate": "2026-11-02"
+      }
+    ],
+    "cross": [
+      {
+        "absId": "2610.40958",
+        "title": "Optimizing Prompt Radio Counterpart Searches for Gravitational-Wave Events with the Deep Synoptic Array",
+        "summary": "Prompt millisecond-duration coherent radio emission is proposed as a counterpart to neutron-star-containing compact mergers, produced before, during, or shortly after coalescence. Its detection would probe the plasma environment, magnetic fields, remnant evolution, and emission physics of these mergers. At GHz frequencies, dispersive delays can range from fractions of a second to several seconds, requiring the telescope to be on source before or soon after coalescence. Negative- or low-latency alerts, rapid response, and optimized pointing under uncertain, evolving localizations are therefore essential. We present a framework for prompt gravitational-wave follow-up with the upcoming Deep Synoptic Array (DSA), a sensitive, fast-slewing, wide-field GHz radio array. We simulate low-latency localization sequences and embed them in a follow-up environment with elevation, field-of-view, and slew constraints. We compare a reinforcement-learning pointing policy with a baseline that slews toward the highest-probability accessible region at each step. This peak-tracking rule is a strong, interpretable baseline for initial deployment, while the learned policy provides a complementary strategy for a subset of broad, multimodal, or arc-shaped localizations. At a random merger time, 37% of events are observable above $20^\\circ$ elevation; among these, $\\sim90\\%$ of BNS events are successfully reached and tracked using zero-noise localization maps, decreasing to $\\sim75\\%$ with Gaussian-noise maps. We validate the optimized pointing trajectories on prototype DSA antennas. DSA follow-up can reach a fluence sensitivity of $\\sim20$ mJy ms over a representative 700-1025 MHz sub-band, probing millisecond bursts with luminosities of approximately $10^{38}$ to $10^{39}$ erg s$^{-1}$, at or below the lower end of several coherent-emission predictions for neutron-star mergers.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.40958",
+        "htmlUrl": "https://arxiv.org/html/2610.40958v1",
+        "authors": [
+          "Nikita Kosogorov",
+          "Max Melching",
+          "Gregg Hallinan",
+          "Jonah Kanner",
+          "Alan J. Weinstein",
+          "Kevin Lacker",
+          "Vikram Ravi"
+        ],
+        "categories": [
+          "astro-ph.HE",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.40958v1/data_overview_v2_bns_b0_1028_flipped.png",
+            "caption": "Representative simulated BNS localization sequence used in the follow-up environment. The injection has component masses 1.28 + 1.83 ​ M ⊙ 1.28+1.83\\,M_{\\odot} , a luminosity distance of D L ≃ 93 D_{L}\\simeq 93 Mpc, and an inclination of i ≃ 107 ∘ i\\simeq 107^{\\circ} , where i i is the angle between the orbital angular momentum and the line of sight. The top panel shows the corresponding plus-polarization strain h + ​ ( t ) h_{+}(t) , and the middle panel shows the instantaneous GW frequency, with markers indicating where the signal reaches the BAYESTAR cutoff frequencies of 29, 38, 56, and 1024 Hz (approximately 51, 25, and 9 s before merger, and at merger). The lower panels show the BAYESTAR sky maps generated at each cutoff, which evolve from broad and multimodal at early times to compact near merger; the dot marks the posterior maximum.",
+            "captionLatex": "Representative simulated BNS localization sequence used in the follow-up environment. The injection has component masses $1.28+1.83\\,M_{\\odot}$ , a luminosity distance of $D_{L}\\simeq 93$ Mpc, and an inclination of $i\\simeq 107^{\\circ}$ , where $i$ is the angle between the orbital angular momentum and the line of sight. The top panel shows the corresponding plus-polarization strain $h_{+}(t)$ , and the middle panel shows the instantaneous GW frequency, with markers indicating where the signal reaches the BAYESTAR cutoff frequencies of 29, 38, 56, and 1024 Hz (approximately 51, 25, and 9 s before merger, and at merger). The lower panels show the BAYESTAR sky maps generated at each cutoff, which evolve from broad and multimodal at early times to compact near merger; the dot marks the posterior maximum."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40958v1/winning_v2_pair_flipped.png",
+            "caption": "Example paired rollouts comparing the RL policy with the visibility-aware peak-tracking baseline. In each row, the left panel shows the earliest BAYESTAR map (logarithmic stretch) with the 90 % 90\\% credible contours of all four localization stages, the dashed curve marks the 20 ∘ 20^{\\circ} minimum-elevation boundary, with the inaccessible sky below it shaded. The pointing trajectories of the two controllers are colored by episode time, and the right panel zooms in on the final localization. Top row: an arc-like localization in which both controllers reach the dominant mode, and the RL trajectory remains slightly better aligned with the broader posterior structure, yielding a capture reward a few percent above the baseline. Bottom row: an event whose pre-merger posterior maxima are noticeably offset from the eventual source position; the peak-tracking controller follows these offset maxima and is still approaching the source at merger, while the learned policy settles onto it earlier and accumulates roughly 40 % 40\\% more capture reward, mostly in the heavily weighted post-merger window.",
+            "captionLatex": "Example paired rollouts comparing the RL policy with the visibility-aware peak-tracking baseline. In each row, the left panel shows the earliest BAYESTAR map (logarithmic stretch) with the $90\\%$ credible contours of all four localization stages, the dashed curve marks the $20^{\\circ}$ minimum-elevation boundary, with the inaccessible sky below it shaded. The pointing trajectories of the two controllers are colored by episode time, and the right panel zooms in on the final localization. Top row: an arc-like localization in which both controllers reach the dominant mode, and the RL trajectory remains slightly better aligned with the broader posterior structure, yielding a capture reward a few percent above the baseline. Bottom row: an event whose pre-merger posterior maxima are noticeably offset from the eventual source position; the peak-tracking controller follows these offset maxima and is still approaching the source at merger, while the learned policy settles onto it earlier and accumulates roughly $40\\%$ more capture reward, mostly in the heavily weighted post-merger window."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40958v1/gw170817_evolution_hlv_hl_flipped.png",
+            "caption": "GW170817-like localization evolution for a two-detector Hanford–Livingston network with Virgo removed (top block) and a three-detector Hanford–Livingston–Virgo network (bottom block), for the same injection and localization pipeline. Panels show the BAYESTAR sky maps at the 29, 38, 56, and 1024 Hz frequency cutoffs. The star marks the true source position and the dot the posterior maximum. With three detectors the maximum coincides with the true position from the earliest map, whereas the two-detector posterior is an extended arc whose maximum lies tens of degrees from the source until shortly before merger."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40958v1/test_array.png",
+            "caption": "Prototype Deep Synoptic Array (DSA) antennas at the Owens Valley Radio Observatory. The test array includes multiple prototype antenna generations developed as part of the DSA program. The two leftmost antennas in this image were used for the trajectory-playback tests presented in this work. These tests provide a pathfinder validation of rapid follow-up operations, including antenna repointing, slew-time constraints, and the interface between optimized pointing policies and real telescope control. Credit: Vinand Prayag."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40958v1/fig_track_traj03.svg",
+            "caption": "Prototype DSA antenna executing one of the simulated GW follow-up trajectories through the programmed-track interface. Top: commanded (dashed) and achieved (solid, encoder telemetry) azimuth and elevation. The commanded curve is the precomputed trajectory supplied to the antenna controller. Bottom: total sky-plane offset between the achieved pointing and the requested trajectory (red), and the drive’s internal servo error, i.e. the achieved position relative to the controller’s own smoothed setpoint (grey); the dotted line marks the primary-beam half width at half maximum (HWHM, 1.25 ​ ° 1.25\\arcdeg ). The difference between the two curves is due to the drive’s internal trajectory shaping rather than to servo-following error: the commanded ramps are delayed by ∼ \\sim 0.9 s on the elevation axis and ∼ \\sim 0.1 s in azimuth, producing the initial plateau while both axes ramp, the ∼ \\sim 0.1 ​ ° 0.1\\arcdeg floor during the remaining azimuth ramp, and the brief excursions at the elevation steps. The curves coincide once the commanded rates drop to zero.",
+            "captionLatex": "Prototype DSA antenna executing one of the simulated GW follow-up trajectories through the programmed-track interface. Top: commanded (dashed) and achieved (solid, encoder telemetry) azimuth and elevation. The commanded curve is the precomputed trajectory supplied to the antenna controller. Bottom: total sky-plane offset between the achieved pointing and the requested trajectory (red), and the drive’s internal servo error, i.e. the achieved position relative to the controller’s own smoothed setpoint (grey); the dotted line marks the primary-beam half width at half maximum (HWHM, $1.25\\arcdeg$ ). The difference between the two curves is due to the drive’s internal trajectory shaping rather than to servo-following error: the commanded ramps are delayed by $\\sim$ 0.9 s on the elevation axis and $\\sim$ 0.1 s in azimuth, producing the initial plateau while both axes ramp, the $\\sim$ $0.1\\arcdeg$ floor during the remaining azimuth ramp, and the brief excursions at the elevation steps. The curves coincide once the commanded rates drop to zero."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40958v1/gw_rl_system_architecture_v2.png",
+            "caption": "Architecture of the explored pointing framework, including an optional classifier-based dispatch stage. Top: the pre-merger dispatch stage summarizes the earliest BAYESTAR map into five features, and a random-forest classifier routes most alerts to the visibility-aware peak-tracking controller, while sending selected alerts predicted to benefit from the learned policy to the RL controller. Bottom: the RL pointing policy. BAYESTAR maps and the telescope state are converted into a fixed observation (projected sky-map channels, scalar features, recent history), processed by separate map, vector, and history encoders, and passed to a shared actor–critic network; the actor outputs a bounded slew command and the environment updates the pointing, visibility, coverage, and reward. The critic and PPO update are used only during training."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40958v1/dispatch_threshold_performance.svg",
+            "caption": "Classifier-gated performance as the routing threshold is varied over an exploratory held-out set of approximately 10 3 10^{3} paired test cases. Each test case consists of one simulated event evaluated at a particular observing time and initial telescope pointing. For each classifier threshold, the lower horizontal axis gives the fraction of test cases with P win P_{\\rm win} above that threshold and therefore routed to RL; the upper axis gives the corresponding empirical P win P_{\\rm win} threshold. The upper panel shows the aggregate post-merger capture-score change relative to peak tracking within the routed subset, and the lower panel shows the fractions of RL wins, numerical ties, and peak-tracking wins. At P win ≥ 0.65 P_{\\rm win}\\geq 0.65 , approximately 2 % 2\\% of test cases are routed to RL, yielding a 3.15 % 3.15\\% aggregate improvement.",
+            "captionLatex": "Classifier-gated performance as the routing threshold is varied over an exploratory held-out set of approximately $10^{3}$ paired test cases. Each test case consists of one simulated event evaluated at a particular observing time and initial telescope pointing. For each classifier threshold, the lower horizontal axis gives the fraction of test cases with $P_{\\rm win}$ above that threshold and therefore routed to RL; the upper axis gives the corresponding empirical $P_{\\rm win}$ threshold. The upper panel shows the aggregate post-merger capture-score change relative to peak tracking within the routed subset, and the lower panel shows the fractions of RL wins, numerical ties, and peak-tracking wins. At $P_{\\rm win}\\geq 0.65$ , approximately $2\\%$ of test cases are routed to RL, yielding a $3.15\\%$ aggregate improvement."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.40958v1/data_overview_v2_bns_b0_1028_flipped.png",
+        "thumbnailAlt": "Representative simulated BNS localization sequence used in the follow-up environment. The injection has component masses 1.28 + 1.83 ​ M ⊙ 1.28+1.83\\,M_{\\odot} , a luminosity distance of D L ≃ 93 D_{L}\\simeq 93 Mpc, and an inclination of i ≃ 107 ∘ i\\simeq 107^{\\circ} , where i i is the angle between",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.41119",
+        "title": "MAGIKS: Multimodal Alignment and Gravitational-Wave-Conditioned Interaction for Kilonova Search",
+        "summary": "We present MAGIKS, a multimodal framework for gravitational-wave (GW)-triggered kilonova identification that formulates counterpart search as query-conditioned gallery retrieval. Following an align-before-fuse design, MAGIKS combines GW source parameters and sky-localization maps with irregularly sampled multiband optical light curves and sky coordinates. A time-aware supervised contrastive objective provides coarse cross-modal alignment, while dual cross-attention evaluates consistency between optical coordinates and GW localization, and between GW parameters and optical evolution. We train and evaluate MAGIKS on simulated binary neutron star and neutron star-black hole mergers, Rubin Observatory kilonova light curves from regular survey observations and target-of-opportunity follow-up, GW-detected mergers without Rubin-detectable kilonova counterparts, and realistic non-kilonova contaminants. In independent galleries with one true counterpart and time- and sky-compatible distractors, MAGIKS outperforms optical-only and sky-localization-only ranking, with increasing gains as galleries grow. At 5000 candidates, it ranks the counterpart first for 39.8% of queries, versus 4.8% and 0.2% for these baselines. In a GW170817 study, we generate counterfactual Rubin observations using released GW parameters and three-dimensional localization, the measured counterpart position, and host distance. At the same gallery size, MAGIKS achieves top-1 and top-10 retrieval rates of 87.3% and 95.7%. It correctly classifies 94.2% of associated and non-associated GW-optical pairs. In a separate crossed-pair experiment, its matching score responds significantly to controlled changes in all five tested GW parameters. These results support GW-conditioned kilonova candidate prioritisation for future multi-messenger follow-up.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.41119",
+        "htmlUrl": "https://arxiv.org/html/2610.41119v1",
+        "authors": [
+          "Bingzhou Gao",
+          "Weichangfeng Guo",
+          "Jingqi Zhang",
+          "Alistair McLeod",
+          "Zhengyan Liu",
+          "Linqing Wen",
+          "Wen Zhao"
+        ],
+        "categories": [
+          "astro-ph.HE",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.41119v1/MAGIKS_simplified.png",
+            "caption": "Overview of the proposed multimodal framework for gravitational-wave-triggered kilonova counterpart search. The upper stream encodes the gravitational-wave trigger using source-parameter descriptors and the sky-localization map: scalar parameters are projected with a multilayer perceptron (MLP), while the skymap is processed by a one-dimensional convolutional network and pooled into a localization feature. The lower stream encodes Rubin/LSST optical alerts using irregularly sampled multiband light curves and sky coordinates: temporal samples are represented on a reference time grid with time embeddings and encoded by the Multi-Time Attention Network (mTAN) module, while coordinates are encoded separately. The contrastive-learning branch projects the gravitational-wave and optical representations into a shared embedding space and uses a supervised contrastive objective with a time-compatibility term to favour physically plausible pairs. The fusion branch performs two explicit cross-modal matching operations, comparing optical coordinates with the gravitational-wave localization and gravitational-wave source descriptors with the optical temporal evolution, and produces the final ranking score for counterpart retrieval."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41119v1/bns_test_mass_distribution.svg",
+            "caption": "Sampled component-mass distributions for the BNS test set. The double-Gaussian distribution of recycled neutron stars (blue) is from N. Farrow et al. [22] , and the distribution of slowly rotating neutron stars (red) is from S. Galaudage et al. [25] . Both components are truncated to the neutron-star mass range used in this work."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41119v1/nsbh_test_mass_joint_distribution.png",
+            "caption": "Joint distribution of sampled component masses for the NSBH test set. The central panel shows the two-dimensional distribution of neutron-star mass m NS m_{\\rm NS} and black-hole mass m BH m_{\\rm BH} , with colour indicating the probability per hexagonal bin. The top and right panels show the distributions of neutron stars (NS) and black holes (BH) separately. The BH mass axis is logarithmic.",
+            "captionLatex": "Joint distribution of sampled component masses for the NSBH test set. The central panel shows the two-dimensional distribution of neutron-star mass $m_{\\rm NS}$ and black-hole mass $m_{\\rm BH}$ , with colour indicating the probability per hexagonal bin. The top and right panels show the distributions of neutron stars (NS) and black holes (BH) separately. The BH mass axis is logarithmic."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41119v1/delay_time_distribution.svg",
+            "caption": "Empirical probability-density distributions of the delay between the gravitational-wave trigger time and the first retained LSST detection in the training–validation dataset. The blue curve shows the baseline light curves, the red curve shows the light curves with ToO follow-up, and the shaded gray curve shows their combined distribution. ToO follow-up is applied to 45.9% of the positive gravitational-wave events and contributes 89.6% of the retained light curves. The median delays are 1.43 days for Baseline, 0.56 days for ToO follow-up, and 0.60 days for the combined sample."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41119v1/example_luptitude_lightcurves.svg",
+            "caption": "Representative kilonova and non-kilonova light curves in luptitude space after Rubin-style sampling and preprocessing. Panels (a)–(c) show typical kilonova light curves under the Baseline, Gold, and Silver observation strategies, respectively, while panels (d)–(f) show representative supernova, tidal disruption event, and active galactic nucleus contaminants, respectively. Different colours denote the LSST u ​ g ​ r ​ i ​ z ​ Y ugrizY bands, and the horizontal axis is measured relative to the first optical detection. Open circles represent non-detected observations, while filled circles represent detected observations. A detection is defined as having a signal-to-noise ratio (SNR) of at least 5.",
+            "captionLatex": "Representative kilonova and non-kilonova light curves in luptitude space after Rubin-style sampling and preprocessing. Panels (a)–(c) show typical kilonova light curves under the Baseline, Gold, and Silver observation strategies, respectively, while panels (d)–(f) show representative supernova, tidal disruption event, and active galactic nucleus contaminants, respectively. Different colours denote the LSST $ugrizY$ bands, and the horizontal axis is measured relative to the first optical detection. Open circles represent non-detected observations, while filled circles represent detected observations. A detection is defined as having a signal-to-noise ratio (SNR) of at least 5."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41119v1/retrieval_comparison_curves.svg",
+            "caption": "Retrieval performance as a function of gallery size for the single-modality baselines, the reproduced Fink random forest, multimodal ablations, and MAGIKS. Each gallery contains one true kilonova counterpart and time- and sky-compatible distractor transients. Panels (a), (b), and (c) show Recall@1, Recall@10, and mean reciprocal rank (MRR), respectively. Recall@K measures the fraction of queries for which the true counterpart is ranked within the top K K candidates, while MRR measures the average inverse rank of the true counterpart. Metrics are averaged over ten independently sampled galleries for each query and gallery size.",
+            "captionLatex": "Retrieval performance as a function of gallery size for the single-modality baselines, the reproduced Fink random forest, multimodal ablations, and MAGIKS. Each gallery contains one true kilonova counterpart and time- and sky-compatible distractor transients. Panels (a), (b), and (c) show Recall@1, Recall@10, and mean reciprocal rank (MRR), respectively. Recall@K measures the fraction of queries for which the true counterpart is ranked within the top $K$ candidates, while MRR measures the average inverse rank of the true counterpart. Metrics are averaged over ten independently sampled galleries for each query and gallery size."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41119v1/retrieval_comparison_redshift_metrics.svg",
+            "caption": "Redshift dependence of retrieval performance for the single-modality baselines, the reproduced Fink random forest, multimodal ablations, and MAGIKS. Positive-query GW events populate four redshift bins, [ 0.00 , 0.04 ) [0.00,0.04) , [ 0.04 , 0.065 ) [0.04,0.065) , [ 0.065 , 0.10 ) [0.065,0.10) , and [ 0.10 , 0.14 ) [0.10,0.14) ; the plotted values are the mean redshifts of the contributing queries, approximately 0.026, 0.052, 0.081, and 0.102. Panels (a), (b), and (c) show logarithmically weighted macro Recall@1, macro Recall@10, and macro MRR across the six evaluated gallery sizes.",
+            "captionLatex": "Redshift dependence of retrieval performance for the single-modality baselines, the reproduced Fink random forest, multimodal ablations, and MAGIKS. Positive-query GW events populate four redshift bins, $[0.00,0.04)$ , $[0.04,0.065)$ , $[0.065,0.10)$ , and $[0.10,0.14)$ ; the plotted values are the mean redshifts of the contributing queries, approximately 0.026, 0.052, 0.081, and 0.102. Panels (a), (b), and (c) show logarithmically weighted macro Recall@1, macro Recall@10, and macro MRR across the six evaluated gallery sizes."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41119v1/logits_distribution_triplet.svg",
+            "caption": "Classification-logit distributions for matched positive pairs and three negative-pair categories. Optical-negative pairs combine a positive GW event with a non-KN transient, GW-negative pairs combine an optical candidate with an ejecta-free or optically undetected merger, and mismatched pairs combine a positive GW event with a KN light curve generated for another merger. Larger logits indicate stronger support for an associated pair."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.41119v1/MAGIKS_simplified.png",
+        "thumbnailAlt": "Overview of the proposed multimodal framework for gravitational-wave-triggered kilonova counterpart search. The upper stream encodes the gravitational-wave trigger using source-parameter descriptors and the sky-localization map: scalar parameters are projected with a multilayer perceptron (MLP), whi",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.41229",
+        "title": "More Eccentric, Not Always Less Detectable: High Mass Holds Its Ground, Low Mass Loses Reach",
+        "summary": "Gravitational waves from eccentric compact binary coalescences trace dynamical binary formation, but matched-filtering searches responsible for most detections rely on quasicircular templates. Quantifying any sensitivity loss is crucial for assessing population completeness and the need for dedicated eccentric template banks. We present the first systematic GstLAL search study spanning eccentricities up to $e_{\\rm 15Hz}=0.99$ and broad ranges of chirp mass, mass ratio, inclination, and aligned spin. Using TEOBResumS-Dalí waveforms, we inject eccentric signals and measure recovered signal-to-noise ratio, signal-consistency statistics, false-alarm rate, and sensitive volume and distance. For high-mass binaries ($\\mathcal{M}_c\\gtrsim30\\,M_\\odot$), sensitive distance is nearly independent of eccentricity, demonstrating that greater eccentricity does not necessarily reduce search sensitivity. In contrast, for low-mass binaries, sensitive distance falls by up to $\\sim50\\%$ near $e_{\\rm 15Hz}\\approx0.75$. Although the absolute loss in reach is modest given their low quasicircular sensitivity, this relative reduction exceeds the increase in sensitive distance between the second and third observing runs of the LIGO--Virgo--KAGRA collaboration and is consistent with previous low-mass studies. We also find that waveform matches at fixed source parameters substantially overpredict search sensitivity loss, meaning that the pipeline's signal-consistency test and maximization over its template bank mitigate much of the predicted sensitivity loss. This highlights the need for end-to-end injection campaigns to establish the detectability of eccentric binaries.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.41229",
+        "htmlUrl": "https://arxiv.org/html/2610.41229v1",
+        "authors": [
+          "Elwin K. Y. Li",
+          "Juno C. L. Chan",
+          "Alvin K. Y. Li",
+          "Otto A. Hannuksela"
+        ],
+        "categories": [
+          "gr-qc",
+          "astro-ph.HE",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.41229v1/waveform_illustration.png",
+            "caption": "Illustrative figure of a strain of a highly eccentric waveform as a function of time. In addition to the usual evolution from inspiral (early time) to merger (late time), the GW in the inspiral has peaks and troughs during the close and far encounters in the orbital configuration (see top for illustration). Consequently, highly eccentric waveforms may be amplified such that parts of the waveform inspiral have high signal-to-noise ratio peaks, among other signatures. The waveform morphology is very distinct from quasicircular orbits and may be missed should incorrect templates be used."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41229v1/merged_match_plot.png",
+            "caption": "Match between eccentric and quasicircular gravitational waveforms, used as a preliminary estimate of the fractional loss in optimal matched-filter SNR when eccentric signals are recovered with quasicircular templates. The match is evaluated by varying the eccentricity together with one additional source parameter at a time, while keeping the remaining parameters fixed: chirp mass ℳ c \\mathcal{M}_{c} (top-left), mass ratio q q with m 1 = 5 ​ M ⊙ m_{1}=5M_{\\odot} (top-right), mass ratio q q with m 1 = 30 ​ M ⊙ m_{1}=30M_{\\odot} (bottom-right), and true anomaly ζ \\zeta for a 30 − 30 ​ M ⊙ 30-30M_{\\odot} binary (bottom-left). Here the mass ratio is defined as q = m 2 / m 1 q=m_{2}/m_{1} . Unless otherwise specified by the varied parameter in each panel, the component masses are fixed to 30 − 30 ​ M ⊙ 30-30M_{\\odot} . The yellow dashed contours indicate the ℳ = 0.97 \\mathcal{M}=0.97 threshold, corresponding to a 3 % 3\\% mismatch; the contours are smoothed using a polynomial-regression fit. The legend in each panel gives the parameter combination at which the minimum match occurs. These results indicate that eccentricity is one of the dominant parameters controlling the loss in match, with the strongest loss occurring for high eccentricity, lower chirp mass, and nearly equal-mass systems.",
+            "captionLatex": "Match between eccentric and quasicircular gravitational waveforms, used as a preliminary estimate of the fractional loss in optimal matched-filter SNR when eccentric signals are recovered with quasicircular templates. The match is evaluated by varying the eccentricity together with one additional source parameter at a time, while keeping the remaining parameters fixed: chirp mass $\\mathcal{M}_{c}$ (top-left), mass ratio $q$ with $m_{1}=5M_{\\odot}$ (top-right), mass ratio $q$ with $m_{1}=30M_{\\odot}$ (bottom-right), and true anomaly $\\zeta$ for a $30-30M_{\\odot}$ binary (bottom-left). Here the mass ratio is defined as $q=m_{2}/m_{1}$ . Unless otherwise specified by the varied parameter in each panel, the component masses are fixed to $30-30M_{\\odot}$ . The yellow dashed contours indicate the $\\mathcal{M}=0.97$ threshold, corresponding to a $3\\%$ mismatch; the contours are smoothed using a polynomial-regression fit. The legend in each panel gives the parameter combination at which the minimum match occurs. These results indicate that eccentricity is one of the dominant parameters controlling the loss in match, with the strongest loss occurring for high eccentricity, lower chirp mass, and nearly equal-mass systems."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41229v1/chisq_sample_plot.png",
+            "caption": "Illustration of the autocorrelation-based signal-consistency test used in GstLAL. The upper panel shows the time-domain plus polarization for equal-mass 12 12 – 12 ​ M ⊙ 12\\,M_{\\odot} waveforms, with the waveform peak aligned at t = 0 t=0 . The grey dashed curve is the quasicircular signal, while the coloured curves show an eccentric TEOBResumS-Dalí signal with eccentricity e 15 ​ H ​ z = 0.6 e_{\\rm 15Hz}=0.6 . The blue portion indicates the part of the eccentric waveform within the signal-consistency ξ 2 \\xi^{2} time window, while the red portion indicates the part outside this window; the inset zooms into the waveform close to merger. The lower panel shows the corresponding noiseless, PSD -weighted matched-filter SNR time series obtained by sliding a quasicircular 12 12 – 12 ​ M ⊙ 12\\,M_{\\odot} template across each injection. The SNR peaks are aligned at zero lag, and the vertical dotted lines mark the ± 85.4 ​ ms \\pm 85.4\\,{\\rm ms} window used in the signal-consistency ξ 2 \\xi^{2} calculation. The quasicircular signal gives a normalized signal-consistency statistic ξ 2 / ρ 2 = 2.09 × 10 − 34 \\xi^{2}/\\rho^{2}=2.09\\times 10^{-34} , while the eccentric signal gives ξ 2 / ρ 2 = 2.84 × 10 − 3 \\xi^{2}/\\rho^{2}=2.84\\times 10^{-3} , showing that eccentricity can produce measurable deviations from the expected template autocorrelation within the merger-centred signal-consistency-test window.",
+            "captionLatex": "Illustration of the autocorrelation-based signal-consistency test used in GstLAL. The upper panel shows the time-domain plus polarization for equal-mass $12$ – $12\\,M_{\\odot}$ waveforms, with the waveform peak aligned at $t=0$ . The grey dashed curve is the quasicircular signal, while the coloured curves show an eccentric TEOBResumS-Dalí signal with eccentricity $e_{\\rm 15Hz}=0.6$ . The blue portion indicates the part of the eccentric waveform within the signal-consistency $\\xi^{2}$ time window, while the red portion indicates the part outside this window; the inset zooms into the waveform close to merger. The lower panel shows the corresponding noiseless, PSD -weighted matched-filter SNR time series obtained by sliding a quasicircular $12$ – $12\\,M_{\\odot}$ template across each injection. The SNR peaks are aligned at zero lag, and the vertical dotted lines mark the $\\pm 85.4\\,{\\rm ms}$ window used in the signal-consistency $\\xi^{2}$ calculation. The quasicircular signal gives a normalized signal-consistency statistic $\\xi^{2}/\\rho^{2}=2.09\\times 10^{-34}$ , while the eccentric signal gives $\\xi^{2}/\\rho^{2}=2.84\\times 10^{-3}$ , showing that eccentricity can produce measurable deviations from the expected template autocorrelation within the merger-centred signal-consistency-test window."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41229v1/cmass_vs_ecc_chisq.png",
+            "caption": "Dependence of the normalized signal-consistency-test statistic ξ 2 / ρ 2 \\xi^{2}/\\rho^{2} on chirp mass and eccentricity. The signal-consistency ξ 2 \\xi^{2} test is used to weed out non-Gaussian noise transients that can mimic GW , but it can also be sensitive to unmodeled residual waveform differences between the true signal (e.g., eccentric waveform strain) and the waveform template (quasi-circular waveform strain). The signal-consistency statistic ξ 2 \\xi^{2} is calculated by comparing the matched-filter SNR time series with the expected autocorrelation structure of the template. We normalize the signal-consistency statistic ξ 2 \\xi^{2} by the square of the optimal SNR , ρ 2 \\rho^{2} , to measure the residual strength relative to the signal strength. The results indicate that eccentricity has little effect on the normalized signal-consistency statistic ξ 2 / ρ 2 \\xi^{2}/\\rho^{2} for higher chirp masses, while the statistic increases with eccentricity for lower chirp masses, especially below ℳ c ∼ 20 ​ M ⊙ \\mathcal{M}_{c}\\sim 20\\,M_{\\odot} .",
+            "captionLatex": "Dependence of the normalized signal-consistency-test statistic $\\xi^{2}/\\rho^{2}$ on chirp mass and eccentricity. The signal-consistency $\\xi^{2}$ test is used to weed out non-Gaussian noise transients that can mimic GW , but it can also be sensitive to unmodeled residual waveform differences between the true signal (e.g., eccentric waveform strain) and the waveform template (quasi-circular waveform strain). The signal-consistency statistic $\\xi^{2}$ is calculated by comparing the matched-filter SNR time series with the expected autocorrelation structure of the template. We normalize the signal-consistency statistic $\\xi^{2}$ by the square of the optimal SNR , $\\rho^{2}$ , to measure the residual strength relative to the signal strength. The results indicate that eccentricity has little effect on the normalized signal-consistency statistic $\\xi^{2}/\\rho^{2}$ for higher chirp masses, while the statistic increases with eccentricity for lower chirp masses, especially below $\\mathcal{M}_{c}\\sim 20\\,M_{\\odot}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41229v1/Ms3030_vs_ecc.png",
+            "caption": "Recovery results for injection campaign 1, using 30 30 – 30 ​ M ⊙ 30\\,M_{\\odot} eccentric injections with randomized eccentricity. The panels show the recovered network SNR ρ \\rho (left), normalized signal-consistency-test statistic ξ 2 / ρ 2 \\xi^{2}/\\rho^{2} (middle), and false alarm rate (right) as functions of eccentricity. The normalized signal-consistency ξ 2 / ρ 2 \\xi^{2}/\\rho^{2} panel is shown on a logarithmic scale. The recovered FAR and SNR show no clear monotonic degradation with increasing eccentricity; a straight-line fit to log 10 ⁡ ( FAR ) \\log_{10}(\\mathrm{FAR}) (dashed line, right panel) has a slope of − 0.66 -0.66 , negligible against the scatter, confirming the absence of a FAR trend with eccentricity. The right panel is restricted to the main low- FAR population. The normalized signal-consistency statistic ξ 2 / ρ 2 \\xi^{2}/\\rho^{2} increases mildly with eccentricity but gradually flattens at higher eccentricities, indicating that eccentricity has only a small effect on the signal-consistency test and does not lead to a significant loss in search sensitivity for this 30 30 – 30 ​ M ⊙ 30\\,M_{\\odot} configuration.",
+            "captionLatex": "Recovery results for injection campaign 1, using $30$ – $30\\,M_{\\odot}$ eccentric injections with randomized eccentricity. The panels show the recovered network SNR $\\rho$ (left), normalized signal-consistency-test statistic $\\xi^{2}/\\rho^{2}$ (middle), and false alarm rate (right) as functions of eccentricity. The normalized signal-consistency $\\xi^{2}/\\rho^{2}$ panel is shown on a logarithmic scale. The recovered FAR and SNR show no clear monotonic degradation with increasing eccentricity; a straight-line fit to $\\log_{10}(\\mathrm{FAR})$ (dashed line, right panel) has a slope of $-0.66$ , negligible against the scatter, confirming the absence of a FAR trend with eccentricity. The right panel is restricted to the main low- FAR population. The normalized signal-consistency statistic $\\xi^{2}/\\rho^{2}$ increases mildly with eccentricity but gradually flattens at higher eccentricities, indicating that eccentricity has only a small effect on the signal-consistency test and does not lead to a significant loss in search sensitivity for this $30$ – $30\\,M_{\\odot}$ configuration."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41229v1/Ms3030_output_pass_loss.png",
+            "caption": "Recovered-trigger distribution for the fixed-eccentricity injection sets at 30 30 – 30 ​ M ⊙ 30\\,M_{\\odot} . Each panel corresponds to one eccentricity value, generated with TEOBResumS-Dalí : e 15 ​ H ​ z = 0 e_{\\rm 15Hz}=0 , 0.2 0.2 , 0.4 0.4 , 0.6 0.6 , 0.8 0.8 , and 0.99 0.99 . The horizontal axis shows the recovered SNR ρ \\rho , while the vertical axis shows the normalized signal-consistency-test statistic ξ 2 / ρ 2 \\xi^{2}/\\rho^{2} . The colour scale indicates the FAR of the recovered trigger. Across all eccentricity values, the recovered injections occupy a similar region in the recovered-SNR–normalized-signal-consistency ( ρ \\rho – ξ 2 / ρ 2 \\xi^{2}/\\rho^{2} ) plane, indicating that increasing eccentricity does not produce a clear degradation in recovered SNR or signal consistency for this 30 30 – 30 ​ M ⊙ 30\\,M_{\\odot} configuration.",
+            "captionLatex": "Recovered-trigger distribution for the fixed-eccentricity injection sets at $30$ – $30\\,M_{\\odot}$ . Each panel corresponds to one eccentricity value, generated with TEOBResumS-Dalí : $e_{\\rm 15Hz}=0$ , $0.2$ , $0.4$ , $0.6$ , $0.8$ , and $0.99$ . The horizontal axis shows the recovered SNR $\\rho$ , while the vertical axis shows the normalized signal-consistency-test statistic $\\xi^{2}/\\rho^{2}$ . The colour scale indicates the FAR of the recovered trigger. Across all eccentricity values, the recovered injections occupy a similar region in the recovered-SNR–normalized-signal-consistency ( $\\rho$ – $\\xi^{2}/\\rho^{2}$ ) plane, indicating that increasing eccentricity does not produce a clear degradation in recovered SNR or signal consistency for this $30$ – $30\\,M_{\\odot}$ configuration."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41229v1/Ms1212_vs_ecc.png",
+            "caption": "Recovery results for injection campaign 3, using 12 12 – 12 ​ M ⊙ 12\\,M_{\\odot} eccentric injections with randomized eccentricity. The panels show the recovered network SNR ρ \\rho (left), normalized signal-consistency-test statistic ξ 2 / ρ 2 \\xi^{2}/\\rho^{2} (middle), and false alarm rate (right) as functions of eccentricity. The normalized signal-consistency ξ 2 / ρ 2 \\xi^{2}/\\rho^{2} panel is shown on a logarithmic scale. The recovered injections show no clear monotonic degradation in FAR or SNR with increasing eccentricity; a straight-line fit to log 10 ⁡ ( FAR ) \\log_{10}(\\mathrm{FAR}) (dashed line, right panel) has a slope of + 0.06 +0.06 , consistent with zero within the scatter. The right panel is restricted to the main low- FAR population. The normalized signal-consistency statistic ξ 2 / ρ 2 \\xi^{2}/\\rho^{2} shows only a very weak increasing trend with eccentricity, indicating that eccentricity has a small effect on the signal-consistency test but does not significantly affect the recovery or search sensitivity for this 12 12 – 12 ​ M ⊙ 12\\,M_{\\odot} configuration.",
+            "captionLatex": "Recovery results for injection campaign 3, using $12$ – $12\\,M_{\\odot}$ eccentric injections with randomized eccentricity. The panels show the recovered network SNR $\\rho$ (left), normalized signal-consistency-test statistic $\\xi^{2}/\\rho^{2}$ (middle), and false alarm rate (right) as functions of eccentricity. The normalized signal-consistency $\\xi^{2}/\\rho^{2}$ panel is shown on a logarithmic scale. The recovered injections show no clear monotonic degradation in FAR or SNR with increasing eccentricity; a straight-line fit to $\\log_{10}(\\mathrm{FAR})$ (dashed line, right panel) has a slope of $+0.06$ , consistent with zero within the scatter. The right panel is restricted to the main low- FAR population. The normalized signal-consistency statistic $\\xi^{2}/\\rho^{2}$ shows only a very weak increasing trend with eccentricity, indicating that eccentricity has a small effect on the signal-consistency test but does not significantly affect the recovery or search sensitivity for this $12$ – $12\\,M_{\\odot}$ configuration."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41229v1/Ms1212_output_pass_loss.png",
+            "caption": "Recovered-trigger distributions for injection campaign 4, using fixed-eccentricity 12 12 – 12 ​ M ⊙ 12\\,M_{\\odot} injection sets. Each panel corresponds to one eccentricity value: e 15 ​ H ​ z = 0 e_{\\rm 15Hz}=0 , 0.2 0.2 , 0.4 0.4 , 0.6 0.6 , 0.8 0.8 , and 0.99 0.99 . The horizontal axis shows the recovered SNR ρ \\rho , while the vertical axis shows the normalized signal-consistency-test statistic ξ 2 / ρ 2 \\xi^{2}/\\rho^{2} . The colour scale indicates the FAR of the recovered triggers. The recovered-trigger distributions remain broadly similar across eccentricity values, indicating that increasing eccentricity does not produce a clear systematic degradation in recovered SNR , signal consistency, or FAR for this lower-mass configuration.",
+            "captionLatex": "Recovered-trigger distributions for injection campaign 4, using fixed-eccentricity $12$ – $12\\,M_{\\odot}$ injection sets. Each panel corresponds to one eccentricity value: $e_{\\rm 15Hz}=0$ , $0.2$ , $0.4$ , $0.6$ , $0.8$ , and $0.99$ . The horizontal axis shows the recovered SNR $\\rho$ , while the vertical axis shows the normalized signal-consistency-test statistic $\\xi^{2}/\\rho^{2}$ . The colour scale indicates the FAR of the recovered triggers. The recovered-trigger distributions remain broadly similar across eccentricity values, indicating that increasing eccentricity does not produce a clear systematic degradation in recovered SNR , signal consistency, or FAR for this lower-mass configuration."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.41229v1/waveform_illustration.png",
+        "thumbnailAlt": "Illustrative figure of a strain of a highly eccentric waveform as a function of time. In addition to the usual evolution from inspiral (early time) to merger (late time), the GW in the inspiral has peaks and troughs during the close and far encounters in the orbital configuration (see top for illust",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.41252",
+        "title": "The Effect of Large Apertures on Atmospheric Noise Spectra for Millimeter-wave Telescopes",
+        "summary": "Ground-based millimeter and submillimeter telescopes produce astronomical maps that contain a combination of noise inherent to themselves as well as contamination from foregrounds, with the strongest foreground being fluctuating atmospheric emission. While the emission of the turbulent atmosphere itself follows a scale-free power law, the atmosphere as seen by the telescope is modified by the properties of the instrument optics. A naive power-law extrapolation of the atmospheric noise spectrum ignores the blurring effect of the near-field beam, which becomes more pronounced for larger telescope apertures and at higher multipoles. In this work, we use a toy model to derive a semianalytic estimate of the atmospheric noise spectrum that takes into account the effects of near-field optics. We show that it has an appreciable effect for large-aperture telescopes, suggesting that ultra-sensitive, high-resolution experiments are not necessarily limited by the atmosphere on small angular scales. We also present an estimate of the atmospheric knee as a function of the primary aperture, the atmospheric scale height, and the outer scale of turbulence.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.41252",
+        "htmlUrl": "https://arxiv.org/html/2610.41252v1",
+        "authors": [
+          "Thomas W. Morris",
+          "Neelima Sehgal"
+        ],
+        "categories": [
+          "astro-ph.CO",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.41252v1/N_ell_vary_primary_size.svg",
+            "caption": ": Modeled atmospheric map noise spectra from our toy model, computed from Equation 16 , for different primary diameters D D . All other parameters take the value specified in Table 1 . The black solid curve is the lensed CMB temperature power spectrum, and the grey horizontal line indicates the white noise level at 150 GHz for a fiducial 5-year survey. The dotted line shows the standard power-law approximation for the atmosphere, normalized to the D = 10 D=10 m curve at ℓ = 100 \\ell=100 , where beam effects are negligible. We see that for large apertures, the atmospheric noise can be significantly lower than the standard power-law assumption.",
+            "captionLatex": ": Modeled atmospheric map noise spectra from our toy model, computed from Equation 16 , for different primary diameters $D$ . All other parameters take the value specified in Table 1 . The black solid curve is the lensed CMB temperature power spectrum, and the grey horizontal line indicates the white noise level at 150 GHz for a fiducial 5-year survey. The dotted line shows the standard power-law approximation for the atmosphere, normalized to the $D=10$ m curve at $\\ell=100$ , where beam effects are negligible. We see that for large apertures, the atmospheric noise can be significantly lower than the standard power-law assumption."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41252v1/N_ell_vary_scale_height.svg",
+            "caption": ": Same as Figure 1 , but fixing the primary aperture D = 10 D=10 m and varying the scale height h 0 h_{0} , which parameterizes the vertical decay length of atmospheric fluctuations; σ ρ , base \\sigma_{\\rho,\\text{base}} is rescaled to keep ⟨ δ ​ w 2 ⟩ \\langle\\delta w^{2}\\rangle fixed (see Section IV.2 ). The dotted line is the power-law approximation, normalized to the fiducial curve at ℓ = 100 \\ell=100 . We see that increasing the scale height raises the atmospheric spectrum, most strongly at high ℓ \\ell .",
+            "captionLatex": ": Same as Figure 1 , but fixing the primary aperture $D=10$ m and varying the scale height $h_{0}$ , which parameterizes the vertical decay length of atmospheric fluctuations; $\\sigma_{\\rho,\\text{base}}$ is rescaled to keep $\\langle\\delta w^{2}\\rangle$ fixed (see Section IV.2 ). The dotted line is the power-law approximation, normalized to the fiducial curve at $\\ell=100$ . We see that increasing the scale height raises the atmospheric spectrum, most strongly at high $\\ell$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41252v1/N_ell_vary_outer_scale.svg",
+            "caption": ": Same as Figure 2 , but varying the outer scale r 0 r_{0} , which is the characteristic correlation length of turbulent fluctuations. Increasing r 0 r_{0} lowers the atmospheric spectrum by an overall factor without changing its shape.",
+            "captionLatex": ": Same as Figure 2 , but varying the outer scale $r_{0}$ , which is the characteristic correlation length of turbulent fluctuations. Increasing $r_{0}$ lowers the atmospheric spectrum by an overall factor without changing its shape."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.41252v1/N_ell_vary_primary_size.svg",
+        "thumbnailAlt": ": Modeled atmospheric map noise spectra from our toy model, computed from Equation 16 , for different primary diameters D D . All other parameters take the value specified in Table 1 . The black solid curve is the lensed CMB temperature power spectrum, and the grey horizontal line indicates the whit",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.41412",
+        "title": "Conceptual Design of a Compact Magnetic Spectrometer for Space Radiation Measurement",
+        "summary": "We present the design of COMIRA, a compact magnetic spectrometer for space radiation measurement. The spectrometer consists of four layers of scintillating fiber trackers, four layers of silicon strip trackers, one threshold Cherenkov counter, two anti-coincidence counters, and a permanent magnet. The detector has an overall dimension of approximately 12x12 cm3 and a geometrical acceptance of ~6.6 cm2sr. Based on combined measurements of charge, velocity, and rigidity (momentum/charge), it enables the simultaneous measurement of the energy spectrum, angular distribution and time evolution of individual radiation components, including electrons, positrons, protons and light nuclei over an energy range from tens of MeV to several GeV. The design can be further optimized depending on the available resources and constraints of the hosting space platform.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.41412",
+        "htmlUrl": "https://arxiv.org/html/2610.41412v1",
+        "authors": [
+          "Yiheng Zhu",
+          "Francesco Faldi",
+          "Vladimir Mikhailov",
+          "Zhaoyi Qu",
+          "Alexandr Stuzhin",
+          "Weiwei Xu"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.41412v1/timeline.svg",
+            "caption": ": The timeline and energy coverage of recent experiments measuring high-energy fluxes of charged particles in LEO. This work proposes a magnetic spectrometer, COMIRA, to investigate a unique energy range from tens of MeV to several GeV."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41412v1/Fig2a_Sketch.jpg",
+            "caption": "Figure 2 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41412v1/structure_3d.jpg",
+            "caption": "Figure 3 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41412v1/accept.svg",
+            "caption": ": The geometrical acceptance of the compact magnetic spectrometer for electrons and positrons (red), protons (magenta), helium (blue) and oxygen (black)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41412v1/rigidity_resolution.svg",
+            "caption": ": The rigidity resolution as a function of generated rigidity for electrons (red), protons (pink), helium (blue) and oxygen (black). As seen, the maximum detectable rigidity is ∼ 5 \\sim 5 GV.",
+            "captionLatex": ": The rigidity resolution as a function of generated rigidity for electrons (red), protons (pink), helium (blue) and oxygen (black). As seen, the maximum detectable rigidity is $\\sim 5$ GV."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41412v1/betacomp.svg",
+            "caption": ": The velocity resolution of reconstructed with TOF as a function of generated rigidity for electrons (red), protons (pink), and helium (blue)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41412v1/angledist.svg",
+            "caption": "Figure 7 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.41412v1/angular.svg",
+            "caption": "Figure 8 from the paper"
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.41412v1/timeline.svg",
+        "thumbnailAlt": ": The timeline and energy coverage of recent experiments measuring high-energy fluxes of charged particles in LEO. This work proposes a magnetic spectrometer, COMIRA, to investigate a unique energy range from tens of MeV to several GeV.",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.42009",
+        "title": "A CNN search for ultra-short-period planets in TESS: blends among real false positives and an independent validation of TOI-6662 b",
+        "summary": "We trained a simple convolutional neural network, using a phase-folded global view only, to detect ultra-short-period planets in TESS photometry, initially on synthetic trapezoidal transits and synthetic eclipsing binaries. Evaluated against catalogued eclipsing binaries it reaches an area under the ROC curve of 0.97. Keeping the same model and the same planets, but replacing the negatives with false positives rejected by the TESS Follow-up Observing Program, the area falls to 0.50. Benchmarks built from catalogued or simplistic synthetic binaries can therefore greatly overstate operational performance, a point long recognised in the field, which is why the leading classifiers are trained and tested on real vetted false positives. Of 145 such false positives examined at pixel level, at least 42% are blends with a contaminating source more than one TESS pixel away. Assuming these are indistinguishable from transits in the light curve, this fraction implies a heuristic bound of 1-f/2 ~ 0.79 on the AUC of a light-curve-only classifier; fine-tuning our network on real false positives reaches 0.80 +/- 0.06, consistent with, but not a strong test of, that bound. These figures characterise our detector and should not be read as a limit on classifiers using richer inputs. A detector alone is therefore insufficient. We built CASCADE-USP, a pipeline chaining the network with difference-image centroid analysis, scene modelling with high-resolution imaging and the Gaia astrometric solution. Its output is a prioritisation, not a verdict: it records what evidence each candidate still needs. Of 435 unresolved TESS candidates it isolates 20; 19 prove false positives, traced to causes invisible in TESS photometry. The twentieth is TOI-6662 b, an Earth-sized planet (0.94 +/- 0.03 R_earth) orbiting an M dwarf every 7.05 hours; our validation agrees with an independent concurrent one.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.42009",
+        "htmlUrl": "https://arxiv.org/html/2610.42009v2",
+        "authors": [
+          "Juan F. Pagés Navarrete"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.42009v2/fig_shortcut.svg",
+            "caption": "Detector evolution and the geometric shortcut. Panel (a): AUC across the four versions. The vertical divider marks a change of evaluation set: v1–v3 are scored against catalogued eclipsing binaries, v4 against real TFOP false positives. The two benchmarks are not comparable — their non-comparability is the subject of Sect. 3 — and are separated for that reason. Version v2 attained a synthetic AUC of 0.99 while behaving erratically on real data. Panel (b): the morphological diagnostic that revealed the cause. Curves rejected by v2 display weaker binary hallmarks than those accepted — shallower secondary eclipses and smaller out-of-eclipse modulation — but are markedly sharper: the classifier had learned that a narrow, peaked transit indicates an eclipsing binary, a regularity of the generator rather than of the physics."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.42009v2/fig_auc_collapse.svg",
+            "caption": "The performance collapse. Panel (a): ROC curves for the same v3 model evaluated on all four combinations of two positive and two negative classes, with 68% bootstrap confidence bands. Colour encodes the negative class: blue for catalogued eclipsing binaries ( Prša et al., 2022 ) , red for real TFOP false positives. Panel (b): corresponding AUC values with 95% bootstrap confidence intervals. Holding the positive class fixed and substituting the negatives drives the AUC from 0.97 to chance, while substituting the positives leaves it essentially unchanged."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.42009v2/fig_centroid.svg",
+            "caption": "The blend fraction and the reach of each vetting channel. Panel (a): distribution of difference-image centroid offsets for real TFOP false positives; the dashed line marks the 1.0-pixel decision threshold, and the markers below show the confirmed ultra-short-period planets used as a control sample, five of six falling below it. Panel (b): the range of angular separations over which each channel is sensitive to a contaminating source. The centroid test reaches only beyond one TESS pixel, which is why the measured blend fraction is a lower bound: the contaminant of TIC 441736986, at 2.2 ′′ 2.2^{\\prime\\prime} , is missed, while that of TIC 438777551, at 98 ′′ 98^{\\prime\\prime} , is detected.",
+            "captionLatex": "The blend fraction and the reach of each vetting channel. Panel (a): distribution of difference-image centroid offsets for real TFOP false positives; the dashed line marks the 1.0-pixel decision threshold, and the markers below show the confirmed ultra-short-period planets used as a control sample, five of six falling below it. Panel (b): the range of angular separations over which each channel is sensitive to a contaminating source. The centroid test reaches only beyond one TESS pixel, which is why the measured blend fraction is a lower bound: the contaminant of TIC 441736986, at $2.2^{\\prime\\prime}$ , is missed, while that of TIC 438777551, at $98^{\\prime\\prime}$ , is detected."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.42009v2/fig_blend_ceiling.svg",
+            "caption": "Measured AUC compared with the heuristic blend bound. Panel (a): AUC against real TFOP false positives for the detector trained on synthetic negatives (v3) and after fine-tuning on real negatives (v4); small points are individual cross-validation folds, error bars the standard deviation across folds. The shaded band is the ceiling predicted from the measured blend fraction, AUC max = 1 − f / 2 \\mathrm{AUC}_{\\max}=1-f/2 , with f = 0.421 f=0.421 [0.343, 0.502]. Panel (b): the ceiling relation as a function of blend fraction, with our measurement placed on it with uncertainties on both axes. The measured value is consistent with the bound; given the uncertainties and the caveats of Sect. 4.4 , this is a consistency check, not a strong test.",
+            "captionLatex": "Measured AUC compared with the heuristic blend bound. Panel (a): AUC against real TFOP false positives for the detector trained on synthetic negatives (v3) and after fine-tuning on real negatives (v4); small points are individual cross-validation folds, error bars the standard deviation across folds. The shaded band is the ceiling predicted from the measured blend fraction, $\\mathrm{AUC}_{\\max}=1-f/2$ , with $f=0.421$ [0.343, 0.502]. Panel (b): the ceiling relation as a function of blend fraction, with our measurement placed on it with uncertainties on both axes. The measured value is consistent with the bound; given the uncertainties and the caveats of Sect. 4.4 , this is a consistency check, not a strong test."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.42009v2/fig_toi6662.png",
+            "caption": "TOI-6662 b. Panel (a): phase-folded photometry from sectors 19, 20, 26 and 40 (grey), binned means with standard errors (black), and the best-fit juliet transit model (blue); residuals below. Panel (b): false-positive probabilities from TRICERATOPS with and without the Gemini 832 nm speckle contrast curve, against the validation thresholds of Giacalone et al. (2021) . Incorporating the contrast curve lowers the FPP by a factor of 17 and moves the candidate across the validation threshold."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.42009v2/fig_usp_periods.png",
+            "caption": "Earth-sized planets with the shortest known orbital periods, viewed top-down with the radial coordinate set by orbital period. Coloured bands mark period intervals; the dashed ring indicates the Roche-limiting period for an Earth-like bulk density (5.4 h; Rappaport et al. 2013 ). Symbol colour encodes equilibrium temperature (zero albedo, full redistribution) and symbol size scales with planetary radius. TOI-6662 b, validated independently in this work and by Collier et al. (2026) , is highlighted."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.42009v2/fig_usp_architecture.png",
+            "caption": "Orbital architecture of the same sample, with orbits to scale in units of stellar radius. Shaded regions indicate the range spanned by the Roche limit across host spectral types and the inner tidal disruption zone. Earth-sized planets ( 0.90 ≤ R p ≤ 1.10 ​ R ⊕ 0.90\\leq R_{p}\\leq 1.10\\,R_{\\oplus} ) are outlined in yellow and sub-Earths ( R p < 0.90 ​ R ⊕ R_{p}<0.90\\,R_{\\oplus} ) in red.",
+            "captionLatex": "Orbital architecture of the same sample, with orbits to scale in units of stellar radius. Shaded regions indicate the range spanned by the Roche limit across host spectral types and the inner tidal disruption zone. Earth-sized planets ( $0.90\\leq R_{p}\\leq 1.10\\,R_{\\oplus}$ ) are outlined in yellow and sub-Earths ( $R_{p}<0.90\\,R_{\\oplus}$ ) in red."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.42009v2/fig_shortcut.svg",
+        "thumbnailAlt": "Detector evolution and the geometric shortcut. Panel (a): AUC across the four versions. The vertical divider marks a change of evaluation set: v1–v3 are scored against catalogued eclipsing binaries, v4 against real TFOP false positives. The two benchmarks are not comparable — their non-comparability",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2610.42035",
+        "title": "Distinguishing N$_2$-Dominated from O$_2$-Dominated Atmospheres on Terrestrial Exoplanets with Reflected-Light Spectroscopy",
+        "summary": "Reflected-light spectra of Earth-sized exoplanets promise to probe habitability and biosignatures, but interpreting atmospheric oxygen can be challenging because $O_2$ can arise from both biological and abiotic processes. In addition, reflected-light retrievals exhibit degeneracies among atmospheric composition, clouds, surface reflectance, and gravity. We use the Bayesian retrieval framework ExoReL$^\\Re$, leveraging recent model developments that incorporate (i) $O_2$-$O_2$ collision-induced absorption (CIA), which produces the $O_4$ bands, and (ii) a wavelength-dependent (step-function) surface albedo parameterization. Focusing on a modern Earth analog, we compare retrievals with and without $O_2$-$O_2$ CIA using spectra within 0.25-1.8 $\\mu$m, and perform signal-to-noise ratio (SNR) sweeps for two observing configurations motivated by the Habitable Worlds Observatory: a resolved-visible case ($R_{VIS}=140$) and a broadband-visible case (three broad bins). Omitting $O_2$-$O_2$ CIA allows the retrieval to fit the spectrum with an incorrect $O_2$-dominated atmosphere. Including $O_2$-$O_2$ CIA leverages the $O_4$ bands to break this degeneracy and recover the correct $N_2$-dominated, $O_2$-rich solution without requiring a tight mass prior. Adopting a robustness criterion of $\\ge95\\%$ posterior mass in the $N_2$-dominated region, both configurations require SNR $\\gtrsim20$ at 0.75 $\\mu$m (SNR $\\approx14$ near the 1.27 $\\mu$m $O_4$ band for $R_{NIR}=70$) to identify the correct dominant gas, with higher cloud fraction increasing this threshold. Reducing near-IR coverage to 1.4 $\\mu$m prevents recovery of the correct $N_2$-dominated solution across the explored SNR range, and instead favors a spurious $O_2$-dominated, $CO_2$-rich atmosphere. These results support near-IR coverage to $\\sim1.7$ $\\mu$m and SNR $\\gtrsim20$ at 0.75 $\\mu$m for robust oxygen interpretation on Earth-like planets.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.42035",
+        "htmlUrl": "https://arxiv.org/html/2610.42035v1",
+        "authors": [
+          "Nick Burri",
+          "Mario Damiano",
+          "Renyu Hu"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.42035v1/CIA_spectra_comparison.svg",
+            "caption": "O 2 \\mathrm{O_{2}} – O 2 \\mathrm{O_{2}} CIA impact on reflected-light spectra. Top: modern Earth composition ( 21 % 21\\text{\\,}\\mathrm{\\%} O 2 \\mathrm{O_{2}} ). Bottom: otherwise identical O 2 \\mathrm{O_{2}} -dominated composition ( 78 % 78\\text{\\,}\\mathrm{\\%} O 2 \\mathrm{O_{2}} ), with N 2 \\mathrm{N_{2}} adjusted to keep total surface pressure fixed.",
+            "captionLatex": "$\\mathrm{O_{2}}$ – $\\mathrm{O_{2}}$ CIA impact on reflected-light spectra. Top: modern Earth composition ( $21\\text{\\,}\\mathrm{\\%}$ $\\mathrm{O_{2}}$ ). Bottom: otherwise identical $\\mathrm{O_{2}}$ -dominated composition ( $78\\text{\\,}\\mathrm{\\%}$ $\\mathrm{O_{2}}$ ), with $\\mathrm{N_{2}}$ adjusted to keep total surface pressure fixed."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.42035v1/significance_heatmap.png",
+            "caption": "Mean significance for distinguishing spectra with different O 2 \\mathrm{O_{2}} VMRs from a 20 % 20\\text{\\,}\\mathrm{\\%} O 2 \\mathrm{O_{2}} reference spectrum. Left: O 2 \\mathrm{O_{2}} – O 2 \\mathrm{O_{2}} CIA excluded from model. Right: O 2 \\mathrm{O_{2}} – O 2 \\mathrm{O_{2}} CIA included in model.",
+            "captionLatex": "Mean significance for distinguishing spectra with different $\\mathrm{O_{2}}$ VMRs from a $20\\text{\\,}\\mathrm{\\%}$ $\\mathrm{O_{2}}$ reference spectrum. Left: $\\mathrm{O_{2}}$ – $\\mathrm{O_{2}}$ CIA excluded from model. Right: $\\mathrm{O_{2}}$ – $\\mathrm{O_{2}}$ CIA included in model."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.42035v1/posteriors_CIA.svg",
+            "caption": "Posterior distributions for the modern Earth-like retrieval with O 2 \\mathrm{O_{2}} – O 2 \\mathrm{O_{2}} CIA omitted or included throughout (i.e., consistently omitted/included in both the synthetic input spectrum and the retrieval forward model). Dashed lines indicate input values.",
+            "captionLatex": "Posterior distributions for the modern Earth-like retrieval with $\\mathrm{O_{2}}$ – $\\mathrm{O_{2}}$ CIA omitted or included throughout (i.e., consistently omitted/included in both the synthetic input spectrum and the retrieval forward model). Dashed lines indicate input values."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.42035v1/posteriors_SNR_R70_selection.svg",
+            "caption": "Selected posterior distributions for the SNR sweep in the resolved-visible configuration with R NIR = 70 R_{\\mathrm{NIR}}=$70$ . Dashed lines indicate input values.",
+            "captionLatex": "Selected posterior distributions for the SNR sweep in the resolved-visible configuration with $R_{\\mathrm{NIR}}=$70$$ . Dashed lines indicate input values."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.42035v1/dominant_gas_R70.svg",
+            "caption": "Bulk-composition versus SNR for the resolved-visible configuration ( R NIR = 70 R_{\\mathrm{NIR}}=$70$ ). Top: posterior probability mass in N 2 \\mathrm{N_{2}} -dominated and O 2 \\mathrm{O_{2}} -dominated solutions. The horizontal dashed lines mark heuristic posterior-mass thresholds at 68 , 95 and 99.7 % 689599.7\\text{\\,}\\mathrm{\\%} for increasingly strong preference for the dominant gas. Bottom: Jensen–Shannon divergence relative to the SNR = 20 \\mathrm{SNR}=$20$ posteriors; the horizontal dashed line at JS = 0.1 \\mathrm{JS}=$0.1$ marks an adopted heuristic threshold for strong distributional similarity.",
+            "captionLatex": "Bulk-composition versus SNR for the resolved-visible configuration ( $R_{\\mathrm{NIR}}=$70$$ ). Top: posterior probability mass in $\\mathrm{N_{2}}$ -dominated and $\\mathrm{O_{2}}$ -dominated solutions. The horizontal dashed lines mark heuristic posterior-mass thresholds at $689599.7\\text{\\,}\\mathrm{\\%}$ for increasingly strong preference for the dominant gas. Bottom: Jensen–Shannon divergence relative to the $\\mathrm{SNR}=$20$$ posteriors; the horizontal dashed line at $\\mathrm{JS}=$0.1$$ marks an adopted heuristic threshold for strong distributional similarity."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.42035v1/posteriors_SNR_broadband_selection.svg",
+            "caption": "Selected posterior distributions for the SNR sweep in the broadband-visible configuration. Dashed lines indicate input values."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.42035v1/dominant_gas_broadband.svg",
+            "caption": "Bulk-composition versus SNR for the broadband-visible configuration. Top: posterior probability mass in N 2 \\mathrm{N_{2}} -dominated and O 2 \\mathrm{O_{2}} -dominated solutions. The horizontal dashed lines mark heuristic posterior-mass thresholds at 68 , 95 and 99.7 % 689599.7\\text{\\,}\\mathrm{\\%} for increasingly strong preference for the dominant gas. Bottom: Jensen–Shannon divergence relative to the SNR = 25 \\mathrm{SNR}=$25$ posteriors; the horizontal dashed line at JS = 0.1 \\mathrm{JS}=$0.1$ marks an adopted heuristic threshold for strong distributional similarity.",
+            "captionLatex": "Bulk-composition versus SNR for the broadband-visible configuration. Top: posterior probability mass in $\\mathrm{N_{2}}$ -dominated and $\\mathrm{O_{2}}$ -dominated solutions. The horizontal dashed lines mark heuristic posterior-mass thresholds at $689599.7\\text{\\,}\\mathrm{\\%}$ for increasingly strong preference for the dominant gas. Bottom: Jensen–Shannon divergence relative to the $\\mathrm{SNR}=$25$$ posteriors; the horizontal dashed line at $\\mathrm{JS}=$0.1$$ marks an adopted heuristic threshold for strong distributional similarity."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.42035v1/posteriors_SNR_broadband_limited_selection.svg",
+            "caption": "Selected posterior distributions for the SNR sweep in the broadband-visible configuration with reduced near-IR coverage (truncated at 1.4 µ ​ m 1.4\\text{\\,}\\mathrm{\\SIUnitSymbolMicro m} ). Across the full explored SNR range, the retrieval remains in the spurious O 2 \\mathrm{O_{2}} -dominated mode. Dashed lines indicate input values.",
+            "captionLatex": "Selected posterior distributions for the SNR sweep in the broadband-visible configuration with reduced near-IR coverage (truncated at $1.4\\text{\\,}\\mathrm{\\SIUnitSymbolMicro m}$ ). Across the full explored SNR range, the retrieval remains in the spurious $\\mathrm{O_{2}}$ -dominated mode. Dashed lines indicate input values."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.42035v1/CIA_spectra_comparison.svg",
+        "thumbnailAlt": "O 2 \\mathrm{O_{2}} – O 2 \\mathrm{O_{2}} CIA impact on reflected-light spectra. Top: modern Earth composition ( 21 % 21\\text{\\,}\\mathrm{\\%} O 2 \\mathrm{O_{2}} ). Bottom: otherwise identical O 2 \\mathrm{O_{2}} -dominated composition ( 78 % 78\\text{\\,}\\mathrm{\\%} O 2 \\mathrm{O_{2}} ), with N 2 \\mathrm{",
+        "catchupDate": "2026-11-02"
+      }
+    ],
+    "repl": [
+      {
+        "absId": "2607.10637",
+        "title": "Corrected detector-level reconstruction of inclined radio air showers from trigger-level ADC waveforms",
+        "summary": "Autonomous radio arrays record air-shower radio pulses as trigger-selected analogue-to-digital converter (ADC) voltage traces. We reconstruct the primary arrival direction and energy while accounting for noise, direction-dependent detector responses and atmospheric refraction in inclined showers. Waveform cross-correlation corrects relative trigger times; plane- and spherical-wavefront fits estimate the initial direction and effective emission point. A modified voltage-domain angular-distribution fit uses source-end tangents of refracted rays to refine the direction and distinguish the particle core from the radio-footprint centre, reducing the median opening-angle error by approximately 50% relative to straight source-to-station viewing angles. Antenna and radio-frequency-chain inversion recovers the electric field, and early-late corrections give its lateral peak-amplitude distribution. An event-to-reference peak-amplitude correction is calibrated on 2,500 simulated electric-field showers to account for 50-200 MHz coherence loss; a semi-analytic Fresnel parameterisation examines its finite-source interpretation. Proton and iron reference lateral-distribution fits give two energy estimates, averaged with fixed equal weights. Validation uses 6,000 independent showers. In the field-level test with simulation-input geometry, either correction reduces the relative energy root-mean-square error (RMSE) from 11.90% to 8.31%. Across three waveform treatments, 3,073 common detector-level events yield mean relative energy residuals of -2.30% to -1.86%, standard deviations of 8.46%-8.96%, and median opening-angle errors of 0.0315-0.0349 degrees. The method is intended for sparse radio arrays detecting highly inclined showers, such as the Giant Radio Array for Neutrino Detection (GRAND).",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2607.10637",
+        "htmlUrl": "https://arxiv.org/html/2607.10637v3",
+        "authors": [
+          "Xin Xu",
+          "Pengfei Zhang",
+          "Xiaoyang Gong",
+          "Yichen Xie",
+          "Fufu Yang",
+          "Xiaosong Liu",
+          "Chao Zhang"
+        ],
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.HE"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2607.10637v3/station_layout_148_preview.svg",
+            "caption": "Fixed 148-station ground layout used for event building, timing reconstruction and lateral-distribution fitting. The orange cross marks the central station."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.10637v3/submission_rf_forward_inverse.svg",
+            "caption": "Forward detector response and inverse field reconstruction. Panel (a) applies the antenna effective length and circuit-modelled RF-chain response to the simulated field, followed by ADC conversion and L1 triggering. The aggregate amplitude response and noise propagation have been compared with on-site Galactic-background spectra. Panel (b) begins from the stored ADC traces: waveform processing and network de-embedding at the discrete Fourier-transform frequencies recover the open-circuit voltages, after which a three-channel complex least-squares solution reconstructs the two transverse field components."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.10637v3/submission_physical_reconstruction_schematic.svg",
+            "caption": "Reconstruction geometry, adapted from Ref. [ 19 ] . The blue envelope represents the extended particle distribution and r → s \\vec{r}_{s} the effective emission point. The navy dashed line is the particle axis. Orange dashed lines indicate straight-line boundaries without refraction; solid orange curves enclose the schematic refracted illumination region around the red central ray. Its ground intersection defines the radio-footprint centre, displaced from the particle core. Perpendicular end marks delimit the along-axis distance d rec = | λ obs | d_{\\rm rec}=|\\lambda_{\\rm obs}| . The labels r → pcore \\vec{r}_{\\rm pcore} , r → rcore \\vec{r}_{\\rm rcore} and r → obs \\vec{r}_{\\rm obs} denote the particle core, radio-footprint centre and a reference point on the observation plane; n ^ obs \\hat{n}_{\\rm obs} is the plane normal. The particle-axis direction v ^ \\hat{v} is k ^ ADF \\hat{k}_{\\rm ADF} in equation ( 9 ).",
+            "captionLatex": "Reconstruction geometry, adapted from Ref. [ 19 ] . The blue envelope represents the extended particle distribution and $\\vec{r}_{s}$ the effective emission point. The navy dashed line is the particle axis. Orange dashed lines indicate straight-line boundaries without refraction; solid orange curves enclose the schematic refracted illumination region around the red central ray. Its ground intersection defines the radio-footprint centre, displaced from the particle core. Perpendicular end marks delimit the along-axis distance $d_{\\rm rec}=|\\lambda_{\\rm obs}|$ . The labels $\\vec{r}_{\\rm pcore}$ , $\\vec{r}_{\\rm rcore}$ and $\\vec{r}_{\\rm obs}$ denote the particle core, radio-footprint centre and a reference point on the observation plane; $\\hat{n}_{\\rm obs}$ is the plane normal. The particle-axis direction $\\hat{v}$ is $\\hat{k}_{\\rm ADF}$ in equation ( 9 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.10637v3/waveform_gate_example.svg",
+            "caption": "L1-anchored waveform processing applied before the voltage ADF and RF inversion. (a) Noisy and noise-free ADC traces. (b) The same traces after 50–200 MHz filtering. (c) Windowed output and the scaled window weight. The title reports the band-pass signal-to-noise ratio (SNR). The pulse core is retained unchanged, half-cosine shoulders taper the surrounding samples and the trace is zero outside the outer support. The full-trace path retains the complete noisy waveform; weights given by the inverse quiet-window noise spectral power are introduced only during RF inversion."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.10637v3/xcorr_waveform_alignment.svg",
+            "caption": "Cross-correlation pulse alignment for a representative event. Each curve shows one of the 13 triggered stations. All curves use ADC channel 2, the strongest channel across this event, filtered to 50–200 MHz and normalised by each station’s maximum absolute voltage. Panels (a) and (b) show the trigger-relative pulse positions before and after applying the offsets obtained from the three-channel vector envelopes. Both panels use the same common time origin. SD denotes the sample standard deviation of the peak times."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.10637v3/empirical_coherence_ceiling.png",
+            "caption": "Field-level test of the empirical 50–200 MHz peak-amplitude correction using simulated electric fields and input geometry, with the application threshold in equation ( 31 ). (a) Bars in the upper strip show the number of events in each 5 ∘ 5^{\\circ} input-zenith bin. Translucent points in the lower panel are individual post-correction residuals; curves compare bin means before and after correction, with standard errors of the mean. The dotted vertical line marks 65 ∘ 65^{\\circ} . (b) Fraction of events with an absolute energy residual no greater than the value on the horizontal axis. The 5,235 events satisfy θ ≤ 88 ∘ \\theta\\leq 88^{\\circ} and N fit ≥ 5 N_{\\rm fit}\\geq 5 . The simulated primary label selects the corresponding reference LDF only in this test. Proton and iron share the parameters in equation ( 32 ).",
+            "captionLatex": "Field-level test of the empirical 50–200 MHz peak-amplitude correction using simulated electric fields and input geometry, with the application threshold in equation ( 31 ). (a) Bars in the upper strip show the number of events in each $5^{\\circ}$ input-zenith bin. Translucent points in the lower panel are individual post-correction residuals; curves compare bin means before and after correction, with standard errors of the mean. The dotted vertical line marks $65^{\\circ}$ . (b) Fraction of events with an absolute energy residual no greater than the value on the horizontal axis. The 5,235 events satisfy $\\theta\\leq 88^{\\circ}$ and $N_{\\rm fit}\\geq 5$ . The simulated primary label selects the corresponding reference LDF only in this test. Proton and iron share the parameters in equation ( 32 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.10637v3/physical_coherence_ceiling.png",
+            "caption": "Comparison of the empirical and semi-analytic 50–200 MHz peak-amplitude corrections under equation ( 31 ). (a) The two functions C ⁡ ( R ) C(R) as a function of the dimensionless variable R R ; the functions themselves are continuous and are not altered by the 65 ∘ 65^{\\circ} application threshold. (b) Bars in the upper strip show the number of events in each 5 ∘ 5^{\\circ} input-zenith bin. Translucent points in the lower panel are individual semi-analytic residuals; curves compare empirical and semi-analytic bin means in the same 5,235-event field-level test using simulated input geometry, with standard errors of the mean. The dotted line marks 65 ∘ 65^{\\circ} . Both calculations select the corresponding primary reference LDF but use one parameter set per function for both primaries. The semi-analytic normalisation is fixed to unity.",
+            "captionLatex": "Comparison of the empirical and semi-analytic 50–200 MHz peak-amplitude corrections under equation ( 31 ). (a) The two functions $C(R)$ as a function of the dimensionless variable $R$ ; the functions themselves are continuous and are not altered by the $65^{\\circ}$ application threshold. (b) Bars in the upper strip show the number of events in each $5^{\\circ}$ input-zenith bin. Translucent points in the lower panel are individual semi-analytic residuals; curves compare empirical and semi-analytic bin means in the same 5,235-event field-level test using simulated input geometry, with standard errors of the mean. The dotted line marks $65^{\\circ}$ . Both calculations select the corresponding primary reference LDF but use one parameter set per function for both primaries. The semi-analytic normalisation is fixed to unity."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.10637v3/current_direction.png",
+            "caption": "Direction reconstruction on the common 3,073-event sample. (a) Cumulative distribution of the opening-angle error. (b) Median opening-angle error in input-zenith bins; shaded regions extend to the 68% quantile. All three modes use the same event set."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2607.10637v3/station_layout_148_preview.svg",
+        "thumbnailAlt": "Fixed 148-station ground layout used for event building, timing reconstruction and lateral-distribution fitting. The orange cross marks the central station.",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2607.26822",
+        "title": "Optimizing the extraction of information from redshift probability distribution functions",
+        "summary": "Photometric redshifts are essential for large-scale structure analyses, yet extracting optimal point estimates and reliability measures from the probability distribution functions (PDZs) delivered by modern photo-$z$ pipelines remains challenging. We introduce turboPDZ, a machine-learning framework using PDZ features and associated observables to optimize redshift point estimates and derive a data-driven reliability score. We apply it to the three independent HSC-SSP PDR3 pipelines (DEmP, DNNz, Mizuki) across Wide and Deep/UltraDeep layers. Each PDZ is compressed via PCA and combined with summary descriptors. A multilayer perceptron, optimized with Optuna under a composite objective ($\\sigma_{\\rm NMAD}$ and $\\eta_{0.15}$), predicts $z_{\\rm ml}$. A second network, trained in log-space with MAE and calibrated post hoc, yields an empirical error scale $\\sigma_{\\rm ml}$, from which the reliability score $r_{\\rm ml}$ is derived via percentile ranking. Relative to catalog point estimates, $z_{\\rm ml}$ improves both metrics in all six pipeline-layer combinations. Absolute median bias is smaller in four configurations and tied in two. The reliability score achieves the lowest retained-fraction AUC in 10 of 12 native pipeline-layer/metric comparisons. For the Mizuki template-fitting pipeline, catalog reliability indicators have AUC values up to about 13 times larger than those of $r_{\\rm ml}$. Feature importance shows that point estimation is dominated by PCA and location statistics, whereas reliability estimation gives greatest weight to peak, PCA, and shape information. The framework is survey-agnostic, but each PDZ dataset requires its own fitted preprocessing, PCA basis, and trained models. The code will be released as a reusable Python library at \\href{ this https URL }{ this http URL }.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2607.26822",
+        "htmlUrl": "https://arxiv.org/html/2607.26822v2",
+        "authors": [
+          "Rodrigo Duarte",
+          "Valerio Marra"
+        ],
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.CO"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2607.26822v2/pdz_ID37484842471919713-v3.svg",
+            "caption": "Example of the six PDZs available for a single galaxy, obtained from the three pipelines (DEmP, Mizuki, DNNz) in both the Wide and Deep/UltraDeep (DUD) layers. The comparison highlights systematic differences in shape, width, and modality across the pipelines. Alt text: Color line graph. Curves with varying shapes and peaks."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.26822v2/demp_zspec_mag_DUD.png",
+            "caption": "Spectroscopic redshift versus i i -band magnitude for the labeled sets used in this work. The panels show the distributions for the DEmP pipeline in the DUD and Wide layers. The dashed lines indicate the applied cuts. The corresponding plots for Mizuki and DNNz are similar. Alt text: Scatter plot with two panels. Points show galaxies distributed across redshift and magnitude.",
+            "captionLatex": "Spectroscopic redshift versus $i$ -band magnitude for the labeled sets used in this work. The panels show the distributions for the DEmP pipeline in the DUD and Wide layers. The dashed lines indicate the applied cuts. The corresponding plots for Mizuki and DNNz are similar. Alt text: Scatter plot with two panels. Points show galaxies distributed across redshift and magnitude."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.26822v2/metrics-cumulative-by-mag.svg",
+            "caption": "Cumulative photo- z z metrics as a function of the i i -band magnitude cut; the x x -axis denotes the faintest magnitude retained. Alt text: Multi-panel color line graph. Each panel shows a metric as a function of magnitude cut, with different colored lines for different pipelines/layers.",
+            "captionLatex": "Cumulative photo- $z$ metrics as a function of the $i$ -band magnitude cut; the $x$ -axis denotes the faintest magnitude retained. Alt text: Multi-panel color line graph. Each panel shows a metric as a function of magnitude cut, with different colored lines for different pipelines/layers."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.26822v2/metrics-by-specz.svg",
+            "caption": "Photo- z z metrics versus spec- z z in non-cumulative bins of width 0.20. The bottom row shows the number of test galaxies in each redshift bin. Alt text: Line plots show median bias, scatter, outlier fraction, and redshift-bin counts for the held-out sample across three pipelines and two survey layers.",
+            "captionLatex": "Photo- $z$ metrics versus spec- $z$ in non-cumulative bins of width 0.20. The bottom row shows the number of test galaxies in each redshift bin. Alt text: Line plots show median bias, scatter, outlier fraction, and redshift-bin counts for the held-out sample across three pipelines and two survey layers."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.26822v2/feature-importance-grouped-heatmap.svg",
+            "caption": "Grouped permutation feature importance for the z ml z_{\\rm ml} model across the six pipeline-layer datasets, ordered by mean within-pipeline rank. Cell colors encode the within-pipeline rank class of each feature group according to Δ ​ 𝒥 comp \\Delta\\mathcal{J}_{\\rm comp} (rank 1 = highest importance). Cell annotations report both the raw Δ ​ 𝒥 comp \\Delta\\mathcal{J}_{\\rm comp} and its relative change (%). Alt text: Heatmap with six pipeline-layer rows and five feature-group columns. Cell colors show ranks, and annotations give the loss increase.",
+            "captionLatex": "Grouped permutation feature importance for the $z_{\\rm ml}$ model across the six pipeline-layer datasets, ordered by mean within-pipeline rank. Cell colors encode the within-pipeline rank class of each feature group according to $\\Delta\\mathcal{J}_{\\rm comp}$ (rank 1 = highest importance). Cell annotations report both the raw $\\Delta\\mathcal{J}_{\\rm comp}$ and its relative change (%). Alt text: Heatmap with six pipeline-layer rows and five feature-group columns. Cell colors show ranks, and annotations give the loss increase."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.26822v2/pc_score_high_low_combined_2x3-dnnz_dud-v3.svg",
+            "caption": "Representative DNNz-DUD slice analysis for PC10. Low and high scores denote the bottom and top 20% of its score distribution. The upper panel compares their mean PDZs (blue and orange); the lower panel shows their z spec z_{\\rm spec} distributions and photo- z z metrics. Alt text: Two-panel figure. The upper panel compares the mean PDZ curves of low- and high-score objects. The lower panel compares their spec- z z histograms and lists MAE, σ NMAD \\sigma_{\\rm NMAD} , and outlier fraction.",
+            "captionLatex": "Representative DNNz-DUD slice analysis for PC10. Low and high scores denote the bottom and top 20% of its score distribution. The upper panel compares their mean PDZs (blue and orange); the lower panel shows their $z_{\\rm spec}$ distributions and photo- $z$ metrics. Alt text: Two-panel figure. The upper panel compares the mean PDZ curves of low- and high-score objects. The lower panel compares their spec- $z$ histograms and lists MAE, $\\sigma_{\\rm NMAD}$ , and outlier fraction."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.26822v2/calibration-m_vs_sigma_tilde.svg",
+            "caption": "Calibration curve for the DNNz-Wide configuration. Alt text: Color line graph, close to unity across most of the horizontal axis."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.26822v2/sigma_ml_vs_Dz_zml_hex.png",
+            "caption": "Comparison of the ML estimate σ ml \\sigma_{\\rm ml} with the catalog estimator s best s_{\\rm best} of Eq. ( 16 ) on the test set for the DNNz-Wide configuration. Alt text: Two-panel color hexagonal binning density plot. Each panel shows predicted error scale versus absolute error, with color indicating point density.",
+            "captionLatex": "Comparison of the ML estimate $\\sigma_{\\rm ml}$ with the catalog estimator $s_{\\rm best}$ of Eq. ( 16 ) on the test set for the DNNz-Wide configuration. Alt text: Two-panel color hexagonal binning density plot. Each panel shows predicted error scale versus absolute error, with color indicating point density."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2607.26822v2/pdz_ID37484842471919713-v3.svg",
+        "thumbnailAlt": "Example of the six PDZs available for a single galaxy, obtained from the three pipelines (DEmP, Mizuki, DNNz) in both the Wide and Deep/UltraDeep (DUD) layers. The comparison highlights systematic differences in shape, width, and modality across the pipelines. Alt text: Color line graph. Curves with",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2609.12015",
+        "title": "A Framework for Evaluating Forward Contamination Risk for Bio-ISRU Microorganisms",
+        "summary": "NASA planetary protection policy seeks to avoid inadvertent forward contamination of celestial bodies and backward contamination of Earth during space exploration. For Mars missions, it has historically focused on sterilization of landers and rovers. Current policy provides no framework for assessing the forward contamination risk of missions that deliberately include living organisms and must not be sterilized, such as a human crew, agriculture, or biotechnology for manufacturing and life support. We propose the PRIM (Propagation Restricted, Inert on Mars) framework to evaluate the forward-contamination risk posed by known organisms. Building on the biocontainment literature and probability-of-contamination model, PRIM bounds the ability of an organism released from a worst-case off-nominal event to sustain growth on the Martian surface at a probability under P_c <= 10^-4 using independent single-stressor propagation assays. We apply the PRIM framework to two engineered Mars biological in situ resource utilization chassis organisms, using low water activity and carbon starvation to qualify them for low forward contamination risk even at high bioburden, and outline how to extend the assays to phototrophs and anaerobes. PRIM offers a path to flight-qualify living organisms for Mars based on laboratory assays rather than bioburden alone. This enables biological life support infrastructure for a sustained presence on Mars while keeping forward contamination risk demonstrably low.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2609.12015",
+        "htmlUrl": "https://arxiv.org/html/2609.12015v3",
+        "authors": [
+          "Una Nattermann",
+          "Devon A. Stork",
+          "Tom Pedersen",
+          "Nathan D. Hicks",
+          "Jordan E. Mancuso",
+          "Keren Isaev",
+          "Max G. Schubert",
+          "Fatima R. Martin",
+          "Jonathan Liu",
+          "Harley Greene",
+          "Edward Sukarto",
+          "Erika A. DeBenedictis"
+        ],
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.EP",
+          "q-bio.PE"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2609.12015v3/assets/figure1-prim-diagram.png",
+            "caption": "Figure 1 from the paper"
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2609.12015v3/assets/figure1-prim-diagram.png",
+        "thumbnailAlt": "Figure 1 from the paper",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2208.01640",
+        "title": "Searching for Ultra-Light Axions with Twisted Cavity Resonators of Anyon Rotational Symmetry with Bulk Modes of Non-Zero Helicity",
+        "summary": "Möbius-ring resonators stem from a well-studied geometrical structure with a one-sided topology, the Möbius strip, and have been shown to exhibit fermion rotational symmetry with respect to an untwisted ring resonator, which exhibits boson rotational symmetry [1]. Here, we present twisted hollow resonators with equilateral triangular cross-sections, leading to cavities with anyon rotational symmetry. Unlike conventional cavity resonators, these structures permit bulk resonant modes with a non-zero complex electromagnetic overlap $\\mathcal C_p=\\int_V\\mathbf{E}_p\\cdot\\mathbf{B}_p^*\\,d\\tau$. The real and imaginary parts of this overlap couple to different observable quadratures. Although the negative-frequency component of a real axion field is immaterial for haloscopes employing a static DC magnetic field, it must be retained for a pumped resonator because the complex forms of Maxwell's equations differ for positive and negative frequencies and produce distinct upper and lower mixing branches. Retaining both branches shows that the real overlap produces amplitude-modulated sidebands, whereas the imaginary helicity of the modes studied here produces phase-modulated sidebands through the axion-photon chiral anomaly. A sensitive ultra-light dark-matter experiment may therefore be realised with an ultra-stable oscillator and a phase-sensitive readout. The sensitivity curves calculated here require the assumed noise floor to be interpreted as phase-modulation noise rather than amplitude-modulation noise, and consequently require sufficiently low residual oscillator phase noise at the axion Fourier frequency. The scheme removes the usual requirement for an external magnetic field and permits superconducting resonators with reduced surface loss and enhanced axion sensitivity.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2208.01640",
+        "htmlUrl": "https://arxiv.org/html/2208.01640v5",
+        "authors": [
+          "J. F. Bourhill",
+          "E. C. I. Paterson",
+          "M. Goryachev",
+          "M. E. Tobar"
+        ],
+        "categories": [
+          "hep-ph",
+          "astro-ph.IM",
+          "quant-ph"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2208.01640v5/resonator_diagram.png",
+            "caption": "Geometries considered; (a) the twisted triangular waveguide resonator and (b) the triangular Möbius-like ring resonator. (c) The dihedral group of regular convex polygons, D n D_{n} , which have 2 ​ n 2n symmetries; n n rotational and n n reflection.",
+            "captionLatex": "Geometries considered; (a) the twisted triangular waveguide resonator and (b) the triangular Möbius-like ring resonator. (c) The dihedral group of regular convex polygons, $D_{n}$ , which have $2n$ symmetries; $n$ rotational and $n$ reflection."
+          },
+          {
+            "url": "https://arxiv.org/html/2208.01640v5/Helicity_vs_vertices_2.svg",
+            "caption": "(a) Calculated ℋ p \\mathscr{H}_{p} values as a function of ϕ \\phi for right and left handed modes, with equilateral triangular (blue and yellow), square (green) and pentagonal (red) cross-section. Modes tuning up in frequency have -ve ℋ p \\mathscr{H}_{p} (with spurious mode interactions), while modes tuning down have -ve as indicated by the arrow.(b) Impact of varying the equilateral symmetry of teh cross-section α \\alpha on mode helicities for ϕ = 360 ∘ \\phi=360^{\\circ} .",
+            "captionLatex": "(a) Calculated $\\mathscr{H}_{p}$ values as a function of $\\phi$ for right and left handed modes, with equilateral triangular (blue and yellow), square (green) and pentagonal (red) cross-section. Modes tuning up in frequency have -ve $\\mathscr{H}_{p}$ (with spurious mode interactions), while modes tuning down have -ve as indicated by the arrow.(b) Impact of varying the equilateral symmetry of teh cross-section $\\alpha$ on mode helicities for $\\phi=360^{\\circ}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2208.01640v5/sim_vs_exp_v4.png",
+            "caption": "Experimental transmission measurements, S 21 S_{21} , of the 60 ∘ 60^{\\circ} , 120 ∘ 120^{\\circ} and 240 ∘ 240^{\\circ} twisted triangular waveguide cavities (dark blue) overlaying simulated frequency response, shown as the colour density plot. Light blue vertical lines indicate the corresponding locations of the resonant transmission peaks of the experimental data.",
+            "captionLatex": "Experimental transmission measurements, $S_{21}$ , of the $60^{\\circ}$ , $120^{\\circ}$ and $240^{\\circ}$ twisted triangular waveguide cavities (dark blue) overlaying simulated frequency response, shown as the colour density plot. Light blue vertical lines indicate the corresponding locations of the resonant transmission peaks of the experimental data."
+          },
+          {
+            "url": "https://arxiv.org/html/2208.01640v5/ring_spectrum_clean.png",
+            "caption": "Simulated ℋ p \\mathscr{H}_{p} values for eigenmodes in an equilateral triangular cross-section ring resonator with R = 150 / 2 ​ π ​ mm R=150/2\\pi~\\text{mm} , v = 20 v=20 mm and θ = 120 ∘ \\theta=120^{\\circ} (purple circles) compared to the same dimension equivalent linear resonator (green triangles). Purple and green lines link modes of a common family. For the first mode fo each mode family, | E → | |\\vec{E}| is plotted in the inset colour density plots and 𝐄 \\mathbf{E} and 𝐁 \\mathbf{B} fields as arrows. The opposite twist ( ϕ < 0 \\phi<0 ) data is also plotted, demonstrating a reflection of helicity values in the horizontal axis.",
+            "captionLatex": "Simulated $\\mathscr{H}_{p}$ values for eigenmodes in an equilateral triangular cross-section ring resonator with $R=150/2\\pi~\\text{mm}$ , $v=20$ mm and $\\theta=120^{\\circ}$ (purple circles) compared to the same dimension equivalent linear resonator (green triangles). Purple and green lines link modes of a common family. For the first mode fo each mode family, $|\\vec{E}|$ is plotted in the inset colour density plots and $\\mathbf{E}$ and $\\mathbf{B}$ fields as arrows. The opposite twist ( $\\phi<0$ ) data is also plotted, demonstrating a reflection of helicity values in the horizontal axis."
+          },
+          {
+            "url": "https://arxiv.org/html/2208.01640v5/ModPhasors.png",
+            "caption": "Phasor diagram of the time-dependent vector phasor 𝐄 ~ ​ ( r → , t ) \\widetilde{\\mathbf{E}}(\\vec{r},t) in the frame rotating at ω p \\omega_{p} . Top left: amplitude modulation. Top right: phase modulation. The single-tone modulation indices satisfy m AM , m PM ≪ 1 m_{\\rm AM},m_{\\rm PM}\\ll 1 . The lower sideband is shown in red and the upper sideband in blue. Bottom: equivalent parallel LCR model of a resonant mode with coupling β p \\beta_{p} , impedance matched when β p = 1 \\beta_{p}=1 .",
+            "captionLatex": "Phasor diagram of the time-dependent vector phasor $\\widetilde{\\mathbf{E}}(\\vec{r},t)$ in the frame rotating at $\\omega_{p}$ . Top left: amplitude modulation. Top right: phase modulation. The single-tone modulation indices satisfy $m_{\\rm AM},m_{\\rm PM}\\ll 1$ . The lower sideband is shown in red and the upper sideband in blue. Bottom: equivalent parallel LCR model of a resonant mode with coupling $\\beta_{p}$ , impedance matched when $\\beta_{p}=1$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2208.01640v5/Osc.png",
+            "caption": "Top, Schematic of a frequency stabilized loop oscillator configuration using a phase detector (mixer) to frequency lock the feed back oscillation, f F ​ B ​ o ​ s ​ c f_{FBosc} to the anyon cavity resonant frequency, f p f_{p} , via a voltage controlled phase shifter (VCP). Bottom, schematic of an external voltage controlled oscillator (VCO) frequency locked to the anyon cavity resonator, using a phase detector (mixer) , so f o ​ s ​ c ∼ f p f_{osc}\\sim f_{p} . In both cased the resonator and phase detector combine to make a frequency discriminator, which sets the oscillator frequency lock equal to the frequency of the anyon cavity resonator.",
+            "captionLatex": "Top, Schematic of a frequency stabilized loop oscillator configuration using a phase detector (mixer) to frequency lock the feed back oscillation, $f_{FBosc}$ to the anyon cavity resonant frequency, $f_{p}$ , via a voltage controlled phase shifter (VCP). Bottom, schematic of an external voltage controlled oscillator (VCO) frequency locked to the anyon cavity resonator, using a phase detector (mixer) , so $f_{osc}\\sim f_{p}$ . In both cased the resonator and phase detector combine to make a frequency discriminator, which sets the oscillator frequency lock equal to the frequency of the anyon cavity resonator."
+          },
+          {
+            "url": "https://arxiv.org/html/2208.01640v5/exclusion3.png",
+            "caption": "Predicted exclusion regions of axion-photon coupling strength g a ​ γ ​ γ + g a ​ M ​ M g_{a\\gamma\\gamma}+g_{aMM} for a low-mass axion search with a 1.3 GHz anyon cavity and several Q p Q_{p} values (green), together with astrophysical limits. The curves are valid when the assumed − 160 -160 dBc/Hz oscillator-noise floor is interpreted as residual PM noise S p ​ m ​ ( f a ) S_{pm}(f_{a}) . Current 3D-printed aluminium technology can reach Q p = 10 7 Q_{p}=10^{7} [ 27 ] ; the upper range represents prospective superconducting technology [ 28 , 29 , 30 ] .",
+            "captionLatex": "Predicted exclusion regions of axion-photon coupling strength $g_{a\\gamma\\gamma}+g_{aMM}$ for a low-mass axion search with a 1.3 GHz anyon cavity and several $Q_{p}$ values (green), together with astrophysical limits. The curves are valid when the assumed $-160$ dBc/Hz oscillator-noise floor is interpreted as residual PM noise $S_{pm}(f_{a})$ . Current 3D-printed aluminium technology can reach $Q_{p}=10^{7}$ [ 27 ] ; the upper range represents prospective superconducting technology [ 28 , 29 , 30 ] ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2208.01640v5/resonator_diagram.png",
+        "thumbnailAlt": "Geometries considered; (a) the twisted triangular waveguide resonator and (b) the triangular Möbius-like ring resonator. (c) The dihedral group of regular convex polygons, D n D_{n} , which have 2 ​ n 2n symmetries; n n rotational and n n reflection.",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2511.20751",
+        "title": "ECOGAL I. Project design and the first catalogue",
+        "summary": "We present ECOlogy for Galaxies using ALMA archive and Legacy surveys (ECOGAL), an ALMA data mining project. Using the footprints of the James Webb Space Telescope (JWST) and the Hubble Space Telescope (HST), we query and uniformly reprocess ALMA data to produce continuum images and two complementary source catalogues: (i) a prior-based catalogue anchored to optical/near-infrared detections, and (ii) a blind catalogue based on significant ALMA detections. Detection thresholds are established through peak signal-to-noise-ratio statistics and analysis of inverted maps. In this paper, we focus on the ALMA-accessible CANDELS fields (COSMOS, GOODS-S, and UDS), covering $\\sim$130,000 optical/NIR-selected galaxies spanning $0.0<z<15.0$. We identify 1288 detections (622 unique) with optical/NIR counterparts across the two methods, of which 832 detections (395 unique) appear in both. Among the 622 unique sources, 307 have spectroscopic redshifts from $0.12<z<6.85$. ECOGAL expands the parameter space previously explored by A3COSMOS and A3GOODS-S by incorporating the UDS field and integrating publicly available JWST datasets from the DAWN JWST Archive (DJA). We also highlight several science cases enabled by ECOGAL, including studies of gas fractions inferred from dust continuum emission in galaxies across different environments, the obscured fraction of star formation, and optically dark systems. ECOGAL provides science-ready datasets for the community and showcases the power of combining over a decade of accumulated public data with other legacy datasets. The data product is made publicly available and accompanies a post demonstrating the usage of the catalogue on the DJA webpage.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2511.20751",
+        "htmlUrl": "https://arxiv.org/html/2511.20751v2",
+        "authors": [
+          "Minju M. Lee",
+          "Georgios Magdis",
+          "Gabriel Brammer",
+          "Daizhong Liu",
+          "Benjamin Magnelli",
+          "Steven Gillman",
+          "Bitten Gullberg",
+          "Kei Ito",
+          "Nikolaj Sillassen",
+          "Francesco Valentino",
+          "Rashmi Gottumukkala",
+          "Chandana Chandrashekhar",
+          "Thomas R. Greve"
+        ],
+        "categories": [
+          "astro-ph.GA",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2511.20751v2/3dhst_footprint_alma_gds_v4.png",
+            "caption": "ALMA observations in the GOODS-S region used for the first data release (shown as filled grey polygons). Only single-pointing observations are included. Concentric circles indicate multiple band and/or depth observations for the same target. The dotted region indicates the Hubble Legacy Fields ( Illingworth et al., 2016 ; Whitaker et al., 2019 ) to indicate the extent of the GOODS-S field. The blue rectangle outlines the 3D-HST F140W coverage, while the orange polygon marks the JWST F444W mosaic footprint from DJA. The dashed line shows the ALMA archive query region, chosen to encompass the full 3D-HST and JWST coverage."
+          },
+          {
+            "url": "https://arxiv.org/html/2511.20751v2/flux_updated_0p8_ecogalcov_v7.svg",
+            "caption": "Flux comparison for detected sources using the three extraction and measurement methods, colour-coded by S/N. Overall, the three methods show good mutual agreement."
+          },
+          {
+            "url": "https://arxiv.org/html/2511.20751v2/spurious_pix4_v4.svg",
+            "caption": "Spurious fraction for the prior (left) and blind (right) source detections as a function of peak S/N. The cumulative spurious fraction indicates the fraction of spurious detections above a given S / N peak S/N_{\\rm peak} threshold. We adopt detection thresholds of S / N peak = 5.1 S/N_{\\rm peak}=5.1 for the prior-based catalogue and 6.6 6.6 for the blind catalogue, yielding a differential spurious fraction below < < 50%.",
+            "captionLatex": "Spurious fraction for the prior (left) and blind (right) source detections as a function of peak S/N. The cumulative spurious fraction indicates the fraction of spurious detections above a given $S/N_{\\rm peak}$ threshold. We adopt detection thresholds of $S/N_{\\rm peak}=5.1$ for the prior-based catalogue and $6.6$ for the blind catalogue, yielding a differential spurious fraction below $<$ 50%."
+          },
+          {
+            "url": "https://arxiv.org/html/2511.20751v2/ecogal-prior_dr1____z_0p8_ecogalcov_v9.svg",
+            "caption": "Redshift distribution of ALMA-covered sources from the parent catalogue and of ALMA-detected sources. ALMA-detected galaxies are mainly located at z ∼ 2.5 z\\sim 2.5 . The two ALMA detections with photometric redshifts z > 9 z>9 are likely lower-redshift sources missing photometry at > 2 ​ μ >2\\,\\mu m in the parent catalogue.",
+            "captionLatex": "Redshift distribution of ALMA-covered sources from the parent catalogue and of ALMA-detected sources. ALMA-detected galaxies are mainly located at $z\\sim 2.5$ . The two ALMA detections with photometric redshifts $z>9$ are likely lower-redshift sources missing photometry at $>2\\,\\mu$ m in the parent catalogue."
+          },
+          {
+            "url": "https://arxiv.org/html/2511.20751v2/hist_lines_bands_v3.svg",
+            "caption": "Stacked histogram of the spectral lines that fall within the ALMA bandwidth for each redshift bin, shown for the spectroscopically confirmed sample."
+          },
+          {
+            "url": "https://arxiv.org/html/2511.20751v2/cont_flx_contamination_estimate_cube_measured_reliable_250921_noninter2sig_almadet_automasking_final_v2.svg",
+            "caption": "Comparison of full-SPW continuum fluxes and continuum fluxes remeasured with line-emitting channels excluded, for spectroscopically confirmed, dust-detected, line-detection sources. Overall agreement indicates that line contamination is not a dominant source of the flux from the fully collapsed image. The dashed lines mark flux ratios of 0.5 and 2 between the original and line-excluded measurements."
+          },
+          {
+            "url": "https://arxiv.org/html/2511.20751v2/ecogal-prior_dr1____galparams_uvj_v4.png",
+            "caption": "Parameter space of ECOGAL galaxies with spectroscopic redshift. Galaxy parameters (UVJ colours, SFR, and stellar mass) are derived from eazypy . Left: UVJ colour–colour diagram. ALMA-detected sources are shown as larger circles, colour-coded by redshift, while small grey dots represent galaxies with ALMA upper limits. Most sources lie in the star-forming region, with many having V − J > 1.2 V-J>1.2 , corresponding to A V ∼ 1.6 A_{\\rm V}\\sim 1.6 for constant SFR models and age < < 1 Gyr; e.g. Spitler et al. 2014 ). Middle: Offset from the star-forming main sequence ( log ⁡ ( Δ ​ MS ) \\log{(\\Delta{\\rm MS})} ) versus stellar mass for ALMA-detected sources, with the histogram showing the redshift distribution. Right: 3D local galaxy density (based on the tenth-nearest neighbour) as a function of stellar mass, with colour indicating gas fraction ( log ⁡ ( μ gas ) = log ⁡ ( M gas / M ⋆ ) \\log(\\mu_{\\rm gas})=\\log{(M_{\\rm gas}/M_{\\star}}) ) (Sect. 5.1 ).",
+            "captionLatex": "Parameter space of ECOGAL galaxies with spectroscopic redshift. Galaxy parameters (UVJ colours, SFR, and stellar mass) are derived from eazypy . Left: UVJ colour–colour diagram. ALMA-detected sources are shown as larger circles, colour-coded by redshift, while small grey dots represent galaxies with ALMA upper limits. Most sources lie in the star-forming region, with many having $V-J>1.2$ , corresponding to $A_{\\rm V}\\sim 1.6$ for constant SFR models and age $ Spitler et al. 2014 ). Middle: Offset from the star-forming main sequence ( $\\log{(\\Delta{\\rm MS})}$ ) versus stellar mass for ALMA-detected sources, with the histogram showing the redshift distribution. Right: 3D local galaxy density (based on the tenth-nearest neighbour) as a function of stellar mass, with colour indicating gas fraction ( $\\log(\\mu_{\\rm gas})=\\log{(M_{\\rm gas}/M_{\\star}})$ ) (Sect. 5.1 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2511.20751v2/ha_nii_lineratio_log_v6.png",
+            "caption": "Line ratio between [N II ] λ ​ 6584 \\lambda 6584 and H α \\alpha for 28 ALMA-detected galaxies, colour-coded by redshift. The median ratios for subsets of the sample (grating-only and PRISM+grating) are higher than those reported by Sanders et al. (2021) for z ≈ 2.3 z\\approx 2.3 galaxies but comparable with Shapley et al. (2020) , which studied ALMA sources at z ≈ 2.2 z\\approx 2.2 . (Sect. 4.2.1 ).",
+            "captionLatex": "Line ratio between [N II ] $\\lambda 6584$ and H $\\alpha$ for 28 ALMA-detected galaxies, colour-coded by redshift. The median ratios for subsets of the sample (grating-only and PRISM+grating) are higher than those reported by Sanders et al. (2021) for $z\\approx 2.3$ galaxies but comparable with Shapley et al. (2020) , which studied ALMA sources at $z\\approx 2.2$ . (Sect. 4.2.1 )."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2511.20751v2/3dhst_footprint_alma_gds_v4.png",
+        "thumbnailAlt": "ALMA observations in the GOODS-S region used for the first data release (shown as filled grey polygons). Only single-pointing observations are included. Concentric circles indicate multiple band and/or depth observations for the same target. The dotted region indicates the Hubble Legacy Fields ( Ill",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2607.26619",
+        "title": "Bayesian nonparametric estimation of correlated gravitational wave detector network noise using matrix-gamma process priors",
+        "summary": "This paper addresses the important problem of estimating the noise spectral density of next-generation gravitational-wave detectors, such as LISA and the Einstein Telescope (ET), where cross-channel correlations must be accounted for to avoid biased parameter estimation of gravitational-wave signals. Unlike approaches that estimate test-mass and optical-metrology-system noise separately at the single-link level and then map them to the Time-Delay Interferometry (TDI) channels through known transfer functions, we develop a Bayesian nonparametric method that directly estimates the spectral density matrix of the XYZ channels, thereby accommodating additional sources of uncertainty. Our approach combines a flexible matrix-gamma process prior on the matrix-valued coefficients of a Bernstein polynomial basis expansion with a blocked multivariate Whittle likelihood. The prior guarantees Hermitian positive definiteness of the spectral estimate at every frequency. To avoid reversible-jump methods, we use an adaptive Markov chain Monte Carlo (MCMC) algorithm for posterior sampling. The proposed framework can also be used to correct misspecified parametric noise models. Results from a simulation study and simulated correlated-noise data for both LISA and ET demonstrate the effectiveness of the proposed method.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2607.26619",
+        "htmlUrl": "https://arxiv.org/html/2607.26619v2",
+        "authors": [
+          "Yixuan Liu",
+          "Renate Meyer",
+          "Nelson Christensen",
+          "Jeung Eun Lee",
+          "Jianan Liu",
+          "Patricio Maturana-Russel",
+          "Avi Vajpeyi"
+        ],
+        "categories": [
+          "gr-qc",
+          "astro-ph.HE",
+          "astro-ph.IM",
+          "stat.AP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2607.26619v2/bernstein_matrix_gamma_prior.svg",
+            "caption": ": The top panel displays the Bernstein polynomial basis of order m = 10 m=10 , the middle panel a draw from a matrix-gamma process prior, and the bottom panel the corresponding mixture representation of the bivariate PSD matrix with auto-spectra on the diagonal and real and imaginary parts of the cross-spectrum on the off-diagonals.",
+            "captionLatex": ": The top panel displays the Bernstein polynomial basis of order $m=10$ , the middle panel a draw from a matrix-gamma process prior, and the bottom panel the corresponding mixture representation of the bivariate PSD matrix with auto-spectra on the diagonal and real and imaginary parts of the cross-spectrum on the off-diagonals."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.26619v2/VAR2_1024_plot_point_ci_resid.svg",
+            "caption": ": Median estimates for the VAR(2) model from VNP (red dashed line) and VNP-P (blue dashed line) for a randomly selected instance with a block length 1024. The true PSD is represented by a black solid line. The 90 % 90\\% pointwise credible interval of VNP-P is shaded in blue. The residual plot for each PSD component is stacked below its corresponding estimate plot.",
+            "captionLatex": ": Median estimates for the VAR(2) model from VNP (red dashed line) and VNP-P (blue dashed line) for a randomly selected instance with a block length 1024. The true PSD is represented by a black solid line. The $90\\%$ pointwise credible interval of VNP-P is shaded in blue. The residual plot for each PSD component is stacked below its corresponding estimate plot."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.26619v2/PSD_1yr_16384_vnp_plot_revised.png",
+            "caption": ": Median VNP estimates of the PSD of the simulated LISA noise are shown in red. The true PSD is represented by a black solid line, and the averaged periodogram is in gray."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.26619v2/Coherence_1yr_16384_vnp_plot_revised.svg",
+            "caption": ": Median VNP estimates of the coherence of the simulated LISA noise is shown in red. The analytically squared coherence is presented in black."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.26619v2/ET_elbow_criterion_revised.svg",
+            "caption": ": Negative log-Whittle-likelihood for prefitted VAR models with different autoregressive orders. The inset plot zooms in the orders around 303."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.26619v2/ET_spectral_matrix.svg",
+            "caption": ": Median estimates of the PSD of the ET data from VNP (red) and VNP-P(303) (blue). The periodogram is represented in gray, and the true PSD is in black."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.26619v2/coherence_ET_order_303_plot_new.svg",
+            "caption": ": Median estimates of the squared coherence of the ET data from VNP (dashed) and VNP-P(303) (dotted) with an order of 303. True coherence is represented by a solid line."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2607.26619v2/bernstein_matrix_gamma_prior.svg",
+        "thumbnailAlt": ": The top panel displays the Bernstein polynomial basis of order m = 10 m=10 , the middle panel a draw from a matrix-gamma process prior, and the bottom panel the corresponding mixture representation of the bivariate PSD matrix with auto-spectra on the diagonal and real and imaginary parts of the cr",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2608.04088",
+        "title": "Column-density estimation from the equivalent widths of absorption doublets",
+        "summary": "Na I D absorption is widely used to estimate the dust extinction toward Galactic and extragalactic sources, but the inferred column densities are unreliable once the lines saturate. We present an analytical framework for estimating column densities from the equivalent widths ($EW$s) of absorption-line doublets. The method requires only that the two doublet members be measured separately -- the velocity structure need not be resolved -- so a resolving power $\\lambda/\\Delta\\lambda\\gtrsim10^{3}$ suffices for Na I D, two orders of magnitude below velocity-resolved methods. For the Gaussian curve of growth, the classical inversion reduces to a universal saturation correction depending only on the doublet ratio, $R=EW_2/EW_1$: at fixed $R$, the inferred column density is linear in the measured $EW$. The formulation yields the exact Gaussian inversion, $N_{\\tilde\\kappa}$, which provides the Doppler parameter; a closed-form second-order approximation; and a strict lower bound, $N_{\\rm min}$, valid for an arbitrary velocity structure. We recommend reporting $N_{\\rm min}$: an optimal, assumption-free lower bound, within a few per cent of $N_{\\tilde\\kappa}$ for $R\\gtrsim1.4$ and at most a factor $3.5$ below it at $R=1.1$. The ratio $N_{\\tilde\\kappa}/N_{\\rm 2nd}$ provides a per-object saturation diagnostic. We validate the framework against published profile-fitting Na I D column densities toward Type Ia supernovae, using only the integrated $EW$s. An explicit closed-form formula converts the two $EW$s into an extinction estimate through the observed $\\log N(\\mathrm{Na\\,I})$--$A_V$ relation. A public implementation with full uncertainty propagation accompanies the paper.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2608.04088",
+        "htmlUrl": null,
+        "authors": [
+          "Avshalom Badash",
+          "Doron Kushnir"
+        ],
+        "categories": [
+          "astro-ph.GA",
+          "astro-ph.HE",
+          "astro-ph.IM"
+        ],
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2609.12986",
+        "title": "cWB-space: A time-frequency unmodelled transient-search pipeline for LISA",
+        "summary": "The Laser Interferometer Space Antenna (LISA) will observe massive-black-hole mergers and other transient phenomena alongside many long-lived gravitational-wave signals. Some transients may be incompletely modeled or have waveforms that have not been anticipated. We present \\texttt{cWB-space}, a pipeline that combines an unmodeled transient search, waveform reconstruction, and a time-frequency glitch classifier. The search identifies concentrations of signal power in time and frequency and reconstructs candidate waveforms without requiring a source template. The glitch classifier compares how candidates appear in different combinations of LISA's laser measurements, with the background estimated from the observed data. We test the pipeline with simulated black-hole binaries with aligned and precessing spins, burst signals with different shapes, and instrumental glitches. The response comparisons help assess a candidate's astrophysical or instrumental origin, while also revealing correlated glitches that can resemble gravitational waves. In the Sangria simulated LISA data, the search recovers all six injected massive-black-hole binaries as its six highest-ranked candidates. Their local reconstructions recover the main features of the injected waveforms over the intervals studied. These results demonstrate how an unmodeled search can connect transient identification with investigation of a candidate's origin and waveform recovery.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2609.12986",
+        "htmlUrl": "https://arxiv.org/html/2609.12986v2",
+        "authors": [
+          "Shubhanshu Tiwari",
+          "Yumeng Xu",
+          "Giovanni A. Prodi"
+        ],
+        "categories": [
+          "gr-qc",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2609.12986v2/fig01_diagram.svg",
+            "caption": "Schematic overview of the cWB-space analysis chain. The simulator branch and the real-data branch both enter through one-way link data before the TDI stage. WDM event clustering, event ranking, and zeta-WDM glitch discrimination are downstream time-frequency data products."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.12986v2/fig07_mbhb_snr_rho_event.svg",
+            "caption": "Reference A/E SNR (under the diagonal-channel noise approximation described in the text) versus recovered ρ event \\rho_{\\rm event} and R ρ = ρ event / ρ noise R_{\\rho}=\\rho_{\\rm event}/\\rho_{\\rm noise} for five distance-scaled versions of the same MBHB response. The left axis gives ρ event \\rho_{\\rm event} and the right axis gives R ρ R_{\\rho} . Point labels give the amplitude scale relative to the reference D L = 6230 ​ Mpc D_{L}=6230\\,{\\rm Mpc} source.",
+            "captionLatex": "Reference A/E SNR (under the diagonal-channel noise approximation described in the text) versus recovered $\\rho_{\\rm event}$ and $R_{\\rho}=\\rho_{\\rm event}/\\rho_{\\rm noise}$ for five distance-scaled versions of the same MBHB response. The left axis gives $\\rho_{\\rm event}$ and the right axis gives $R_{\\rho}$ . Point labels give the amplitude scale relative to the reference $D_{L}=6230\\,{\\rm Mpc}$ source."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.12986v2/fig08_ae_coherence_mbhb_noise.svg",
+            "caption": "A/E complex coherence for distance-scaled MBHB events and randomly sampled off-source noise candidates selected with the same event finder. The horizontal axis is the event ranking statistic ρ event \\rho_{\\rm event} and the vertical axis is C AE C_{\\rm AE} . In this controlled sample, the MBHB points remain above C AE ≃ 0.8 C_{\\rm AE}\\simeq 0.8 , while the noise candidates show a broader scatter. Point labels on the MBHB events give the amplitude scale relative to the reference D L = 6230 ​ Mpc D_{L}=6230\\,{\\rm Mpc} source.",
+            "captionLatex": "A/E complex coherence for distance-scaled MBHB events and randomly sampled off-source noise candidates selected with the same event finder. The horizontal axis is the event ranking statistic $\\rho_{\\rm event}$ and the vertical axis is $C_{\\rm AE}$ . In this controlled sample, the MBHB points remain above $C_{\\rm AE}\\simeq 0.8$ , while the noise candidates show a broader scatter. Point labels on the MBHB events give the amplitude scale relative to the reference $D_{L}=6230\\,{\\rm Mpc}$ source."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.12986v2/primary_reconciled.png",
+            "caption": "Time-frequency view of the MBHB and single-link glitch study. Each column is a separate two-day source-plus-noise record. GW signals use their reference amplitudes and glitches use the loud-injection levels in Table 2 . Top: observed A+E power, with each channel normalized by its frequency-wise median over the simulated data period. Middle: each retained candidate’s ranking statistic is assigned to its selected A/E cluster. Bottom: the candidate’s integrated R ζ R_{\\zeta} is assigned to those same clusters. The lower rows show all retained candidates, not only the leader; grey regions contain no selected pixels. These event-level values are constant over each candidate mask and are not pixel-wise statistics or a pixel-wise zeta fraction. The full two-day record is shown from the first nonzero WDM frequency bin to 0.02 ​ Hz 0.02\\,\\mathrm{Hz} ; the search band starts at 10 − 5 ​ Hz 10^{-5}\\,\\mathrm{Hz} . Frequency and colour scales are logarithmic, with common colour limits across the two figures and endpoint colours for values beyond the limits. Plotting code was developed with assistance from OpenAI Codex (GPT-6 Astra).",
+            "captionLatex": "Time-frequency view of the MBHB and single-link glitch study. Each column is a separate two-day source-plus-noise record. GW signals use their reference amplitudes and glitches use the loud-injection levels in Table 2 . Top: observed A+E power, with each channel normalized by its frequency-wise median over the simulated data period. Middle: each retained candidate’s ranking statistic is assigned to its selected A/E cluster. Bottom: the candidate’s integrated $R_{\\zeta}$ is assigned to those same clusters. The lower rows show all retained candidates, not only the leader; grey regions contain no selected pixels. These event-level values are constant over each candidate mask and are not pixel-wise statistics or a pixel-wise zeta fraction. The full two-day record is shown from the first nonzero WDM frequency bin to $0.02\\,\\mathrm{Hz}$ ; the search band starts at $10^{-5}\\,\\mathrm{Hz}$ . Frequency and colour scales are logarithmic, with common colour limits across the two figures and endpoint colours for values beyond the limits. Plotting code was developed with assistance from OpenAI Codex (GPT-6 Astra)."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.12986v2/generic_reconciled.png",
+            "caption": "Full time-frequency view of the generic-burst and associated glitch study. Each column is a separate two-day source-plus-noise record, using the GW reference amplitudes and loud-glitch levels in Table 2 . The rows show observed power, candidate ranking and integrated R ζ R_{\\zeta} , following the definitions and common colour scales of Fig. 4 . All retained candidates are shown; the lower rows assign each event’s scalar statistic to its selected pixels, with grey elsewhere. Plotting code was developed with assistance from OpenAI Codex (GPT-6 Astra).",
+            "captionLatex": "Full time-frequency view of the generic-burst and associated glitch study. Each column is a separate two-day source-plus-noise record, using the GW reference amplitudes and loud-glitch levels in Table 2 . The rows show observed power, candidate ranking and integrated $R_{\\zeta}$ , following the definitions and common colour scales of Fig. 4 . All retained candidates are shown; the lower rows assign each event’s scalar statistic to its selected pixels, with grey elsewhere. Plotting code was developed with assistance from OpenAI Codex (GPT-6 Astra)."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.12986v2/multilink_current.svg",
+            "caption": "Single- and multi-link response comparisons at reference and loud glitch amplitudes. Circles show GW controls, diamonds reference glitches, and squares loud glitches. Both columns report the highest-ranked candidate in each separate injection, using logarithmic axes with shared limits between the upper and lower panels. (a) Other configurations and MBHB controls. (b) The reciprocal pair and simultaneous all-six-link case, which demonstrate a limitation of R ζ R_{\\zeta} alone: their loud injections produce small ratios despite an instrumental origin. The reference six-link trial’s leading candidate has a time-bin-center interval that does not overlap an injected glitch interval, so its ratio must not be interpreted as the injected glitch’s response. The reference cyclic-triplet candidates in (a) have the same qualification; the link-21 timing offset is discussed in the text. Parameters are given in Table 4 . Ratios use background estimates from the observed data. Plotting and validation code was developed with assistance from OpenAI Codex (GPT-6 Astra).",
+            "captionLatex": "Single- and multi-link response comparisons at reference and loud glitch amplitudes. Circles show GW controls, diamonds reference glitches, and squares loud glitches. Both columns report the highest-ranked candidate in each separate injection, using logarithmic axes with shared limits between the upper and lower panels. (a) Other configurations and MBHB controls. (b) The reciprocal pair and simultaneous all-six-link case, which demonstrate a limitation of $R_{\\zeta}$ alone: their loud injections produce small ratios despite an instrumental origin. The reference six-link trial’s leading candidate has a time-bin-center interval that does not overlap an injected glitch interval, so its ratio must not be interpreted as the injected glitch’s response. The reference cyclic-triplet candidates in (a) have the same qualification; the link-21 timing offset is discussed in the text. Parameters are given in Table 4 . Ratios use background estimates from the observed data. Plotting and validation code was developed with assistance from OpenAI Codex (GPT-6 Astra)."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.12986v2/observed_reconstruction.svg",
+            "caption": "Reconstruction of the three simulated MBHBs from raw observed-cluster A/E coefficients, compared with the injected source-only responses. Rows are ordered by increasing mass; columns show A and E. Each panel covers ± 0.008 \\pm 0.008 day around the peak combined source A/E power to resolve the waveform. The comparison uses the original common time coordinate and amplitude, with no fitted rescaling or shift. Metrics in the text use the full time series, not only these displayed intervals. This separate reconstruction study uses known injection windows; it is not a reconstruction of the Sangria candidates. Plotting code was revised with assistance from OpenAI Codex (GPT-6 Astra).",
+            "captionLatex": "Reconstruction of the three simulated MBHBs from raw observed-cluster A/E coefficients, compared with the injected source-only responses. Rows are ordered by increasing mass; columns show A and E. Each panel covers $\\pm 0.008$ day around the peak combined source A/E power to resolve the waveform. The comparison uses the original common time coordinate and amplitude, with no fitted rescaling or shift. Metrics in the text use the full time series, not only these displayed intervals. This separate reconstruction study uses known injection windows; it is not a reconstruction of the Sangria candidates. Plotting code was revised with assistance from OpenAI Codex (GPT-6 Astra)."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.12986v2/precessing_earlier_start_reconstruction.svg",
+            "caption": "Precessing sources and their targeted reconstructions, in increasing mass from top to bottom. Left: maximum of ( A 2 + E 2 ) 1 / 2 (A^{2}+E^{2})^{1/2} for the injected TDI contribution in consecutive 2048-s bins over the entire data stretch; shading marks the enlarged reconstruction window. All three sources include an ongoing inspiral before the observation starts. Center and right: raw source contributions and unfitted reconstructions near the leading candidate over the enlarged reconstruction window; dotted lines mark the original candidate-center interval. TDI amplitudes are in Hz. Plotting code was revised with assistance from OpenAI Codex (GPT-6 Astra).",
+            "captionLatex": "Precessing sources and their targeted reconstructions, in increasing mass from top to bottom. Left: maximum of $(A^{2}+E^{2})^{1/2}$ for the injected TDI contribution in consecutive 2048-s bins over the entire data stretch; shading marks the enlarged reconstruction window. All three sources include an ongoing inspiral before the observation starts. Center and right: raw source contributions and unfitted reconstructions near the leading candidate over the enlarged reconstruction window; dotted lines mark the original candidate-center interval. TDI amplitudes are in Hz. Plotting code was revised with assistance from OpenAI Codex (GPT-6 Astra)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2609.12986v2/fig01_diagram.svg",
+        "thumbnailAlt": "Schematic overview of the cWB-space analysis chain. The simulator branch and the real-data branch both enter through one-way link data before the TDI stage. WDM event clustering, event ranking, and zeta-WDM glitch discrimination are downstream time-frequency data products.",
+        "catchupDate": "2026-11-02"
+      },
+      {
+        "absId": "2609.18337",
+        "title": "Searching for gravitational wave echo with group equivariant neural posterior estimation",
+        "summary": "Current methods for the gravitational-wave (GW) echo searches generally require substantial computational time and resources. Recent advances in group equivariant neural posterior estimation (GNPE) have demonstrated the potential to substantially accelerate posterior inference. In this work, we adopt this framework and train a GNPE model to perform echo searches, significantly improving computational efficiency while maintaining comparable inference accuracy. We apply it to the O4a events and find no significant evidence for the GW echo.",
+        "published": "2026-11-02T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2609.18337",
+        "htmlUrl": "https://arxiv.org/html/2609.18337v3",
+        "authors": [
+          "Jian-Wei Luo",
+          "Yun-Song Piao"
+        ],
+        "categories": [
+          "gr-qc",
+          "astro-ph.IM"
+        ],
+        "catchupDate": "2026-11-02"
+      }
+    ]
+  },
+  "figuresVersion": 2
+}

@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 22,
     "total": 22,
-    "found": 19
+    "found": 21
   },
   "counts": {
     "new": 5,
@@ -135,17 +135,16 @@
             "caption": "(c) Anisotropic log-GRF"
           },
           {
+            "url": "https://arxiv.org/html/2612.12707v1/posterior_marginals_fullrange_log.svg",
+            "caption": "Fig 4: Posterior distributions for a fixed pixel located in the first quadrant of the masked areas shown in Figure 3 . The diffusion model estimates the pixel posterior marginals better than both the VAE and LPI on Perlin and log-Gaussian fields."
+          },
+          {
             "url": "https://arxiv.org/html/2612.12707v1/figures/em_simulation_plots/sim_v15_sample_0000_destarring_sequence_600dpi.png",
             "caption": "Fig 5: Background estimates across EM iterations for one simulated observation: a ground-truth background plus a star taken from DECaPS data. Artifacts and intensity offsets from the misspecified initialization recede over the iterations."
           },
           {
-            "url": "https://arxiv.org/html/2612.12707v1/S6_empirical_motivation.png",
-            "caption": "Fig 7: Four panels show the same 121 × 121 121\\times 121 -pixel cutout around a saturated star, one bright enough to exceed the detector’s capacity in its central pixels. (a) The recorded frame. (b) The Crowdsource PSF model of the star. (c) The difference shows that the PSF model overestimates the core and underestimates the bleed trails. (d) The empirical foreground contains a saturation plateau (a flat core at the detector’s capacity), bleed trails, spikes, and wings.",
-            "captionLatex": "Fig 7: Four panels show the same $121\\times 121$ -pixel cutout around a saturated star, one bright enough to exceed the detector’s capacity in its central pixels. (a) The recorded frame. (b) The Crowdsource PSF model of the star. (c) The difference shows that the PSF model overestimates the core and underestimates the bleed trails. (d) The empirical foreground contains a saturation plateau (a flat core at the detector’s capacity), bleed trails, spikes, and wings."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.12707v1/n14_v6_iter73_visual_strip.png",
-            "caption": "Fig 8: Background estimate progression for a highly structured filamentary background, with the original frame on the left. At each iteration, we fit the amortized posterior in the E-step and then update background estimates during the M-step."
+            "url": "https://arxiv.org/html/2612.12707v1/em_multiseed_combined_bands.svg",
+            "caption": "Fig 6: EM-loop convergence under controlled misspecification: median background level (left; dashed = ground truth) and Wasserstein distance to the ground-truth distribution (right). Lines are means over five seeds; bands are 95% intervals. Despite initial misspecification, the inferred background converges to the ground truth."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2612.12707v1/figures/introduction/lobster2_600dpi.jpg",
@@ -296,6 +295,10 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2612.13643v1/system_block_diagram.svg",
+            "caption": ": The block diagram of the High-Z experiment. The First-Stage Receiver contains the Low Noise Amplifier (LNA) and the calibration system. The Receiver connects via a 61-m coaxial transmission line to the Digital Spectrometer which reads out the signal using an FFT spectrometer."
+          },
+          {
             "url": "https://arxiv.org/html/2612.13643v1/antenna4_at_LDL.png",
             "caption": "(a) Antenna 4 at Lunar Dry Lake."
           },
@@ -325,14 +328,10 @@
             "url": "https://arxiv.org/html/2612.13643v1/figures/radial_smith_23Nov26.png",
             "caption": "(b) Complex amplitude reflection coefficients from 1 1 – 20 ​ MHz 20~\\mathrm{MHz} .",
             "captionLatex": "(b) Complex amplitude reflection coefficients from $1$ – $20~\\mathrm{MHz}$ ."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.13643v1/figures/noisediode_enr_2.png",
-            "caption": "(a)"
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2612.13643v1/antenna4_at_LDL.png",
-        "thumbnailAlt": "(a) Antenna 4 at Lunar Dry Lake.",
+        "thumbnailUrl": "https://arxiv.org/html/2612.13643v1/system_block_diagram.svg",
+        "thumbnailAlt": ": The block diagram of the High-Z experiment. The First-Stage Receiver contains the Low Noise Amplifier (LNA) and the calibration system. The Receiver connects via a 61-m coaxial transmission line to the Digital Spectrometer which reads out the signal using an FFT spectrometer.",
         "catchupDate": "2026-12-09"
       }
     ],
@@ -354,7 +353,31 @@
           "astro-ph.HE",
           "astro-ph.IM"
         ],
-        "catchupDate": "2026-12-09"
+        "catchupDate": "2026-12-09",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.08254v1/Densities_Both.svg",
+            "caption": ": Density distributions of undergraduate marks for women and men Physics students at UCM. Vertical solid lines indicate the median of each distribution, and horizontal dashed lines represent the 25th–75th percentile range for each gender."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.08254v1/Densities_Females_UCMySEA_updated.svg",
+            "caption": ": Distribution of undergraduate marks for women and men. The colored distributions (as indicated in the legend) represent final undergraduate marks for UCM Physics undergraduates, PhD-holding astronomers from the SEA, and RyC fellows. Vertical solid lines indicate the median of each distribution, and horizontal dashed lines represent the interquartile range (IQR; 25th–75th percentiles)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.08254v1/Bayesian_bootstrap_forest_plot.svg",
+            "caption": ": Posterior mean differences in undergraduate marks for different cohorts, women and men, within-gender cohort comparisons, and differences of differences between genders. Points represent the posterior mean estimates, while the horizontal lines indicate the corresponding 95% highest-density intervals (HDIs). Light-gray bands show the regions of practical equivalence (ROPE). Blue intervals exclude zero, whereas red intervals include zero, indicating that the data remain compatible with no difference. Positive values indicate higher marks for the first group in each comparison."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.08254v1/FirstPublications_by_PhD_VsUndergradMark_hist.svg",
+            "caption": ": First-author publications by the end of the PhD versus undergraduate marks for SEA members. Data points are color-coded by gender, as indicated in the legend, with triangles denoting RyC fellows. A jitter function was applied to both axes to reduce overlap between data points. The top and right marginal panels show the distributions of first-author publications and undergraduate marks, respectively, with dashed curves indicating the RyC group."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.08254v1/FirstPublicationsVsUndergradMark_hist.svg",
+            "caption": ": First-author publications at the time of the survey versus undergraduate marks for SEA members. Colors and symbols follow the same notation as in Fig. 4 ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.08254v1/Densities_Both.svg",
+        "thumbnailAlt": ": Density distributions of undergraduate marks for women and men Physics students at UCM. Vertical solid lines indicate the median of each distribution, and horizontal dashed lines represent the 25th–75th percentile range for each gender."
       },
       {
         "absId": "2612.11793",
@@ -521,6 +544,23 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2612.12077v1/phase_warp_example.svg",
+            "caption": "Top: Warped phase as a function of the original phase for several values of the warping strength w w ; larger values of w w result in stronger phase distortion. Middle: An example Cepheid light curve in the original and warped phase domains. Bottom: Amplitudes of the i i th-order Fourier harmonics for a typical fundamental-mode Cepheid light curve with (red) and without (blue) phase warping.",
+            "captionLatex": "Top: Warped phase as a function of the original phase for several values of the warping strength $w$ ; larger values of $w$ result in stronger phase distortion. Middle: An example Cepheid light curve in the original and warped phase domains. Bottom: Amplitudes of the $i$ th-order Fourier harmonics for a typical fundamental-mode Cepheid light curve with (red) and without (blue) phase warping."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.12077v1/rvpuls_0227_warp.svg",
+            "caption": "Top panels: Comparison of radial velocity curve fits using a phase-warped sixth-order Fourier series (left) and a standard thirteenth-order Fourier series (right). Both fits yield similar residual standard deviations, but the phase-warped fit is considerably smoother, as shown in the insets. Bottom panels: As above but for a smaller number of observations. Fits obtained using a phase-warped third-order Fourier series (1), a standard fifth-order Fourier series (2), Gaussian process regression (3), and B-spline fitting (4). For the latter two methods, the results depend on the adopted model parameters, but obtaining a smooth and accurate representation of the RV curve without overfitting is generally difficult."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.12077v1/lcpuls_ex1_warp.svg",
+            "caption": "Examples of Fourier series fits to light curves with (left panels) and without (right panels) phase warping. In many cases, the number of free parameters is reduced by more than a factor of two. The improvement is less pronounced for light curves with bumps near the middle of the descending branch (last row), unless the phase warping function is modified (see Appendix B )."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.12077v1/hist_nrank_F.svg",
+            "caption": "Results for fundamental-mode Cepheids. Top: Comparison of the Fourier orders selected with and without phase warping (left), their ratio (middle), and the ratio of the resulting residual standard deviations (right). Bottom: Examples of substantial reductions in Fourier order, where sparse sampling or gaps in phase coverage lead to slight overfitting when the BIC selects the Fourier order without phase warping."
+          },
+          {
             "url": "https://arxiv.org/html/2612.12077v1/f21_vs_warp.png",
             "caption": "Comparison of phase-warping and Fourier decomposition parameters. Left: Warping strength w w versus Fourier amplitude ratio R 21 R_{21} . Right: Reference warping phase ϕ w \\phi_{w} versus Fourier phase difference ϕ 21 \\phi_{21} .",
             "captionLatex": "Comparison of phase-warping and Fourier decomposition parameters. Left: Warping strength $w$ versus Fourier amplitude ratio $R_{21}$ . Right: Reference warping phase $\\phi_{w}$ versus Fourier phase difference $\\phi_{21}$ ."
@@ -530,13 +570,18 @@
             "caption": "Example of performance of warped-phase Fourier fitting using only one harmonic for first twelve fundamental-mode Cepheids from the OGLE-IV catalog. In most cases the model is sufficient to describe the variability. Larger deviations are present only for bump Cepheids."
           },
           {
-            "url": "https://arxiv.org/html/2612.12077v1/f31_vs_warp.png",
-            "caption": "Comparison of phase-warping and Fourier decomposition parameters. Left: Warping strength w w versus Fourier amplitude ratio R 31 R_{31} . Right: Reference warping phase ϕ w \\phi_{w} versus Fourier phase difference ϕ 31 \\phi_{31} .",
-            "captionLatex": "Comparison of phase-warping and Fourier decomposition parameters. Left: Warping strength $w$ versus Fourier amplitude ratio $R_{31}$ . Right: Reference warping phase $\\phi_{w}$ versus Fourier phase difference $\\phi_{31}$ ."
+            "url": "https://arxiv.org/html/2612.12077v1/phase_2warp_example.svg",
+            "caption": "Top: Double-warped phase as a function of the original phase for several values of the warping strength w w (left), and an example light curve in the original and double-warped phase domains (right). Bottom: The same light curve as in the bottom panels of Fig. 3 , but fitted in the double-warped phase domain.",
+            "captionLatex": "Top: Double-warped phase as a function of the original phase for several values of the warping strength $w$ (left), and an example light curve in the original and double-warped phase domains (right). Bottom: The same light curve as in the bottom panels of Fig. 3 , but fitted in the double-warped phase domain."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.12077v1/period_vs_warp.svg",
+            "caption": "Dependence of phase-warping parameters (top) and Fourier decomposition parameters (bottom) on the pulsation period and mode of classical Cepheids. Note that R 21 R_{21} is defined only for one 2O Cepheid, while w w is defined for all of them. The overlapping for ϕ 21 \\phi_{21} is also higher than for ϕ w \\phi_{w} .",
+            "captionLatex": "Dependence of phase-warping parameters (top) and Fourier decomposition parameters (bottom) on the pulsation period and mode of classical Cepheids. Note that $R_{21}$ is defined only for one 2O Cepheid, while $w$ is defined for all of them. The overlapping for $\\phi_{21}$ is also higher than for $\\phi_{w}$ ."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2612.12077v1/f21_vs_warp.png",
-        "thumbnailAlt": "Comparison of phase-warping and Fourier decomposition parameters. Left: Warping strength w w versus Fourier amplitude ratio R 21 R_{21} . Right: Reference warping phase ϕ w \\phi_{w} versus Fourier phase difference ϕ 21 \\phi_{21} .",
+        "thumbnailUrl": "https://arxiv.org/html/2612.12077v1/phase_warp_example.svg",
+        "thumbnailAlt": "Top: Warped phase as a function of the original phase for several values of the warping strength w w ; larger values of w w result in stronger phase distortion. Middle: An example Cepheid light curve in the original and warped phase domains. Bottom: Amplitudes of the i i th-order Fourier harmonics f",
         "catchupDate": "2026-12-09"
       },
       {
@@ -722,14 +767,38 @@
             "captionLatex": "Dwarf galaxies of the LG recovered by GetGaia with Gaia DR4, in Galactic coordinates (Aitoff projection). Symbols indicate the morphological type ( McConnachie, 2012 ) ; the galaxies discovered after that compilation, none of which has detected H i ( Pace, 2025 ) , are shown as dSphs. Colors show the systemic $v_{\\rm los}$ in the Galactic standard of rest (white symbols have no $v_{\\rm los}$ ), and lines the PM of each galaxy, both after subtracting the motion of the Sun. The length of the lines is proportional to the tangential velocity, and the shaded areas enclose its $1\\sigma$ uncertainty; the PM is not drawn where this uncertainty exceeds $200\\,{\\rm km\\,s^{-1}}$ . The hatched band marks the disk of the MW ( $|b| ( Astropy Collaboration et al., 2022 ) : $(12.9,245.6,7.8)\\,{\\rm km\\,s^{-1}}$ at $8.12$ kpc from the Galactic center ( GRAVITY Collaboration et al., 2018 ; Drimmel & Poggio, 2018 ) ."
           },
           {
+            "url": "https://arxiv.org/html/2612.13680v1/systemic_pm.svg",
+            "caption": "Systemic PMs of the LG dwarf galaxies derived with GetGaia from Gaia DR4, μ α ∗ \\mu_{\\alpha*} (left) and μ δ \\mu_{\\delta} (right), against the literature values of the Local Volume Database ( Pace, 2025 ) . The error bars, smaller than the symbols in most cases, include the statistical and the systematic uncertainties of both measurements. Filled and open symbols show the runs with and without v los v_{\\rm los} in the membership model.",
+            "captionLatex": "Systemic PMs of the LG dwarf galaxies derived with GetGaia from Gaia DR4, $\\mu_{\\alpha*}$ (left) and $\\mu_{\\delta}$ (right), against the literature values of the Local Volume Database ( Pace, 2025 ) . The error bars, smaller than the symbols in most cases, include the statistical and the systematic uncertainties of both measurements. Filled and open symbols show the runs with and without $v_{\\rm los}$ in the membership model."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13680v1/systemic_pulls.svg",
+            "caption": "Differences between our systemic PMs and the literature values ( Pace, 2025 ) , in units of the combined errors. Ellipses show the 1 ​ σ 1\\sigma contour of the combined covariance of each galaxy (ours, statistical and systematic, plus the total literature errors). In these units they have unit size, and their orientation shows the correlation between the two components. The dashed circle marks the 2 ​ σ 2\\sigma bound, which encloses 86% of a two-dimensional Gaussian. Histograms show each component (values beyond the range are in the outer bins). The galaxies outside this circle are labeled; the other ellipses are fainter. Symbols as in Fig. 2 .",
+            "captionLatex": "Differences between our systemic PMs and the literature values ( Pace, 2025 ) , in units of the combined errors. Ellipses show the $1\\sigma$ contour of the combined covariance of each galaxy (ours, statistical and systematic, plus the total literature errors). In these units they have unit size, and their orientation shows the correlation between the two components. The dashed circle marks the $2\\sigma$ bound, which encloses 86% of a two-dimensional Gaussian. Histograms show each component (values beyond the range are in the outer bins). The galaxies outside this circle are labeled; the other ellipses are fainter. Symbols as in Fig. 2 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13680v1/systemic_errors.svg",
+            "caption": "Uncertainties of the systemic PMs (quadratic mean of the two components) against the literature ones (left), and against those obtained from Gaia DR3 with the same code ( del Pino, 2026 , right;) . Blue and orange symbols show the statistical and the total errors on both axes. The total literature errors are those used in the comparison of the PMs (see text). The galaxies above the line in the left panel were measured with HST relative to background galaxies, or with VLBI."
+          },
+          {
             "url": "https://arxiv.org/html/2612.13680v1/sample.png",
             "caption": "Spatial distribution of the GetGaia DR4 member stars of the eight classical dSphs. The orange map shows the surface density of the members whose v los v_{\\rm los} we use (pixels of 2 ​ ′ 2\\arcmin ; points where one holds fewer than three). Dark contours show the surface density of all the member stars, at 8, 20, 40 and 70% of its maximum, and dashed ellipses the half-light radius. Blue arrows show the direction of the systemic motion in the plane of the sky, after subtracting the motion of the Sun (as in Fig. 1 ). Their length is proportional to the tangential velocity, v t v_{\\rm t} (given in each panel), with the same scale in all of them ( 250 ​ km ​ s − 1 250\\,{\\rm km\\,s^{-1}} for half the width of a panel). North is up and east is to the left.",
             "captionLatex": "Spatial distribution of the GetGaia DR4 member stars of the eight classical dSphs. The orange map shows the surface density of the members whose $v_{\\rm los}$ we use (pixels of $2\\arcmin$ ; points where one holds fewer than three). Dark contours show the surface density of all the member stars, at 8, 20, 40 and 70% of its maximum, and dashed ellipses the half-light radius. Blue arrows show the direction of the systemic motion in the plane of the sky, after subtracting the motion of the Sun (as in Fig. 1 ). Their length is proportional to the tangential velocity, $v_{\\rm t}$ (given in each panel), with the same scale in all of them ( $250\\,{\\rm km\\,s^{-1}}$ for half the width of a panel). North is up and east is to the left."
           },
           {
-            "url": "https://arxiv.org/html/2612.13680v1/maps.png",
-            "caption": "Two-dimensional maps of the three velocity dispersions, of the total dispersion, σ tot \\sigma_{\\rm tot} (their quadratic mean, shown where the three are measured), and of β POS \\beta_{\\rm POS} for Fornax (top), Sculptor (middle), and Ursa Minor (bottom). The four dispersion maps of each galaxy share the same range of values, which covers their central 95% and is given in the color bar of the fourth one. In Fornax, the open circles mark its globular clusters ( Wenger et al., 2000 , positions from SIMBAD;) , and the diamond marks the shell found by Coleman et al. (2004) . The circles in the lower right corner show the FWHM of the narrowest (solid line) and of the widest (dotted line) kernel of each map. Thin contours show the surface density of member stars, and the dashed ellipse the half-light radius. North is up and east is to the left.",
-            "captionLatex": "Two-dimensional maps of the three velocity dispersions, of the total dispersion, $\\sigma_{\\rm tot}$ (their quadratic mean, shown where the three are measured), and of $\\beta_{\\rm POS}$ for Fornax (top), Sculptor (middle), and Ursa Minor (bottom). The four dispersion maps of each galaxy share the same range of values, which covers their central 95% and is given in the color bar of the fourth one. In Fornax, the open circles mark its globular clusters ( Wenger et al., 2000 , positions from SIMBAD;) , and the diamond marks the shell found by Coleman et al. (2004) . The circles in the lower right corner show the FWHM of the narrowest (solid line) and of the widest (dotted line) kernel of each map. Thin contours show the surface density of member stars, and the dashed ellipse the half-light radius. North is up and east is to the left."
+            "url": "https://arxiv.org/html/2612.13680v1/profiles_data.svg",
+            "caption": "Velocity dispersion profiles of the eight galaxies, from the Gaia DR4 PMs ( σ R \\sigma_{R} , circles; σ T \\sigma_{T} , squares) and from the literature v los v_{\\rm los} ( σ los \\sigma_{\\rm los} , triangles). Symbols show the dispersions measured in annuli of equal information. Thick lines show the continuous profiles (posterior mean), with a shading that follows the density of the posterior out to its central 95% and thin lines that enclose its central 68%, over the radial range covered by the data of each component. Both the annuli and the profiles are fitted to the individual stars. The PM components are only shown for the galaxies with at least five effective stars in PM, with the scale in μ \\mu as yr -1 on the right-hand axes.",
+            "captionLatex": "Velocity dispersion profiles of the eight galaxies, from the Gaia DR4 PMs ( $\\sigma_{R}$ , circles; $\\sigma_{T}$ , squares) and from the literature $v_{\\rm los}$ ( $\\sigma_{\\rm los}$ , triangles). Symbols show the dispersions measured in annuli of equal information. Thick lines show the continuous profiles (posterior mean), with a shading that follows the density of the posterior out to its central 95% and thin lines that enclose its central 68%, over the radial range covered by the data of each component. Both the annuli and the profiles are fitted to the individual stars. The PM components are only shown for the galaxies with at least five effective stars in PM, with the scale in $\\mu$ as yr -1 on the right-hand axes."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13680v1/anisotropy_data.svg",
+            "caption": "Velocity anisotropy of the five galaxies with measured PM dispersions. Upper panels: projected anisotropy, β POS = 1 − σ T 2 / σ R 2 \\beta_{\\rm POS}=1-\\sigma_{T}^{2}/\\sigma_{R}^{2} (orange). The shaded bands (as in Fig. 6 ) and the points show the continuous profiles and the annuli, respectively. For Sextans, the points show the global values, and the horizontal bars the radial range covered by its PM sample. Lower panels: anisotropy derived from the three velocity components, β 3 ​ D \\beta_{\\rm 3D} (Eq. 4 ; blue). The vertical axes are linear in β / ( 2 − β ) \\beta/(2-\\beta) , so that radial and tangential anisotropies of the same strength lie at the same distance from zero.",
+            "captionLatex": "Velocity anisotropy of the five galaxies with measured PM dispersions. Upper panels: projected anisotropy, $\\beta_{\\rm POS}=1-\\sigma_{T}^{2}/\\sigma_{R}^{2}$ (orange). The shaded bands (as in Fig. 6 ) and the points show the continuous profiles and the annuli, respectively. For Sextans, the points show the global values, and the horizontal bars the radial range covered by its PM sample. Lower panels: anisotropy derived from the three velocity components, $\\beta_{\\rm 3D}$ (Eq. 4 ; blue). The vertical axes are linear in $\\beta/(2-\\beta)$ , so that radial and tangential anisotropies of the same strength lie at the same distance from zero."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13680v1/axes_profiles.svg",
+            "caption": "Dispersions of the PMs along the major axis (diamonds) and the minor axis (triangles) of Fornax, Sculptor, Ursa Minor, and Draco, with annuli and continuous profiles as in Fig. 6 . The open squares show the HST PM dispersions of Vitral et al. (2024) ; Vitral et al. (2026) in fields at fixed position angles, converted with our distances and colored by the axis that each component follows. The right-hand axes are in μ \\mu as yr -1 .",
+            "captionLatex": "Dispersions of the PMs along the major axis (diamonds) and the minor axis (triangles) of Fornax, Sculptor, Ursa Minor, and Draco, with annuli and continuous profiles as in Fig. 6 . The open squares show the HST PM dispersions of Vitral et al. (2024) ; Vitral et al. (2026) in fields at fixed position angles, converted with our distances and colored by the axis that each component follows. The right-hand axes are in $\\mu$ as yr -1 ."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2612.13680v1/systemic_sky.png",
@@ -753,13 +822,47 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2612.13688v1/residual_snr_scatter.png",
-            "caption": "Residual SNR at the reference redshift z = 1 z=1 obtained at the best-fit parameters found in our PE runs for 240 MBHBs. We only display the templates IMRPhenomXHM and SEOBNRv5HM compared to NRHybSur3dq8 injections. Rows show different waveform models and columns show the different masses M = [ 10 5 , 10 6 , 10 7 ] ​ M ⊙ M=[10^{5},10^{6},10^{7}]{\\,\\rm M}_{\\odot} . The level of residual is color-coded. The axes show the mass ratio q q and primary aligned spin component χ 1 \\chi_{1} . Other parameters, χ 2 \\chi_{2} and orientation parameters, are randomized in the set.",
-            "captionLatex": "Residual SNR at the reference redshift $z=1$ obtained at the best-fit parameters found in our PE runs for 240 MBHBs. We only display the templates IMRPhenomXHM and SEOBNRv5HM compared to NRHybSur3dq8 injections. Rows show different waveform models and columns show the different masses $M=[10^{5},10^{6},10^{7}]{\\,\\rm M}_{\\odot}$ . The level of residual is color-coded. The axes show the mass ratio $q$ and primary aligned spin component $\\chi_{1}$ . Other parameters, $\\chi_{2}$ and orientation parameters, are randomized in the set."
+            "url": "https://arxiv.org/html/2612.13688v1/contours_M1e5_phenomxhm_vs_nrsur.svg",
+            "caption": "Example of Bayesian contours for the source described in Sec. IV.1 , using IMRPhenomXHM templates against NRHybSur3dq8 injections in the settings described in Sec. IV.1 . The left panels show the parameters ( ℳ c , q ) (\\mathcal{M}_{c},q) adn the right panels the LISA-frame sky position ( λ L , β L ) (\\lambda_{L},\\beta_{L}) . The two rows show the contours for different redshifts and SNRs in our successive runs.The black cross is the true value of the injected parameters, and the grey square is the reflected sky position given by ( 18 ). The total mass is M = 10 5 ​ M ⊙ M=10^{5}{\\,\\rm M}_{\\odot} .",
+            "captionLatex": "Example of Bayesian contours for the source described in Sec. IV.1 , using IMRPhenomXHM templates against NRHybSur3dq8 injections in the settings described in Sec. IV.1 . The left panels show the parameters $(\\mathcal{M}_{c},q)$ adn the right panels the LISA-frame sky position $(\\lambda_{L},\\beta_{L})$ . The two rows show the contours for different redshifts and SNRs in our successive runs.The black cross is the true value of the injected parameters, and the grey square is the reflected sky position given by ( 18 ). The total mass is $M=10^{5}{\\,\\rm M}_{\\odot}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13688v1/contours_M1e6_phenomxhm_vs_nrsur.svg",
+            "caption": "Identical to Fig. 1 , but with M = 10 6 ​ M ⊙ M=10^{6}{\\,\\rm M}_{\\odot} .",
+            "captionLatex": "Identical to Fig. 1 , but with $M=10^{6}{\\,\\rm M}_{\\odot}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13688v1/contours_M1e7_phenomxhm_vs_nrsur.svg",
+            "caption": "Identical to Fig. 1 , but with M = 10 7 ​ M ⊙ M=10^{7}{\\,\\rm M}_{\\odot} .",
+            "captionLatex": "Identical to Fig. 1 , but with $M=10^{7}{\\,\\rm M}_{\\odot}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13688v1/illustration_multimodal_bias.svg",
+            "caption": "Schematic representation of the interplay between waveform systematics and multimodality, with a primary and secondary modes as the full and dashed vertical lines. The blue and red curves represent the likelihood in the absence and in the presence of waveform errors; red shows shifted peaks but also a reversal of the hierarchy between modes. Posteriors can end up peaked on the wrong mode, sometimes in situations where it was penalized enough to not be present in the original blue case (and was invisible to a sampler)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13688v1/mbhb_tdi_fd_example_residuals.svg",
+            "caption": "Residuals left by the waveform inaccuracy, for our example system in the FD setting. Injections are NRHybSur3dq8 , templates are IMRPhenomXHM evaluated at the best-fit parameters 𝜽 bf \\bm{\\theta}_{\\rm bf} , for M = [ 10 5 , 10 6 , 10 7 ] ​ M ⊙ M=[10^{5},10^{6},10^{7}]{\\,\\rm M}_{\\odot} in the three panels. We show the TDI signal in the A channel, noise-weighted according to ( 25 ) (we only show TDIA, TDIE being similar). The full black line shows the TDI signal, and the dashed grey is the residual. Colored lines show the same signals and residuals decomposed in different ( ℓ , m ) (\\ell,m) harmonics.",
+            "captionLatex": "Residuals left by the waveform inaccuracy, for our example system in the FD setting. Injections are NRHybSur3dq8 , templates are IMRPhenomXHM evaluated at the best-fit parameters $\\bm{\\theta}_{\\rm bf}$ , for $M=[10^{5},10^{6},10^{7}]{\\,\\rm M}_{\\odot}$ in the three panels. We show the TDI signal in the A channel, noise-weighted according to ( 25 ) (we only show TDIA, TDIE being similar). The full black line shows the TDI signal, and the dashed grey is the residual. Colored lines show the same signals and residuals decomposed in different $(\\ell,m)$ harmonics."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13688v1/violin_xhm_M1e5.svg",
+            "caption": "PE biases and estimated biases: we show the 1D marginal posteriors from PE (in blue), the Cutler-Vallisneri estimation of the biases (in red), and the direct optimization Nelder-Mead biases (in green). See Sec. III.3.3 for a description of CV and NM biases. The three panels correspond to the total masses M = [ 10 5 , 10 6 , 10 7 ] ​ M ⊙ M=[10^{5},10^{6},10^{7}]{\\,\\rm M}_{\\odot} . Templates are IMRPhenomXHM and injections are NRHybSur3dq8 .",
+            "captionLatex": "PE biases and estimated biases: we show the 1D marginal posteriors from PE (in blue), the Cutler-Vallisneri estimation of the biases (in red), and the direct optimization Nelder-Mead biases (in green). See Sec. III.3.3 for a description of CV and NM biases. The three panels correspond to the total masses $M=[10^{5},10^{6},10^{7}]{\\,\\rm M}_{\\odot}$ . Templates are IMRPhenomXHM and injections are NRHybSur3dq8 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13688v1/set_snr_histogram.svg",
+            "caption": "Histogram of the total SNR in the TDI channels A , E A,E , in black, for the injections in our set of 240 MBHBs, with M = [ 10 5 , 10 6 , 10 7 ] ​ M ⊙ M=[10^{5},10^{6},10^{7}]{\\,\\rm M}_{\\odot} in the three panels. Individual harmonic SNRs for the modes [ ( 2 , 2 ) , ( 2 , 1 ) , ( 3 , 3 ) , ( 4 , 4 ) ] [(2,2),(2,1),(3,3),(4,4)] are shown in colors.",
+            "captionLatex": "Histogram of the total SNR in the TDI channels $A,E$ , in black, for the injections in our set of 240 MBHBs, with $M=[10^{5},10^{6},10^{7}]{\\,\\rm M}_{\\odot}$ in the three panels. Individual harmonic SNRs for the modes $[(2,2),(2,1),(3,3),(4,4)]$ are shown in colors."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.13688v1/set_mismatch_histogram.svg",
+            "caption": "Histogram of the mismatches computed across our set of 240 MBHBs according to ( 39 ), comparing the templates IMRPhenomXHM , SEOBNRv5HM , SEOBNRv4HM and IMRPhenomHM to the NRHybSur3dq8 injections taken as reference. The three panels show the result for M = [ 10 5 , 10 6 , 10 7 ] ​ M ⊙ M=[10^{5},10^{6},10^{7}]{\\,\\rm M}_{\\odot} .",
+            "captionLatex": "Histogram of the mismatches computed across our set of 240 MBHBs according to ( 39 ), comparing the templates IMRPhenomXHM , SEOBNRv5HM , SEOBNRv4HM and IMRPhenomHM to the NRHybSur3dq8 injections taken as reference. The three panels show the result for $M=[10^{5},10^{6},10^{7}]{\\,\\rm M}_{\\odot}$ ."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2612.13688v1/residual_snr_scatter.png",
-        "thumbnailAlt": "Residual SNR at the reference redshift z = 1 z=1 obtained at the best-fit parameters found in our PE runs for 240 MBHBs. We only display the templates IMRPhenomXHM and SEOBNRv5HM compared to NRHybSur3dq8 injections. Rows show different waveform models and columns show the different masses M = [ 10 5",
+        "thumbnailUrl": "https://arxiv.org/html/2612.13688v1/contours_M1e5_phenomxhm_vs_nrsur.svg",
+        "thumbnailAlt": "Example of Bayesian contours for the source described in Sec. IV.1 , using IMRPhenomXHM templates against NRHybSur3dq8 injections in the settings described in Sec. IV.1 . The left panels show the parameters ( ℳ c , q ) (\\mathcal{M}_{c},q) adn the right panels the LISA-frame sky position ( λ L , β L ",
         "catchupDate": "2026-12-09"
       }
     ],
@@ -796,6 +899,32 @@
           {
             "url": "https://arxiv.org/html/2510.26239v3/track_step_1.png",
             "caption": "Directional reconstruction on a fully contained track. Left: original track with barycenter and main axis. Center: interaction point selection along the main axis. Right: weighted points used for estimating the initial direction."
+          },
+          {
+            "url": "https://arxiv.org/html/2510.26239v3/Measured_Energy_distribution.svg",
+            "caption": "Selected distributions used in the angular analysis. Left: electron energy on the nominal light scale. Center: intrinsic angular spread from the continuous-spectrum collimated-beta simulation. Right: measured track angles after event selection. The panels show frequencies in the displayed bins."
+          },
+          {
+            "url": "https://arxiv.org/html/2510.26239v3/angular_comparison.svg",
+            "caption": "He/CF 4 60/40 angular widths from Richardson–Lucy deconvolution and quadratic subtraction on the same full angular interval. Richardson–Lucy vertical bars show statistical bootstrap intervals; horizontal spans denote nominal energy selections, not energy-resolution uncertainties."
+          },
+          {
+            "url": "https://arxiv.org/html/2510.26239v3/Angular_resolution_RMS.svg",
+            "caption": "Left: σ quad \\sigma_{\\rm quad} from quadratic subtraction of the measured and intrinsic sample variances, with symmetric propagated statistical errors. Right: Gaussian modulation estimate derived from RL widths on [ − 100 ∘ , 100 ∘ ] [-100^{\\circ},100^{\\circ}] , with symmetric errors propagated from the bootstrap width errors as described in the text. These panels use different angular-width estimators. Horizontal bars span the nominal electron-energy selections 10–15, 15–20, 20–30, 30–40, and 40–60 keV; they are not energy-resolution uncertainties.",
+            "captionLatex": "Left: $\\sigma_{\\rm quad}$ from quadratic subtraction of the measured and intrinsic sample variances, with symmetric propagated statistical errors. Right: Gaussian modulation estimate derived from RL widths on $[-100^{\\circ},100^{\\circ}]$ , with symmetric errors propagated from the bootstrap width errors as described in the text. These panels use different angular-width estimators. Horizontal bars span the nominal electron-energy selections 10–15, 15–20, 20–30, 30–40, and 40–60 keV; they are not energy-resolution uncertainties."
+          },
+          {
+            "url": "https://arxiv.org/html/2510.26239v3/efficiency_geometry.svg",
+            "caption": "Central section of the 10 cm gas cube with 2 cm aluminum shielding, a 10.6 mm open entrance bore, and no entrance foil. Photons enter normal to the aperture plane."
+          },
+          {
+            "url": "https://arxiv.org/html/2510.26239v3/Efficiency.svg",
+            "caption": "Simulated photoelectric efficiency in the displayed photon-energy intervals. Horizontal bars denote the interval spans. Optical and reconstruction acceptance is excluded."
+          },
+          {
+            "url": "https://arxiv.org/html/2510.26239v3/fom_comparison.svg",
+            "caption": "Preliminary figure of merit μ AR ​ ϵ \\mu_{\\rm AR}\\sqrt{\\epsilon} for the tested gas mixtures, compared with IXPE GPD values from ixpeobssim [ 29 ] . The comparison is indicative: our modulation is inferred from angular resolution, not measured with polarized X-rays. The nominal beta-energy selections and photon-energy intervals remain distinct.",
+            "captionLatex": "Preliminary figure of merit $\\mu_{\\rm AR}\\sqrt{\\epsilon}$ for the tested gas mixtures, compared with IXPE GPD values from ixpeobssim [ 29 ] . The comparison is indicative: our modulation is inferred from angular resolution, not measured with polarized X-rays. The nominal beta-energy selections and photon-energy intervals remain distinct."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2510.26239v3/detector_schematic.png",
@@ -832,13 +961,34 @@
             "captionLatex": "Solar-electric Oberth maneuver of the optimised 25-year direct-drive design for one ton of scientific payload. a , Trajectory from commercial launch through aphelion and perihelion to the Jupiter gravity assist. The arrows show the thrust of the learned steering, with lines whose length is proportional to its magnitude and heads of fixed size. b , Power supplied to the thrusters and thrust, cumulative velocity increment $\\Delta v$ and specific orbital energy against time after launch. c , Specific orbital energy against cumulative velocity increment; the slope is the component of the velocity along the thrust direction. The solid grey line marks the specific orbital energy of Voyager 1, whose current velocity is $3.6~\\mathrm{AU\\,year^{-1}}$ Brandt et al. (2022) . The spacecraft coasts at $9.0~\\mathrm{AU\\,year^{-1}}$ , with 6.3 times this energy. The dashed grey curve is an idealised low-thrust outward spiral with the same initial specific orbital energy and velocity increment, which ends at the threshold of Solar System escape (see Supplementary Section S5.2 )."
           },
           {
+            "url": "https://arxiv.org/html/2608.11113v2/Fig3_temperature_perihelion.svg",
+            "caption": "Effect of cell temperature and perihelion distance on the specific power maturation factor ℳ \\mathcal{M} . Each curve shows the ℳ \\mathcal{M} required with a fixed maximum cell temperature T max T_{\\max} (a) or a fixed perihelion r SOM r_{\\mathrm{SOM}} (b), with the other optimised freely. The ℳ \\mathcal{M} axis is logarithmic: equal vertical distances are equal relative changes. The designs are re-optimised with these constraints. Each point is the lowest ℳ \\mathcal{M} found in at least three runs of its design (see Methods, Optimisation Runs and Reproducibility). All designs carry one ton of scientific payload to 200 AU. A higher T max T_{\\max} and a lower r SOM r_{\\mathrm{SOM}} both strengthen the Oberth maneuver. This lowers the requirement especially with direct drive, while designs with conventional power processing are less affected but require a higher ℳ \\mathcal{M} throughout.",
+            "captionLatex": "Effect of cell temperature and perihelion distance on the specific power maturation factor $\\mathcal{M}$ . Each curve shows the $\\mathcal{M}$ required with a fixed maximum cell temperature $T_{\\max}$ (a) or a fixed perihelion $r_{\\mathrm{SOM}}$ (b), with the other optimised freely. The $\\mathcal{M}$ axis is logarithmic: equal vertical distances are equal relative changes. The designs are re-optimised with these constraints. Each point is the lowest $\\mathcal{M}$ found in at least three runs of its design (see Methods, Optimisation Runs and Reproducibility). All designs carry one ton of scientific payload to 200 AU. A higher $T_{\\max}$ and a lower $r_{\\mathrm{SOM}}$ both strengthen the Oberth maneuver. This lowers the requirement especially with direct drive, while designs with conventional power processing are less affected but require a higher $\\mathcal{M}$ throughout."
+          },
+          {
             "url": "https://arxiv.org/html/2608.11113v2/Fig4_requirement.png",
             "caption": "Specific power required for one ton of scientific payload to reach 200 AU. All axes except flight time are logarithmic: equal distances are equal relative changes. a , Specific power maturation factor ℳ \\mathcal{M} , by which the specific powers of the reference hardware must be multiplied (i.e., matured), plotted against flight time. The resolution of the optimisation (about 2 %; see Methods, Optimisation Runs and Reproducibility) is smaller than the symbols. b , Flight time with the Jupiter gravity assist (Eq. ( 10 )). The direct-drive unit reaches the 25-year contour if both specific powers are increased by 7 % ( ℳ = 1.07 \\mathcal{M}=1.07 ). The conventional unit requires an 82 % increase in both (arrow; ℳ = 1.82 \\mathcal{M}=1.82 ). If the arrays and power processing could maintain the specific powers of the reference hardware at the scale of the optimised designs, a one-ton payload would reach 200 AU in 25.5 years with direct drive, which is only six months beyond the 25-year target. With conventional power processing, it would take 29.0 years.",
             "captionLatex": "Specific power required for one ton of scientific payload to reach 200 AU. All axes except flight time are logarithmic: equal distances are equal relative changes. a , Specific power maturation factor $\\mathcal{M}$ , by which the specific powers of the reference hardware must be multiplied (i.e., matured), plotted against flight time. The resolution of the optimisation (about 2 %; see Methods, Optimisation Runs and Reproducibility) is smaller than the symbols. b , Flight time with the Jupiter gravity assist (Eq. ( 10 )). The direct-drive unit reaches the 25-year contour if both specific powers are increased by 7 % ( $\\mathcal{M}=1.07$ ). The conventional unit requires an 82 % increase in both (arrow; $\\mathcal{M}=1.82$ ). If the arrays and power processing could maintain the specific powers of the reference hardware at the scale of the optimised designs, a one-ton payload would reach 200 AU in 25.5 years with direct drive, which is only six months beyond the 25-year target. With conventional power processing, it would take 29.0 years."
           },
           {
-            "url": "https://arxiv.org/html/2608.11113v2/figures/verification-trajectory.png",
-            "caption": "Supplementary Fig. S3: Overlay of heliocentric in-plane trajectories for the reference SOM case. Solid line: InTrance result from Ohndorf et al. Ohndorf et al. (2011) . Dashed line: SOMBRERO reproduction under the same initial conditions."
+            "url": "https://arxiv.org/html/2608.11113v2/Fig5_sensitivity.svg",
+            "caption": "Sensitivity of the specific power maturation factor ℳ \\mathcal{M} to the scientific payload and model assumptions. Each row changes the payload or one assumption of the main design. The upper bounds are evaluated without re-optimisation, which can only lower ℳ \\mathcal{M} . With a payload of 100 kg, the specific powers of the reference hardware exceed the requirement ( ℳ ≤ 1 \\mathcal{M}\\leq 1 , shaded), and each less favourable assumption raises ℳ \\mathcal{M} by at most a third.",
+            "captionLatex": "Sensitivity of the specific power maturation factor $\\mathcal{M}$ to the scientific payload and model assumptions. Each row changes the payload or one assumption of the main design. The upper bounds are evaluated without re-optimisation, which can only lower $\\mathcal{M}$ . With a payload of 100 kg, the specific powers of the reference hardware exceed the requirement ( $\\mathcal{M}\\leq 1$ , shaded), and each less favourable assumption raises $\\mathcal{M}$ by at most a third."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.11113v2/Fig6_neurocontroller.svg",
+            "caption": "The SOMBRERO algorithm. Inner loop: at every evaluation of the equations of motion, a network with one hidden layer of 20 neurons maps the normalised heliocentric state to the thrust angle θ T \\theta_{T} , an offset s s of this angle and the throttle u P u_{P} . In the formulas of the commands, x x is the bounded value of the respective output node. The thrust phase ends at Jupiter’s heliocentric distance; the gravity assist and the coast to 200 AU complete the flight. Outer loop: an evolutionary search adjusts the network weights together with the launch and design variables, with genetic operators until a first valid flight exists and thereafter with separable CMA-ES (covariance matrix adaptation evolution strategy). Steering and spacecraft are thus optimised in one search for the lowest specific power maturation factor ℳ \\mathcal{M} .",
+            "captionLatex": "The SOMBRERO algorithm. Inner loop: at every evaluation of the equations of motion, a network with one hidden layer of 20 neurons maps the normalised heliocentric state to the thrust angle $\\theta_{T}$ , an offset $s$ of this angle and the throttle $u_{P}$ . In the formulas of the commands, $x$ is the bounded value of the respective output node. The thrust phase ends at Jupiter’s heliocentric distance; the gravity assist and the coast to 200 AU complete the flight. Outer loop: an evolutionary search adjusts the network weights together with the launch and design variables, with genetic operators until a first valid flight exists and thereafter with separable CMA-ES (covariance matrix adaptation evolution strategy). Steering and spacecraft are thus optimised in one search for the lowest specific power maturation factor $\\mathcal{M}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.11113v2/FigS1_launch.svg",
+            "caption": "Supplementary Fig. S1: Launch parametrisation used in the planar trajectory model. Earth starts on the x x axis with its heliocentric velocity 𝐯 Earth \\mathbf{v}_{\\mathrm{Earth}} . The launch adds the hyperbolic excess velocity 𝐯 ∞ \\mathbf{v}_{\\infty} , of magnitude C 3 \\sqrt{C_{3}} , at the launch angle θ launch \\theta_{\\mathrm{launch}} from Earth’s velocity (counterclockwise positive; negative in all reported designs). The initial velocity is 𝐯 0 = 𝐯 Earth + 𝐯 ∞ \\mathbf{v}_{0}=\\mathbf{v}_{\\mathrm{Earth}}+\\mathbf{v}_{\\infty} . Not to scale.",
+            "captionLatex": "Supplementary Fig. S1: Launch parametrisation used in the planar trajectory model. Earth starts on the $x$ axis with its heliocentric velocity $\\mathbf{v}_{\\mathrm{Earth}}$ . The launch adds the hyperbolic excess velocity $\\mathbf{v}_{\\infty}$ , of magnitude $\\sqrt{C_{3}}$ , at the launch angle $\\theta_{\\mathrm{launch}}$ from Earth’s velocity (counterclockwise positive; negative in all reported designs). The initial velocity is $\\mathbf{v}_{0}=\\mathbf{v}_{\\mathrm{Earth}}+\\mathbf{v}_{\\infty}$ . Not to scale."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.11113v2/C3-vs-payload-FalconHeavy.svg",
+            "caption": "Supplementary Fig. S2: Injected mass model for an expendable Falcon Heavy as a function of launch energy C 3 C_{3} , used in this study.",
+            "captionLatex": "Supplementary Fig. S2: Injected mass model for an expendable Falcon Heavy as a function of launch energy $C_{3}$ , used in this study."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2608.11113v2/Fig1_concept_dark.png",
@@ -893,32 +1043,45 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2604.12758v2/syst.svg",
+            "caption": "Number of light curves for stars in LOPS2 classified per TESS sector. The entire bin height indicates all light curves for a given sector, where those with a dominant instrumental frequency of f 1 f_{1} are indicated in purple and those with a second or third instrumental frequency (without double counting) are shown in burgundy. Grey indicates classified light curves where f 1 f_{1} , f 2 f_{2} , or f 3 f_{3} is not instrumental. The vertical dotted line delineates classified nominal and extended mission data.",
+            "captionLatex": "Number of light curves for stars in LOPS2 classified per TESS sector. The entire bin height indicates all light curves for a given sector, where those with a dominant instrumental frequency of $f_{1}$ are indicated in purple and those with a second or third instrumental frequency (without double counting) are shown in burgundy. Grey indicates classified light curves where $f_{1}$ , $f_{2}$ , or $f_{3}$ is not instrumental. The vertical dotted line delineates classified nominal and extended mission data."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.12758v2/down_pmodes.svg",
+            "caption": "Normalised distributions of the dominant frequency, f 1 f_{1} (top), and frequency density of the entire frequency space (bottom) before (purple) and after (teal) down-sampling the cadence with a factor of three for extended-mission p-mode pulsators. Histograms are plotted from 1 000 samples for each candidate frequency within the uncertainty range. Kernel-density estimators are plotted as full lines and were computed directly from the point estimates.",
+            "captionLatex": "Normalised distributions of the dominant frequency, $f_{1}$ (top), and frequency density of the entire frequency space (bottom) before (purple) and after (teal) down-sampling the cadence with a factor of three for extended-mission p-mode pulsators. Histograms are plotted from 1 000 samples for each candidate frequency within the uncertainty range. Kernel-density estimators are plotted as full lines and were computed directly from the point estimates."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.12758v2/ens_error.svg",
+            "caption": "Light curves (grey) and dimensionless Lomb–Scargle periodograms as defined by VanderPlas (2018) over-plotted in orange for Gaia DR3 5317171818865844864 predicted as CONTACT_ROT by the neural network (0.85) and INSTRUMENT by XGBoost (0.55) from sector 10 (upper panel); and in green for Gaia DR3 4775678010208086016 predicted as DSCT_BCEP by the neural network (0.89) and INSTRUMENT by XGBoost (0.90) from sector 3. The final prediction after averaging the scores is 0.6 for CONTACT_ROT (upper) and 0.72 for INSTRUMENT (lower panel)."
+          },
+          {
             "url": "https://arxiv.org/html/2604.12758v2/cm_delta.png",
             "caption": "Ensemble confusion matrix normalised by row. The first number in each cell is a fraction of the true label that is retrieved. The second and third rows show the changes between when using only the deep-learning classifier and XGBoost , respectively. A positive delta (second and third rows) is better ‘on’ the main diagonal, and a negative delta is better ‘off’ the main diagonal."
           },
           {
-            "url": "https://arxiv.org/html/2604.12758v2/hrd_lops2_puls.png",
-            "caption": "HRD with a subsample of light curves classified as CONTACT_ROT (orange crosses), DSCT_BCEP (green), GDOR_SPB (magenta), RRLYR_CEPH (yellow stars), and SOLARLIKE (light blue). Vertical ridges are due to Gaia DR3 temperature-grid systematics."
+            "url": "https://arxiv.org/html/2604.12758v2/err.svg",
+            "caption": "Same as Fig. 3 but for Gaia DR3 5486221491101551360 (sector 3, top), 2924953031585344896 (sector 33, middle), and 5290721760974905088 (sector 1, bottom), classified as GDOR_SPB, RRLYR_CEPH, and DSCT_BCEP, respectively."
           },
           {
-            "url": "https://arxiv.org/html/2604.12758v2/ffi.png",
-            "caption": "An example of a blended source (masked), Gaia DR3 2924953031585344896 (sector 33), contaminated by a bright neighbouring RR Lyrae star."
+            "url": "https://arxiv.org/html/2604.12758v2/f1.svg",
+            "caption": "Normalised distributions of dominant frequencies, f 1 , f_{1}, for classified light curves (in colour) with final scores above 0.95 (top), 0.75 (middle), and 0.50 (bottom) and those of the training set (black outline). If a single Gaia DR3 ID had multiple light curves, all of them were included.",
+            "captionLatex": "Normalised distributions of dominant frequencies, $f_{1},$ for classified light curves (in colour) with final scores above 0.95 (top), 0.75 (middle), and 0.50 (bottom) and those of the training set (black outline). If a single Gaia DR3 ID had multiple light curves, all of them were included."
           },
           {
-            "url": "https://arxiv.org/html/2604.12758v2/stacked_amp_log.png",
-            "caption": "Stacked-amplitude spectra for candidate g-mode (in period, top panel) and p-mode (in frequency, bottom panel) pulsators. Only candidate light curves with final scores above 0.95 are plotted for visibility purposes."
+            "url": "https://arxiv.org/html/2604.12758v2/rot_prot.svg",
+            "caption": "Normalised distributions of the dominant period 1 / f 1 1/f_{1} for the training set (purple) and classified light curves with final scores above 0.5 (teal). Due to small 1 / f 1 1/f_{1} errors, both histograms and kernel-density estimators (as full lines) were computed directly from the point estimates.",
+            "captionLatex": "Normalised distributions of the dominant period $1/f_{1}$ for the training set (purple) and classified light curves with final scores above 0.5 (teal). Due to small $1/f_{1}$ errors, both histograms and kernel-density estimators (as full lines) were computed directly from the point estimates."
           },
           {
-            "url": "https://arxiv.org/html/2604.12758v2/hrd_lops2_non_puls.png",
-            "caption": "HRD with a sub-sample of light curves classified as APERIODIC (dark blue squares), ECLIPSE (red stars), and INSTRUMENT (grey crosses). For visibility, only a sub-sample of 15 000 sources is shown."
-          },
-          {
-            "url": "https://arxiv.org/html/2604.12758v2/hrd_hybrids.png",
-            "caption": "Top panel: HRD with all filtered sources classified as DSCT_BCEP (green) or GDOR_SPB (magenta), with pseudo-probabilities for one above 0.5 and for another above 0.2. Each point is a normalised pie chart of the probability distribution for just these two classes. Bottom panel: same as Fig. 3 for Gaia DR3 5617518469549766144 (TESS sector 34), classified as DSCT_BCEP."
+            "url": "https://arxiv.org/html/2604.12758v2/gmodes_frot.svg",
+            "caption": "Normalised distributions of the near-core rotation frequency, f rot f_{\\rm rot} , computed from the recipe in Aerts et al. (2025) for the training set (purple) and for classified light curves with final scores above 0.5 (teal). Histograms are plotted from 1 000 samples for each candidate frequency within the uncertainty range. Kernel-density estimators are plotted as full lines and were computed directly from the point estimates.",
+            "captionLatex": "Normalised distributions of the near-core rotation frequency, $f_{\\rm rot}$ , computed from the recipe in Aerts et al. (2025) for the training set (purple) and for classified light curves with final scores above 0.5 (teal). Histograms are plotted from 1 000 samples for each candidate frequency within the uncertainty range. Kernel-density estimators are plotted as full lines and were computed directly from the point estimates."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2604.12758v2/cm_delta.png",
-        "thumbnailAlt": "Ensemble confusion matrix normalised by row. The first number in each cell is a fraction of the true label that is retrieved. The second and third rows show the changes between when using only the deep-learning classifier and XGBoost , respectively. A positive delta (second and third rows) is better",
+        "thumbnailUrl": "https://arxiv.org/html/2604.12758v2/syst.svg",
+        "thumbnailAlt": "Number of light curves for stars in LOPS2 classified per TESS sector. The entire bin height indicates all light curves for a given sector, where those with a dominant instrumental frequency of f 1 f_{1} are indicated in purple and those with a second or third instrumental frequency (without double c",
         "catchupDate": "2026-12-09"
       },
       {
@@ -939,6 +1102,16 @@
           "astro-ph.IM"
         ],
         "figures": [
+          {
+            "url": "https://arxiv.org/html/2606.22506v2/fig-MSDD.svg",
+            "caption": ": Stencil configuration for the multi-stencil discontinuity detector (MSDD). Each dashed box represents one five-point stencil with three associated three-point substencils. The three red substencils, S i − 1 ( 3 , 2 ) \\mathrm{S}^{(3,2)}_{i-1} , S i ( 3 , 1 ) \\mathrm{S}^{(3,1)}_{i} , and S i + 1 ( 3 , 0 ) \\mathrm{S}^{(3,0)}_{i+1} , represent the same three-point set { x i − 1 , x i , x i + 1 } \\{x_{i-1},x_{i},x_{i+1}\\} , motivating the unanimous criterion ( 19 ) adopted in the MSDD.",
+            "captionLatex": ": Stencil configuration for the multi-stencil discontinuity detector (MSDD). Each dashed box represents one five-point stencil with three associated three-point substencils. The three red substencils, $\\mathrm{S}^{(3,2)}_{i-1}$ , $\\mathrm{S}^{(3,1)}_{i}$ , and $\\mathrm{S}^{(3,0)}_{i+1}$ , represent the same three-point set $\\{x_{i-1},x_{i},x_{i+1}\\}$ , motivating the unanimous criterion ( 19 ) adopted in the MSDD."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.22506v2/fig-TCS7-M.svg",
+            "caption": ": Approximate dispersion relation (ADR) analysis for the spectrally optimized TCS7-M scheme against PLM, PPM, and WENO5-Z schemes commonly used in astrophysical MHD codes: dispersion (left) and dissipation (right) properties. Here κ = 2 ​ π ​ k ​ L / N ∈ [ 0 , π ] \\kappa=2\\pi kL/N\\in[0,\\pi] denotes the reduced wavenumber ( κ = π \\kappa=\\pi corresponds to the Nyquist wavenumber), K \\mathrm{K} denotes the modified wavenumber, and gray dashed lines indicate the exact spectral relations. The dispersion curve Re ⁡ ( K ) \\mathrm{Re}(\\mathrm{K}) – κ \\kappa of TCS7-M resolves wavenumbers up to κ ≈ 0.8 ​ π \\kappa\\approx 0.8\\pi , while introducing no dissipation error ( Im ⁡ ( K ) = 0 \\mathrm{Im}(\\mathrm{K})=0 ) as it reduces to a symmetric central compact scheme in smooth regions.",
+            "captionLatex": ": Approximate dispersion relation (ADR) analysis for the spectrally optimized TCS7-M scheme against PLM, PPM, and WENO5-Z schemes commonly used in astrophysical MHD codes: dispersion (left) and dissipation (right) properties. Here $\\kappa=2\\pi kL/N\\in[0,\\pi]$ denotes the reduced wavenumber ( $\\kappa=\\pi$ corresponds to the Nyquist wavenumber), $\\mathrm{K}$ denotes the modified wavenumber, and gray dashed lines indicate the exact spectral relations. The dispersion curve $\\mathrm{Re}(\\mathrm{K})$ – $\\kappa$ of TCS7-M resolves wavenumbers up to $\\kappa\\approx 0.8\\pi$ , while introducing no dissipation error ( $\\mathrm{Im}(\\mathrm{K})=0$ ) as it reduces to a symmetric central compact scheme in smooth regions."
+          },
           {
             "url": "https://arxiv.org/html/2606.22506v2/fig-Bx-slice-res.png",
             "caption": "(a) Components of magnetic field 𝑩 \\bm{B} , physical resistive term η ​ ∇ 2 ​ 𝑩 \\eta\\nabla^{2}\\bm{B} , and numerical resistive term 𝑫 res num \\bm{D}^{\\mathrm{num}}_{\\mathrm{res}} .",
@@ -970,8 +1143,8 @@
             "captionLatex": ": Same as Figure 4 , but for a shearing-box simulation of a turbulent MRI-driven dynamo with $\\mathrm{Re}=10^{4}$ and $\\mathrm{Pm}=10$ . The conditional means of $\\mathscr{D}^{\\mathrm{num}}_{\\mathrm{res},i}$ indicate that the numerical resistive dissipation is highly anisotropic and deviates noticeably from the behavior expected for physical-like resistive dissipation."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2606.22506v2/fig-Bx-slice-res.png",
-        "thumbnailAlt": "(a) Components of magnetic field 𝑩 \\bm{B} , physical resistive term η ​ ∇ 2 ​ 𝑩 \\eta\\nabla^{2}\\bm{B} , and numerical resistive term 𝑫 res num \\bm{D}^{\\mathrm{num}}_{\\mathrm{res}} .",
+        "thumbnailUrl": "https://arxiv.org/html/2606.22506v2/fig-MSDD.svg",
+        "thumbnailAlt": ": Stencil configuration for the multi-stencil discontinuity detector (MSDD). Each dashed box represents one five-point stencil with three associated three-point substencils. The three red substencils, S i − 1 ( 3 , 2 ) \\mathrm{S}^{(3,2)}_{i-1} , S i ( 3 , 1 ) \\mathrm{S}^{(3,1)}_{i} , and S i + 1 ( 3",
         "catchupDate": "2026-12-09"
       },
       {
@@ -998,6 +1171,11 @@
             "url": "https://arxiv.org/html/2610.10941v2/weight_map.png",
             "caption": "Completeness weights and uncertainties: All panels show the sky-projected distribution of the Subaru/HSC stellar sample, with the red dashed circle marking the region used in our fits and Fourier-based analysis. Stars are colour-coded according to (A) their completeness-correction weights, w w , derived from the artificial-star tests described in Section 2 ; (B) their relative weight uncertainties, expressed as percentages, σ w / w \\sigma_{w}/w ; and (C) their individual ( w 2 + σ w 2 ) / w (w^{2}+\\sigma_{w}^{2})/w values, i.e. the value ℛ \\mathcal{R} (Eq. 6 ) would take if all stars in a cell had the same weight and uncertainty. In panel (A), darker purple tones correspond to higher completeness (smaller weights), while lighter green tones indicate larger completeness corrections, predominantly in denser, more crowded regions. Similarly, larger fractional uncertainties and variance corrections follow broadly the same correlation with stellar density.",
             "captionLatex": "Completeness weights and uncertainties: All panels show the sky-projected distribution of the Subaru/HSC stellar sample, with the red dashed circle marking the region used in our fits and Fourier-based analysis. Stars are colour-coded according to (A) their completeness-correction weights, $w$ , derived from the artificial-star tests described in Section 2 ; (B) their relative weight uncertainties, expressed as percentages, $\\sigma_{w}/w$ ; and (C) their individual $(w^{2}+\\sigma_{w}^{2})/w$ values, i.e. the value $\\mathcal{R}$ (Eq. 6 ) would take if all stars in a cell had the same weight and uncertainty. In panel (A), darker purple tones correspond to higher completeness (smaller weights), while lighter green tones indicate larger completeness corrections, predominantly in denser, more crowded regions. Similarly, larger fractional uncertainties and variance corrections follow broadly the same correlation with stellar density."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.10941v2/full-plot-chi_compoundvar.svg",
+            "caption": "Application to Draco: We apply the methodology of Vitral et al. (2026b) to Subaru/HSC data of the Draco dwarf galaxy, which contain 𝒪 ⁡ ( 10 4 ) \\mathcal{O}(10^{4}) member stars. The first column shows the observed projected Cartesian density map, where both colour and transparency scale with the local relative stellar surface density; the red dashed ellipse marks the fitted projected half-number ellipse. The second column is divided into two rows. The top row shows the radial surface density profile (green) as a function of projected distance from the galaxy centre, expressed in units of the Plummer scale radius, r scale r_{\\rm scale} (viz., the semi-major axis of the projected half-number ellipse), together with the best-fitting axisymmetric Plummer model (red). The bottom row shows the corresponding radial residuals, defined as the ratio between the observed and fitted Σ ⁡ ( R ) \\Sigma(R) profiles, and reveals a faint corrugated pattern. Both binned profiles in this column are shown solely as goodness-of-fit diagnostics and do not enter the fitting procedure, which is performed directly on the individual stellar positions. The third and fourth columns present the azimuthally averaged one-dimensional power spectrum of the χ \\chi field and the corresponding low-pass filtered χ \\chi map, respectively. The residual power spectrum shows an excess of low-frequency power, reflected in the filtered χ \\chi map as large-scale, ring-like fluctuations similar to those recovered in the controlled subhalo experiments of Peñarrubia et al. (2025) and Vitral et al. (2026b) , where blue indicates depletion with respect to the smooth Plummer baseline, and red indicates stellar excess. This makes Draco a particularly compelling case for deeper follow-up.",
+            "captionLatex": "Application to Draco: We apply the methodology of Vitral et al. (2026b) to Subaru/HSC data of the Draco dwarf galaxy, which contain $\\mathcal{O}(10^{4})$ member stars. The first column shows the observed projected Cartesian density map, where both colour and transparency scale with the local relative stellar surface density; the red dashed ellipse marks the fitted projected half-number ellipse. The second column is divided into two rows. The top row shows the radial surface density profile (green) as a function of projected distance from the galaxy centre, expressed in units of the Plummer scale radius, $r_{\\rm scale}$ (viz., the semi-major axis of the projected half-number ellipse), together with the best-fitting axisymmetric Plummer model (red). The bottom row shows the corresponding radial residuals, defined as the ratio between the observed and fitted $\\Sigma(R)$ profiles, and reveals a faint corrugated pattern. Both binned profiles in this column are shown solely as goodness-of-fit diagnostics and do not enter the fitting procedure, which is performed directly on the individual stellar positions. The third and fourth columns present the azimuthally averaged one-dimensional power spectrum of the $\\chi$ field and the corresponding low-pass filtered $\\chi$ map, respectively. The residual power spectrum shows an excess of low-frequency power, reflected in the filtered $\\chi$ map as large-scale, ring-like fluctuations similar to those recovered in the controlled subhalo experiments of Peñarrubia et al. (2025) and Vitral et al. (2026b) , where blue indicates depletion with respect to the smooth Plummer baseline, and red indicates stellar excess. This makes Draco a particularly compelling case for deeper follow-up."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.10941v2/weight_map.png",
@@ -1025,6 +1203,11 @@
           "astro-ph.IM"
         ],
         "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.27848v3/fig_sec2b.drawio.svg",
+            "caption": "From simulation to posterior. The forward model draws noise, Galactic foreground, SGWB and transients and forms the spectral matrix of each record, or of each chunk of a segmented record: the log auto-spectra and the real and imaginary coherences over the coarse grid. The embedder reads the X ​ Y ​ Z XYZ matrix (or its A ​ E ​ T AET -diagonal or TDI channel A A ), together with the derived and physics channels of Sec. II.2.3 , compresses them with a one-dimensional U-Net and pools K K frequency sub-bands into n tok n_{\\rm tok} data tokens of width d tok d_{\\rm tok} . The Simformer attends over the parameter and data tokens, with a condition flag per token and an attention mask whose cut entries encode the dependence graph of the simulator, and returns the scores or velocities that the sampler integrates over N N solver steps, by diffusion or flow matching. Red arrows mark where knowledge of the simulator enters: the physics channels and the attention mask.",
+            "captionLatex": "From simulation to posterior. The forward model draws noise, Galactic foreground, SGWB and transients and forms the spectral matrix of each record, or of each chunk of a segmented record: the log auto-spectra and the real and imaginary coherences over the coarse grid. The embedder reads the $XYZ$ matrix (or its $AET$ -diagonal or TDI channel $A$ ), together with the derived and physics channels of Sec. II.2.3 , compresses them with a one-dimensional U-Net and pools $K$ frequency sub-bands into $n_{\\rm tok}$ data tokens of width $d_{\\rm tok}$ . The Simformer attends over the parameter and data tokens, with a condition flag per token and an attention mask whose cut entries encode the dependence graph of the simulator, and returns the scores or velocities that the sampler integrates over $N$ solver steps, by diffusion or flow matching. Red arrows mark where knowledge of the simulator enters: the physics channels and the attention mask."
+          },
           {
             "url": "https://arxiv.org/html/2611.27848v3/comp_sep_sci.png",
             "caption": "Joint posteriors for the three Galactic-foreground and two SGWB parameters, from the DSM / SDE networks: A A channel-only (blue), A ​ E ​ T AET -diagonal (orange), X ​ Y ​ Z XYZ (green); against the exact X ​ Y ​ Z XYZ Wishart reference (black-grey). Black lines mark the injected values; contours are the 68 % 68\\% and 95 % 95\\% highest-density regions; the grey background is the prior. All four posteriors are conditioned on the same data, so the spread between them is information lost by considering a partial spectral-matrix. Inset: the measured X X -channel coarse-grained periodogram (grey points) with the posterior-predictive instrument, Galactic-foreground and SGWB spectra drawn from the X ​ Y ​ Z XYZ ( DSM , SDE ) network, each as its median and intervals; the dashed curve is their sum.",
@@ -1059,15 +1242,10 @@
             "url": "https://arxiv.org/html/2611.27848v3/MBHB_es.png",
             "caption": "Energy score of the six MBHB networks against the injected parameters, by MBHB signal-to-noise ratio (“none”: the trials without an MBHB ). Colours and line styles as in Fig. 7 . For each test simulation, the energy score distance proxy from the truth is computed in the Mahalanobis metric of the mean posterior covariance of the six networks on that simulation. It is shown relative to ES 0 {\\rm ES}_{0} , the score of an exact Gaussian posterior with that covariance, and the ideal in expectation over datasets is 1 1 . Points are means over the simulations in each bin, and bars are 95 % 95\\% bootstrap intervals. The right ordinate translates the score into the displacement, in every direction and in units of the posterior standard deviation, that raises an exact Gaussian posterior from ES 0 {\\rm ES}_{0} to that level.",
             "captionLatex": "Energy score of the six MBHB networks against the injected parameters, by MBHB signal-to-noise ratio (“none”: the trials without an MBHB ). Colours and line styles as in Fig. 7 . For each test simulation, the energy score distance proxy from the truth is computed in the Mahalanobis metric of the mean posterior covariance of the six networks on that simulation. It is shown relative to ${\\rm ES}_{0}$ , the score of an exact Gaussian posterior with that covariance, and the ideal in expectation over datasets is $1$ . Points are means over the simulations in each bin, and bars are $95\\%$ bootstrap intervals. The right ordinate translates the score into the displacement, in every direction and in units of the posterior standard deviation, that raises an exact Gaussian posterior from ${\\rm ES}_{0}$ to that level."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.27848v3/transient_calib.png",
-            "caption": "Population and localized network calibration, glitch (left) and MBHB (right). Top: expected coverage of TARP / HPD regions, as in Fig. 4 . Bottom: localized SBC of the same networks, as in Fig. 5 , with K = 512 K=512 draws per dataset, around the glitched observation of Fig. 6 (left) and the MBHB observation of Fig. 7 (right). The principal and secondary axes are here the two best-constrained directions of the three Galactic-foreground parameters, since the best-constrained directions overall are single noise knots. Colors distinguish the treatment of the glitch and the embedder, line styles the objective, and each SBC column is the network of the matching color.",
-            "captionLatex": "Population and localized network calibration, glitch (left) and MBHB (right). Top: expected coverage of TARP / HPD regions, as in Fig. 4 . Bottom: localized SBC of the same networks, as in Fig. 5 , with $K=512$ draws per dataset, around the glitched observation of Fig. 6 (left) and the MBHB observation of Fig. 7 (right). The principal and secondary axes are here the two best-constrained directions of the three Galactic-foreground parameters, since the best-constrained directions overall are single noise knots. Colors distinguish the treatment of the glitch and the embedder, line styles the objective, and each SBC column is the network of the matching color."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.27848v3/comp_sep_sci.png",
-        "thumbnailAlt": "Joint posteriors for the three Galactic-foreground and two SGWB parameters, from the DSM / SDE networks: A A channel-only (blue), A ​ E ​ T AET -diagonal (orange), X ​ Y ​ Z XYZ (green); against the exact X ​ Y ​ Z XYZ Wishart reference (black-grey). Black lines mark the injected values; contours ar",
+        "thumbnailUrl": "https://arxiv.org/html/2611.27848v3/fig_sec2b.drawio.svg",
+        "thumbnailAlt": "From simulation to posterior. The forward model draws noise, Galactic foreground, SGWB and transients and forms the spectral matrix of each record, or of each chunk of a segmented record: the log auto-spectra and the real and imaginary coherences over the coarse grid. The embedder reads the X ​ Y ​ ",
         "catchupDate": "2026-12-09"
       },
       {
@@ -1086,8 +1264,41 @@
           "quant-ph",
           "astro-ph.IM"
         ],
-        "catchupDate": "2026-12-09"
+        "catchupDate": "2026-12-09",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.11699v2/amr_data_geometries.svg",
+            "caption": "A comparison of the seven different data geometries we consider in this work, each on a two-dimensional mesh where each axis corresponds to a parameter. Each blue point corresponds to a sample generated by the pair sum method; the shaded regions are the meshes AMR uses for the different groups g g . For isotropic-exact, the dashed contour shows two standard deviations of the samples instead. While both the axis-aligned and mesh-aligned examples are axis-aligned and thus can be exactly labelled by a rectangular mesh, the data in the axis-aligned example happens to sit off the current mesh, while the mesh-aligned example happens to sit on the current mesh. Thus, the axis-aligned case is expected to benefit from AMR. The tilted and anti-tilted examples are the same up to a reflection about the vertical axis, and are included to show that the method is not biased to any specific orientation of the parameter values (i.e. reversing the order of the labels). The broader example is the tilted example with basis vectors and local mesh both four times wider, so it is identical in mesh cells and tests that the results do not depend on the overall scale. The isotropic example has axis-aligned basis vectors of equal length which, like axis-aligned, sit off the current mesh. The isotropic-exact tests a special case of isotropic data which happens to fall exactly on a rectangular mesh.",
+            "captionLatex": "A comparison of the seven different data geometries we consider in this work, each on a two-dimensional mesh where each axis corresponds to a parameter. Each blue point corresponds to a sample generated by the pair sum method; the shaded regions are the meshes AMR uses for the different groups $g$ . For isotropic-exact, the dashed contour shows two standard deviations of the samples instead. While both the axis-aligned and mesh-aligned examples are axis-aligned and thus can be exactly labelled by a rectangular mesh, the data in the axis-aligned example happens to sit off the current mesh, while the mesh-aligned example happens to sit on the current mesh. Thus, the axis-aligned case is expected to benefit from AMR. The tilted and anti-tilted examples are the same up to a reflection about the vertical axis, and are included to show that the method is not biased to any specific orientation of the parameter values (i.e. reversing the order of the labels). The broader example is the tilted example with basis vectors and local mesh both four times wider, so it is identical in mesh cells and tests that the results do not depend on the overall scale. The isotropic example has axis-aligned basis vectors of equal length which, like axis-aligned, sit off the current mesh. The isotropic-exact tests a special case of isotropic data which happens to fall exactly on a rectangular mesh."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.11699v2/clt_convergence.svg",
+            "caption": "Convergence of the pair sum and single random pair random walks to the desired Gaussian walk on a noiseless simulator. The vertical axis uses the sliced Wasserstein distance, defined in Equation ( 25 ). The L − 1 / 2 L^{-1/2} reference is anchored to the value for pair sum at L = 1 L=1 . Setup: We simulate a walk over d = 2 d=2 parameters beginning with N = 3 N=3 history vectors constructed from tilted step basis vectors. The isotropic step is set to ν = 0.1 \\nu=0.1 . Both methods use AMR, refining a 256-cell local mesh spanning 0.08 units per parameter, with 9 + ⌈ log 2 ⁡ L ⌉ 9+\\lceil\\log_{2}L\\rceil qubits per parameter. We sample 10 5 10^{5} circuit shots per point. We compute the distances using 48 projection directions over 48 bootstrap resamples of 8,192 shots.",
+            "captionLatex": "Convergence of the pair sum and single random pair random walks to the desired Gaussian walk on a noiseless simulator. The vertical axis uses the sliced Wasserstein distance, defined in Equation ( 25 ). The $L^{-1/2}$ reference is anchored to the value for pair sum at $L=1$ . Setup: We simulate a walk over $d=2$ parameters beginning with $N=3$ history vectors constructed from tilted step basis vectors. The isotropic step is set to $\\nu=0.1$ . Both methods use AMR, refining a 256-cell local mesh spanning 0.08 units per parameter, with $9+\\lceil\\log_{2}L\\rceil$ qubits per parameter. We sample $10^{5}$ circuit shots per point. We compute the distances using 48 projection directions over 48 bootstrap resamples of 8,192 shots."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.11699v2/noisy_convergence.svg",
+            "caption": "Gaussian-shape convergence of the fixed-history step sums under the approximate instruction-block noise model. The vertical axis uses sliced Kolmogorov–Smirnov distance. The dotted line is the Gaussian sampling floor. After a number of summed steps, our methods diverge from the noiseless case. Setup: The setup for this figure is as in Figure 6 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.11699v2/step_generation.svg",
+            "caption": "Comparison of covariance errors for our direct methods (horizontal lines) against readout-based or oracle-based methods. For our methods, there is no intermediate readout or oracle call, so the error is constant and primarily due to mesh rounding and the finite-mesh isotropic term; while the other methods also face those limitations, they have finite-readout estimation error which decreases with the measurement or query budget. Setup: We simulate a walk over d = 2 d=2 parameters beginning with N = 3 N=3 history vectors constructed from tilted step basis vectors. Measurement-based methods use up to 6,144 shots and 100 measurement repetitions per history.",
+            "captionLatex": "Comparison of covariance errors for our direct methods (horizontal lines) against readout-based or oracle-based methods. For our methods, there is no intermediate readout or oracle call, so the error is constant and primarily due to mesh rounding and the finite-mesh isotropic term; while the other methods also face those limitations, they have finite-readout estimation error which decreases with the measurement or query budget. Setup: We simulate a walk over $d=2$ parameters beginning with $N=3$ history vectors constructed from tilted step basis vectors. Measurement-based methods use up to 6,144 shots and 100 measurement repetitions per history."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.11699v2/covariance_methods_amr.svg",
+            "caption": "Comparison of covariance method errors with and without AMR. Setup: The setup for this figure is as in Figure 8 , with a budget of up to 384 shots and 50 measurement repetitions per history. The fixed mesh uses 8 qubits, providing 256 cells spanning approximately 0.08 units per parameter. The AMR runs refine the mesh using 9 qubits per parameter."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.11699v2/amr_covariance_error.svg",
+            "caption": "Ratio of next-step covariance error with AMR relative to without AMR for pair sum and single random pair across seven geometries. Setup: The setup for this figure is as in Figure 8 ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.11699v2/amr_data_geometries.svg",
+        "thumbnailAlt": "A comparison of the seven different data geometries we consider in this work, each on a two-dimensional mesh where each axis corresponds to a parameter. Each blue point corresponds to a sample generated by the pair sum method; the shaded regions are the meshes AMR uses for the different groups g g ."
       }
     ]
-  }
+  },
+  "figuresGeneratedAt": "2026-12-22T23:27:23.397Z",
+  "figuresVersion": 2
 }

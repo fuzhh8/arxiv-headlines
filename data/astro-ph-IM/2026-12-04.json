@@ -45,6 +45,21 @@
             "url": "https://arxiv.org/html/2612.04426v1/mst_pair.png",
             "caption": "An HST-like T2 system with θ c / θ E = 15 \\theta_{c}/\\theta_{\\rm E}=15 . Left to right: noiseless image of the true (mass-sheet-transformed) lens; image of the untransformed EPL lens; their difference in units of the noise; and the azimuthally averaged convergence profiles. The images differ by Δ ​ χ 2 \\Delta\\chi^{2} of a few over 10 4 10^{4} pixels, while κ E \\kappa_{\\rm E} differs by about 10% and the time delays by 1 − λ 1-\\lambda (8–25% across the tier).",
             "captionLatex": "An HST-like T2 system with $\\theta_{c}/\\theta_{\\rm E}=15$ . Left to right: noiseless image of the true (mass-sheet-transformed) lens; image of the untransformed EPL lens; their difference in units of the noise; and the azimuthally averaged convergence profiles. The images differ by $\\Delta\\chi^{2}$ of a few over $10^{4}$ pixels, while $\\kappa_{\\rm E}$ differs by about 10% and the time delays by $1-\\lambda$ (8–25% across the tier)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04426v1/chi2_vs_z.svg",
+            "caption": "Left: classical pipeline, one point per system. The horizontal axis is the scorer’s χ ν 2 \\chi^{2}_{\\nu} ; the vertical axis is the largest | z | |z| over the non-invariant quantities. The shaded region is “good fit, wrong physics”. T2 systems lie almost entirely inside it, at χ ν 2 ≈ 1 \\chi^{2}_{\\nu}\\approx 1 . Right: confidently-wrong rate on T2 against degeneracy strength, for each solver, with binomial error bars.",
+            "captionLatex": "Left: classical pipeline, one point per system. The horizontal axis is the scorer’s $\\chi^{2}_{\\nu}$ ; the vertical axis is the largest $|z|$ over the non-invariant quantities. The shaded region is “good fit, wrong physics”. T2 systems lie almost entirely inside it, at $\\chi^{2}_{\\nu}\\approx 1$ . Right: confidently-wrong rate on T2 against degeneracy strength, for each solver, with binomial error bars."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04426v1/absorption.svg",
+            "caption": "Left: image-level visibility of the unmodelled effect before refitting, against the χ ν 2 \\chi^{2}_{\\nu} reached by the classical EPL+shear pipeline after refitting, for T2 (open symbols, by core size) and T3 (filled, by perturber). Effects up to Δ ​ χ 2 ∼ 10 4 \\Delta\\chi^{2}\\sim 10^{4} are absorbed completely. Right: T3 outcomes by perturber type for the classical pipeline.",
+            "captionLatex": "Left: image-level visibility of the unmodelled effect before refitting, against the $\\chi^{2}_{\\nu}$ reached by the classical EPL+shear pipeline after refitting, for T2 (open symbols, by core size) and T3 (filled, by perturber). Effects up to $\\Delta\\chi^{2}\\sim 10^{4}$ are absorbed completely. Right: T3 outcomes by perturber type for the classical pipeline."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04426v1/calibration_kappa.svg",
+            "caption": "Calibration of the κ E \\kappa_{\\rm E} intervals per tier: the fraction of systems whose truth lies within x x reported standard deviations, against x x . The dotted line is the Gaussian expectation. Curves below the dotted line mean overconfidence. On T2 the EPL pipelines lie far below the line at every threshold. The oracle-family solver (T2 and T3 only) lies on or above it.",
+            "captionLatex": "Calibration of the $\\kappa_{\\rm E}$ intervals per tier: the fraction of systems whose truth lies within $x$ reported standard deviations, against $x$ . The dotted line is the Gaussian expectation. Curves below the dotted line mean overconfidence. On T2 the EPL pipelines lie far below the line at every threshold. The oracle-family solver (T2 and T3 only) lies on or above it."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2612.04426v1/examples.png",
@@ -70,18 +85,47 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2612.04431v1/schematic.svg",
+            "caption": "The pipeline. Everything reused from a real star is stripped of its label: a template stores a shape in phase with the period divided out, and a donor window stores only times, error bars and an excess-noise estimate. The knobs are chosen on a small painted sample and the product is a large one, so both paths draw the donor, the template, the amplitude and the θ \\theta ruler from one shared sampler (§ VII ). The acceptance test re-measures the product against the floors the calibration was pinned to.",
+            "captionLatex": "The pipeline. Everything reused from a real star is stripped of its label: a template stores a shape in phase with the period divided out, and a donor window stores only times, error bars and an excess-noise estimate. The knobs are chosen on a small painted sample and the product is a large one, so both paths draw the donor, the template, the amplitude and the $\\theta$ ruler from one shared sampler (§ VII ). The acceptance test re-measures the product against the floors the calibration was pinned to."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04431v1/estimators.svg",
+            "caption": "Validation of the two estimators against injected signals. Synthetic eclipses, two limb-darkened spheres on a Keplerian orbit, are added to 132 real TESS light curves of non-eclipsing hosts, so that sampling, gaps and noise are real while depth, duration and shape are known. (a) Amplitude of Eq. ( 3 ) over injected amplitude, for box and V eclipses of 0.2 mag, against duty cycle, with the median and 16–84% band over hosts. The estimator runs high on broad eclipses and low on narrow ones, by up to 15% and 25%. Dotted: the same hosts with nothing injected. (b) Fraction of the eclipse floor kept by the cleaner of § II.2 , against measurements inside one eclipse, for three depths, median over 132 hosts."
+          },
+          {
             "url": "https://arxiv.org/html/2612.04431v1/templates.png",
             "caption": "Template selection. (a) Median blocked CV along the Fourier ladder, relative to each class’s best order, 150 objects per class, with smooth classes dashed. (b) Order selected by blocked CV (adopted), interleaved CV, and BIC on the formal errors. (c) Winning candidate over all 64,812 curves. (d–f) Real folds with the order-2, order-16 and GP fits, each panel labelled with its CV below. A narrow detached eclipse, drawn from the 16% of detached eclipsers where the GP halves the held-out error. A rotator where order 16 oscillates across the phase gap a held-out block leaves. A δ \\delta Scuti star where every candidate reaches CV ≈ 1 \\mathrm{CV}\\approx 1 .",
             "captionLatex": "Template selection. (a) Median blocked CV along the Fourier ladder, relative to each class’s best order, 150 objects per class, with smooth classes dashed. (b) Order selected by blocked CV (adopted), interleaved CV, and BIC on the formal errors. (c) Winning candidate over all 64,812 curves. (d–f) Real folds with the order-2, order-16 and GP fits, each panel labelled with its CV below. A narrow detached eclipse, drawn from the 16% of detached eclipsers where the GP halves the held-out error. A rotator where order 16 oscillates across the phase gap a held-out block leaves. A $\\delta$ Scuti star where every candidate reaches $\\mathrm{CV}\\approx 1$ ."
           },
           {
+            "url": "https://arxiv.org/html/2612.04431v1/buildup.svg",
+            "caption": "One delivered δ \\delta Scuti curve, built up in the order the mechanisms of § V.2 enter, with the same template, window, period, amplitude and random stream as the product. The top panel is the template alone on the real observing window, each panel below adds one term of Eq. ( 9 ), and the bottom panel adds the window’s own white noise and outliers and is the curve as delivered. Eight cycles are shown, with the ordinate at the drawn amplitude.",
+            "captionLatex": "One delivered $\\delta$ Scuti curve, built up in the order the mechanisms of § V.2 enter, with the same template, window, period, amplitude and random stream as the product. The top panel is the template alone on the real observing window, each panel below adds one term of Eq. ( 9 ), and the bottom panel adds the window’s own white noise and outliers and is the curve as delivered. Eight cycles are shown, with the ordinate at the drawn amplitude."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04431v1/frontier.svg",
+            "caption": "Reachable region for γ \\gamma Cas and YSO. Each point is one knob cell of 800 painted curves; admissible cells lie above the recovery bar and right of the scatter floor (shaded). Open red: τ = 0.15 ​ T \\tau=0.15\\,T . Filled blue: τ \\tau calibrated. Star: adopted cell, on its confirmation draw.",
+            "captionLatex": "Reachable region for $\\gamma$ Cas and YSO. Each point is one knob cell of 800 painted curves; admissible cells lie above the recovery bar and right of the scatter floor (shaded). Open red: $\\tau=0.15\\,T$ . Filled blue: $\\tau$ calibrated. Star: adopted cell, on its confirmation draw."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04431v1/verify.svg",
+            "caption": "Acceptance test on the delivered set, 15,000 curves per class. Shading marks the inadmissible side: (a) synthetic folds may not be cleaner than real ones; (c) recovery must reach 90% of the real rate; (b) is two-sided, band ± 10 % \\pm 10\\% ; (d) interquartile range of θ \\theta relative to the real class (Eq. 18 ).",
+            "captionLatex": "Acceptance test on the delivered set, 15,000 curves per class. Shading marks the inadmissible side: (a) synthetic folds may not be cleaner than real ones; (c) recovery must reach 90% of the real rate; (b) is two-sided, band $\\pm 10\\%$ ; (d) interquartile range of $\\theta$ relative to the real class (Eq. 18 )."
+          },
+          {
             "url": "https://arxiv.org/html/2612.04431v1/examples.png",
             "caption": "Real (top) and synthetic (bottom) light curves folded over two cycles; grey: two-minute measurements; line: 180-bin phase median. Each real object is drawn from the 20 nearest the class median amplitude among the 300 nearest the class median θ \\theta , excluding objects that fold better at a harmonic. Each synthetic curve is drawn from the ten class members nearest that object in θ \\theta and amplitude, at an independently drawn period. Magnitude scale shared down each column.",
             "captionLatex": "Real (top) and synthetic (bottom) light curves folded over two cycles; grey: two-minute measurements; line: 180-bin phase median. Each real object is drawn from the 20 nearest the class median amplitude among the 300 nearest the class median $\\theta$ , excluding objects that fold better at a harmonic. Each synthetic curve is drawn from the ten class members nearest that object in $\\theta$ and amplitude, at an independently drawn period. Magnitude scale shared down each column."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04431v1/donor.svg",
+            "caption": "The donor factor of Table 3 . (a) Noise-to-amplitude w w (Eq. 4 ) per class for the real cohort (black bar), the product with a uniform donor (open red) and the product with the matched donor (blue). (b) The resulting fold quality relative to the real class. Both products use the adopted knobs, and only the donor draw differs. With a uniform donor, three classes fall below the floor (shaded) and γ \\gamma Cas reaches 1.50 × 1.50\\times . The red-noise term then supplies the difficulty that the photometry should supply. θ \\theta stays near its target through the wrong mechanism.",
+            "captionLatex": "The donor factor of Table 3 . (a) Noise-to-amplitude $w$ (Eq. 4 ) per class for the real cohort (black bar), the product with a uniform donor (open red) and the product with the matched donor (blue). (b) The resulting fold quality relative to the real class. Both products use the adopted knobs, and only the donor draw differs. With a uniform donor, three classes fall below the floor (shaded) and $\\gamma$ Cas reaches $1.50\\times$ . The red-noise term then supplies the difficulty that the photometry should supply. $\\theta$ stays near its target through the wrong mechanism."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2612.04431v1/templates.png",
-        "thumbnailAlt": "Template selection. (a) Median blocked CV along the Fourier ladder, relative to each class’s best order, 150 objects per class, with smooth classes dashed. (b) Order selected by blocked CV (adopted), interleaved CV, and BIC on the formal errors. (c) Winning candidate over all 64,812 curves. (d–f) Re",
+        "thumbnailUrl": "https://arxiv.org/html/2612.04431v1/schematic.svg",
+        "thumbnailAlt": "The pipeline. Everything reused from a real star is stripped of its label: a template stores a shape in phase with the period divided out, and a donor window stores only times, error bars and an excess-noise estimate. The knobs are chosen on a small painted sample and the product is a large one, so ",
         "catchupDate": "2026-12-04"
       },
       {
@@ -107,6 +151,14 @@
           {
             "url": "https://arxiv.org/html/2612.04532v1/schematic.png",
             "caption": ": ContrAst schematic as applied to the pre-trained embeddings from the AION-1 model ( Parker et al., 2025 ) . We include several terms to maximize (black) and minimize (gray) the mutual information (MI) between shared and private embeddings to encourage factorization as well as astronomy-aware augmentations to learn useful single-modality embeddings."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04532v1/linear_probe_scan_toy_3club.svg",
+            "caption": "(a) Modality 1 scores"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04532v1/linear_probe_scan_toy_3club_mod2.svg",
+            "caption": "(b) Modality 2 scores"
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2612.04532v1/schematic.png",
@@ -134,6 +186,16 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2612.04541v1/fig1_frontier.svg",
+            "caption": "R 2 R^{2} against expression complexity for stellar mass predictions on the test set, for each representation. Each curve is the equation selected by validation R 2 R^{2} for each seed, evaluated on the test set and averaged over seeds. The shaded regions represent the range of the best and worst performing equation for the seeds. cond+z remains above orig from length ∼ \\sim 12. Redshift alone is approximately flat from L = 6 L=6 at R 2 R^{2} = 0.589, with only a small further gain at larger budgets. We use an open triangle to denote any length for which any of the seeds falls back to the R 2 R^{2} of a lower length because it contains nonfinite predictions on the test set.",
+            "captionLatex": "$R^{2}$ against expression complexity for stellar mass predictions on the test set, for each representation. Each curve is the equation selected by validation $R^{2}$ for each seed, evaluated on the test set and averaged over seeds. The shaded regions represent the range of the best and worst performing equation for the seeds. cond+z remains above orig from length $\\sim$ 12. Redshift alone is approximately flat from $L=6$ at $R^{2}$ = 0.589, with only a small further gain at larger budgets. We use an open triangle to denote any length for which any of the seeds falls back to the $R^{2}$ of a lower length because it contains nonfinite predictions on the test set."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04541v1/zero_latent.svg",
+            "caption": "a + b ​ F ​ ( z ) a+bF(z) , the dominant redshift part of Equation 18 , is isolated by setting every latent x k = 0 x_{k}=0 and is plotted for each retained, redshift-dependent expression in the Pareto front. The observed density of stellar mass in the test set is plotted along with the conditional mean (black dashed). The cond+z curves follow the observed conditional mean closely. The orig+z curves do not lie on the conditional mean indicating that the latent terms encode redshift-related properties. Lower panel: Δ \\Delta , the deviation of each curve from the observed conditional mean.",
+            "captionLatex": "$a+bF(z)$ , the dominant redshift part of Equation 18 , is isolated by setting every latent $x_{k}=0$ and is plotted for each retained, redshift-dependent expression in the Pareto front. The observed density of stellar mass in the test set is plotted along with the conditional mean (black dashed). The cond+z curves follow the observed conditional mean closely. The orig+z curves do not lie on the conditional mean indicating that the latent terms encode redshift-related properties. Lower panel: $\\Delta$ , the deviation of each curve from the observed conditional mean."
+          },
+          {
             "url": "https://arxiv.org/html/2612.04541v1/equation_anatomy_by_seed.png",
             "caption": "a + b ​ F ​ ( z ) a+bF(z) plotted with s = 0 , ± 1 , ± 2 s=0,\\pm 1,\\pm 2 for each seed; we use the first-order approximation for seeds 43 and 44. The envelope traces the contraction of the observable mass range expected from the flux-limited sample. Each catalogue stellar mass is coloured by its value of s s , as found in Equation 20 .",
             "captionLatex": "$a+bF(z)$ plotted with $s=0,\\pm 1,\\pm 2$ for each seed; we use the first-order approximation for seeds 43 and 44. The envelope traces the contraction of the observable mass range expected from the flux-limited sample. Each catalogue stellar mass is coloured by its value of $s$ , as found in Equation 20 ."
@@ -149,13 +211,23 @@
             "captionLatex": "Five randomly selected test spectra (grey) and spectra generated by varying the normalisation supplied to the flow while holding each object’s inferred conditional latent fixed. The colour bar shows relative normalisation $N/N_{\\rm ref}$ , where $N_{\\rm ref}$ is the object’s measured normalisation; the curve at $N/N_{\\rm ref}=1$ is the flow round-trip reconstruction at the observed normalisation. We use 100 midpoint steps for these generated examples. Left : direct decoder outputs in normalised flux units, without additional normalisation. Right : the same decoder outputs multiplied by the requested normalisation. The restored amplitude is obtained by multiplying each decoded ‘counterfactual’ normalised spectrum by its requested normalisation factor. The resemblance of spectral features provides a qualitative check that conditioning aligns successfully with what we would expect."
           },
           {
+            "url": "https://arxiv.org/html/2612.04541v1/norm_frontier.svg",
+            "caption": "Test R 2 R^{2} against maximum equation length for original and normalisation-conditioned latents, with and without normalisation ( N N ) supplied explicitly to symbolic regression search. All four comparisons include redshift as an input variable in the symbolic search. Curves show the mean across seeds 42–44 within each length budget and shaded regions span the minimum and maximum test R 2 R^{2} .",
+            "captionLatex": "Test $R^{2}$ against maximum equation length for original and normalisation-conditioned latents, with and without normalisation ( $N$ ) supplied explicitly to symbolic regression search. All four comparisons include redshift as an input variable in the symbolic search. Curves show the mean across seeds 42–44 within each length budget and shaded regions span the minimum and maximum test $R^{2}$ ."
+          },
+          {
             "url": "https://arxiv.org/html/2612.04541v1/norm_cmd_full.png",
             "caption": "Colour–magnitude diagram for all matched spectra with valid photometry across the training, validation and test splits. Left: filled grey kernel density estimate for 60,000 of these galaxies with contours enclosing 10, 30, 50, 70 and 90% of the estimated probability mass. Right: mean normalised latent score S ′ S^{\\prime} from the seed 42 normalisation-conditioned expression of L = 15 L=15 . Dashed and dotted lines show the blue edge and ridge of the red sequence from [ 27 ] . The panels use catalogue g − r g-r colours and the same magnitude convention as Figure 4 .",
             "captionLatex": "Colour–magnitude diagram for all matched spectra with valid photometry across the training, validation and test splits. Left: filled grey kernel density estimate for 60,000 of these galaxies with contours enclosing 10, 30, 50, 70 and 90% of the estimated probability mass. Right: mean normalised latent score $S^{\\prime}$ from the seed 42 normalisation-conditioned expression of $L=15$ . Dashed and dotted lines show the blue edge and ridge of the red sequence from [ 27 ] . The panels use catalogue $g-r$ colours and the same magnitude convention as Figure 4 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04541v1/frontier_lgm_tot_p50_by_seed.svg",
+            "caption": "The Pareto fronts for each variable type, like in Figure 1 , split into panels for each seed. We use an open triangle to denote any length for which any of the seeds falls back to the R 2 R^{2} of a lower length because it contains nonfinite predictions on the test set.",
+            "captionLatex": "The Pareto fronts for each variable type, like in Figure 1 , split into panels for each seed. We use an open triangle to denote any length for which any of the seeds falls back to the $R^{2}$ of a lower length because it contains nonfinite predictions on the test set."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2612.04541v1/equation_anatomy_by_seed.png",
-        "thumbnailAlt": "a + b ​ F ​ ( z ) a+bF(z) plotted with s = 0 , ± 1 , ± 2 s=0,\\pm 1,\\pm 2 for each seed; we use the first-order approximation for seeds 43 and 44. The envelope traces the contraction of the observable mass range expected from the flux-limited sample. Each catalogue stellar mass is coloured by its val",
+        "thumbnailUrl": "https://arxiv.org/html/2612.04541v1/fig1_frontier.svg",
+        "thumbnailAlt": "R 2 R^{2} against expression complexity for stellar mass predictions on the test set, for each representation. Each curve is the equation selected by validation R 2 R^{2} for each seed, evaluated on the test set and averaged over seeds. The shaded regions represent the range of the best and worst pe",
         "catchupDate": "2026-12-04"
       },
       {
@@ -187,6 +259,10 @@
             "caption": "Operating principle of LmAPDs. Left : Potential energy diagram illustrating the avalanche process. Right : LmAPD structure illustrating the conversion of a photon into a photoelectron in the HgCdTe absorber (green) and then its multiplication in the amplification region (orange). The bottom yellow feature are the indium bumps connecting the photodiodes to the multiplexer. (Original figure courtesy Leonardo)."
           },
           {
+            "url": "https://arxiv.org/html/2612.04548v1/final_illustration.svg",
+            "caption": "Illustration of the LmAPD laboratory setup highlighting the illumination chain, dewar, and readout chain."
+          },
+          {
             "url": "https://arxiv.org/html/2612.04548v1/last_illumination_frame_rings.png",
             "caption": "Final illumination frame at 75 K and 10 V bias under 1300 nm illumination, with signal expressed in electrons. Colored circles mark the 5-pixel-wide annuli used to extract median illumination and persistence signals at different distances from the illumination center. Dark edges correspond to the masked region which does not receive any light."
           },
@@ -199,18 +275,19 @@
             "caption": "Dark-corrected persistence (corresponding to the persistence ramps minus the baseline dark ramps in Fig. 4 ) at 75 K and 10 V following 1300 nm illumination. Top : accumulated persistence signals in concentric annuli. Colors identify the annuli; black curves show triple-exponential fits. Bottom : corresponding residuals, expressed as data minus fit."
           },
           {
-            "url": "https://arxiv.org/html/2612.04548v1/paper_dark_corrected_persistence_and_gain_vs_BV_fit_covariance.png",
-            "caption": "Dependence of persistence on detector bias at 70 K under constant 1500nm illumination. Left : output-referred persistence signals within a 100 × 100 100\\times 100 pixel region uniformly illuminated, shown as spatial medians. Colors indicate bias voltage; black curves show triple-exponential fits. Right : total fitted persistence amplitude versus bias voltage (black line, colored circles; left axis), compared with the independently measured conversion gain (squares; right axis). The dashed curve shows a fit of the LmAPD gain model to the conversion gain measurements at 6–12 V. The logarithmic vertical axes have equal multiplicative spans, with their relative normalization chosen for visual comparison. Error bars represent 1 ​ σ 1\\sigma uncertainties from the fit covariance and decrease at higher bias as the SNR improves, despite increasing asymmetry in the pixel-level persistence distribution (see text).",
-            "captionLatex": "Dependence of persistence on detector bias at 70 K under constant 1500nm illumination. Left : output-referred persistence signals within a $100\\times 100$ pixel region uniformly illuminated, shown as spatial medians. Colors indicate bias voltage; black curves show triple-exponential fits. Right : total fitted persistence amplitude versus bias voltage (black line, colored circles; left axis), compared with the independently measured conversion gain (squares; right axis). The dashed curve shows a fit of the LmAPD gain model to the conversion gain measurements at 6–12 V. The logarithmic vertical axes have equal multiplicative spans, with their relative normalization chosen for visual comparison. Error bars represent $1\\sigma$ uncertainties from the fit covariance and decrease at higher bias as the SNR improves, despite increasing asymmetry in the pixel-level persistence distribution (see text)."
+            "url": "https://arxiv.org/html/2612.04548v1/persistence_amplitude_linearity_exp_errorbars_side_by_side.svg",
+            "caption": "Total fitted persistence amplitude, A = A 1 + A 2 + A 3 A=A_{1}+A_{2}+A_{3} , versus illumination fluence at 75 K and 10 V under 1300 nm illumination, shown on linear ( left ) and logarithmic ( right ) axes. Colors identify the concentric annuli. The stress flux in each annulus is estimated from a linear fit to the first 30 frames of its spatial-median, and then multiplied by the one hour exposure time to obtain the fluence. Error bars represent central 90% bootstrap intervals obtained by resampling pixels within each annulus; dashed curves show a power law fit.",
+            "captionLatex": "Total fitted persistence amplitude, $A=A_{1}+A_{2}+A_{3}$ , versus illumination fluence at 75 K and 10 V under 1300 nm illumination, shown on linear ( left ) and logarithmic ( right ) axes. Colors identify the concentric annuli. The stress flux in each annulus is estimated from a linear fit to the first 30 frames of its spatial-median, and then multiplied by the one hour exposure time to obtain the fluence. Error bars represent central 90% bootstrap intervals obtained by resampling pixels within each annulus; dashed curves show a power law fit."
           },
           {
-            "url": "https://arxiv.org/html/2612.04548v1/persistence_1700nm_temperature_comparison_ring0.png",
-            "caption": "Temperature dependence of persistence at 10 V following the same 1700 nm illumination. Curves show spatial-median persistence signals in the inner-most ring. Colors indicate detector temperature from 55 to 85 K. The persistence signals exhibit similar amplitudes and temporal evolution over this temperature range."
+            "url": "https://arxiv.org/html/2612.04548v1/persistence_amplitudes_and_taus_vs_fluence_bootstrap.svg",
+            "caption": "Individual fitted persistence amplitudes, A i A_{i} ( left ), and time constants, τ i \\tau_{i} ( right ), versus illumination fluence at 75 K and 10 V under 1300 nm illumination. Colors identify the concentric annuli. Error bars represent central 90% bootstrap intervals from pixel-resampling realizations within each annulus.",
+            "captionLatex": "Individual fitted persistence amplitudes, $A_{i}$ ( left ), and time constants, $\\tau_{i}$ ( right ), versus illumination fluence at 75 K and 10 V under 1300 nm illumination. Colors identify the concentric annuli. Error bars represent central 90% bootstrap intervals from pixel-resampling realizations within each annulus."
           },
           {
-            "url": "https://arxiv.org/html/2612.04548v1/dark_1000nm_three_disk_comparison.png",
-            "caption": "Dark signal distributions in three detector regions at 70 K and a detector bias of 12 V, at least 12 hours after the preceding illumination. Left : final dark frame in electrons from a one hour baseline dark, displayed on a logarithmic color scale. Colored circles mark three 35-pixel-radius regions: the center disk is centered on the illumination centroid, and the top and bottom ones are under the mask, which blocks the illumination. We select two separate regions under the mask, to show that the dark signal does not vary significantly across the array. Right : corresponding dark-signal histograms, estimated per pixel from the last-minus-first frame difference divided by the elapsed time. Dashed lines indicate the medians; legend entries also give the number of ”hot pixels” exceeding the median by more than 5 ​ σ 5\\sigma .",
-            "captionLatex": "Dark signal distributions in three detector regions at 70 K and a detector bias of 12 V, at least 12 hours after the preceding illumination. Left : final dark frame in electrons from a one hour baseline dark, displayed on a logarithmic color scale. Colored circles mark three 35-pixel-radius regions: the center disk is centered on the illumination centroid, and the top and bottom ones are under the mask, which blocks the illumination. We select two separate regions under the mask, to show that the dark signal does not vary significantly across the array. Right : corresponding dark-signal histograms, estimated per pixel from the last-minus-first frame difference divided by the elapsed time. Dashed lines indicate the medians; legend entries also give the number of ”hot pixels” exceeding the median by more than $5\\sigma$ ."
+            "url": "https://arxiv.org/html/2612.04548v1/persistence_and_normalized_persistence.svg",
+            "caption": "Persistence following different illumination durations at 70 K and 10 V, with 1500 nm photons. Left : persistence signals, shown as spatial medians within a uniformly illuminated 100 × 100 100\\times 100 pixel region. Colors indicate different durations of the illumination phase. Right : the same signals normalized by their median value over the final five frames, allowing comparison of their temporal evolution.",
+            "captionLatex": "Persistence following different illumination durations at 70 K and 10 V, with 1500 nm photons. Left : persistence signals, shown as spatial medians within a uniformly illuminated $100\\times 100$ pixel region. Colors indicate different durations of the illumination phase. Right : the same signals normalized by their median value over the final five frames, allowing comparison of their temporal evolution."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2612.04548v1/Avalanche_process.png",
@@ -293,23 +370,48 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2612.04523v1/aligned_chi_sq_qq.svg",
+            "caption": "Quantile–quantile (Q–Q) comparison of the within-posterior squared Mahalanobis distance distributions for same-model NRHybSur3dq8 control recoveries with the theoretical χ 4 2 \\chi^{2}_{4} distribution. At each cumulative probability, the points show the median posterior-sample D M 2 D_{M}^{2} quantile across the controls, and the shaded band spans the 5th–95th percentiles across controls. The dotted gray diagonal denotes the χ 4 2 \\chi^{2}_{4} expectation. The dashed vertical line marks the theoretical 90th percentile, 𝒬 0.9 ​ ( 4 ) = 7.78 \\mathcal{Q}_{0.9}(4)=7.78 , while the dash-dotted horizontal line marks the median of the per-posterior 90th-percentile radii, η cal = 7.61 \\eta_{\\rm cal}=7.61{} , which we use as the global reference radius in the aligned-spin analysis.",
+            "captionLatex": "Quantile–quantile (Q–Q) comparison of the within-posterior squared Mahalanobis distance distributions for same-model NRHybSur3dq8 control recoveries with the theoretical $\\chi^{2}_{4}$ distribution. At each cumulative probability, the points show the median posterior-sample $D_{M}^{2}$ quantile across the controls, and the shaded band spans the 5th–95th percentiles across controls. The dotted gray diagonal denotes the $\\chi^{2}_{4}$ expectation. The dashed vertical line marks the theoretical 90th percentile, $\\mathcal{Q}_{0.9}(4)=7.78$ , while the dash-dotted horizontal line marks the median of the per-posterior 90th-percentile radii, $\\eta_{\\rm cal}=7.61{}$ , which we use as the global reference radius in the aligned-spin analysis."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04523v1/Bias_1D_split_spin_JS_Pass_HM_ZN.svg",
+            "caption": "Distributions of absolute normalized parameter bias for aligned-spin higher-mode waveform models. Results are shown for moderate ( χ 1 , 2 = 0.5 \\chi_{1,2}=0.5 , top) and high ( χ 1 , 2 = 0.8 \\chi_{1,2}=0.8 , bottom) spin magnitudes across four key parameters: chirp mass ℳ c \\mathcal{M}_{c} , mass ratio q q , effective spin χ eff \\chi_{\\mathrm{eff}} , and inclination θ J ​ N \\theta_{JN} . Violin plots illustrate the bias distributions for NRHybSur3dq8 (orange), IMRPhenomXHM (blue), and SEOBNRv5HM (magenta). The vertical dashed black line denotes the 1 ​ σ 1\\sigma normalized-bias reference. The horizontal axis uses a symmetric-logarithmic scale, with a linear region below 2 ​ σ 2\\sigma and logarithmic scaling above 2 ​ σ 2\\sigma .",
+            "captionLatex": "Distributions of absolute normalized parameter bias for aligned-spin higher-mode waveform models. Results are shown for moderate ( $\\chi_{1,2}=0.5$ , top) and high ( $\\chi_{1,2}=0.8$ , bottom) spin magnitudes across four key parameters: chirp mass $\\mathcal{M}_{c}$ , mass ratio $q$ , effective spin $\\chi_{\\mathrm{eff}}$ , and inclination $\\theta_{JN}$ . Violin plots illustrate the bias distributions for NRHybSur3dq8 (orange), IMRPhenomXHM (blue), and SEOBNRv5HM (magenta). The vertical dashed black line denotes the $1\\sigma$ normalized-bias reference. The horizontal axis uses a symmetric-logarithmic scale, with a linear region below $2\\sigma$ and logarithmic scaling above $2\\sigma$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04523v1/q_vs_chi_eff_HM.svg",
+            "caption": "Correlated normalized biases in mass ratio ( Δ ​ q / σ q \\Delta q/\\sigma_{q} ) and effective spin ( Δ ​ χ eff / σ χ eff \\Delta\\chi_{\\mathrm{eff}}/\\sigma_{\\chi_{\\mathrm{eff}}} ) for aligned-spin models. The scatter plots compare recovery results at moderate ( χ 1 , 2 = 0.5 \\chi_{1,2}=0.5 , left) and high ( χ 1 , 2 = 0.8 \\chi_{1,2}=0.8 , right) spin magnitudes. Data points are colored by waveform model.",
+            "captionLatex": "Correlated normalized biases in mass ratio ( $\\Delta q/\\sigma_{q}$ ) and effective spin ( $\\Delta\\chi_{\\mathrm{eff}}/\\sigma_{\\chi_{\\mathrm{eff}}}$ ) for aligned-spin models. The scatter plots compare recovery results at moderate ( $\\chi_{1,2}=0.5$ , left) and high ( $\\chi_{1,2}=0.8$ , right) spin magnitudes. Data points are colored by waveform model."
+          },
+          {
             "url": "https://arxiv.org/html/2612.04523v1/maha_bias_threshold_zero_noise_jspass_HM.png",
             "caption": "Mahalanobis-distance heatmaps for aligned-spin models across the parameter grid. The top row displays results for moderate spins ( χ 1 , 2 = 0.5 \\chi_{1,2}=0.5 ), while the bottom row shows high spins ( χ 1 , 2 = 0.8 \\chi_{1,2}=0.8 ). The NRHybSur3dq8 panels show the same-model control comparison, in which NRHybSur3dq8 is used for both injection and recovery. This control distribution defines the empirical 90th-percentile threshold η cal = 7.61 \\eta_{\\rm cal}=7.61{} . The remaining panels show recoveries of the NRHybSur3dq8 injections with IMRPhenomXHM and SEOBNRv5HM . Each panel maps D M 2 D^{2}_{M} as a function of inverse mass ratio and inclination. Gray squares mark retained recoveries exceeding η cal \\eta_{\\rm cal} . Light-gray cells with an × \\mathbf{\\times} mark recoveries that fail both the effective-sample-size requirement ( n eff ≥ 5000 n_{\\mathrm{eff}}\\geq 5000 ) and the JS clipping-pass criterion. Hatching marks cells retained by the individual model but outside the grid retained by all three models. Colors show D M 2 D_{M}^{2} using a symmetric-logarithmic normalization, linear below the calibrated threshold D M 2 = 7.61 D_{M}^{2}=7.61{} and logarithmic above it.",
             "captionLatex": "Mahalanobis-distance heatmaps for aligned-spin models across the parameter grid. The top row displays results for moderate spins ( $\\chi_{1,2}=0.5$ ), while the bottom row shows high spins ( $\\chi_{1,2}=0.8$ ). The NRHybSur3dq8 panels show the same-model control comparison, in which NRHybSur3dq8 is used for both injection and recovery. This control distribution defines the empirical 90th-percentile threshold $\\eta_{\\rm cal}=7.61{}$ . The remaining panels show recoveries of the NRHybSur3dq8 injections with IMRPhenomXHM and SEOBNRv5HM . Each panel maps $D^{2}_{M}$ as a function of inverse mass ratio and inclination. Gray squares mark retained recoveries exceeding $\\eta_{\\rm cal}$ . Light-gray cells with an $\\mathbf{\\times}$ mark recoveries that fail both the effective-sample-size requirement ( $n_{\\mathrm{eff}}\\geq 5000$ ) and the JS clipping-pass criterion. Hatching marks cells retained by the individual model but outside the grid retained by all three models. Colors show $D_{M}^{2}$ using a symmetric-logarithmic normalization, linear below the calibrated threshold $D_{M}^{2}=7.61{}$ and logarithmic above it."
           },
           {
+            "url": "https://arxiv.org/html/2612.04523v1/hm_mismatch_vs_bias_HM.svg",
+            "caption": "Squared Mahalanobis distance ( D M 2 D_{M}^{2} ) versus the SNR 3 sensitive-volume waveform mismatch normalized by its injection threshold for aligned-spin injections. Blue circles show IMRPhenomXHM , magenta squares SEOBNRv5HM . NRHybSur3dq8 same-model control injections (gray crosses) are stacked at left at a numerical floor; the mismatch is not meaningful for same-model recoveries. The vertical dashed line at unity marks the standard mismatch threshold, while the horizontal dashed line marks the calibrated 90th-percentile D M 2 D_{M}^{2} threshold, η cal ≈ 7.61 \\eta_{\\rm cal}\\approx 7.61{} .",
+            "captionLatex": "Squared Mahalanobis distance ( $D_{M}^{2}$ ) versus the SNR 3 sensitive-volume waveform mismatch normalized by its injection threshold for aligned-spin injections. Blue circles show IMRPhenomXHM , magenta squares SEOBNRv5HM . NRHybSur3dq8 same-model control injections (gray crosses) are stacked at left at a numerical floor; the mismatch is not meaningful for same-model recoveries. The vertical dashed line at unity marks the standard mismatch threshold, while the horizontal dashed line marks the calibrated 90th-percentile $D_{M}^{2}$ threshold, $\\eta_{\\rm cal}\\approx 7.61{}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04523v1/precessing_chi_sq_qq_k9_empirical.svg",
+            "caption": "Quantile–quantile (Q–Q) comparison of the within-posterior squared Mahalanobis distance distributions for the 87 same-model NRSur7dq4 control recoveries used in the 9D precessing-spin calibration with the theoretical χ 9 2 \\chi^{2}_{9} distribution. The systematic departure from the identity line (dotted gray diagonal), particularly in the upper tail, indicates that the control posteriors are not fully described by a 9D multivariate Gaussian.",
+            "captionLatex": "Quantile–quantile (Q–Q) comparison of the within-posterior squared Mahalanobis distance distributions for the 87 same-model NRSur7dq4 control recoveries used in the 9D precessing-spin calibration with the theoretical $\\chi^{2}_{9}$ distribution. The systematic departure from the identity line (dotted gray diagonal), particularly in the upper tail, indicates that the control posteriors are not fully described by a 9D multivariate Gaussian."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.04523v1/Bias_1D_split_spin_precessing.svg",
+            "caption": "Distributions of absolute normalized parameter bias for precessing waveform models. The two panels compare results for moderate ( a 1 = 0.5 a_{1}=0.5 , top) and high ( a 1 = 0.9 a_{1}=0.9 , bottom) spin magnitudes across five key parameters: chirp mass ( ℳ c \\mathcal{M}_{c} ), mass ratio ( q q ), effective spin ( χ eff \\chi_{\\mathrm{eff}} ), precessing spin ( χ p \\chi_{p} ), and inclination ( θ J ​ N \\theta_{JN} ). Violin plots show the distributions for NRSur7dq4 (orange), IMRPhenomXPHM (blue), and SEOBNRv5PHM (magenta). The vertical dashed line denotes the 1 ​ σ 1\\sigma normalized-bias reference. The horizontal axis uses a symmetric-logarithmic scale, with a linear region below 2 ​ σ 2\\sigma and logarithmic scaling above 2 ​ σ 2\\sigma . Distributions use the 87 configurations retained by all three models after the sampling-quality cut (59 at a 1 = 0.5 a_{1}=0.5 and 28 at a 1 = 0.9 a_{1}=0.9 ).",
+            "captionLatex": "Distributions of absolute normalized parameter bias for precessing waveform models. The two panels compare results for moderate ( $a_{1}=0.5$ , top) and high ( $a_{1}=0.9$ , bottom) spin magnitudes across five key parameters: chirp mass ( $\\mathcal{M}_{c}$ ), mass ratio ( $q$ ), effective spin ( $\\chi_{\\mathrm{eff}}$ ), precessing spin ( $\\chi_{p}$ ), and inclination ( $\\theta_{JN}$ ). Violin plots show the distributions for NRSur7dq4 (orange), IMRPhenomXPHM (blue), and SEOBNRv5PHM (magenta). The vertical dashed line denotes the $1\\sigma$ normalized-bias reference. The horizontal axis uses a symmetric-logarithmic scale, with a linear region below $2\\sigma$ and logarithmic scaling above $2\\sigma$ . Distributions use the 87 configurations retained by all three models after the sampling-quality cut (59 at $a_{1}=0.5$ and 28 at $a_{1}=0.9$ )."
+          },
+          {
             "url": "https://arxiv.org/html/2612.04523v1/precessing_systematic_map_a1_0p5.png",
             "caption": "Precessing-grid squared Mahalanobis distance at a 1 = 0.5 a_{1}=0.5 . Rows give the injected precession parameter χ p = a 1 sin θ 1 \\chi_{p}=a_{1}\\sin\\theta_{1} ; columns give the recovery model. Each panel resolves the four inclinations and four inverse mass ratios. The colorbar is normalized using retained a 1 = 0.5 a_{1}=0.5 recoveries, with a linear region through the calibrated threshold η cal = 17.48 \\eta_{\\rm cal}=17.48{} and logarithmic scaling above it. Gray squares mark retained recoveries above this threshold. A black × \\times on a light-gray cell marks a recovery excluded by the sampling-quality cut. Hatching marks a cell retained by the displayed model but absent from the common grid. The common grid contains 59 of 64 configurations.",
             "captionLatex": "Precessing-grid squared Mahalanobis distance at $a_{1}=0.5$ . Rows give the injected precession parameter $\\chi_{p}=a_{1}\\sin\\theta_{1}$ ; columns give the recovery model. Each panel resolves the four inclinations and four inverse mass ratios. The colorbar is normalized using retained $a_{1}=0.5$ recoveries, with a linear region through the calibrated threshold $\\eta_{\\rm cal}=17.48{}$ and logarithmic scaling above it. Gray squares mark retained recoveries above this threshold. A black $\\times$ on a light-gray cell marks a recovery excluded by the sampling-quality cut. Hatching marks a cell retained by the displayed model but absent from the common grid. The common grid contains 59 of 64 configurations."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.04523v1/precessing_systematic_map_a1_0p9.png",
-            "caption": "Precessing-grid squared Mahalanobis distance at a 1 = 0.9 a_{1}=0.9 , with the same axes, color scheme, threshold, and markers as Fig. 8 . Its colorbar is normalized independently using retained a 1 = 0.9 a_{1}=0.9 recoveries. The high-spin grid has 28 of 64 configurations retained by all three models. Light-gray cells show model-specific exclusions; hatching identifies recoveries retained by the displayed model but excluded from the common grid.",
-            "captionLatex": "Precessing-grid squared Mahalanobis distance at $a_{1}=0.9$ , with the same axes, color scheme, threshold, and markers as Fig. 8 . Its colorbar is normalized independently using retained $a_{1}=0.9$ recoveries. The high-spin grid has 28 of 64 configurations retained by all three models. Light-gray cells show model-specific exclusions; hatching identifies recoveries retained by the displayed model but excluded from the common grid."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2612.04523v1/maha_bias_threshold_zero_noise_jspass_HM.png",
-        "thumbnailAlt": "Mahalanobis-distance heatmaps for aligned-spin models across the parameter grid. The top row displays results for moderate spins ( χ 1 , 2 = 0.5 \\chi_{1,2}=0.5 ), while the bottom row shows high spins ( χ 1 , 2 = 0.8 \\chi_{1,2}=0.8 ). The NRHybSur3dq8 panels show the same-model control comparison, i",
+        "thumbnailUrl": "https://arxiv.org/html/2612.04523v1/aligned_chi_sq_qq.svg",
+        "thumbnailAlt": "Quantile–quantile (Q–Q) comparison of the within-posterior squared Mahalanobis distance distributions for same-model NRHybSur3dq8 control recoveries with the theoretical χ 4 2 \\chi^{2}_{4} distribution. At each cumulative probability, the points show the median posterior-sample D M 2 D_{M}^{2} quant",
         "catchupDate": "2026-12-04"
       },
       {
@@ -399,6 +501,14 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2608.21520v2/Split_Schema.svg",
+            "caption": ": Schematic representation of the dataset splitting strategy. The four splits enclosed by the light gray dashed box are all drawn from the augmented training/validation pool after the Test set (red box) has been assembled. In each split, the validation set includes randomly drawn augmented spectra and the same seeded, non-augmented 45 spectra (shown in the yellow box). The number of spectra in the training, validation, and test sets for each split is indicated in the figure. The detailed subtype distributions for the spectra in each set are provided in the Appendix in Table 6 – Table 9 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.21520v2/sample_modifications.svg",
+            "caption": ": Spectrum of type Ia SN 2008A at a spectral phase of 0.791 days from peak brightness, from the validation dataset. Panel (A) shows the original, rest-frame spectrum. Panel (B) shows the pixel-shifted version of the spectrum with the original version in light turquoise for reference. Panel (C) shows a third possible augmentation of the spectrum, namely the addition of spikes. Panel (D) shows the last possible augmentation in which pixel shift and spike augmentations are both applied (original spectrum shown in light turquoise for reference)."
+          },
+          {
             "url": "https://arxiv.org/html/2608.21520v2/img/sn05kc_0_0_12.187_3455.png",
             "caption": ": Sample spectral visualization used for training and testing, illustrating the spectrum of type Iax SN 2005kc at a spectral phase of 12.187 days. This figure is further discussed in subsubsection 2.3.1 ."
           },
@@ -426,22 +536,14 @@
             "url": "https://arxiv.org/html/2608.21520v2/img/maps/sn05kc_0_0_12.187_2081_m_224x224n.png",
             "caption": "224 × \\times 224 (natural scale)",
             "captionLatex": "224 $\\times$ 224 (natural scale)"
-          },
-          {
-            "url": "https://arxiv.org/html/2608.21520v2/img/maps/sn05kc_0_0_12.187_2081_m_20x20.png",
-            "caption": "20 × \\times 20 (log scale)",
-            "captionLatex": "20 $\\times$ 20 (log scale)"
-          },
-          {
-            "url": "https://arxiv.org/html/2608.21520v2/img/maps/sn05kc_0_0_12.187_2081_m_50x50.png",
-            "caption": "50 × \\times 50 (log scale)",
-            "captionLatex": "50 $\\times$ 50 (log scale)"
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2608.21520v2/img/sn05kc_0_0_12.187_3455.png",
-        "thumbnailAlt": ": Sample spectral visualization used for training and testing, illustrating the spectrum of type Iax SN 2005kc at a spectral phase of 12.187 days. This figure is further discussed in subsubsection 2.3.1 .",
+        "thumbnailUrl": "https://arxiv.org/html/2608.21520v2/Split_Schema.svg",
+        "thumbnailAlt": ": Schematic representation of the dataset splitting strategy. The four splits enclosed by the light gray dashed box are all drawn from the augmented training/validation pool after the Test set (red box) has been assembled. In each split, the validation set includes randomly drawn augmented spectra a",
         "catchupDate": "2026-12-04"
       }
     ]
-  }
+  },
+  "figuresGeneratedAt": "2026-12-22T23:28:46.661Z",
+  "figuresVersion": 2
 }

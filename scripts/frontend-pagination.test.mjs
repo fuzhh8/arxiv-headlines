@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { mergeUserStates } from '../user-store.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const html = readFileSync(join(root, 'index.html'), 'utf8');
@@ -30,10 +31,11 @@ test('inline browser scripts parse as JavaScript', () => {
   for (const [, source] of inlineScripts) new Function(source);
 });
 
-test('right panel and PDF preview are off by default', () => {
-  assert.doesNotMatch(html, /id="previewPanelToggle"[^>]*\bchecked\b/);
-  assert.doesNotMatch(html, /id="pdfPreviewToggle"[^>]*\bchecked\b/);
-  assert.match(html, /settingsVersion:\s*3/);
+test('appearance follows the system unless light or dark is chosen', () => {
+  assert.match(html, /let appearance = 'auto';/);
+  for (const value of ['auto', 'light', 'dark']) assert.ok(html.includes(`setAppearance('${value}')`));
+  assert.match(html, /color-scheme:\s*light dark/);
+  assert.match(html, /settingsVersion:\s*4/);
 });
 
 test('static frontend routes cache and fetch requests through its configured API', () => {
@@ -140,15 +142,20 @@ test('figure captions preserve and typeset LaTeX', () => {
   assert.match(rendered, /\\\(\\text\{from\}\\\)/);
 });
 
-test('settings include a persistent monochrome newspaper format', () => {
-  assert.match(html, /setFormat\('newspaper'\)/);
-  assert.match(html, /setFormat\('cosmic'\)/);
-  assert.match(html, /body\.theme-newspaper/);
-  assert.match(html, /FORMATS = new Set\(\['cosmic', 'newspaper'\]\)/);
-  assert.doesNotMatch(html, /class="theme-dot newspaper"/);
-  assert.match(html, /Cosmic accent color/);
-  assert.match(html, /body\.theme-newspaper \.paper-card/);
-  assert.match(html, /body\.theme-newspaper \.paper-visual img\s*\{\s*filter:\s*none\s*!important;/);
+test('the highlighted sentence states a result and never splits a formula', () => {
+  const from = html.indexOf('function keySentence');
+  const keySentence = new Function('cleanText', `
+    ${html.slice(from, html.indexOf('function renderAbstract', from))}
+    return keySentence;
+  `)(value => String(value || '').replace(/\s+/g, ' ').trim());
+  assert.equal(keySentence('We present a survey. We find that 23 of 38 are clustered. More follows.'), 'We find that 23 of 38 are clustered.');
+  assert.equal(keySentence('Dust is common. We present a survey of dust.'), 'We present a survey of dust.');
+  assert.equal(keySentence('We find $x. Y$ is large.'), '');
+  assert.equal(keySentence('A short essay.'), '');
+});
+
+test('closing a paper returns to the tile last read', () => {
+  assert.match(html, /\(last \|\| quickViewReturnFocus\)\?\.focus/);
 });
 
 test('landscape phones reserve a compact control rail for the figure gallery', () => {
@@ -158,23 +165,14 @@ test('landscape phones reserve a compact control rail for the figure gallery', (
   assert.match(html, /\.figure-mobile-close-bottom\s*\{[\s\S]*?width:\s*82px;/);
 });
 
-test('navigation and filter controls keep a stable responsive layout', () => {
-  assert.match(html, /\.category-tabs\s*\{[\s\S]*?flex-wrap:\s*nowrap;[\s\S]*?overflow-x:\s*auto;/);
+test('subjects stay reachable and the wall adapts its columns', () => {
+  assert.match(html, /\.category-tabs\s*\{[^}]*flex-wrap:\s*nowrap;[^}]*overflow-x:\s*auto;/);
+  assert.match(html, /\.nav-row\s*\{\s*position:\s*sticky;/);
   assert.match(html, /id="savedTabs"[^>]*aria-label="Reading lists"/);
-  assert.match(html, /\.saved-tabs\s*\{[\s\S]*?position:\s*static;/);
-  assert.match(html, /savedContainer\.appendChild\(tab\)/);
-  assert.match(html, /\.controls\s*\{[\s\S]*?display:\s*grid;[\s\S]*?grid-template-columns:/);
-  assert.match(html, /@media \(max-width:\s*1250px\)[\s\S]*?\.range-control\s*\{[\s\S]*?grid-column:\s*1 \/ -1;/);
-  assert.match(html, /@media \(max-width:\s*650px\)[\s\S]*?\.range-btn\s*\{[\s\S]*?calc\(50% - 4px\)/);
-  assert.match(html, /class="group date-control"/);
-  assert.match(html, /class="group range-control"/);
-});
-
-test('newspaper is the default format and reading lists scroll normally', () => {
-  assert.match(html, /<body class="format-newspaper theme-newspaper">/);
-  assert.match(html, /let selectedFormat = 'newspaper';/);
-  assert.match(html, /class="format-option active" data-format="newspaper"/);
-  assert.doesNotMatch(html, /\.saved-tabs\s*\{[\s\S]*?position:\s*sticky;/);
+  const from = html.indexOf('function wallColumnCount');
+  const source = html.slice(from, html.indexOf('// Place each paper', from));
+  const columns = width => new Function('document', `${source} return wallColumnCount();`)({ documentElement: { clientWidth: width } });
+  assert.deepEqual([375, 900, 1440, 1900].map(columns), [2, 3, 4, 5]);
 });
 
 test('custom start date is limited to three calendar months', () => {
@@ -235,4 +233,33 @@ test('out-of-range pages clamp to the final page', () => {
 
   assert.equal(pagination.getCurrentPage(), 5);
   assert.equal(result.visibleGroups[0].visiblePapers.length, 17);
+});
+
+test('browser and server merge saved lists identically', () => {
+  const from = html.indexOf('function mergeSyncStates');
+  const mergeSyncStates = new Function(`
+    ${html.slice(from, html.indexOf('function mergeSavedLists', from))}
+    return mergeSyncStates;
+  `)();
+  const local = { favorites: ['a', 'b'], readingStates: { x: 'queue', y: 'read' }, favoriteClock: { a: 1, b: 5 }, readingClock: { x: 9 } };
+  const remote = { favorites: ['c'], readingStates: { y: 'queue', z: 'read' }, favoriteClock: { a: 2, b: 3 }, readingClock: { x: 4, y: 7 } };
+  const merged = mergeSyncStates(local, remote);
+  assert.deepEqual(merged, mergeUserStates(local, remote));
+  assert.deepEqual(merged.favorites, ['b', 'c']);
+  assert.deepEqual(merged.readingStates, { x: 'queue', y: 'queue', z: 'read' });
+});
+
+test('papers load before the sync service is contacted', () => {
+  assert.doesNotMatch(html, /await restoreSavedListSync\(\)/);
+  assert.match(html, /loadPapers\(\);[^}]*restoreSavedListSync\(\);/);
+});
+
+test('dates beyond the arXiv catchup window are recognised', () => {
+  const from = html.indexOf('function isBeyondCatchupWindow');
+  const isBeyond = new Function('CATCHUP_WINDOW_DAYS', `
+    ${html.slice(from, html.indexOf('function unavailableDaysNotice', from))}
+    return isBeyondCatchupWindow;
+  `)(90);
+  assert.equal(isBeyond('2026-08-12', '2026-12-23'), true);
+  assert.equal(isBeyond('2026-09-24', '2026-12-23'), false);
 });

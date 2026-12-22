@@ -1,6 +1,17 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import {
+  CATEGORIES,
+  categoryToDir,
+  fetchAndStoreCategory,
+  fetchTargets,
+  findMissingTargets,
+  needsFetch,
+  isProvisionalEmpty,
+  refreshCachedFigures,
   parseCatchupHtml,
   parseCatchupPapers,
   extractFigures,
@@ -61,4 +72,134 @@ test('figure parser extracts several unique arXiv figures and captions', () => {
     }
   ]);
   assert.equal(extractFirstFigure(html, 'https://arxiv.org/html/2609.01234/').thumbnailUrl, figures[0].url);
+});
+
+test('one failing category does not stop the others', async () => {
+  const seen = [];
+  const failures = await fetchTargets(
+    ['a', 'b', 'c'].map(catCode => ({ catCode, ymd: '2026-12-03' })),
+    { pauseMs: 0, fetcher: async catCode => { seen.push(catCode); if (catCode === 'b') throw new Error('HTTP 503'); } }
+  );
+  assert.deepEqual(seen, ['a', 'b', 'c']);
+  assert.deepEqual(failures.map(failure => failure.catCode), ['b']);
+});
+
+test('scheduled runs find weekday gaps, newest first, and ignore invalid caches', () => {
+  const root = mkdtempSync(join(tmpdir(), 'arxiv-gaps-'));
+  try {
+    for (const category of CATEGORIES) {
+      mkdirSync(join(root, categoryToDir(category)), { recursive: true });
+      for (const date of ['2026-12-01', '2026-12-02', '2026-12-04']) {
+        const legacy = category === 'astro-ph.GA' && date === '2026-12-02';
+        writeFileSync(join(root, categoryToDir(category), `${date}.json`),
+          JSON.stringify({ category, date, ...(legacy ? {} : { schemaVersion: 1, status: 'ok', generatedAt: '2026-12-06T00:00:00Z' }) }));
+      }
+    }
+    const targets = findMissingTargets(root, Date.parse('2026-12-07T08:00:00Z'), 6);
+    assert.deepEqual([...new Set(targets.map(target => target.ymd))], ['2026-12-07', '2026-12-03', '2026-12-02']);
+    assert.equal(targets.length, CATEGORIES.length * 2 + 1);
+    assert.equal(targets.at(-1).catCode, 'astro-ph.GA');
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('an empty answer is provisional only until its day has passed', () => {
+  const counts = { new: 0, cross: 0, repl: 0 };
+  assert.equal(isProvisionalEmpty({ date: '2026-12-23', counts }, '2026-12-23'), true);
+  assert.equal(isProvisionalEmpty({ date: '2026-12-22', counts }, '2026-12-23'), false);
+  assert.equal(isProvisionalEmpty({ date: '2026-12-23', counts: { ...counts, new: 1 } }, '2026-12-23'), false);
+});
+
+test('permanent HTTP errors are not retried', async t => {
+  let calls = 0;
+  t.mock.method(globalThis, 'fetch', async () => { calls++; return new Response('', { status: 400 }); });
+  await assert.rejects(fetchAndStoreCategory('astro-ph', '2026-08-12', { dataRoot: mkdtempSync(join(tmpdir(), 'arxiv-400-')) }));
+  assert.equal(calls, 1);
+});
+
+test('vector figures embedded as SVG objects are extracted alongside images', () => {
+  const figures = extractFigures(`
+    <figure class="ltx_figure"><object type="image/svg+xml" data="2612.29562v1/fig01.svg" class="ltx_graphics"></object>
+      <figcaption>Figure 1: Vector plot</figcaption></figure>
+    <figure class="ltx_figure"><img src="2612.29562v1/fig02.png" class="ltx_graphics"/>
+      <figcaption>Figure 2: Raster plot</figcaption></figure>
+    <figure class="ltx_figure"><object type="application/pdf" data="2612.29562v1/fig03.pdf" class="ltx_graphics"></object></figure>
+  `, 'https://arxiv.org/html/2612.29562v1');
+  assert.deepEqual(figures.map(figure => [figure.url, figure.caption]), [
+    ['https://arxiv.org/html/2612.29562v1/fig01.svg', 'Vector plot'],
+    ['https://arxiv.org/html/2612.29562v1/fig02.png', 'Raster plot']
+  ]);
+});
+
+test('figure refresh reads each paper once, keeps old figures on a miss, and resumes', async () => {
+  const root = mkdtempSync(join(tmpdir(), 'arxiv-refresh-'));
+  const old = { figures: [{ url: 'old' }], thumbnailUrl: 'old' };
+  const path = category => join(root, category, '2026-12-01.json');
+  try {
+    for (const category of ['astro-ph', 'astro-ph-GA']) {
+      mkdirSync(join(root, category), { recursive: true });
+      const body = JSON.stringify({ schemaVersion: 1, date: '2026-12-01', figureCounts: { found: 1 },
+        papersBySection: { new: [{ absId: '1', title: 'A' }, { absId: '2', title: 'B', ...old }], cross: [], repl: [] } });
+      writeFileSync(path(category), body);
+      writeFileSync(join(root, category, 'latest.json'), body);
+    }
+    let reads = 0;
+    const enrich = async papers => {
+      reads += papers.size;
+      Object.assign(papers.get('1'), { figures: [{ url: 'new' }], thumbnailUrl: 'new', thumbnailAlt: 'n' });
+    };
+    assert.deepEqual(await refreshCachedFigures([], { dataRoot: root, enrich }), []);
+    assert.equal(reads, 2);
+    for (const file of [path('astro-ph'), path('astro-ph-GA'), join(root, 'astro-ph', 'latest.json')]) {
+      const payload = JSON.parse(readFileSync(file, 'utf8'));
+      assert.deepEqual(payload.papersBySection.new.map(paper => [paper.title, paper.thumbnailUrl]), [['A', 'new'], ['B', 'old']]);
+      assert.equal(payload.figureCounts.found, 2);
+    }
+    await refreshCachedFigures([], { dataRoot: root, enrich });
+    assert.equal(reads, 2);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('a day is re-read until it has been read once after it ended', () => {
+  const day = '2026-12-22';
+  const read = generatedAt => ({ generatedAt });
+  const at = time => Date.parse(time);
+  assert.equal(needsFetch(null, day, at('2026-12-22T07:00:00Z')), true);
+  assert.equal(needsFetch(read('2026-12-22T07:00:00Z'), day, at('2026-12-22T08:00:00Z')), false);
+  assert.equal(needsFetch(read('2026-12-22T07:00:00Z'), day, at('2026-12-22T12:00:00Z')), true);
+  assert.equal(needsFetch(read('2026-12-22T12:00:00Z'), day, at('2026-12-23T01:30:00Z')), true);
+  assert.equal(needsFetch(read('2026-12-23T01:30:00Z'), day, at('2026-12-24T01:30:00Z')), false);
+});
+
+test('a re-read reuses known figures, rejects truncated pages and refuses to shrink', async t => {
+  const root = mkdtempSync(join(tmpdir(), 'arxiv-reread-'));
+  const entry = n => `<dt><a href="/abs/2612.0000${n}">x</a> <a href="https://arxiv.org/html/2612.0000${n}v1">html</a></dt>
+    <dd><div class="list-title">Title: Paper ${n}</div><p class="mathjax">Abstract</p></dd>`;
+  const page = (ids, total = ids.length) => `<h3>New submissions</h3><dl>${ids.map(entry).join('')}</dl> Total of ${total} entries`;
+  let listing = page([1, 2]);
+  let paperReads = 0;
+  t.mock.method(globalThis, 'fetch', async url => {
+    if (String(url).includes('/catchup/')) return new Response(listing);
+    paperReads++;
+    return new Response('<figure><img class="ltx_graphics" src="a.png"/></figure>');
+  });
+  const run = () => fetchAndStoreCategory('astro-ph', '2026-12-01', { dataRoot: root, prune: false });
+  try {
+    await run();
+    assert.equal(paperReads, 2);
+    listing = page([1, 2, 3, 4, 5]);
+    const grown = await run();
+    assert.equal(grown.counts.new, 5);
+    assert.equal(grown.figureCounts.found, 5);
+    assert.equal(paperReads, 5);
+    listing = page([1, 2], 5);
+    await assert.rejects(run(), /Incomplete catchup page/);
+    listing = page([1, 2]);
+    await assert.rejects(run(), /shrank from 5 to 2/);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
 });

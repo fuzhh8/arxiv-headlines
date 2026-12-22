@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 33,
     "total": 33,
-    "found": 30
+    "found": 33
   },
   "counts": {
     "new": 10,
@@ -85,17 +85,18 @@
             "captionLatex": ": Validation of the network redshift estimates on the HSC-SSP photometric dataset. The figure shows a comparison between the spectroscopic redshifts from DESI DR1, $z_{\\mathrm{true}}$ , and the redshifts inferred from the latent-space representation derived solely from HSC-SSP photometry."
           },
           {
+            "url": "https://arxiv.org/html/2612.15637v1/dz_imag.svg",
+            "caption": ": Weighted scatter ⟨ σ z / ( 1 + z ) ⟩ \\left\\langle\\sigma_{z}/(1+z)\\right\\rangle of the inferred redshift (relative to spectroscopic measurements) as a function of i i -band magnitude, shown in black line and referenced to the left y-axis. The total number of galaxies in each magnitude bin is shown in grey and referenced to the right y-axis.",
+            "captionLatex": ": Weighted scatter $\\left\\langle\\sigma_{z}/(1+z)\\right\\rangle$ of the inferred redshift (relative to spectroscopic measurements) as a function of $i$ -band magnitude, shown in black line and referenced to the left y-axis. The total number of galaxies in each magnitude bin is shown in grey and referenced to the right y-axis."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.15637v1/dz_red_blue.svg",
+            "caption": ": Top panel: Mean scatter (standard deviation, σ \\sigma , solid lines) and bias (dashed lines) of redshift estimates in bins of z s ​ p ​ e ​ c z_{spec} from 0 < z < 0.5 0<z<0.5 for quiescent galaxies (red) and star-forming galaxies (blue). Bottom panel: the number of galaxies in each bin for both samples (right y-axis).",
+            "captionLatex": ": Top panel: Mean scatter (standard deviation, $\\sigma$ , solid lines) and bias (dashed lines) of redshift estimates in bins of $z_{spec}$ from $0"
+          },
+          {
             "url": "https://arxiv.org/html/2612.15637v1/z_qual_train_phot_test_direct.png",
             "caption": ": Example of the network behavior on the training set"
-          },
-          {
-            "url": "https://arxiv.org/html/2612.15637v1/dLS_combined.png",
-            "caption": ": Comparison of the proximity in the latent space and in the space of the input data vectors. Square root of the mean squared displacement of galaxies in the latent space < Δ ​ ξ 2 > \\sqrt{<\\Delta\\xi^{2}>} , which we consider as a proxy for a distance in the latent space, as a function of the displacement in the input fluxes < ( Δ ​ F / F ) 2 > \\sqrt{<(\\Delta F/F)^{2}>} , which we consider as a proxy for a distance in the input modality (either spectroscopic or photometric), shown for the spectroscopic modality (top panel) and the photometric modality (bottom panel). With the grey circles we show the range of the distances in the latent space for the mean squared distance of < ( Δ ​ F / F ) 2 > = 0.07 \\sqrt{<(\\Delta F/F)^{2}>}=0.07 for spectroscopic modality, where a clear correlation can be observed, and for a photometric modality, which does not show such a strong correlation.",
-            "captionLatex": ": Comparison of the proximity in the latent space and in the space of the input data vectors. Square root of the mean squared displacement of galaxies in the latent space $\\sqrt{ }$ , which we consider as a proxy for a distance in the latent space, as a function of the displacement in the input fluxes $\\sqrt{ }$ , which we consider as a proxy for a distance in the input modality (either spectroscopic or photometric), shown for the spectroscopic modality (top panel) and the photometric modality (bottom panel). With the grey circles we show the range of the distances in the latent space for the mean squared distance of $\\sqrt{ }=0.07$ for spectroscopic modality, where a clear correlation can be observed, and for a photometric modality, which does not show such a strong correlation."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.15637v1/distr_example_idx1000.png",
-            "caption": ": Sampled latent-space distributions for a single object from the mock dataset, shown for the spectroscopic (blue) and photometric (red) modalities. The figure presents a subset of latent-space dimensions, with the corresponding one-dimensional distributions along each dimension shown on the diagonal."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2612.15637v1/dataset_gen_exmpl.png",
@@ -336,9 +337,39 @@
             "captionLatex": "Seasonal coverage of the dawn-ascending constellation at 888.3 km, with the 21 planes, $5.0^{\\circ}$ apart, of the lighting configuration of the 54 m reflector (Table ), $e_{\\min}=45^{\\circ}$ , and the service gate (Section 2.4.1 ) at $0^{\\circ}$ . The rows show the planes from the north and from the side, and the steady light in the dawn window, shaded by the hours it lasts from the gate, in orange where it lasts less than 1 h. Wherever it is shaded, the configuration holds 10 lx within the ripple limit. The width of the constellation is set by $50^{\\circ}$ N at dusk on 12 December. Planes in sunlight are red and those in Earth’s shadow light gray. Dashed lines mark Earth’s axis, dotted the central plane, and black the latitude band."
           },
           {
+            "url": "https://arxiv.org/html/2612.16208v1/fig_reflector_geometry_spot.svg",
+            "caption": "Geometry of one reflector. (a) β \\beta is the Earth-central angle between reflector and target, the half-angle λ \\lambda of the cone at e = e min e=e_{\\min} . (b) A flat, perfectly pointed reflector ( θ i = ψ / 2 \\theta_{i}=\\psi/2 ) returns the solar cone, α ⊙ ≈ 0.533 ∘ \\alpha_{\\odot}\\approx 0.533^{\\circ} ( α \\alpha ), as its beam. (c) Light across one spot relative to the aim point’s spot average, for one image overhead (dashed) and the lowest light of a train of 54 m reflectors at the ripple-limited interval at 888.3 km (solid; Section 3.2.2 ), and below, the train’s ripple and the limit of 10% (dashed). Shading marks the service disk, R s = 0.95 ​ r z R_{\\mathrm{s}}=0.95\\,r_{z} , and the dotted line r z r_{z} . (d) The image at elevations of 15 ∘ 15^{\\circ} to 90 ∘ 90^{\\circ} about the aim point (cross), in units of r z r_{z} , from 500 to 2,000 km (gray) and at 888.3 km (line). Its semi-major axis points toward the reflector.",
+            "captionLatex": "Geometry of one reflector. (a) $\\beta$ is the Earth-central angle between reflector and target, the half-angle $\\lambda$ of the cone at $e=e_{\\min}$ . (b) A flat, perfectly pointed reflector ( $\\theta_{i}=\\psi/2$ ) returns the solar cone, $\\alpha_{\\odot}\\approx 0.533^{\\circ}$ ( $\\alpha$ ), as its beam. (c) Light across one spot relative to the aim point’s spot average, for one image overhead (dashed) and the lowest light of a train of 54 m reflectors at the ripple-limited interval at 888.3 km (solid; Section 3.2.2 ), and below, the train’s ripple and the limit of 10% (dashed). Shading marks the service disk, $R_{\\mathrm{s}}=0.95\\,r_{z}$ , and the dotted line $r_{z}$ . (d) The image at elevations of $15^{\\circ}$ to $90^{\\circ}$ about the aim point (cross), in units of $r_{z}$ , from 500 to 2,000 km (gray) and at 888.3 km (line). Its semi-major axis points toward the reflector."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16208v1/fig_one_train_every_night.svg",
+            "caption": "(a) Width of the constellation of one train that serves one target for t s = 1 t_{\\mathrm{s}}=1 h (solid) and 2 h (dashed) on every night of the year, against the target’s latitude, over the latitude bands of lighting (red) and energy (blue). The width, the shift of the gate’s mean local time over the year plus the window, does not depend on the altitude, and a train needs T ≈ width × N h + n T\\approx\\text{width}\\times N_{\\mathrm{h}}+n satellites (Table 4 ). The 2 h curve holds only where Earth’s shadow allows 2 h (b). (b) Longest service on every night against altitude, from the gate until the satellite overhead enters Earth’s shadow, with the grazing ray clearing an atmosphere 50 km high [ 53 ] , at the equator (dotted) and the southern (solid) and northern (dashed) edges of both latitude bands. Gray vertical lines mark the one-day RGTs.",
+            "captionLatex": "(a) Width of the constellation of one train that serves one target for $t_{\\mathrm{s}}=1$ h (solid) and 2 h (dashed) on every night of the year, against the target’s latitude, over the latitude bands of lighting (red) and energy (blue). The width, the shift of the gate’s mean local time over the year plus the window, does not depend on the altitude, and a train needs $T\\approx\\text{width}\\times N_{\\mathrm{h}}+n$ satellites (Table 4 ). The 2 h curve holds only where Earth’s shadow allows 2 h (b). (b) Longest service on every night against altitude, from the gate until the satellite overhead enters Earth’s shadow, with the grazing ray clearing an atmosphere 50 km high [ 53 ] , at the equator (dotted) and the southern (solid) and northern (dashed) edges of both latitude bands. Gray vertical lines mark the one-day RGTs."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16208v1/fig_reflector_flicker_mechanism.svg",
+            "caption": "Ripple reduction by phasing, for one train of 54 m reflectors over a target on the equator at 561.0 km, with overhead passes, e min = 45 ∘ e_{\\min}=45^{\\circ} , and γ = γ gate \\gamma=\\gamma_{\\mathrm{gate}} (Table 4 ). Light at the aim point as a spot average, the sum in black and the served part of each pass in gray, with two successive passes in orange and cyan (dashed where they are not served). Here D D is the duration of a pass above e min e_{\\min} . (a) Passes that do not overlap, each served whole. (b, c) The scheduled hand-off at the robust interval of a ripple limit of 50 and 10%.",
+            "captionLatex": "Ripple reduction by phasing, for one train of 54 m reflectors over a target on the equator at 561.0 km, with overhead passes, $e_{\\min}=45^{\\circ}$ , and $\\gamma=\\gamma_{\\mathrm{gate}}$ (Table 4 ). Light at the aim point as a spot average, the sum in black and the served part of each pass in gray, with two successive passes in orange and cyan (dashed where they are not served). Here $D$ is the duration of a pass above $e_{\\min}$ . (a) Passes that do not overlap, each served whole. (b, c) The scheduled hand-off at the robust interval of a ripple limit of 50 and 10%."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16208v1/fig_drift_window.svg",
+            "caption": "Secular drift of one train through its servable window, for the train of Fig. 4 c (54 m reflectors at 561.0 km, Δ ​ t ⋆ = 52.7 \\Delta t^{\\star}=52.7 s, e min = 45 ∘ e_{\\min}=45^{\\circ} , scheduled hand-off), over a target on the equator at dusk on the March equinox of 2027, from the gate until a serving reflector enters Earth’s shadow (89.6 min). Light at the aim point as a spot average. The dotted line marks 1 h of service.",
+            "captionLatex": "Secular drift of one train through its servable window, for the train of Fig. 4 c (54 m reflectors at 561.0 km, $\\Delta t^{\\star}=52.7$ s, $e_{\\min}=45^{\\circ}$ , scheduled hand-off), over a target on the equator at dusk on the March equinox of 2027, from the gate until a serving reflector enters Earth’s shadow (89.6 min). Light at the aim point as a spot average. The dotted line marks 1 h of service."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16208v1/fig_count_area_54m.svg",
+            "caption": "Spots (a) and satellites (b), T = K ⁡ ( A ) ​ T 1 T=K(A)\\,T_{1} , for lighting with the 54 m reflector against the area of the target, otherwise as in Table 2 . Dots mark the design city. (a) Spots of the reference lattice (Eq. ( 20 )), also at 500 km, where the 54 m reflector over-lights. (b) Every configuration drawn keeps a closest approach of 1 km and holds on its target phases. At 561.0 km, no spacing searched keeps 1 km beyond 17 spots. Each spot is judged by its own light, so below 2,000 km the counts are floors for a city (Section 3.4.1 ).",
+            "captionLatex": "Spots (a) and satellites (b), $T=K(A)\\,T_{1}$ , for lighting with the 54 m reflector against the area of the target, otherwise as in Table 2 . Dots mark the design city. (a) Spots of the reference lattice (Eq. ( 20 )), also at 500 km, where the 54 m reflector over-lights. (b) Every configuration drawn keeps a closest approach of 1 km and holds on its target phases. At 561.0 km, no spacing searched keeps 1 km beyond 17 spots. Each spot is judged by its own light, so below 2,000 km the counts are floors for a city (Section 3.4.1 )."
+          },
+          {
             "url": "https://arxiv.org/html/2612.16208v1/fig_one_target_seattle.png",
             "caption": "The City of Seattle under the lighting constellation of the 54 m reflector at 561.0 and 1,676.5 km (rows), with 12 and 2 spots placed by population to hold 95% of its residents ( ). (a, e) Residents in 100 m cells [ 70 ] and the share served. (b, f) Time-mean illuminance, the lowest of the eight cases (four dates, dusk and dawn); line, 10 lx. (c, g) Ripple of all spots together, the largest over the cases and every relative timing of the cluster slots. (d, h) Ground with at least 10 lx at every instant and at most 10% ripple in every case, and the spots × \\times the reflectors serving each.",
             "captionLatex": "The City of Seattle under the lighting constellation of the 54 m reflector at 561.0 and 1,676.5 km (rows), with 12 and 2 spots placed by population to hold 95% of its residents ( ). (a, e) Residents in 100 m cells [ 70 ] and the share served. (b, f) Time-mean illuminance, the lowest of the eight cases (four dates, dusk and dawn); line, 10 lx. (c, g) Ripple of all spots together, the largest over the cases and every relative timing of the cluster slots. (d, h) Ground with at least 10 lx at every instant and at most 10% ripple in every case, and the spots $\\times$ the reflectors serving each."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16208v1/fig_energy_area.svg",
+            "caption": "Energy, from 31 ∘ 31^{\\circ} S to 45 ∘ 45^{\\circ} N at dusk and at dawn every night, by Eq. ( 22 ). (a) Reflector area per W m -2 of the level for 1 h against altitude and e min e_{\\min} , each e min e_{\\min} with its own width of the constellation. Reflectors of size L L at the level E 0 E_{0} need this area times E 0 / L 2 E_{0}/L^{2} satellites. Dots mark the cells of Tables 2 and 5 , and dotted lines the one-day RGTs. (b) Size L L with which 50,000 satellites hold 100, 500, and 1,000 W m -2 at e min = 45 ∘ e_{\\min}=45^{\\circ} for 1 h (solid) and 2 h (dashed, from 1,110.8 km), with the diameter 2 ​ L / π 2L/\\sqrt{\\pi} of a disk of the same area on the right. Circles mark the computed altitudes, filled at the one-day RGTs, shading the sizes for 1 h from e min = 30 ∘ e_{\\min}=30^{\\circ} (lower edge) to 60 ∘ 60^{\\circ} (upper edge), and the gray dashed line 54 m.",
+            "captionLatex": "Energy, from $31^{\\circ}$ S to $45^{\\circ}$ N at dusk and at dawn every night, by Eq. ( 22 ). (a) Reflector area per W m -2 of the level for 1 h against altitude and $e_{\\min}$ , each $e_{\\min}$ with its own width of the constellation. Reflectors of size $L$ at the level $E_{0}$ need this area times $E_{0}/L^{2}$ satellites. Dots mark the cells of Tables 2 and 5 , and dotted lines the one-day RGTs. (b) Size $L$ with which 50,000 satellites hold 100, 500, and 1,000 W m -2 at $e_{\\min}=45^{\\circ}$ for 1 h (solid) and 2 h (dashed, from 1,110.8 km), with the diameter $2L/\\sqrt{\\pi}$ of a disk of the same area on the right. Circles mark the computed altitudes, filled at the one-day RGTs, shading the sizes for 1 h from $e_{\\min}=30^{\\circ}$ (lower edge) to $60^{\\circ}$ (upper edge), and the gray dashed line 54 m."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2612.16208v1/fig_seasons_dawn.png",
@@ -375,6 +406,10 @@
             "caption": ": Schematic view of the Bi-O edge Fourier filtering. In each focal plane, black areas in the Fourier filters reflect light towards one pupil whereas white areas transmit light towards another pupil. The grey areas exhibit a transmission/reflection profile that varies linearly in intensity over a few diffraction diameters, reaching a 50% transmission/50% reflection ratio at the centre."
           },
           {
+            "url": "https://arxiv.org/html/2612.16677v1/illustration_bio_profile_non_ideal_hwp.svg",
+            "caption": ": Effective Fourier-filtering experienced by the Bi-O edge pupils. The dashed black and solid red curves correspond to the focal plane transmissions experienced by one of the Bi-O edge pupils for an ideal mask and for a mask with a 4.97% polarisation leakage factor, respectively. The transparent curves show the focal plane transmissions experienced by the complementary Bi-O edge pupil, outlining energy conservation in both cases."
+          },
+          {
             "url": "https://arxiv.org/html/2612.16677v1/bioedge_principle.png",
             "caption": ": Schematic view of the polarisation-based implementation of the Bi-O edge. A first PBS is used to split the light between the two orthogonal Bi-O edge filters. Red arrows represent vertically polarised light, blue arrows represent horizontally polarised light and purple arrows represent light polarised along other directions. The Bi-O edge mask encodes the Fourier-filtering by rotating the light polarisation direction appropriately, and a second PBS is used to split the light between the four pupils, ultimately performing the Bi-O edge filtering."
           },
@@ -389,20 +424,17 @@
             "captionLatex": ": Schematics of the Bi-O edge mask HWP fast-axis orientation pattern. White and black correspond to fast-axis orientations of $0^{\\circ}$ and $90^{\\circ}$ , respectively. Grey levels are used for orientation in between these two values. Red arrows indicate the HWP fast-axis orientations outside the grey area, blue arrows the two polarisation states after the first PBS (see Fig. 3 ), and purple arrows the polarisation states after crossing the mask."
           },
           {
+            "url": "https://arxiv.org/html/2612.16677v1/figure_6_bio_profile_illustration.svg",
+            "caption": ": Transmission profile for one Bi-O edge filter. The blue curve is the transmission profile measured with the Bi-O edge mask enclosed by two linear polarisers. The orange curve is a linear fit of the experimental data. The horizontal grey and black dashed lines correspond to the fitted top and bottom transmission levels, respectively. The dotted grey vertical lines are separated by 240 µ ​ m 240\\text{\\,}\\mathrm{\\SIUnitSymbolMicro m} and indicate the location of the Bi-O edge grey area.",
+            "captionLatex": ": Transmission profile for one Bi-O edge filter. The blue curve is the transmission profile measured with the Bi-O edge mask enclosed by two linear polarisers. The orange curve is a linear fit of the experimental data. The horizontal grey and black dashed lines correspond to the fitted top and bottom transmission levels, respectively. The dotted grey vertical lines are separated by $240\\text{\\,}\\mathrm{\\SIUnitSymbolMicro m}$ and indicate the location of the Bi-O edge grey area."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16677v1/bioedge_bench_layout.svg",
+            "caption": ": Bi-O edge bench optical layout."
+          },
+          {
             "url": "https://arxiv.org/html/2612.16677v1/bioedge_bench.png",
             "caption": ": Picture of the Bi-O edge prototype bench. The red lines indicate the optical path. The plain line denotes the common path, the dotted line the imaging path and the dashed line the wavefront sensing path."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.16677v1/utc_2026-04-30_10-08-27_numerical_twin_illustration.png",
-            "caption": ": Experimental and simulated Bi-O edge signals in open-loop (top row) and residual (bottom row) turbulence."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.16677v1/utc_2026-06-24_14-11-43_interaction_matrix_visual.png",
-            "caption": ": Experimental and simulated Bi-O edge calibration signals for low- and high-order KL modes. The tip mode is aligned with the vertical edge of the Bi-O edge, such that the top row of pupils corresponds to the horizontal edge filter, whereas the bottom row corresponds to the vertical edge filter."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.16677v1/utc_2026-04-30_10-08-27_psf_visualization.png",
-            "caption": ": Point spread functions measured on Bi-O edge bench and computed with the numerical twin. The left column shows the open loop PSF, the central column the AO corrected PSF and the right column the reference PSF, acquired over a flat wavefront."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2612.16677v1/bioedge_filtering_concept.png",
@@ -563,24 +595,25 @@
             "captionLatex": ": Cohen’s $\\kappa$ matrix for expert labellers. Experts exhibited high pairwise agreement, with many exhibiting substantial agreement ( $\\kappa\\geq 0.6$ ) or higher. Users Alpha through Epsilon in particular exhibit high pairwise agreement ( $\\kappa>0.5$ ), with agreement less common in Users Zeta, Eta and Theta."
           },
           {
-            "url": "https://arxiv.org/html/2612.17110v1/514_User_Accuracy.png",
-            "caption": "(a) All users."
+            "url": "https://arxiv.org/html/2612.17110v1/412_Expert_Optimism.svg",
+            "caption": ": Expert optimism by session. Users Alpha through Epsilon maintain similar optimisms, with ∼ 25 % \\sim 25\\% to ∼ 30 % \\sim 30\\% of subjects labelled as real. While Users Zeta, Eta and Theta diverge from this consensus, experts tend not to change their optimism over time.",
+            "captionLatex": ": Expert optimism by session. Users Alpha through Epsilon maintain similar optimisms, with $\\sim 25\\%$ to $\\sim 30\\%$ of subjects labelled as real. While Users Zeta, Eta and Theta diverge from this consensus, experts tend not to change their optimism over time."
           },
           {
-            "url": "https://arxiv.org/html/2612.17110v1/514b_User_Accuracy.png",
-            "caption": "(b) Users with more than 10 overlapping subjects with experts."
+            "url": "https://arxiv.org/html/2612.17110v1/413_Session_Length_vs_Optimism.svg",
+            "caption": "(a) Classifications per session over time for experts."
           },
           {
-            "url": "https://arxiv.org/html/2612.17110v1/514a_User_Accuracy.png",
-            "caption": "(c) Users above 300 total labels."
+            "url": "https://arxiv.org/html/2612.17110v1/414_Session_Speed_vs_Optimism.svg",
+            "caption": "(b) Classification speed over time for experts."
           },
           {
-            "url": "https://arxiv.org/html/2612.17110v1/521b_Swap_Rates__All_.png",
-            "caption": ": Swap rates between retired expert and citizen science labelled subjects. The two groups agree on the classification of 85% of subjects, with citizen scientists being more likely to label subjects as real."
+            "url": "https://arxiv.org/html/2612.17110v1/421_Expert_Subsets__Silver_.svg",
+            "caption": ": Subset R/B distribution for expert labellers. The sample provides training data for reliability factor classification representative of the class imbalance while also providing the model with enough real subjects to learn features from. In addition, there is a 7% rate of contestation providing ambiguous subjects for the classifier. While this percentage is evenly split between real and bogus subjects, a higher percentage of real image triplets are ambiguous (i.e. difficult to label)."
           },
           {
-            "url": "https://arxiv.org/html/2612.17110v1/541_Swap_Rates__Top_.png",
-            "caption": ": Swap rates between classifications by the experts and top eight citizen scientists. The two groups agree on the classification of 94% of subjects, with the top volunteers being more likely to label subjects as bogus. In filtering for high-agreement, high-contributing volunteers the agreement rate between experts and citizen scientists has increased by 10%."
+            "url": "https://arxiv.org/html/2612.17110v1/432_Expert_Subsets__Gold_Standard_.svg",
+            "caption": ": Subset R/B distribution for expert labellers Alpha through Epsilon. The contestation rate has dropped from 7% to 4% with the exclusion of labels from Users Zeta, Eta and Theta, though the real/bogus distribution remains the same (some subsets moving due to low volumes)."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2612.17110v1/Figures/3.0_Methodology/3.1_Rubin_Difference_Detectives/301_Real_Examples.png",
@@ -891,9 +924,29 @@
             "captionLatex": "Architecture of our physics-gated LoRA–DINGO model. The frozen DINGO encoder extracts context features for the extension head (red) and adapted flow (blue). The additional physical parameter controls the LoRA corrections through a physics gate (orange), producing joint posterior samples $(\\theta,\\lambda)$ ."
           },
           {
+            "url": "https://arxiv.org/html/2612.16172v1/prl_rank16_overlay_pp.svg",
+            "caption": "P–P curves for the ten original GR parameters and the additional FTI parameter δ − 2 \\delta_{-2} using 288 prior-matched injections. The diagonal represents ideal calibration, the shaded region indicates the 95% sampling band, and the legend reports the KS p p -values.",
+            "captionLatex": "P–P curves for the ten original GR parameters and the additional FTI parameter $\\delta_{-2}$ using 288 prior-matched injections. The diagonal represents ideal calibration, the shaded region indicates the 95% sampling band, and the legend reports the KS $p$ -values."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16172v1/fti_mc_dphi_degeneracy.svg",
+            "caption": "Joint posterior of the detector-frame chirp mass ℳ c \\mathcal{M}_{c} and the FTI − 1 -1 PN parameter δ − 2 \\delta_{-2} for an injection at network SNR 25. The cross marks the injected values. The inset reports the Pearson ( ρ \\rho ) and Spearman ( ρ s \\rho_{s} ) correlation coefficients.",
+            "captionLatex": "Joint posterior of the detector-frame chirp mass $\\mathcal{M}_{c}$ and the FTI $-1$ PN parameter $\\delta_{-2}$ for an injection at network SNR 25. The cross marks the injected values. The inset reports the Pearson ( $\\rho$ ) and Spearman ( $\\rho_{s}$ ) correlation coefficients."
+          },
+          {
             "url": "https://arxiv.org/html/2612.16172v1/figures/second_source_three_injection_measurability.png",
             "caption": "Accumulation of constraints for matched-model injections with a common FTI deviation δ − 2 = − 0.01 , 0 , + 0.01 \\delta_{-2}=-0.01,0,+0.01 at network SNR 25. In the left column, blue dashed lines mark the injected values. Red points and vertical bars show the combined posterior medians and central 90% credible intervals. In the right column, red points show the equivalent sign significance, with gray dotted lines at 3 ​ σ 3\\sigma and 5 ​ σ 5\\sigma . At each N N , each plotted statistic is the median over the event subsets analyzed.",
             "captionLatex": "Accumulation of constraints for matched-model injections with a common FTI deviation $\\delta_{-2}=-0.01,0,+0.01$ at network SNR 25. In the left column, blue dashed lines mark the injected values. Red points and vertical bars show the combined posterior medians and central 90% credible intervals. In the right column, red points show the equivalent sign significance, with gray dotted lines at $3\\sigma$ and $5\\sigma$ . At each $N$ , each plotted statistic is the median over the event subsets analyzed."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16172v1/three_injection_catalog_robustness.svg",
+            "caption": "Robustness to noise fluctuations for GR injections ( δ − 2 = 0 \\delta_{-2}=0 ) at network SNR 25. The joint 90% credible-interval width is shown as the number of combined events increases for three independent noise realizations.",
+            "captionLatex": "Robustness to noise fluctuations for GR injections ( $\\delta_{-2}=0$ ) at network SNR 25. The joint 90% credible-interval width is shown as the number of combined events increases for three independent noise realizations."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16172v1/beta3_measurability.svg",
+            "caption": "Recovery of modified-dispersion injections at network SNR 25 for injected values of β 3 \\beta_{3} from − 0.04 -0.04 to + 0.04 +0.04 . In each panel, the blue dashed line marks the injected value. Red points and vertical bars show the median and central 90% credible interval of the joint posterior for the first N N events.",
+            "captionLatex": "Recovery of modified-dispersion injections at network SNR 25 for injected values of $\\beta_{3}$ from $-0.04$ to $+0.04$ . In each panel, the blue dashed line marks the injected value. Red points and vertical bars show the median and central 90% credible interval of the joint posterior for the first $N$ events."
           },
           {
             "url": "https://arxiv.org/html/2612.16172v1/figures/fti_corner_page.png",
@@ -1057,6 +1110,11 @@
             "url": "https://arxiv.org/html/2612.16860v1/results1V8.png",
             "caption": "Stellar interference measurements of 102 Her at multiple baselines. a , Time-domain stellar interference fringes measured at baseline lengths of 519 ​ m 519~{\\rm m} , 607 ​ m 607~{\\rm m} , and 1104 ​ m 1104~{\\rm m} . Photon counts are sampled using a 4 ​ ms 4~{\\rm ms} time window to calculate the temporal visibility, and the displayed curves are obtained after filtering. b , Temporal squared visibility, | V | 2 |V|^{2} , extracted through coincidence counting from the data in a for the 519 ​ m 519~{\\rm m} , 607 ​ m 607~{\\rm m} , and 1104 ​ m 1104~{\\rm m} baselines. c , Wave-packet center localization. The visibility signal is acquired by repeatedly scanning the optical path difference. For each scan, only the position corresponding to the maximum visibility is identified as the wave-packet center and retained for the subsequent estimation of the stellar angular radius.",
             "captionLatex": "Stellar interference measurements of 102 Her at multiple baselines. a , Time-domain stellar interference fringes measured at baseline lengths of $519~{\\rm m}$ , $607~{\\rm m}$ , and $1104~{\\rm m}$ . Photon counts are sampled using a $4~{\\rm ms}$ time window to calculate the temporal visibility, and the displayed curves are obtained after filtering. b , Temporal squared visibility, $|V|^{2}$ , extracted through coincidence counting from the data in a for the $519~{\\rm m}$ , $607~{\\rm m}$ , and $1104~{\\rm m}$ baselines. c , Wave-packet center localization. The visibility signal is acquired by repeatedly scanning the optical path difference. For each scan, only the position corresponding to the maximum visibility is identified as the wave-packet center and retained for the subsequent estimation of the stellar angular radius."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16860v1/result2V7.svg",
+            "caption": "Angular-radius fit and measurement uncertainty as a function of photon number. a , The angular radius of 102 Her is determined to be α = 0.127 ± 0.004 ​ mas \\alpha=0.127\\pm 0.004~{\\rm mas} by fitting the interferometric visibilities measured at different projected baselines. The red data points and error bars represent the mean and standard deviation, respectively, obtained from repeated visibility measurements after calibration; the red curve represents the best-fit result, and the blue curve shows the visibility predicted using the JMMC H-band uniform-disk angular radius of α JMMC = 0.112 ± 0.009 ​ mas \\alpha_{\\rm JMMC}=0.112\\pm 0.009~{\\rm mas} [ 4 ] . b , Variance of the measured squared visibility, | V | 2 |V|^{2} , as a function of photon number. The blue points show the experimental results obtained at different accumulated photon numbers, and the red line indicates the theoretical variance limit imposed by photon shot noise.",
+            "captionLatex": "Angular-radius fit and measurement uncertainty as a function of photon number. a , The angular radius of 102 Her is determined to be $\\alpha=0.127\\pm 0.004~{\\rm mas}$ by fitting the interferometric visibilities measured at different projected baselines. The red data points and error bars represent the mean and standard deviation, respectively, obtained from repeated visibility measurements after calibration; the red curve represents the best-fit result, and the blue curve shows the visibility predicted using the JMMC H-band uniform-disk angular radius of $\\alpha_{\\rm JMMC}=0.112\\pm 0.009~{\\rm mas}$ [ 4 ] . b , Variance of the measured squared visibility, $|V|^{2}$ , as a function of photon number. The blue points show the experimental results obtained at different accumulated photon numbers, and the red line indicates the theoretical variance limit imposed by photon shot noise."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2612.16860v1/setup1V5.png",
@@ -1093,6 +1151,11 @@
             "captionLatex": "Simulation of four double white dwarf binaries with distinct EM signatures. (a) Top: each binary drawn to scale with stars colored by effective temperature $T$ . The orbital period $P$ , the inclination $\\iota$ and the GW frequency $f_{0}$ are also indicated. For clarity, $f_{0}$ is labeled $f_{\\rm GW}$ in this figure, while the notation remains unchanged elsewhere. The companion of PTF J0533+0209 is unseen and its radius and temperature are assumed. Tags: EM signatures included in the light-curve model (filled) and not included (gray, dashed). Middle: simulated photometry with $10$ s cadence and $1\\,\\%$ per point uncertainty for all six EM observing windows are shown in orange and the injected model (black). All fluxes are normalized to the maximum flux, and shaded regions mark eclipses. Bottom: flux added ( $\\Delta F/F_{0}>0$ ) or removed ( $\\Delta F/F_{0}<0$ ) by each out-of-eclipse effect, relative to the flux $F_{0}$ of the two stars without modulations, in the colors of the tags. (b) Observing scenario across messengers, the same for all binaries: LISA observes continuously over $T_{\\rm obs}=4$ yr, as illustrated by the TDI A amplitude envelope of ZTF J1539+5027, while EM photometry takes six one-orbit windows at $10$ s cadence, spread evenly over the first year of the LISA observation (bars widened for visibility)."
           },
           {
+            "url": "https://arxiv.org/html/2612.16870v1/corners_Mc_d_iota.svg",
+            "caption": "Chirp mass–distance (top) and inclination–distance (bottom) planes for each simulated binary and for the assumed observing campaign as illustrated in Figure 2 . The GW-only inference is shown blue, the EM-only inference is shown in orange, and the joint inference is shown in green. Contours enclose 50 50 % and 90 90 % of the posterior. The star marks the simulated values as injection. The inclination is folded to [ 0 ∘ , 90 ∘ ] [0^{\\circ},90^{\\circ}] and the insets show cos ⁡ ι \\cos\\iota as sampled for ZTF J1749+0924 and PTF J0533+0209 with the injected value shown as black dashed line.",
+            "captionLatex": "Chirp mass–distance (top) and inclination–distance (bottom) planes for each simulated binary and for the assumed observing campaign as illustrated in Figure 2 . The GW-only inference is shown blue, the EM-only inference is shown in orange, and the joint inference is shown in green. Contours enclose $50$ % and $90$ % of the posterior. The star marks the simulated values as injection. The inclination is folded to $[0^{\\circ},90^{\\circ}]$ and the insets show $\\cos\\iota$ as sampled for ZTF J1749+0924 and PTF J0533+0209 with the injected value shown as black dashed line."
+          },
+          {
             "url": "https://arxiv.org/html/2612.16870v1/fig_Td_ZTFJ2243.png",
             "caption": "Temperature-distance planes for ZTF J2243+5242 for the primary (top) and the secondary (bottom) showing the EM inference result as samples (orange) and joint inference result (green) for the observing campaign as illustrated in Figure 2 . The dashed line indicates the expected degeneracy of single-band photometry at fixed radii and surface-brightness ratio, d ∝ B ν ​ ( T ) 1 / 2 d\\propto B_{\\nu}(T)^{1/2} through the injection. The star indicates the simulated binary.",
             "captionLatex": "Temperature-distance planes for ZTF J2243+5242 for the primary (top) and the secondary (bottom) showing the EM inference result as samples (orange) and joint inference result (green) for the observing campaign as illustrated in Figure 2 . The dashed line indicates the expected degeneracy of single-band photometry at fixed radii and surface-brightness ratio, $d\\propto B_{\\nu}(T)^{1/2}$ through the injection. The star indicates the simulated binary."
@@ -1103,9 +1166,19 @@
             "captionLatex": "Component masses and radii of the simulated ZTF J1539+5027 system inferred from the joint analysis for the observing campaign as illustrated in Figure 2 . The curves show mass-radius relations at fixed effective temperature, color-coded by $T$ , whereas the solid lines correspond to CO-core sequence of Althaus et al. (2015) used for the primary, and dashed lines to the He-core sequences of Althaus et al. (2013) used for the secondary. The thick curves are evaluated at the injected temperatures. The insets show the joint posterior distributions in the $m$ – $R$ plane for each component, with contours enclosing $50\\,\\%$ and $90\\,\\%$ of the posterior probability, together with the relation at the injected temperature. Dashed lines in the insets mark the injected values."
           },
           {
-            "url": "https://arxiv.org/html/2612.16870v1/corner_PTFJ0533_all_4yr.png",
-            "caption": "Posterior distributions for PTFJ0533+0209 at T obs = 4 T_{\\rm obs}=4 yr, simulated with EM signatures including ellipsoidal variations and Doppler beaming and with the assumed observing scenario as shown in Fig. 2 (b). Shown are the results from all analyses including the GW-only (blue), EM-only (orange), and joint GW+EM (green) parameter estimation simulations using the same noise realizations. The gray line represent the effective prior of the joint analysis and the black dashed lines mark the injected values. An analysis is shown only for the parameters its model contains.",
-            "captionLatex": "Posterior distributions for PTFJ0533+0209 at $T_{\\rm obs}=4$ yr, simulated with EM signatures including ellipsoidal variations and Doppler beaming and with the assumed observing scenario as shown in Fig. 2 (b). Shown are the results from all analyses including the GW-only (blue), EM-only (orange), and joint GW+EM (green) parameter estimation simulations using the same noise realizations. The gray line represent the effective prior of the joint analysis and the black dashed lines mark the injected values. An analysis is shown only for the parameters its model contains."
+            "url": "https://arxiv.org/html/2612.16870v1/corner_ZTFJ1539_all_4yr.svg",
+            "caption": "Posterior distributions for the binary ZTFJ1539+5027 at T obs = 4 T_{\\rm obs}=4 yr, simulated with EM signatures including total eclipses, ellipsoidal variations, Doppler beaming, irradiation and with the assumed observing scenario as shown in Fig. 2 (b). Shown are the results from all analyses including the GW-only (blue), EM-only (orange), and joint GW+EM (green) parameter estimation simulations using the same noise realizations. The gray line represent the effective prior of the joint analysis and the black dashed lines mark the injected values. An analysis is shown only for the parameters its model contains.",
+            "captionLatex": "Posterior distributions for the binary ZTFJ1539+5027 at $T_{\\rm obs}=4$ yr, simulated with EM signatures including total eclipses, ellipsoidal variations, Doppler beaming, irradiation and with the assumed observing scenario as shown in Fig. 2 (b). Shown are the results from all analyses including the GW-only (blue), EM-only (orange), and joint GW+EM (green) parameter estimation simulations using the same noise realizations. The gray line represent the effective prior of the joint analysis and the black dashed lines mark the injected values. An analysis is shown only for the parameters its model contains."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16870v1/corner_ZTFJ2243_all_4yr.svg",
+            "caption": "Posterior distributions for the binary ZTFJ2243+5242 at T obs = 4 T_{\\rm obs}=4 yr, simulated with EM signatures including partial eclipses, ellipsoidal variations and with the assumed observing scenario as shown in Fig. 2 (b). Shown are the results from all analyses including the GW-only (blue), EM-only (orange), and joint GW+EM (green) parameter estimation simulations using the same noise realizations. The gray line represent the effective prior of the joint analysis and the black dashed lines mark the injected values. An analysis is shown only for the parameters its model contains.",
+            "captionLatex": "Posterior distributions for the binary ZTFJ2243+5242 at $T_{\\rm obs}=4$ yr, simulated with EM signatures including partial eclipses, ellipsoidal variations and with the assumed observing scenario as shown in Fig. 2 (b). Shown are the results from all analyses including the GW-only (blue), EM-only (orange), and joint GW+EM (green) parameter estimation simulations using the same noise realizations. The gray line represent the effective prior of the joint analysis and the black dashed lines mark the injected values. An analysis is shown only for the parameters its model contains."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16870v1/corner_ZTFJ1749_all_4yr.svg",
+            "caption": "Posterior distributions for the binary ZTFJ1749+0924 at T obs = 4 T_{\\rm obs}=4 yr, simulated with EM signatures including partial eclipses and with the assumed observing scenario as shown in Fig. 2 (b). Shown are the results from all analyses including the GW-only (blue), EM-only (orange), and joint GW+EM (green) parameter estimation simulations using the same noise realizations. The gray line represent the effective prior of the joint analysis and the black dashed lines mark the injected values. An analysis is shown only for the parameters its model contains.",
+            "captionLatex": "Posterior distributions for the binary ZTFJ1749+0924 at $T_{\\rm obs}=4$ yr, simulated with EM signatures including partial eclipses and with the assumed observing scenario as shown in Fig. 2 (b). Shown are the results from all analyses including the GW-only (blue), EM-only (orange), and joint GW+EM (green) parameter estimation simulations using the same noise realizations. The gray line represent the effective prior of the joint analysis and the black dashed lines mark the injected values. An analysis is shown only for the parameters its model contains."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2612.16870v1/fig_shared_clock_mission.png",
@@ -1130,32 +1203,47 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2612.16940v1/fdf_windowing.svg",
+            "caption": "Schematic illustration of overlapping windowing using the whitened strain sequence x s x^{s} as an example. The sequence consists of N N samples and is divided into analysis windows of length M M with stride S S . The b b -th window starts at sample index s b = b ​ S s_{b}=bS .",
+            "captionLatex": "Schematic illustration of overlapping windowing using the whitened strain sequence $x^{s}$ as an example. The sequence consists of $N$ samples and is divided into analysis windows of length $M$ with stride $S$ . The $b$ -th window starts at sample index $s_{b}=bS$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16940v1/geometry_selection.svg",
+            "caption": "Schematic illustration of local chirp-rate estimation and statistical validation. The local chirp rate is estimated by minimizing the Rényi entropy of the observed strain coefficients, while the validity mask is determined through order-wise normalization and maximum-statistic thresholding using reference noise."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16940v1/geometry_concentration.svg",
+            "caption": "Local chirp-rate estimation and coefficient concentration for a simulated equal-mass BBH. (a) Geometrically valid estimates at injection SNRs of 10, 20, 40, and 80, compared with the phase-derived reference (dashed) and noise-free FrFT estimate (solid). (b) Effective coefficient number N eff N_{\\mathrm{eff}} for FFT-only and FDF applied to the noise-free waveform. The shaded region highlights a late-inspiral interval, and the vertical dash-dotted lines mark coalescence. Both panels use M = 1024 M=1024 and p geo = 0.005 p_{\\mathrm{geo}}=0.005 .",
+            "captionLatex": "Local chirp-rate estimation and coefficient concentration for a simulated equal-mass BBH. (a) Geometrically valid estimates at injection SNRs of 10, 20, 40, and 80, compared with the phase-derived reference (dashed) and noise-free FrFT estimate (solid). (b) Effective coefficient number $N_{\\mathrm{eff}}$ for FFT-only and FDF applied to the noise-free waveform. The shaded region highlights a late-inspiral interval, and the vertical dash-dotted lines mark coalescence. Both panels use $M=1024$ and $p_{\\mathrm{geo}}=0.005$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.16940v1/topk_concentration.svg",
+            "caption": "Cumulative coefficient power concentration C b ​ ( K ) C_{b}(K) for α = 1 \\alpha=1 and FDF at four representative analysis windows. The window center time and effective chirp rate are indicated in each panel. The horizontal dotted line marks a retained energy fraction of 0.9 0.9 .",
+            "captionLatex": "Cumulative coefficient power concentration $C_{b}(K)$ for $\\alpha=1$ and FDF at four representative analysis windows. The window center time and effective chirp rate are indicated in each panel. The horizontal dotted line marks a retained energy fraction of $0.9$ ."
+          },
+          {
             "url": "https://arxiv.org/html/2612.16940v1/fig5_overlap_gain_contours.png",
             "caption": "Paired reconstruction overlap gain Δ ​ 𝒪 = 𝒪 FDF − 𝒪 FFT \\Delta\\mathcal{O}=\\mathcal{O}_{\\mathrm{FDF}}-\\mathcal{O}_{\\mathrm{FFT}} over the full analysis segment for (a) M = 256 M=256 and (b) M = 1024 M=1024 . Each panel shows the same 88 equal-mass, nonspinning BBH injections in a single shared science and reference noise pair. The color scale is shared, and the dashed contours mark the absolute FDF overlap 𝒪 FDF = 0.8 \\mathcal{O}_{\\mathrm{FDF}}=0.8 , interpolated between the plotted grid points.",
             "captionLatex": "Paired reconstruction overlap gain $\\Delta\\mathcal{O}=\\mathcal{O}_{\\mathrm{FDF}}-\\mathcal{O}_{\\mathrm{FFT}}$ over the full analysis segment for (a) $M=256$ and (b) $M=1024$ . Each panel shows the same 88 equal-mass, nonspinning BBH injections in a single shared science and reference noise pair. The color scale is shared, and the dashed contours mark the absolute FDF overlap $\\mathcal{O}_{\\mathrm{FDF}}=0.8$ , interpolated between the plotted grid points."
           },
           {
-            "url": "https://arxiv.org/html/2612.16940v1/bbh_real_offsource_waveform_comparison.png",
-            "caption": "Waveform reconstructions and corresponding residuals for a BBH signal injected into real H1 off-source noise at injected SNRs of (a) 20, (b) 50, and (c) 80. Blue solid and magenta dashed lines denote the FDF and FFT-only reconstructions, respectively. Gray dashed lines denote the whitened injected waveform. The lower panel of each group shows the corresponding reconstruction residuals. Reconstruction overlaps are evaluated over the full analysis segment and indicated in the upper panels."
+            "url": "https://arxiv.org/html/2612.16940v1/representative_waveform_reconstruction.svg",
+            "caption": "Representative waveform reconstructions at injected SNRs of 20, 30, and 40 (top to bottom). The left column shows the 40 + 40 ​ M ⊙ 40+40\\,M_{\\odot} BBH with M = 256 M=256 , while the middle and right columns show the 5 + 5 ​ M ⊙ 5+5\\,M_{\\odot} BBH with M = 1024 M=1024 and the corresponding near-merger enlarged views. Gray, magenta, and blue denote the injected waveform, α = 1 \\alpha=1 reconstruction, and FDF reconstruction, respectively. Waveforms are normalized by the peak absolute amplitude of the whitened injection. Vertical dotted lines mark coalescence. Overlaps are evaluated over the full analysis segment.",
+            "captionLatex": "Representative waveform reconstructions at injected SNRs of 20, 30, and 40 (top to bottom). The left column shows the $40+40\\,M_{\\odot}$ BBH with $M=256$ , while the middle and right columns show the $5+5\\,M_{\\odot}$ BBH with $M=1024$ and the corresponding near-merger enlarged views. Gray, magenta, and blue denote the injected waveform, $\\alpha=1$ reconstruction, and FDF reconstruction, respectively. Waveforms are normalized by the peak absolute amplitude of the whitened injection. Vertical dotted lines mark coalescence. Overlaps are evaluated over the full analysis segment."
           },
           {
-            "url": "https://arxiv.org/html/2612.16940v1/GW150914_H1_freq_est.png",
-            "caption": "FDF reconstruction of GW150914 in H1. The top panel shows the original whitened strain and reconstructed waveform. The middle panel shows the corresponding waveforms after bandpass filtering between 20 20 and 350 ​ Hz 350~\\mathrm{Hz} . The bottom panel presents the Q-transform of the bandpass-filtered whitened strain. White circles denote instantaneous-frequency estimates derived from the FDF reconstruction, subsampled in time for visual clarity. Gray and blue lines denote the observed strain and FDF reconstruction, respectively. The red vertical dashed line marks the reference coalescence time.",
-            "captionLatex": "FDF reconstruction of GW150914 in H1. The top panel shows the original whitened strain and reconstructed waveform. The middle panel shows the corresponding waveforms after bandpass filtering between $20$ and $350~\\mathrm{Hz}$ . The bottom panel presents the Q-transform of the bandpass-filtered whitened strain. White circles denote instantaneous-frequency estimates derived from the FDF reconstruction, subsampled in time for visual clarity. Gray and blue lines denote the observed strain and FDF reconstruction, respectively. The red vertical dashed line marks the reference coalescence time."
+            "url": "https://arxiv.org/html/2612.16940v1/MC_BBH_BNS_SNR_Overlap.svg",
+            "caption": "MC reconstruction overlaps as a function of injected SNR for (a) BBH ( M = 256 M=256 ) and (b) BNS ( M = 2048 M=2048 ). Blue solid and magenta dashed lines denote the FDF and FFT-only sample means, respectively. Circles and squares indicate means, crosses indicate medians, and vertical bars span the 15th–85th percentiles of the overlap distributions. The bars are horizontally offset for visibility. Each SNR contains N MC = 200 N_{\\mathrm{MC}}=200 paired injections.",
+            "captionLatex": "MC reconstruction overlaps as a function of injected SNR for (a) BBH ( $M=256$ ) and (b) BNS ( $M=2048$ ). Blue solid and magenta dashed lines denote the FDF and FFT-only sample means, respectively. Circles and squares indicate means, crosses indicate medians, and vertical bars span the 15th–85th percentiles of the overlap distributions. The bars are horizontally offset for visibility. Each SNR contains $N_{\\mathrm{MC}}=200$ paired injections."
           },
           {
-            "url": "https://arxiv.org/html/2612.16940v1/GW241011_233834_H1_freq_est.png",
-            "caption": "FDF reconstruction of GW241011_233834 in H1. The panel definitions and plotting conventions follow Fig. 14 , with a visualization frequency band of 20 20 – 400 ​ Hz 400~\\mathrm{Hz} .",
-            "captionLatex": "FDF reconstruction of GW241011_233834 in H1. The panel definitions and plotting conventions follow Fig. 14 , with a visualization frequency band of $20$ – $400~\\mathrm{Hz}$ ."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.16940v1/GW170817_L1_freq_est.png",
-            "caption": "FDF reconstruction of GW170817 in L1. (a) Whitened strain and reconstructed waveform. (b) Q-transform of the observed strain in the 20 20 – 400 ​ Hz 400~\\mathrm{Hz} band. (c) Same Q-transform overlaid with the reconstructed instantaneous-frequency estimates (white circles). The remaining plotting conventions follow Fig. 14 .",
-            "captionLatex": "FDF reconstruction of GW170817 in L1. (a) Whitened strain and reconstructed waveform. (b) Q-transform of the observed strain in the $20$ – $400~\\mathrm{Hz}$ band. (c) Same Q-transform overlaid with the reconstructed instantaneous-frequency estimates (white circles). The remaining plotting conventions follow Fig. 14 ."
+            "url": "https://arxiv.org/html/2612.16940v1/MC_paired_reconstruction_gain.svg",
+            "caption": "Mean paired reconstruction gain for (a) BBH and (b) BNS as a function of injected SNR. Shaded regions indicate pointwise 95 % 95\\% confidence intervals obtained from 20 000 20\\,000 paired percentile bootstrap resamples of 200 injections, conditional on the fixed reference-noise realization. Dashed horizontal lines indicate zero gain.",
+            "captionLatex": "Mean paired reconstruction gain for (a) BBH and (b) BNS as a function of injected SNR. Shaded regions indicate pointwise $95\\%$ confidence intervals obtained from $20\\,000$ paired percentile bootstrap resamples of 200 injections, conditional on the fixed reference-noise realization. Dashed horizontal lines indicate zero gain."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2612.16940v1/fig5_overlap_gain_contours.png",
-        "thumbnailAlt": "Paired reconstruction overlap gain Δ ​ 𝒪 = 𝒪 FDF − 𝒪 FFT \\Delta\\mathcal{O}=\\mathcal{O}_{\\mathrm{FDF}}-\\mathcal{O}_{\\mathrm{FFT}} over the full analysis segment for (a) M = 256 M=256 and (b) M = 1024 M=1024 . Each panel shows the same 88 equal-mass, nonspinning BBH injections in a single shared sc",
+        "thumbnailUrl": "https://arxiv.org/html/2612.16940v1/fdf_windowing.svg",
+        "thumbnailAlt": "Schematic illustration of overlapping windowing using the whitened strain sequence x s x^{s} as an example. The sequence consists of N N samples and is divided into analysis windows of length M M with stride S S . The b b -th window starts at sample index s b = b ​ S s_{b}=bS .",
         "catchupDate": "2026-12-11"
       },
       {
@@ -1515,8 +1603,32 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2612.17304v1/de_waveform_example.svg",
+            "caption": "Example isolated S2s following a large S2 of 751 ​ kPE 751~\\mathrm{kPE} in science data, versus the time since the large S2 on a logarithmic scale. The maximum drift time is labeled τ max \\tau_{\\rm max} in the figure. The prompt population within two maximum drift times is associated with photoionization, while later isolated S2s form the long-lived DE component.",
+            "captionLatex": "Example isolated S2s following a large S2 of $751~\\mathrm{kPE}$ in science data, versus the time since the large S2 on a logarithmic scale. The maximum drift time is labeled $\\tau_{\\rm max}$ in the figure. The prompt population within two maximum drift times is associated with photoionization, while later isolated S2s form the long-lived DE component."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17304v1/de_cnf_model_new.svg",
+            "caption": "Workflow of the DE CNF model. For each large preceding S2, the model uses its size, location, and detector conditions as the condition 𝐜 \\mathbf{c} , and predicts both the rate and the distribution of the following isolated S2s. The DE rate is modeled with a Poisson term, while the feature distribution is modeled with a CNF. The combined likelihood defines a CNF score, which is used for DE mitigation and for defining control samples used in the background model. In the normalizing flow panel, MAF indicates masked autoregressive flow.",
+            "captionLatex": "Workflow of the DE CNF model. For each large preceding S2, the model uses its size, location, and detector conditions as the condition $\\mathbf{c}$ , and predicts both the rate and the distribution of the following isolated S2s. The DE rate is modeled with a Poisson term, while the feature distribution is modeled with a CNF. The combined likelihood defines a CNF score, which is used for DE mitigation and for defining control samples used in the background model. In the normalizing flow panel, MAF indicates masked autoregressive flow."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17304v1/s2_only_de_time.svg",
+            "caption": "Validation of the simulated delayed electron distributions in four observables. Observed DE distributions (points) are compared with simulated DE distributions (histograms) in slices of the preceding large S2 area. (a) Time difference between the large S2 and the delayed electron, (b) delayed electron S2 area, (c) horizontal position difference between the delayed electron and the large S2, and (d) DE S2 width w 50 w_{50} . The shaded region illustrates the uncertainty band of the DE simulation. The vertical dashed line in panel (a) indicates t drift max t_{\\rm drift}^{\\rm max} .",
+            "captionLatex": "Validation of the simulated delayed electron distributions in four observables. Observed DE distributions (points) are compared with simulated DE distributions (histograms) in slices of the preceding large S2 area. (a) Time difference between the large S2 and the delayed electron, (b) delayed electron S2 area, (c) horizontal position difference between the delayed electron and the large S2, and (d) DE S2 width $w_{50}$ . The shaded region illustrates the uncertainty band of the DE simulation. The vertical dashed line in panel (a) indicates $t_{\\rm drift}^{\\rm max}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17304v1/de_bdt_sr0_odd_test_cut.svg",
+            "caption": "Performance of the DE BDT selection on simulated signal and DE samples. The top panel shows the BDT score distributions for signal and DEs, normalized to unit area. The bottom panel shows the corresponding survival fractions as a function of the BDT score threshold. The vertical dashed line marks the selection used in the analysis, and the dotted horizontal line indicates the target signal acceptance. The chosen threshold retains about 90% of the signal while rejecting about 95% of the DE background."
+          },
+          {
             "url": "https://arxiv.org/html/2612.17304v1/ae_waveform_s2_pattern.png",
             "caption": "Example of a 3 SE accidental electron event in the science data. Top: summed waveform showing three single electron pulses. Bottom: corresponding S2 light pattern in the top PMT array, with the marker color indicating the S2 area observed by each PMT. Two clusters of SE can be seen."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.17304v1/s2_pattern_structure_new.svg",
+            "caption": "S2 pattern model architecture. The observed S2 position is mapped to the predicted top PMT light pattern using geometrical PMT features, a convolutional neural network, per-PMT weights, and a simulated optical response. The prediction is compared with the observed pattern through a likelihood after masking inactive PMTs. The resulting statistic, χ pat 2 / N top \\chi^{2}_{\\rm pat}/N_{\\rm top} , is used for accidental electron mitigation and for defining control samples used in the background model.",
+            "captionLatex": "S2 pattern model architecture. The observed S2 position is mapped to the predicted top PMT light pattern using geometrical PMT features, a convolutional neural network, per-PMT weights, and a simulated optical response. The prediction is compared with the observed pattern through a likelihood after masking inactive PMTs. The resulting statistic, $\\chi^{2}_{\\rm pat}/N_{\\rm top}$ , is used for accidental electron mitigation and for defining control samples used in the background model."
           },
           {
             "url": "https://arxiv.org/html/2612.17304v1/lambda_k.png",
@@ -1524,32 +1636,13 @@
             "captionLatex": "The predicted and observed S2 response in the $\\lambda$ - $k$ plane for the data-driven S2 pattern map. For each active PMT in each calibration event, $\\lambda_{i}$ denotes the expected number of PEs predicted by the S2 pattern model, while $k_{i}$ denotes the observed number of PEs. The dashed red line denotes $k=\\lambda$ . The dotted red curves show an approximate 3 $\\sigma$ band of $k=\\lambda\\pm\\left(3\\sqrt{\\lambda}+0.1\\lambda\\right)$ with a 10% data-driven broadening."
           },
           {
-            "url": "https://arxiv.org/html/2612.17304v1/s2_pattern_ae_cut.png",
-            "caption": "Data-driven mitigation of the AE background. Top: S2 pattern likelihood selection in the ( S2 ​ area , χ pat 2 / N top ) (\\mathrm{S2~area},\\,\\chi^{2}_{\\mathrm{pat}}/N_{\\mathrm{top}}) space. The color scale shows the observed science data without the S2 pattern selection, while the signal single-site S2 population is indicated by percentile contours. Events with poor S2 top pattern are rejected by the selection (blue curve). Bottom: Comparison of AE events and signal-like S2s in the ( S2 ​ area , w 50 ) (\\mathrm{S2~area},\\,w_{50}) space, where w 50 w_{50} is the S2 width containing 50% of the S2 area. The color scale shows the AE-enriched population, and the black curves show simulated signal-like S2 width as a function of S2 area. AE events populate a broader-width region than signal-like S2s, allowing a high-width sideband to constrain the residual AE rate.",
-            "captionLatex": "Data-driven mitigation of the AE background. Top: S2 pattern likelihood selection in the $(\\mathrm{S2~area},\\,\\chi^{2}_{\\mathrm{pat}}/N_{\\mathrm{top}})$ space. The color scale shows the observed science data without the S2 pattern selection, while the signal single-site S2 population is indicated by percentile contours. Events with poor S2 top pattern are rejected by the selection (blue curve). Bottom: Comparison of AE events and signal-like S2s in the $(\\mathrm{S2~area},\\,w_{50})$ space, where $w_{50}$ is the S2 width containing 50% of the S2 area. The color scale shows the AE-enriched population, and the black curves show simulated signal-like S2 width as a function of S2 area. AE events populate a broader-width region than signal-like S2s, allowing a high-width sideband to constrain the residual AE rate."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.17304v1/s2_only_fv_xy.png",
-            "caption": "Horizontal ( x , y ) (x,y) distribution of wall events before (light) and after (dark) the S2-only field distortion correction. The red and blue dashed lines indicate the radial fiducial volume boundary and the TPC wall, respectively.",
-            "captionLatex": "Horizontal $(x,y)$ distribution of wall events before (light) and after (dark) the S2-only field distortion correction. The red and blue dashed lines indicate the radial fiducial volume boundary and the TPC wall, respectively."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.17304v1/cathode_s1_dependence_sr1.png",
-            "caption": "S2 area spectrum of the S1-tagged cathode background, showing the difference using varying small S1 selections. Smaller S1 selection delivers steeper rising S2 area spectrum at low energies."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.17304v1/de_bdt_sr0_acceptance_summary.png",
-            "caption": "DE BDT selection acceptance distributions for simulated DM signal and DE events. Left (right) panels show the signal event (DE background) acceptance. Upper (lower) panels show the acceptance in the S2 area– w 50 w_{50} (S2 area–S2 CNF score) dimension. Overlaid on the plots in lower panels is the simulated signal event distribution, with red solid, dashed and, dotted lines indicating the median, ± 1 ​ σ \\pm 1\\sigma , and ± 2 ​ σ \\pm 2\\sigma uncertainty bands.",
-            "captionLatex": "DE BDT selection acceptance distributions for simulated DM signal and DE events. Left (right) panels show the signal event (DE background) acceptance. Upper (lower) panels show the acceptance in the S2 area– $w_{50}$ (S2 area–S2 CNF score) dimension. Overlaid on the plots in lower panels is the simulated signal event distribution, with red solid, dashed and, dotted lines indicating the median, $\\pm 1\\sigma$ , and $\\pm 2\\sigma$ uncertainty bands."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.17304v1/gas_three_population_projection.png",
-            "caption": "Characterization of top-region background events originating from the gate (green), top screening wires (red), and top PMT array (blue) using an S1-tagged control sample. (a) The reconstructed radial squared ( r 2 r^{2} ) versus depth ( z naive z_{\\text{naive}} , reconstructed by multiplying electron drift velocity in liquid xenon by the time interval between S1 and S2 signals) distribution. (b) The transverse ( x − y x-y ) spatial distribution of the top PMT events, overlaid on the top PMT array layout. The region near the perpendicular wires is excluded due to excess of electron emission. (c) S2 width versus S2 area. Top-region events exhibit narrow S2 pulses (solid and dashed lines represent the medians and 1 σ \\sigma quantiles of the three populations, respectively) separating them from the bulk liquid background (gray histogram). (d) Corrected S2 Area Fraction Top (cS2 AFT) versus S2 area. Top screening and top PMT events show higher AFT values while gate events exhibit lower AFT values.",
-            "captionLatex": "Characterization of top-region background events originating from the gate (green), top screening wires (red), and top PMT array (blue) using an S1-tagged control sample. (a) The reconstructed radial squared ( $r^{2}$ ) versus depth ( $z_{\\text{naive}}$ , reconstructed by multiplying electron drift velocity in liquid xenon by the time interval between S1 and S2 signals) distribution. (b) The transverse ( $x-y$ ) spatial distribution of the top PMT events, overlaid on the top PMT array layout. The region near the perpendicular wires is excluded due to excess of electron emission. (c) S2 width versus S2 area. Top-region events exhibit narrow S2 pulses (solid and dashed lines represent the medians and 1 $\\sigma$ quantiles of the three populations, respectively) separating them from the bulk liquid background (gray histogram). (d) Corrected S2 Area Fraction Top (cS2 AFT) versus S2 area. Top screening and top PMT events show higher AFT values while gate events exhibit lower AFT values."
+            "url": "https://arxiv.org/html/2612.17304v1/s2_pattern_lrf.svg",
+            "caption": "Light response function of selected top array PMTs at different locations. A one-dimensional radial slice is obtained by selecting events within 3 ​ cm 3~\\mathrm{cm} of the line connecting the PMT position to the TPC center. The S2 map more closely follows the calibration data than the simulation-based map, particularly for PMTs where boundary effects and non uniform photon propagation break radial symmetry.",
+            "captionLatex": "Light response function of selected top array PMTs at different locations. A one-dimensional radial slice is obtained by selecting events within $3~\\mathrm{cm}$ of the line connecting the PMT position to the TPC center. The S2 map more closely follows the calibration data than the simulation-based map, particularly for PMTs where boundary effects and non uniform photon propagation break radial symmetry."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2612.17304v1/ae_waveform_s2_pattern.png",
-        "thumbnailAlt": "Example of a 3 SE accidental electron event in the science data. Top: summed waveform showing three single electron pulses. Bottom: corresponding S2 light pattern in the top PMT array, with the marker color indicating the S2 area observed by each PMT. Two clusters of SE can be seen.",
+        "thumbnailUrl": "https://arxiv.org/html/2612.17304v1/de_waveform_example.svg",
+        "thumbnailAlt": "Example isolated S2s following a large S2 of 751 ​ kPE 751~\\mathrm{kPE} in science data, versus the time since the large S2 on a logarithmic scale. The maximum drift time is labeled τ max \\tau_{\\rm max} in the figure. The prompt population within two maximum drift times is associated with photoioniz",
         "catchupDate": "2026-12-11"
       }
     ],
@@ -1627,12 +1720,43 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2604.17766v2/BLFP_overview_v2.svg",
+            "caption": "Conceptual configuration of a BLFP interferometer. The only components relevant to the signals obtained at S/C 1 are shown in color."
+          },
+          {
             "url": "https://arxiv.org/html/2604.17766v2/BLFP_two_beats_v3.png",
             "caption": "Closer look at the signals obtained at S/C 1. Two beat-note signals are obtained from the interference between incoming beams and outgoing beams. The beat-note frequencies are recorded with a phasemeter referenced to the local clock having clock jitter."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.17766v2/FP_v2.svg",
+            "caption": "Fabry–Perot cavity with linear arm-length drift. The arm length is assumed to vary in time with a linear drift and small fluctuations."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.17766v2/cancel_concept.svg",
+            "caption": "Illustration of the effect of clock jitter and gravitational waves on the two beat-note signals with opposite frequencies. The upper plots show the time series of the beat-note signals affected by the clock jitter or gravitational waves. The lower plots show the instantaneous frequencies of the beat-note signals."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.17766v2/drift_combo.svg",
+            "caption": "Simulated drift of the beat-note frequencies ν tx , 1 ​ ( t ) \\nu_{\\mathrm{tx,1}}(t) and ν rx , 1 ​ ( t ) \\nu_{\\mathrm{rx,1}}(t) . The combination coefficients to cancel the clock noise C tx , 1 ​ ( t ) C_{\\mathrm{tx,1}}(t) and C rx , 1 ​ ( t ) C_{\\mathrm{rx,1}}(t) are also shown.",
+            "captionLatex": "Simulated drift of the beat-note frequencies $\\nu_{\\mathrm{tx,1}}(t)$ and $\\nu_{\\mathrm{rx,1}}(t)$ . The combination coefficients to cancel the clock noise $C_{\\mathrm{tx,1}}(t)$ and $C_{\\mathrm{rx,1}}(t)$ are also shown."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.17766v2/phase_PSD.svg",
+            "caption": "Simulated sensitivity curves of the beat-note signals ν ~ tx , 1 ​ ( t ) \\tilde{\\nu}_{\\mathrm{tx,1}}(t) and ν ~ rx , 1 ​ ( t ) \\tilde{\\nu}_{\\mathrm{rx,1}}(t) as well as the synthesized signal ν ~ sum , 1 ​ ( t ) \\tilde{\\nu}_{\\mathrm{sum,1}}(t) in terms of phase noise. The estimated contributions from the sensing noise, displacement noise, and clock jitter are also shown.",
+            "captionLatex": "Simulated sensitivity curves of the beat-note signals $\\tilde{\\nu}_{\\mathrm{tx,1}}(t)$ and $\\tilde{\\nu}_{\\mathrm{rx,1}}(t)$ as well as the synthesized signal $\\tilde{\\nu}_{\\mathrm{sum,1}}(t)$ in terms of phase noise. The estimated contributions from the sensing noise, displacement noise, and clock jitter are also shown."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.17766v2/strain_PSD.svg",
+            "caption": "Simulated strain-equivalent sensitivity curve of the synthesized signal ν ~ sum , 1 ​ ( t ) \\tilde{\\nu}_{\\mathrm{sum,1}}(t) . The expected effect of the clock jitter if we do not apply the clock noise cancellation scheme is also shown. The clock noise contribution would dominate the strain-sensitivity above approximately 0.02 ​ Hz 0.02\\,\\mathrm{Hz} if unaddressed.",
+            "captionLatex": "Simulated strain-equivalent sensitivity curve of the synthesized signal $\\tilde{\\nu}_{\\mathrm{sum,1}}(t)$ . The expected effect of the clock jitter if we do not apply the clock noise cancellation scheme is also shown. The clock noise contribution would dominate the strain-sensitivity above approximately $0.02\\,\\mathrm{Hz}$ if unaddressed."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.17766v2/FP_incoming.svg",
+            "caption": "Schematic of the Fabry–Perot cavity and the transferred beam from the far spacecraft."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2604.17766v2/BLFP_two_beats_v3.png",
-        "thumbnailAlt": "Closer look at the signals obtained at S/C 1. Two beat-note signals are obtained from the interference between incoming beams and outgoing beams. The beat-note frequencies are recorded with a phasemeter referenced to the local clock having clock jitter.",
+        "thumbnailUrl": "https://arxiv.org/html/2604.17766v2/BLFP_overview_v2.svg",
+        "thumbnailAlt": "Conceptual configuration of a BLFP interferometer. The only components relevant to the signals obtained at S/C 1 are shown in color.",
         "catchupDate": "2026-12-11"
       },
       {
@@ -1737,7 +1861,48 @@
           "astro-ph.CO",
           "astro-ph.EP"
         ],
-        "catchupDate": "2026-12-11"
+        "catchupDate": "2026-12-11",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.38758v2/fig_regolith.svg",
+            "caption": "Far-side regolith profiles used in this work. (a) Real relative permittivity ε ′ \\varepsilon^{\\prime} and (b) loss tangent tan ⁡ δ \\tan\\delta as functions of depth for the Chang’E-4 reference profile, its two-layer and half-space reductions, and the fiducial graded profile used in the Fisher-matrix analyses. In the upper 12 m the permittivity of the reference profile follows from the density, Eqs. ( 1 ) and ( 4 ). The shading below 12 m marks the deeper units, whose permittivities and loss tangents are assigned in this work (Sec. II.3 ).",
+            "captionLatex": "Far-side regolith profiles used in this work. (a) Real relative permittivity $\\varepsilon^{\\prime}$ and (b) loss tangent $\\tan\\delta$ as functions of depth for the Chang’E-4 reference profile, its two-layer and half-space reductions, and the fiducial graded profile used in the Fisher-matrix analyses. In the upper 12 m the permittivity of the reference profile follows from the density, Eqs. ( 1 ) and ( 4 ). The shading below 12 m marks the deeper units, whose permittivities and loss tangents are assigned in this work (Sec. II.3 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.38758v2/fig_geometry.svg",
+            "caption": "Geometry of the field calculation (not to scale). In both panels, the lunar surface is at z = 0 z=0 , above a stack of N N planar regolith layers. Layer j = 1 , … , N j=1,\\dots,N , counted downward from the surface, has thickness d j d_{j} and complex relative permittivity ε j \\varepsilon_{j} ; the stack rests on a semi-infinite substrate with complex relative permittivity ε sub \\varepsilon_{\\rm sub} . The origin O O lies on the surface below the center of the antenna, the transmitting wire in (a) and the receiving dipole in (b). The unit vectors 𝒛 ^ \\hat{\\bm{z}} , 𝒙 ^ \\hat{\\bm{x}} , and 𝒚 ^ \\hat{\\bm{y}} point upward, along the wire, and into the page ( ⊗ \\otimes ), respectively. (a) SEP measurement. The transmitting wire (Tx), at height h t h_{t} , illuminates the surface, and the rover receiver (Rx) measures the field at ( x , y , z ) (x,y,z) , at height h r h_{r} . The inset shows the horizontal range r r and azimuth ϕ \\phi of the receiver. The measured field is the sum of the direct field and the field returned by the regolith. The spherical field of the transmitter is decomposed into plane waves; one component, traveling downward along 𝒌 ^ d \\hat{\\bm{k}}_{\\rm d} , strikes the surface at Q Q with incidence angle α \\alpha and azimuth β \\beta (not shown). Part is reflected at the surface, while the remainder enters the regolith and undergoes reflection and transmission at the layer interfaces, with part returning to free space (dashed path). (b) Radiometer on a lander. The receiving dipole (Rx), at height h h on a mast, receives sky radiation directly and after reflection from the ground (blue paths), the signal from an orbiting calibrator (Tx), and thermal emission from the regolith (orange arrows). The calibrator, at a distance of 100–1000 km, produces wavefronts that are effectively planar across the antenna and surrounding ground. By reciprocity, the antenna response to radiation from direction ( θ , ϕ ) (\\theta,\\phi) is obtained from the field radiated to",
+            "captionLatex": "Geometry of the field calculation (not to scale). In both panels, the lunar surface is at $z=0$ , above a stack of $N$ planar regolith layers. Layer $j=1,\\dots,N$ , counted downward from the surface, has thickness $d_{j}$ and complex relative permittivity $\\varepsilon_{j}$ ; the stack rests on a semi-infinite substrate with complex relative permittivity $\\varepsilon_{\\rm sub}$ . The origin $O$ lies on the surface below the center of the antenna, the transmitting wire in (a) and the receiving dipole in (b). The unit vectors $\\hat{\\bm{z}}$ , $\\hat{\\bm{x}}$ , and $\\hat{\\bm{y}}$ point upward, along the wire, and into the page ( $\\otimes$ ), respectively. (a) SEP measurement. The transmitting wire (Tx), at height $h_{t}$ , illuminates the surface, and the rover receiver (Rx) measures the field at $(x,y,z)$ , at height $h_{r}$ . The inset shows the horizontal range $r$ and azimuth $\\phi$ of the receiver. The measured field is the sum of the direct field and the field returned by the regolith. The spherical field of the transmitter is decomposed into plane waves; one component, traveling downward along $\\hat{\\bm{k}}_{\\rm d}$ , strikes the surface at $Q$ with incidence angle $\\alpha$ and azimuth $\\beta$ (not shown). Part is reflected at the surface, while the remainder enters the regolith and undergoes reflection and transmission at the layer interfaces, with part returning to free space (dashed path). (b) Radiometer on a lander. The receiving dipole (Rx), at height $h$ on a mast, receives sky radiation directly and after reflection from the ground (blue paths), the signal from an orbiting calibrator (Tx), and thermal emission from the regolith (orange arrows). The calibrator, at a distance of 100–1000 km, produces wavefronts that are effectively planar across the antenna and surrounding ground. By reciprocity, the antenna response to radiation from direction $(\\theta,\\phi)$ is obtained from the field radiated toward the far-field point $(R,\\theta,\\phi)$ , where $\\theta$ is"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.38758v2/fig_sep.svg",
+            "caption": "Fits to the Apollo 17 SEP measurements at 2.1 MHz, (a)–(c), and 4.0 MHz, (d)–(f). The three columns show the measured quantities defined in Sec. V.1 . These are the broadside vertical field in (a) and (d), the broadside horizontal power in (b) and (e), and the endfire horizontal power in (c) and (f). Gray points show the measurements in 10 m bins, with lighter gray indicating points within 3 dB of the noise floor. The curves show the graded (black, solid), two-layer (red, dashed) and half-space (blue, dash-dotted) descriptions fitted at each frequency, together with the fixed Grimm-like profile evaluated using the impedance-boundary approximation (green, dash-dot-dotted). The latter lies mostly below the other curves. Each curve includes its fitted channel offset (Sec. V.2 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.38758v2/fig_sep_holdout.svg",
+            "caption": "Predictions for the Apollo 17 SEP measurements at the frequencies held out of the fit, 1.0 MHz in (a)–(c), 8.1 MHz in (d)–(f), and 16.0 MHz in (g)–(i). The columns show the same three measured quantities as in Fig. 3 . Gray points show the measurements in 10 m bins at 1.0 MHz and 5 m bins at 8.1 and 16.0 MHz. Points within 3 dB of the noise floor are shown in light gray. The curves show the graded profile calculated with the exact layered-medium model (thick black) and the impedance-boundary approximation (dotted green), and the two-layer description (thin red). All profile parameters are fixed to the values obtained from the fits at 2.1 and 4.0 MHz. Only the channel offset is fitted at each held-out frequency."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.38758v2/fig_tl_fits.svg",
+            "caption": "Taurus-Littrow profiles fitted to the Apollo 17 SEP measurements at 2.1 and 4.0 MHz (solid curves) or over 2.1–16 MHz (dashed curves). The profiles shown are the graded (black), two-layer (red), gradual-rise (cyan) and sharp-rise (purple) models. The two-layer and sharp-rise profiles have transitions in permittivity that occur within a meter, whereas the graded and gradual-rise profiles have transitions extending over meters to tens of meters. The two-layer and sharp-rise profiles fitted over 2.1–16 MHz coincide and are shown with alternating dashes. Also shown in gray are the range spanned by the two-layer profiles of Yousuf et al. [34] (hatched) and our surrogate for the eight-layer profile of Camacho et al. [35] (dashed). The shaded band marks the depths at which the fitted profiles reach ε ′ = 5 \\varepsilon^{\\prime}=5 .",
+            "captionLatex": "Taurus-Littrow profiles fitted to the Apollo 17 SEP measurements at 2.1 and 4.0 MHz (solid curves) or over 2.1–16 MHz (dashed curves). The profiles shown are the graded (black), two-layer (red), gradual-rise (cyan) and sharp-rise (purple) models. The two-layer and sharp-rise profiles have transitions in permittivity that occur within a meter, whereas the graded and gradual-rise profiles have transitions extending over meters to tens of meters. The two-layer and sharp-rise profiles fitted over 2.1–16 MHz coincide and are shown with alternating dashes. Also shown in gray are the range spanned by the two-layer profiles of Yousuf et al. [34] (hatched) and our surrogate for the eight-layer profile of Camacho et al. [35] (dashed). The shaded band marks the depths at which the fitted profiles reach $\\varepsilon^{\\prime}=5$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.38758v2/fig_sharpness.svg",
+            "caption": "The comparison score ℓ eff \\ell_{\\rm eff} against the scale ζ \\zeta of the transition, Eq. ( 7 ), fitted jointly to 2.1–16 MHz with the other four parameters refitted at each ζ \\zeta . Purple squares follow the branch that starts from a sharp solution and cyan circles the branch that starts from a gradual one. (a) The joint ℓ eff \\ell_{\\rm eff} . (b) The two bands at the same solutions, 2.1 + 4.0 MHz (solid lines, filled markers) and 8.1 + 16.0 MHz (dashed lines, open markers). (c) 32.1 MHz within 1 km, held out and predicted. Each curve is relative to its largest value.",
+            "captionLatex": "The comparison score $\\ell_{\\rm eff}$ against the scale $\\zeta$ of the transition, Eq. ( 7 ), fitted jointly to 2.1–16 MHz with the other four parameters refitted at each $\\zeta$ . Purple squares follow the branch that starts from a sharp solution and cyan circles the branch that starts from a gradual one. (a) The joint $\\ell_{\\rm eff}$ . (b) The two bands at the same solutions, 2.1 + 4.0 MHz (solid lines, filled markers) and 8.1 + 16.0 MHz (dashed lines, open markers). (c) 32.1 MHz within 1 km, held out and predicted. Each curve is relative to its largest value."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.38758v2/fig_mom.svg",
+            "caption": "Current, input impedance and ground fraction for a stand-alone 6 m dipole, 2.5 m above the Chang’E-4 reference profile. (a) Current magnitude along the wire, normalized to its value at the feed, at 10 MHz (dark purple), 30 MHz (blue), 40 MHz (green) and 45 MHz (yellow-green). Solid and dashed curves show the method-of-moments solution and the sinusoidal approximation, respectively; the feed is at x = 0 x=0 and the tips at x = ± 3 x=\\pm 3 m. (b) Input resistance R in R_{\\rm in} (black) and reactance X in X_{\\rm in} (gray) for the same two current distributions. The reactance follows the convention of Appendix E , with Z in = R in − i ​ X in Z_{\\rm in}=R_{\\rm in}-iX_{\\rm in} for time dependence e − i ​ ω ​ t e^{-i\\omega t} . The impedance scale is linear between − 30 -30 and 30 ​ Ω 30~\\Omega and logarithmic outside this range. (c) Ground fraction for the half-space reduction of the reference profile, calculated using the method of moments (line) and NEC-2 (circles).",
+            "captionLatex": "Current, input impedance and ground fraction for a stand-alone 6 m dipole, 2.5 m above the Chang’E-4 reference profile. (a) Current magnitude along the wire, normalized to its value at the feed, at 10 MHz (dark purple), 30 MHz (blue), 40 MHz (green) and 45 MHz (yellow-green). Solid and dashed curves show the method-of-moments solution and the sinusoidal approximation, respectively; the feed is at $x=0$ and the tips at $x=\\pm 3$ m. (b) Input resistance $R_{\\rm in}$ (black) and reactance $X_{\\rm in}$ (gray) for the same two current distributions. The reactance follows the convention of Appendix E , with $Z_{\\rm in}=R_{\\rm in}-iX_{\\rm in}$ for time dependence $e^{-i\\omega t}$ . The impedance scale is linear between $-30$ and $30~\\Omega$ and logarithmic outside this range. (c) Ground fraction for the half-space reduction of the reference profile, calculated using the method of moments (line) and NEC-2 (circles)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.38758v2/fig_beam.svg",
+            "caption": "Beam and ground fraction of a stand-alone 6 m dipole, 2.5 m above the Chang’E-4 reference profile (black, solid), its two-layer reduction (red, dashed) and its half-space reduction (blue, dash-dotted). Panels (a)–(c) show the normalized beam power, Eq. ( 27 ), in the E-plane at 10, 20 and 40 MHz; panels (d)–(f) show the corresponding H-plane beams. Negative zenith angles indicate directions on the opposite side of the zenith in the same plane. Panel (g) shows the ground fraction, Eq. ( 28 ), from 1 to 45 MHz. Vertical lines mark the frequencies shown in panels (a)–(f)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.38758v2/fig_regolith.svg",
+        "thumbnailAlt": "Far-side regolith profiles used in this work. (a) Real relative permittivity ε ′ \\varepsilon^{\\prime} and (b) loss tangent tan ⁡ δ \\tan\\delta as functions of depth for the Chang’E-4 reference profile, its two-layer and half-space reductions, and the fiducial graded profile used in the Fisher-matrix "
       },
       {
         "absId": "2611.40687",
@@ -1755,7 +1920,25 @@
           "astro-ph.CO",
           "astro-ph.EP"
         ],
-        "catchupDate": "2026-12-11"
+        "catchupDate": "2026-12-11",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.40687v2/prl_fig1.svg",
+            "caption": "(a) The SEP experiment in side view, not to scale, with the transmitter (Tx) on the surface, the receiving loops (Rx) 2.5 m above it at range r r , and the waves above the surface (blue), guided in the regolith (black) and reflected by a buried interface at depth d d (red). (b) Permittivity ε ′ \\varepsilon^{\\prime} of the graded (black) and two-layer (red) profiles fitted to the Apollo 17 measurements at 2.1 and 4.0 MHz (solid) and at 2.1–16 MHz (dashed), and of the gradual transition profile fitted at 2.1–16 MHz (cyan, ζ = 3.3 \\zeta=3.3 m). Hatched: the two-layer range of Ref. [ 10 ] . Shaded: the depths, 11.5–18.3 m, at which the fitted profiles reach ε ′ = 5 \\varepsilon^{\\prime}=5 .",
+            "captionLatex": "(a) The SEP experiment in side view, not to scale, with the transmitter (Tx) on the surface, the receiving loops (Rx) 2.5 m above it at range $r$ , and the waves above the surface (blue), guided in the regolith (black) and reflected by a buried interface at depth $d$ (red). (b) Permittivity $\\varepsilon^{\\prime}$ of the graded (black) and two-layer (red) profiles fitted to the Apollo 17 measurements at 2.1 and 4.0 MHz (solid) and at 2.1–16 MHz (dashed), and of the gradual transition profile fitted at 2.1–16 MHz (cyan, $\\zeta=3.3$ m). Hatched: the two-layer range of Ref. [ 10 ] . Shaded: the depths, 11.5–18.3 m, at which the fitted profiles reach $\\varepsilon^{\\prime}=5$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.40687v2/prl_fig2.svg",
+            "caption": "Apollo 17 broadside vertical field (top) and horizontal power (bottom) at 4.0 MHz, fitted jointly with 2.1 MHz, and at 8.1 and 16.0 MHz, predicted with the fitted parameters held fixed. Gray: measurements on the Moon. Light gray: samples within 3 dB of the noise floor. Black and red: the graded and two-layer descriptions fitted at 2.1 and 4.0 MHz, each shifted by its fitted channel offset. At 16.0 MHz, and at 8.1 MHz in the horizontal power, the two-layer description predicts a ripple larger than the measured fluctuations."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.40687v2/prl_fig3.svg",
+            "caption": "(a) Rms ripple predicted by the descriptions fitted at 2.1 and 4.0 MHz, divided by the measured rms fluctuation, for the two broadside channels (Table 2 ). The shaded band marks the fitted frequencies. Above the horizontal dashed line at 1, the predicted ripple exceeds the measured fluctuation. (b) Score of the graded profile minus that of the two-layer description, Δ ​ ℓ eff \\Delta\\ell_{\\rm eff} , in each band (Table 1 ). Black bars favor the graded profile and the red bar the two-layer description.",
+            "captionLatex": "(a) Rms ripple predicted by the descriptions fitted at 2.1 and 4.0 MHz, divided by the measured rms fluctuation, for the two broadside channels (Table 2 ). The shaded band marks the fitted frequencies. Above the horizontal dashed line at 1, the predicted ripple exceeds the measured fluctuation. (b) Score of the graded profile minus that of the two-layer description, $\\Delta\\ell_{\\rm eff}$ , in each band (Table 1 ). Black bars favor the graded profile and the red bar the two-layer description."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.40687v2/prl_fig1.svg",
+        "thumbnailAlt": "(a) The SEP experiment in side view, not to scale, with the transmitter (Tx) on the surface, the receiving loops (Rx) 2.5 m above it at range r r , and the waves above the surface (blue), guided in the regolith (black) and reflected by a buried interface at depth d d (red). (b) Permittivity ε ′ \\var"
       },
       {
         "absId": "2612.10558",
@@ -1858,6 +2041,11 @@
             "captionLatex": "Top panels: in blue is presented the velocity of LISA spacecraft 1 for the full solution to Eq. ( 43 ) while the orange curves correspond to the solution of the same equation when the $F^{i}_{\\ j}$ matrix is neglected. Second line: zoom on the orange line to show the oscillatory behavior of these curves. Third line: the difference between the full solution and the approximate solutions. The two bottom panels present the ASD of the same curves (the last line being a zoomed version around the GW frequency). The columns correspond to the 3 coordinates. The GW used in this simulation has a strain amplitude of $10^{-20}$ and a frequency of $10^{-3}$ Hz. As a reminder, the peak of the ASD of a harmonic signal of amplitude $A$ is given by $A\\sqrt{T_{\\mathrm{obs}}/2}$ where $T_{\\mathrm{obs}}$ is the observation time."
           },
           {
+            "url": "https://arxiv.org/html/2509.10038v3/state_transition.svg",
+            "caption": "The fundamental matrix Φ μ ​ ν \\Phi_{\\mu\\nu} for spacecraft 1 for a period of 10 years using the ESA optimized trailing orbits. All the components of Φ μ ​ ν \\Phi_{\\mu\\nu} have an oscillatory behavior at the orbital period with an amplitude that grows with time.",
+            "captionLatex": "The fundamental matrix $\\Phi_{\\mu\\nu}$ for spacecraft 1 for a period of 10 years using the ESA optimized trailing orbits. All the components of $\\Phi_{\\mu\\nu}$ have an oscillatory behavior at the orbital period with an amplitude that grows with time."
+          },
+          {
             "url": "https://arxiv.org/html/2509.10038v3/Skymap_Terms_M8_LF_TermSkymaps_5Corr_ExtraPanel_LISAplane.png",
             "caption": "Skymaps of the residual SNR for each correction term in the LF approximation in Eq. ( 87 ) for a source with M = ​ 10 8 M ⊙ M=${10}^{8}\\text{\\,}\\mathrm{M}_{\\odot}$ . Other parameters are chosen the same as in Fig. 2 . The sky-maps have been rotated so that the equatorial plane coincides with the LISA plane at merger. The labeled crosses ( × \\times ) indicate the directions of the link vectors n ^ I ​ J ( 0 ) \\hat{n}^{(0)}_{IJ} and the labeled plus signs ( + + ) indicate the direction of the relative velocities Δ ​ β → I ​ J = β → I − β → J \\Delta\\vec{\\beta}_{IJ}=\\vec{\\beta}_{I}-\\vec{\\beta}_{J} . Note that each plot has an individual color scale. The red and cyan stars indicate the maximum and minimum residual, respectively, for each term. These maximal and minimal SNR values for each individual term are also compared with each other in the bottom right panel. In the titles, we use the shorthand Δ ​ β ≡ β r − β e \\Delta\\beta\\equiv\\beta_{r}-\\beta_{e} . The sky-maps were generated with N pix = 768 N_{\\mathrm{pix}}=768 and upsampled using Healpy ’s smoothing function.",
             "captionLatex": "Skymaps of the residual SNR for each correction term in the LF approximation in Eq. ( 87 ) for a source with $M=${10}^{8}\\text{\\,}\\mathrm{M}_{\\odot}$$ . Other parameters are chosen the same as in Fig. 2 . The sky-maps have been rotated so that the equatorial plane coincides with the LISA plane at merger. The labeled crosses ( $\\times$ ) indicate the directions of the link vectors $\\hat{n}^{(0)}_{IJ}$ and the labeled plus signs ( $+$ ) indicate the direction of the relative velocities $\\Delta\\vec{\\beta}_{IJ}=\\vec{\\beta}_{I}-\\vec{\\beta}_{J}$ . Note that each plot has an individual color scale. The red and cyan stars indicate the maximum and minimum residual, respectively, for each term. These maximal and minimal SNR values for each individual term are also compared with each other in the bottom right panel. In the titles, we use the shorthand $\\Delta\\beta\\equiv\\beta_{r}-\\beta_{e}$ . The sky-maps were generated with $N_{\\mathrm{pix}}=768$ and upsampled using Healpy ’s smoothing function."
@@ -1871,11 +2059,6 @@
             "url": "https://arxiv.org/html/2509.10038v3/Skymap_Terms_M6.7_z1_q1_NewTerm_TermSkymaps_5Corr_ExtraPanel.png",
             "caption": "Same as Fig. 3 , but shown in the native ICRS ( α , δ ) (\\alpha,\\delta) coordinates. Note that each plot has an individual color scale. The red and cyan stars indicate the maximum and minimum residual, respectively, for each term. These maximal and minimal SNR values for each individual term are also compared with each other in the bottom right panel. In the titles, we use the shorthand C l ​ m ≡ n ^ ( 0 ) l ​ n ^ ( 0 ) m / ( 2 ​ [ 1 − k ^ ⋅ n ^ ( 0 ) ] ) C^{lm}\\equiv\\hat{n}_{(0)}^{l}\\hat{n}_{(0)}^{m}/(2[1-\\hat{k}\\cdot\\hat{n}_{(0)}]) and Δ ​ β ≡ β r − β e \\Delta\\beta\\equiv\\beta_{r}-\\beta_{e} .",
             "captionLatex": "Same as Fig. 3 , but shown in the native ICRS $(\\alpha,\\delta)$ coordinates. Note that each plot has an individual color scale. The red and cyan stars indicate the maximum and minimum residual, respectively, for each term. These maximal and minimal SNR values for each individual term are also compared with each other in the bottom right panel. In the titles, we use the shorthand $C^{lm}\\equiv\\hat{n}_{(0)}^{l}\\hat{n}_{(0)}^{m}/(2[1-\\hat{k}\\cdot\\hat{n}_{(0)}])$ and $\\Delta\\beta\\equiv\\beta_{r}-\\beta_{e}$ ."
-          },
-          {
-            "url": "https://arxiv.org/html/2509.10038v3/TMERG1_Residual_LISAplane.png",
-            "caption": "Sky-location dependence of the residual SNR for different total masses. The mass is indicated in the title of each sky-map. Other parameters are chosen the same as Fig. 2 . The sky-maps have been rotated so that the equatorial plane coincides with the LISA plane at merger. The labeled crosses ( × \\times ) indicate the directions of the link vectors n ^ I ​ J ( 0 ) \\hat{n}^{(0)}_{IJ} and the labeled plus signs ( + + ) indicate the direction of the relative velocities Δ ​ β → I ​ J = β → I − β → J \\Delta\\vec{\\beta}_{IJ}=\\vec{\\beta}_{I}-\\vec{\\beta}_{J} . The red and cyan stars indicate the maximum and minimum residual, respectively.",
-            "captionLatex": "Sky-location dependence of the residual SNR for different total masses. The mass is indicated in the title of each sky-map. Other parameters are chosen the same as Fig. 2 . The sky-maps have been rotated so that the equatorial plane coincides with the LISA plane at merger. The labeled crosses ( $\\times$ ) indicate the directions of the link vectors $\\hat{n}^{(0)}_{IJ}$ and the labeled plus signs ( $+$ ) indicate the direction of the relative velocities $\\Delta\\vec{\\beta}_{IJ}=\\vec{\\beta}_{I}-\\vec{\\beta}_{J}$ . The red and cyan stars indicate the maximum and minimum residual, respectively."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2509.10038v3/Skymap_M6.7_z1_q1_NewTerm_ResRatio_LISAplane.png",
@@ -2072,6 +2255,16 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2611.04713v2/Fig1.svg",
+            "caption": ": Shared inspiral and distinct merger physics in URSA-GW. a, Reference h + h_{+} waveforms show the common chirp structure and the late evolution of BBH, BNS and NSBH systems. b, The five inertial modes share a time origin at the peak of the sum of squared mode amplitudes. The dimensionless Fourier spectra ℋ 2 ​ m \\mathcal{H}_{2m} are divided by the post-Newtonian (PN) baseline C ⁡ ( f ) C(f) . The residuals R 2 ​ m R_{2m} share a phase reference before weighted principal component analysis (PCA). A gated network predicts the modal coefficients and phase with separate weights for each class. Inverse PCA gives R ^ 2 ​ m ∘ \\widehat{R}^{\\circ}_{2m} , and multiplying by C ⁡ ( f ) C(f) gives H 0 , 2 ​ m H_{0,2m} . The feature and radial track insets are schematic. The band corrections overlap from 3.5 ​ f 0 3.5f_{0} to 4.5 ​ f 0 4.5f_{0} , where f 0 f_{0} is the reference frequency (Eq. ( 27 )). For nonspinning BNSs in the calibration domain, the restored modes and the quasi-circular NRPM extension are aligned in the shared late inspiral and blended. The same five modes give both polarizations through angular projection, with the luminosity distance setting the strain amplitude scale. In the output insets, solid curves show h + h_{+} and dashed curves show h × h_{\\times} , with the two polarizations normalized together within each excerpt.",
+            "captionLatex": ": Shared inspiral and distinct merger physics in URSA-GW. a, Reference $h_{+}$ waveforms show the common chirp structure and the late evolution of BBH, BNS and NSBH systems. b, The five inertial modes share a time origin at the peak of the sum of squared mode amplitudes. The dimensionless Fourier spectra $\\mathcal{H}_{2m}$ are divided by the post-Newtonian (PN) baseline $C(f)$ . The residuals $R_{2m}$ share a phase reference before weighted principal component analysis (PCA). A gated network predicts the modal coefficients and phase with separate weights for each class. Inverse PCA gives $\\widehat{R}^{\\circ}_{2m}$ , and multiplying by $C(f)$ gives $H_{0,2m}$ . The feature and radial track insets are schematic. The band corrections overlap from $3.5f_{0}$ to $4.5f_{0}$ , where $f_{0}$ is the reference frequency (Eq. ( 27 )). For nonspinning BNSs in the calibration domain, the restored modes and the quasi-circular NRPM extension are aligned in the shared late inspiral and blended. The same five modes give both polarizations through angular projection, with the luminosity distance setting the strain amplitude scale. In the output insets, solid curves show $h_{+}$ and dashed curves show $h_{\\times}$ , with the two polarizations normalized together within each excerpt."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.04713v2/FigS1.svg",
+            "caption": ": Physical structure and detailed architecture of URSA-GW. In b – d , rose marks the PN baseline and phase, violet the radial sidebands, coral the correction near merger and olive the BNS postmerger model. a, BBH, BNS and NSBH systems share one architecture with separately fitted weights. h ~ + \\tilde{h}_{+} and h ~ × \\tilde{h}_{\\times} are the polarization spectra. b, d d is the feature width, 𝒄 ^ m \\widehat{\\bm{c}}_{m} the predicted PCA coefficients of quadrupole mode m m ( ℓ = 2 \\ell=2 ), and α ^ \\widehat{\\alpha} the predicted reference phase. S ± 1 S_{\\pm 1} are the first radial sideband factors. The auxiliary heads predict log amplitude log ⁡ A \\log A and phase ϕ \\phi of the ( 2 , 2 ) (2,2) residual at five negative frequencies. c, Inverse PCA recovers the residual R ^ 2 ​ m ∘ \\widehat{R}^{\\circ}_{2m} in the common phase convention. H 0 , 2 ​ m H_{0,2m} and B m B_{m} are the modal spectra before and after spline refinement. w b w_{b} is the weight for band b b (low L \\mathrm{L} or high H \\mathrm{H} , Eq. ( 27 )). The log amplitude, phase and complex additive terms a m ​ b a_{mb} , p m ​ b p_{mb} and D m ​ b D_{mb} give the correction δ ​ H m ​ b \\delta H_{mb} (Eq. ( 13 )). The harmonic index k k labels the central frequency F F at k = 0 k=0 and sidebands f ± 1 f_{\\pm 1} , shown for equal azimuthal and radial frequencies ( K = 1 K=1 , Eq. ( 14 )). d, 𝒙 BNS \\bm{x}_{\\rm BNS} denotes the BNS input parameters. The merger state is specified by amplitude A A , phase ϕ \\phi , instantaneous frequency f f and its time derivative f ˙ \\dot{f} . τ ∗ \\tau_{*} and Δ ​ ϕ \\Delta\\phi are the time and orbital phase shifts (Eq. ( 32 )), and β ⁡ ( f ) \\beta(f) weights the chirp and remnant spectrum (Eq. ( 34 )). e, The gate uses the sigmoid linear unit (SiLU) to adapt the residual update to the binary. Insets are schematic. Spline plots use separate horizontal scales, and the convolution shows dilations 1 and 4. FiLM denotes feature-wise linear modulation, RBF denotes radial basi",
+            "captionLatex": ": Physical structure and detailed architecture of URSA-GW. In b – d , rose marks the PN baseline and phase, violet the radial sidebands, coral the correction near merger and olive the BNS postmerger model. a, BBH, BNS and NSBH systems share one architecture with separately fitted weights. $\\tilde{h}_{+}$ and $\\tilde{h}_{\\times}$ are the polarization spectra. b, $d$ is the feature width, $\\widehat{\\bm{c}}_{m}$ the predicted PCA coefficients of quadrupole mode $m$ ( $\\ell=2$ ), and $\\widehat{\\alpha}$ the predicted reference phase. $S_{\\pm 1}$ are the first radial sideband factors. The auxiliary heads predict log amplitude $\\log A$ and phase $\\phi$ of the $(2,2)$ residual at five negative frequencies. c, Inverse PCA recovers the residual $\\widehat{R}^{\\circ}_{2m}$ in the common phase convention. $H_{0,2m}$ and $B_{m}$ are the modal spectra before and after spline refinement. $w_{b}$ is the weight for band $b$ (low $\\mathrm{L}$ or high $\\mathrm{H}$ , Eq. ( 27 )). The log amplitude, phase and complex additive terms $a_{mb}$ , $p_{mb}$ and $D_{mb}$ give the correction $\\delta H_{mb}$ (Eq. ( 13 )). The harmonic index $k$ labels the central frequency $F$ at $k=0$ and sidebands $f_{\\pm 1}$ , shown for equal azimuthal and radial frequencies ( $K=1$ , Eq. ( 14 )). d, $\\bm{x}_{\\rm BNS}$ denotes the BNS input parameters. The merger state is specified by amplitude $A$ , phase $\\phi$ , instantaneous frequency $f$ and its time derivative $\\dot{f}$ . $\\tau_{*}$ and $\\Delta\\phi$ are the time and orbital phase shifts (Eq. ( 32 )), and $\\beta(f)$ weights the chirp and remnant spectrum (Eq. ( 34 )). e, The gate uses the sigmoid linear unit (SiLU) to adapt the residual update to the binary. Insets are schematic. Spline plots use separate horizontal scales, and the convolution shows dilations 1 and 4. FiLM denotes feature-wise linear modulation, RBF denotes radial basis function and FFT denotes fast Fourier transform."
+          },
+          {
             "url": "https://arxiv.org/html/2611.04713v2/figures/accuracy_raincloud.png",
             "caption": ": Waveform mismatch across binary classes. Full-band mismatch of h + h_{+} for 1,000 independent test waveforms per class (BBH, BNS and NSBH). Curves show probability densities, points show individual waveforms, and white diamonds mark medians. The BNS waveforms extend through merger.",
             "captionLatex": ": Waveform mismatch across binary classes. Full-band mismatch of $h_{+}$ for 1,000 independent test waveforms per class (BBH, BNS and NSBH). Curves show probability densities, points show individual waveforms, and white diamonds mark medians. The BNS waveforms extend through merger."
@@ -2091,8 +2284,8 @@
             "caption": ": Computational efficiency of waveform generation. URSA-GW uses an NVIDIA A800. The TEOBResumS-Dalí reference uses one physical CPU core for a single waveform and 16 for batches. The timings cover both polarizations on the same frequency grid with matched binary inputs. Both BNS timings include NRPM."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.04713v2/figures/accuracy_raincloud.png",
-        "thumbnailAlt": ": Waveform mismatch across binary classes. Full-band mismatch of h + h_{+} for 1,000 independent test waveforms per class (BBH, BNS and NSBH). Curves show probability densities, points show individual waveforms, and white diamonds mark medians. The BNS waveforms extend through merger.",
+        "thumbnailUrl": "https://arxiv.org/html/2611.04713v2/Fig1.svg",
+        "thumbnailAlt": ": Shared inspiral and distinct merger physics in URSA-GW. a, Reference h + h_{+} waveforms show the common chirp structure and the late evolution of BBH, BNS and NSBH systems. b, The five inertial modes share a time origin at the peak of the sum of squared mode amplitudes. The dimensionless Fourier ",
         "catchupDate": "2026-12-11"
       },
       {
@@ -2109,7 +2302,26 @@
         "categories": [
           "astro-ph.IM"
         ],
-        "catchupDate": "2026-12-11"
+        "catchupDate": "2026-12-11",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.25156v2/fig1.svg",
+            "caption": "Universality of the modal-noise floor. (a) Normalised mode-dependent transmittance spectra κ m \\kappa_{m} of four systems with M = 32 M=32 but very different participation ratios. (b) Monte-Carlo modal noise, scaled by M + 1 \\sqrt{M+1} , against M eff / M M_{\\mathrm{eff}}/M for M = 8 M=8 , 16 16 , 32 32 and 64 64 and for randomly generated spatial filters, lossy lanterns and mode converters. All points collapse onto the parameter-free prediction of Eq. ( 4 ), solid line.",
+            "captionLatex": "Universality of the modal-noise floor. (a) Normalised mode-dependent transmittance spectra $\\kappa_{m}$ of four systems with $M=32$ but very different participation ratios. (b) Monte-Carlo modal noise, scaled by $\\sqrt{M+1}$ , against $M_{\\mathrm{eff}}/M$ for $M=8$ , $16$ , $32$ and $64$ and for randomly generated spatial filters, lossy lanterns and mode converters. All points collapse onto the parameter-free prediction of Eq. ( 4 ), solid line."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.25156v2/fig2.svg",
+            "caption": "Three unrelated device classes, one law. Monte-Carlo modal noise for (A) a multimode fibre with a soft spatial filter, (B) a photonic lantern with mode-dependent loss and partial port use, and (C) an integrated multimode-to-single-mode converter with strongly coupled MDL, all with M = 24 M=24 . Solid line: Eq. ( 4 ).",
+            "captionLatex": "Three unrelated device classes, one law. Monte-Carlo modal noise for (A) a multimode fibre with a soft spatial filter, (B) a photonic lantern with mode-dependent loss and partial port use, and (C) an integrated multimode-to-single-mode converter with strongly coupled MDL, all with $M=24$ . Solid line: Eq. ( 4 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.25156v2/fig3.svg",
+            "caption": "Spectral modal noise and its conversion to velocity error. (a) Normalised spectral correlation function from Eq. ( 6 ) for a step-index multimode fibre of length L L at λ 0 = 1550 \\lambda_{0}=1550 nm, in the strong- and weak-mixing regimes; dotted lines mark the achromatic pedestals of Eq. ( 7 ). (b) Velocity error against r = Δ ​ λ corr / σ λ r=\\Delta\\lambda_{\\mathrm{corr}}/\\sigma_{\\lambda} for σ ε = 0.1 \\sigma_{\\varepsilon}=0.1 and R = 10 5 R=10^{5} , for one line and for 10 4 10^{4} averaged lines. Circles: Monte Carlo using the exact non-Gaussian correlation function, which accounts for the small- r r offset.",
+            "captionLatex": "Spectral modal noise and its conversion to velocity error. (a) Normalised spectral correlation function from Eq. ( 6 ) for a step-index multimode fibre of length $L$ at $\\lambda_{0}=1550$ nm, in the strong- and weak-mixing regimes; dotted lines mark the achromatic pedestals of Eq. ( 7 ). (b) Velocity error against $r=\\Delta\\lambda_{\\mathrm{corr}}/\\sigma_{\\lambda}$ for $\\sigma_{\\varepsilon}=0.1$ and $R=10^{5}$ , for one line and for $10^{4}$ averaged lines. Circles: Monte Carlo using the exact non-Gaussian correlation function, which accounts for the small- $r$ offset."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.25156v2/fig1.svg",
+        "thumbnailAlt": "Universality of the modal-noise floor. (a) Normalised mode-dependent transmittance spectra κ m \\kappa_{m} of four systems with M = 32 M=32 but very different participation ratios. (b) Monte-Carlo modal noise, scaled by M + 1 \\sqrt{M+1} , against M eff / M M_{\\mathrm{eff}}/M for M = 8 M=8 , 16 16 , 3"
       },
       {
         "absId": "2612.11485",
@@ -2129,6 +2341,23 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2612.11485v2/single_phase_requirements.svg",
+            "caption": "Single-phase geometrical energy bounds and measurement requirements. Left: the allowed energy exponent over 0 ≤ k ≤ 2 0\\leq k\\leq 2 , with hypothetical edge slopes 0.72 and 0.80. Right: the maximum allowed brightness conversion drift b max = H ^ − 3 / 4 − 1.645 ​ σ H b_{\\max}=\\widehat{H}-3/4-1.645\\sigma_{H} for a prespecified one-sided 95 per cent Gaussian lower limit in the single-phase model. Positive values permit a nonnegative drift allowance strictly below the curve; negative values exclude certification even at b = 0 b=0 . The right panel assumes κ = 1 \\kappa=1 ; divide the positive allowance by κ \\kappa for a fixed correlated slope fit (Appendix D ). The points and curves are design examples, not observations or physical drift calibrations.",
+            "captionLatex": "Single-phase geometrical energy bounds and measurement requirements. Left: the allowed energy exponent over $0\\leq k\\leq 2$ , with hypothetical edge slopes 0.72 and 0.80. Right: the maximum allowed brightness conversion drift $b_{\\max}=\\widehat{H}-3/4-1.645\\sigma_{H}$ for a prespecified one-sided 95 per cent Gaussian lower limit in the single-phase model. Positive values permit a nonnegative drift allowance strictly below the curve; negative values exclude certification even at $b=0$ . The right panel assumes $\\kappa=1$ ; divide the positive allowance by $\\kappa$ for a fixed correlated slope fit (Appendix D ). The points and curves are design examples, not observations or physical drift calibrations."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.11485v2/original_1.svg",
+            "caption": "Sensitivity of the two-phase bound to allowable density differences and comparison energy loss (left), and to deterministic image-profile drift with illustrative statistical errors (right). The plotted positive part is a detection score, not a signed lower bound."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.11485v2/original_2.svg",
+            "caption": "Descriptive VLBI comparison for GRB 030329 (left) and GRB 221009A (right). The global slopes on the right share data; the shaded region refers only to constant-energy spherical ultrarelativistic edge slopes in the stated density interval. Neither panel establishes an energy-growth detection."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.11485v2/injection.svg",
+            "caption": "Analytical expansion slope in the ideal cumulative-energy tracking model of Equation ( B4 ). The curves are conditional similarity predictions, not solutions of the coupled forward/reverse-shock equations."
+          },
+          {
             "url": "https://arxiv.org/html/2612.11485v2/figures/original_4.png",
             "caption": "Finite-Lorentz-factor departures from the similarity slope for prescribed decelerating spherical trajectories. The horizontal dashed lines mark the illustrative ± 0.005 \\pm 0.005 tolerance. This benchmark isolates arrival-time geometry, not a converged fluid solution.",
             "captionLatex": "Finite-Lorentz-factor departures from the similarity slope for prescribed decelerating spherical trajectories. The horizontal dashed lines mark the illustrative $\\pm 0.005$ tolerance. This benchmark isolates arrival-time geometry, not a converged fluid solution."
@@ -2145,28 +2374,14 @@
           {
             "url": "https://arxiv.org/html/2612.11485v2/figures/original_11.png",
             "caption": "Independent BM-initialized controls for a uniform medium and wind. Pressure, density and proper-velocity front locators at different fractional crossings illustrate numerical sensitivity. Refinement differences alone do not establish physical convergence."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.11485v2/figures/original_14.png",
-            "caption": "High-resolution radiation refinement diagnostics. Left: absolute changes in the moment drift. Right: relative integrated-intensity changes. The dashed lines mark the adopted thresholds; no frequency satisfies the complete joint screen."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.11485v2/figures/moving_edge.png",
-            "caption": "Independent translating-grid expansion controls at five resolutions. The kinematic reference is shown for comparison; internal refinement and reference agreement are distinct tests."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.11485v2/figures/shock_tube.png",
-            "caption": "Planar relativistic shock-tube benchmark against the independently constructed Riemann solution. The comparison tests one initial-value problem, not the entire blast-wave solver."
-          },
-          {
-            "url": "https://arxiv.org/html/2612.11485v2/figures/reference_truncation.png",
-            "caption": "Matched reference-transfer experiment with and without the numerical simulation’s finite time and radial domain. Truncation changes the Gaussian conversion slope; the magnitude is specific to these reference models."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2612.11485v2/figures/original_4.png",
-        "thumbnailAlt": "Finite-Lorentz-factor departures from the similarity slope for prescribed decelerating spherical trajectories. The horizontal dashed lines mark the illustrative ± 0.005 \\pm 0.005 tolerance. This benchmark isolates arrival-time geometry, not a converged fluid solution.",
+        "thumbnailUrl": "https://arxiv.org/html/2612.11485v2/single_phase_requirements.svg",
+        "thumbnailAlt": "Single-phase geometrical energy bounds and measurement requirements. Left: the allowed energy exponent over 0 ≤ k ≤ 2 0\\leq k\\leq 2 , with hypothetical edge slopes 0.72 and 0.80. Right: the maximum allowed brightness conversion drift b max = H ^ − 3 / 4 − 1.645 ​ σ H b_{\\max}=\\widehat{H}-3/4-1.645\\s",
         "catchupDate": "2026-12-11"
       }
     ]
-  }
+  },
+  "figuresGeneratedAt": "2026-12-22T23:26:25.094Z",
+  "figuresVersion": 2
 }

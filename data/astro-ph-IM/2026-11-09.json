@@ -1,0 +1,980 @@
+{
+  "schemaVersion": 1,
+  "status": "ok",
+  "source": "arxiv-catchup",
+  "category": "astro-ph.IM",
+  "date": "2026-11-09",
+  "generatedAt": "2026-12-22T23:22:12.609Z",
+  "figuresStatus": "complete",
+  "figureCounts": {
+    "processed": 16,
+    "total": 16,
+    "found": 16
+  },
+  "counts": {
+    "new": 2,
+    "cross": 9,
+    "repl": 7
+  },
+  "papersBySection": {
+    "new": [
+      {
+        "absId": "2611.08953",
+        "title": "System noise temperature measurements of a 19-element phased array feed",
+        "summary": "We present multi-epoch system noise temperature measurements of a 19 element hexagonal room-temperature phased array feed (PAF) using a modified Y-factor method. A Python-based pipeline with iterative channel calibration and maxSNR beam forming is developed to do data reduction, and a covariance-based decomposition scheme is proposed to extract mutual coupling noise temperature Tmc. Long-term observations from March to June 2026 capture temporal receiver noise drift mainly induced by LNA temperature variations. Within the 1.37-1.47 GHz operating band, the measured beam equivalent system noise temperature of the PAF is about 73-89 K. The measured Tmc baseline ranges from about 2 K to 8 K, while under thermal loading, the resonant peak of Tmc can increase to more than 20 K. The baseline of Tmc is consistent with the S-parameter mea surements, which show the Tmc of the full array ranges less than 10.7 K. The baseline fluctuation of Tmc most likely arises from the superposition of thermal and non-thermal components of the spatial electromagnetic fields. A detachable stainless steel shield is deployed to quantify sidelobe spillover noise, and comparative tests show unshielded en vironmental interference increases receiver noise temperature by over 60 K. The proposed measurements and data processing framework provides a practical reference for noise per formance characterization of ground-based radio telescope PAF prototypes.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.08953",
+        "htmlUrl": "https://arxiv.org/html/2611.08953v1",
+        "authors": [
+          "Shenghua Yu",
+          "Dejian Ding",
+          "Hongwei Xi",
+          "Chengjin Jin",
+          "Lei Yu",
+          "Bo Peng",
+          "Zhengwu Wang",
+          "Yan Zhu",
+          "Jianbin Li",
+          "Lijia Liu",
+          "Xinyu Zhu",
+          "Junjie Zhu",
+          "Jun Wang",
+          "Xiang Zhang",
+          "Chao Hu",
+          "Long Jiang",
+          "Xingyu Chen",
+          "Yaowei Li",
+          "Wenjie Wang",
+          "Zunli Yuan",
+          "Jiangming Chen",
+          "Hao Li",
+          "Zhaosheng Li",
+          "Xuetong Liu",
+          "Chengye Li",
+          "Zhiyong Wang",
+          "Dangen Xie",
+          "Hao Shang"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.08953v1/ms2026-0510fig1.png",
+            "caption": ": A sketch in upper left of this figure and five photos show the sizes of the PAF system, the steel shielding screen, the hot-load etc., and the configurations during the measurements of the four days. The date is noted on the upper right of each photo."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08953v1/ms2026-0510fig2.png",
+            "caption": ": Signal flow block diagram illustrating the electromagnetic wave receiving chain, from antenna input to voltage data logging on the server."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08953v1/ms2026-0510fig4.png",
+            "caption": ": The equivalent receiver noise temperature ( T rec T_{\\rm rec} ) as a function of radio frequency. The panels from top to bottom correspond to measurements conducted on 2026 March 04, April 12, May 08, and June 10, respectively. The labels in the lower-right corner of each panel indicate the reference antenna index and local oscillator (LO) frequency used for array calibration. For example, ref18 LO1.35GHz denotes that the measurement adopts reference antenna 18 with an LO frequency of 1.35 GHz. ( # ​ 1 ) (\\#1) , ( # ​ 2 ) (\\#2) , ( # ​ 3 ) (\\#3) denotes the top3 averaged T rec T_{\\rm rec} in each measurement. Each measurement covers a frequency bandwidth of 38.5 MHz spanning 1350–1490 MHz, with a frequency interval of approximately 0.60 MHz. The total observation time of each measurement is about 10.5s with time resolution t s = 26.5974 t_{\\rm s}=26.5974 μ \\mu s.",
+            "captionLatex": ": The equivalent receiver noise temperature ( $T_{\\rm rec}$ ) as a function of radio frequency. The panels from top to bottom correspond to measurements conducted on 2026 March 04, April 12, May 08, and June 10, respectively. The labels in the lower-right corner of each panel indicate the reference antenna index and local oscillator (LO) frequency used for array calibration. For example, ref18 LO1.35GHz denotes that the measurement adopts reference antenna 18 with an LO frequency of 1.35 GHz. $(\\#1)$ , $(\\#2)$ , $(\\#3)$ denotes the top3 averaged $T_{\\rm rec}$ in each measurement. Each measurement covers a frequency bandwidth of 38.5 MHz spanning 1350–1490 MHz, with a frequency interval of approximately 0.60 MHz. The total observation time of each measurement is about 10.5s with time resolution $t_{\\rm s}=26.5974$ $\\mu$ s."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08953v1/ms2026-0510fig5.png",
+            "caption": ": The equivalent system noise temperature ( T rec T_{\\rm rec} ) as a function of radio frequency on June 10. The panels from top to bottom correspond to measurements conducted for the cold load with the steel shielding screen (measurements 1), backup observation 1-6 mins after measurements 1 (measurements 2), and the cold load without the screen (measurements n1). The labels in the lower-right corner of each panel indicate the reference antenna index and local oscillator (LO) frequency used for array calibration. For example, ref14 LO1.35GHz denotes that the measurement adopts reference antenna 14 with an LO frequency of 1.35 GHz. ( # ​ 1 ) (\\#1) , ( # ​ 2 ) (\\#2) , ( # ​ 3 ) (\\#3) denotes the top3 averaged T rec T_{\\rm rec} in each measurement. Each measurement covers a frequency bandwidth of 38.5 MHz spanning 1350–1490 MHz, with a frequency interval of approximately 0.60 MHz. The total observation time of each measurement is about 10.5s with time resolution t s = 26.5974 t_{\\rm s}=26.5974 μ \\mu s.",
+            "captionLatex": ": The equivalent system noise temperature ( $T_{\\rm rec}$ ) as a function of radio frequency on June 10. The panels from top to bottom correspond to measurements conducted for the cold load with the steel shielding screen (measurements 1), backup observation 1-6 mins after measurements 1 (measurements 2), and the cold load without the screen (measurements n1). The labels in the lower-right corner of each panel indicate the reference antenna index and local oscillator (LO) frequency used for array calibration. For example, ref14 LO1.35GHz denotes that the measurement adopts reference antenna 14 with an LO frequency of 1.35 GHz. $(\\#1)$ , $(\\#2)$ , $(\\#3)$ denotes the top3 averaged $T_{\\rm rec}$ in each measurement. Each measurement covers a frequency bandwidth of 38.5 MHz spanning 1350–1490 MHz, with a frequency interval of approximately 0.60 MHz. The total observation time of each measurement is about 10.5s with time resolution $t_{\\rm s}=26.5974$ $\\mu$ s."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08953v1/ms2026-0510fig6.png",
+            "caption": ": The equivalent receiver noise temperature ( T rec T_{\\rm rec} ) as a function of radio frequency on June 10 under LO 1.35GHz. The top panel is for the reference antenna 14 with equal weight and maxSNR weight, while the bottom panel is for the reference antenna 18. Each measurement covers a frequency bandwidth of 38.5 MHz, with a frequency interval of approximately 0.60 MHz. The total observation time of each measurement is about 10.5s with time resolution t s = 26.5974 t_{\\rm s}=26.5974 μ \\mu s. The solid circles, squares, triangles and diamonds denote the measured data points at the corresponding frequencies.",
+            "captionLatex": ": The equivalent receiver noise temperature ( $T_{\\rm rec}$ ) as a function of radio frequency on June 10 under LO 1.35GHz. The top panel is for the reference antenna 14 with equal weight and maxSNR weight, while the bottom panel is for the reference antenna 18. Each measurement covers a frequency bandwidth of 38.5 MHz, with a frequency interval of approximately 0.60 MHz. The total observation time of each measurement is about 10.5s with time resolution $t_{\\rm s}=26.5974$ $\\mu$ s. The solid circles, squares, triangles and diamonds denote the measured data points at the corresponding frequencies."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08953v1/ms2026-0510fig7.png",
+            "caption": ": The mutual coupling noise ( T mc , ∗ T_{\\rm mc,\\ast} ) (top panel) and the coupling proportion p mc , ∗ p_{\\rm mc,\\ast} (bottom panel) as a function of radio frequency on 2026 March 04. Labels in this figure, namely LO* and ref* denote the LO frequency and reference antenna used in the measurements, e.g., LO1.35GHz and ref18 means the LO frequency is 1.35GHz, and the number of reference antenna is 18. Each measurement covers a frequency bandwidth of 38.5 MHz, with a frequency interval of approximately 0.60 MHz. The solid and dashed lines are for the ∗ ⁣ = \\ast= hot and cold respectively. The solid circles, squares, triangles and diamonds denote the measured data points at the corresponding frequencies. The total observation time of each measurement is about 10.5s with time resolution t s = 26.5974 t_{\\rm s}=26.5974 μ \\mu s.",
+            "captionLatex": ": The mutual coupling noise ( $T_{\\rm mc,\\ast}$ ) (top panel) and the coupling proportion $p_{\\rm mc,\\ast}$ (bottom panel) as a function of radio frequency on 2026 March 04. Labels in this figure, namely LO* and ref* denote the LO frequency and reference antenna used in the measurements, e.g., LO1.35GHz and ref18 means the LO frequency is 1.35GHz, and the number of reference antenna is 18. Each measurement covers a frequency bandwidth of 38.5 MHz, with a frequency interval of approximately 0.60 MHz. The solid and dashed lines are for the $\\ast=$ hot and cold respectively. The solid circles, squares, triangles and diamonds denote the measured data points at the corresponding frequencies. The total observation time of each measurement is about 10.5s with time resolution $t_{\\rm s}=26.5974$ $\\mu$ s."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08953v1/ms2026-0510fig8.png",
+            "caption": ": Same with Fig. 6 , but the date of measurements took place was 2026 June 10."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08953v1/ms2026-0510fig3.png",
+            "caption": ": The equivalent system noise temperature ( T sys T_{\\rm sys} ) is plotted as a function of radio frequency. The panels from top to bottom correspond to measurements conducted on 2026 March 04, April 12, May 08, and June 10, respectively. The labels in the lower-right corner of each panel indicate the reference antenna index and local oscillator (LO) frequency used for array calibration. For example, ref18 LO1.35GHz denotes that the measurement adopts reference antenna 18 with an LO frequency of 1.35 GHz. Each measurement covers a frequency bandwidth of 38.5 MHz spanning 1350–1490 MHz, with a frequency interval of approximately 0.60 MHz. The total observation time of each measurement is about 10.5s with time interval t s = 26.5974 t_{\\rm s}=26.5974 μ \\mu s.",
+            "captionLatex": ": The equivalent system noise temperature ( $T_{\\rm sys}$ ) is plotted as a function of radio frequency. The panels from top to bottom correspond to measurements conducted on 2026 March 04, April 12, May 08, and June 10, respectively. The labels in the lower-right corner of each panel indicate the reference antenna index and local oscillator (LO) frequency used for array calibration. For example, ref18 LO1.35GHz denotes that the measurement adopts reference antenna 18 with an LO frequency of 1.35 GHz. Each measurement covers a frequency bandwidth of 38.5 MHz spanning 1350–1490 MHz, with a frequency interval of approximately 0.60 MHz. The total observation time of each measurement is about 10.5s with time interval $t_{\\rm s}=26.5974$ $\\mu$ s."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.08953v1/ms2026-0510fig1.png",
+        "thumbnailAlt": ": A sketch in upper left of this figure and five photos show the sizes of the PAF system, the steel shielding screen, the hot-load etc., and the configurations during the measurements of the four days. The date is noted on the upper right of each photo.",
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2611.09308",
+        "title": "Suppression of water-ice UV photodesorption on cosmic dust analogs",
+        "summary": "Ultraviolet (UV) photodesorption regulates the partitioning of water between interstellar ice mantles and the gas phase, yet laboratory yields are generally measured on planar substrates rather than on surfaces representative of cosmic dust. We investigate how grain morphology affects UV photodesorption from thin H$_2$O ice films of 2-6 monolayers deposited on planar gold and olivine, soot nanoparticles, and olivine microparticles. Samples were irradiated at 12 and 60 K with a microwave-discharge hydrogen lamp, and ice depletion was monitored by X-ray photoelectron spectroscopy and reflection-absorption infrared spectroscopy. On planar gold, the photodesorption yield increases approximately linearly with ice coverage, from $\\sim5\\times10^{-4}$ to $\\sim2\\times10^{-3}$ molecule photon$^{-1}$ between 2 and 6 monolayers, consistent with increasing UV absorption in optically thin ice; planar olivine gives comparable yields. In contrast, photodesorption is suppressed on particulate olivine and, more strongly, on soot, where yields are up to a factor of $\\sim40$ lower than on gold at 12 K. Both experimental techniques confirm the strong suppression of ice depletion on soot. These results show that UV photodesorption depends not only on ice coverage but also strongly on grain morphology. The pronounced suppression on soot may reflect heterogeneous ice growth and altered energy redistribution within nanoscale ice domains, implying that yields measured on planar substrates may substantially overestimate photodesorption from the thin ice mantles of cosmic dust.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.09308",
+        "htmlUrl": "https://arxiv.org/html/2611.09308v1",
+        "authors": [
+          "Ph. Parent",
+          "C. Laffon"
+        ],
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.GA"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.09308v1/figure1.png",
+            "caption": "Comparison of the XPS- and RAIRS-derived evolution of water ice during UV irradiation on gold and soot. (A) Coverage derived from XPS measurements. (B) Coverage derived from RAIRS. Porous ice films with different initial coverages were deposited and irradiated at 12 K (solid lines) and 60 K (dashed lines). (C) Photodesorption yields Y XPS Y_{\\rm XPS} obtained from the slopes of the XPS-derived coverages. (D) Photodepletion yields Y RAIRS Y_{\\rm RAIRS} (i.e. photodesorption plus molecular and structural photoconversion) obtained from the slopes of the linear regions of the RAIRS-derived coverages. Filled symbols represent water ice deposited on gold, whereas open symbols represent ice deposited on soot. Magenta, orange, and green symbols correspond to nominal initial coverages of 2, 4, and 6 ML, respectively. Numerical yield values are listed in Table 1 . The estimated relative uncertainties are ± 25 \\pm 25 % for Y XPS Y_{\\rm XPS} and ± 30 \\pm 30 % for Y RAIRS Y_{\\rm RAIRS} (see Appendix B ).",
+            "captionLatex": "Comparison of the XPS- and RAIRS-derived evolution of water ice during UV irradiation on gold and soot. (A) Coverage derived from XPS measurements. (B) Coverage derived from RAIRS. Porous ice films with different initial coverages were deposited and irradiated at 12 K (solid lines) and 60 K (dashed lines). (C) Photodesorption yields $Y_{\\rm XPS}$ obtained from the slopes of the XPS-derived coverages. (D) Photodepletion yields $Y_{\\rm RAIRS}$ (i.e. photodesorption plus molecular and structural photoconversion) obtained from the slopes of the linear regions of the RAIRS-derived coverages. Filled symbols represent water ice deposited on gold, whereas open symbols represent ice deposited on soot. Magenta, orange, and green symbols correspond to nominal initial coverages of 2, 4, and 6 ML, respectively. Numerical yield values are listed in Table 1 . The estimated relative uncertainties are $\\pm 25$ % for $Y_{\\rm XPS}$ and $\\pm 30$ % for $Y_{\\rm RAIRS}$ (see Appendix B )."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09308v1/figure2.png",
+            "caption": "Effect of substrate morphology and composition on the UV photodesorption of water ice at 12 K. (A) Evolution of the XPS-derived ice coverage as a function of photon fluence for an initial coverage of approximately 4 ML deposited on planar gold, planar olivine crystal, olivine microparticle powder, and soot at 12 K. Linear fits to the coverage curves give photodesorption yields of 1.5 × 10 − 3 1.5\\times 10^{-3} , 1.8 × 10 − 3 1.8\\times 10^{-3} , 7.2 × 10 − 4 7.2\\times 10^{-4} , and 7.2 × 10 − 5 7.2\\times 10^{-5} molecule photon -1 , respectively (see Table 1 ). (B) Scanning electron microscopy image of the olivine powder film, showing micrometer- and submicrometer-sized angular particles. (C) Scanning electron microscopy image of the soot film, showing highly aggregated carbon nanoparticles with a much finer and more ramified morphology. (D) Coverage derived from XPS measurements as a function of UV fluence at 12 K for 2 ML ice films deposited at 120 K (nonporous ice) and 12 K (porous ice), giving photodesorption yields of 4.6 × 10 − 5 4.6\\times 10^{-5} and 1.4 × 10 − 5 1.4\\times 10^{-5} molecule photon -1 , respectively.",
+            "captionLatex": "Effect of substrate morphology and composition on the UV photodesorption of water ice at 12 K. (A) Evolution of the XPS-derived ice coverage as a function of photon fluence for an initial coverage of approximately 4 ML deposited on planar gold, planar olivine crystal, olivine microparticle powder, and soot at 12 K. Linear fits to the coverage curves give photodesorption yields of $1.5\\times 10^{-3}$ , $1.8\\times 10^{-3}$ , $7.2\\times 10^{-4}$ , and $7.2\\times 10^{-5}$ molecule photon -1 , respectively (see Table 1 ). (B) Scanning electron microscopy image of the olivine powder film, showing micrometer- and submicrometer-sized angular particles. (C) Scanning electron microscopy image of the soot film, showing highly aggregated carbon nanoparticles with a much finer and more ramified morphology. (D) Coverage derived from XPS measurements as a function of UV fluence at 12 K for 2 ML ice films deposited at 120 K (nonporous ice) and 12 K (porous ice), giving photodesorption yields of $4.6\\times 10^{-5}$ and $1.4\\times 10^{-5}$ molecule photon -1 , respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09308v1/figure3.png",
+            "caption": "Photodesorption yield as a function of initial ice coverage. Symbols show the XPS-derived H 2 O photodesorption yields at 12 K on planar Au, soot, planar olivine, and olivine particles (note the logarithmic scale). On soot, the 10 ML point was quantified by RAIRS only because the XPS response is weakly sensitive to ice depletion at this thickness. Dashed lines show the coverage dependence of the photodesorption yield measured for planar Au and soot, as described by Eqs. ( 2 ) and ( 3 ), respectively, and extrapolated to 12 ML here for illustration. Gray stars show the thickness dependence reconstructed from the RAIRS data from Öberg et al. (2009) for D 2 O on Au at 30 K."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09308v1/figureB1.png",
+            "caption": "XPS calibration of the H 2 O coverage on gold and soot. (A) Evolution of the O 1s adsorbate signal and attenuation of the Au 4f substrate signal during H 2 O deposition on gold at 12 K. The indicated values correspond to the incident H 2 O exposures in Langmuir (L). The same procedure was applied to soot using the C 1s signal as the substrate reference. (B) RSF-corrected XPS adsorbate fraction, R XPS R_{\\rm XPS} , expressed in percent and plotted as a function of incident H 2 O exposure for gold and soot. Symbols represent the experimental data and solid lines the exponential fits. Comparison of the exposures required to reach the same R XPS R_{\\rm XPS} on both substrates was used to determine the H 2 O sticking coefficient on soot relative to gold. Analytical inversion of the fitted curves was subsequently used to convert the XPS signal measured during UV irradiation into an instantaneous water coverage.",
+            "captionLatex": "XPS calibration of the H 2 O coverage on gold and soot. (A) Evolution of the O 1s adsorbate signal and attenuation of the Au 4f substrate signal during H 2 O deposition on gold at 12 K. The indicated values correspond to the incident H 2 O exposures in Langmuir (L). The same procedure was applied to soot using the C 1s signal as the substrate reference. (B) RSF-corrected XPS adsorbate fraction, $R_{\\rm XPS}$ , expressed in percent and plotted as a function of incident H 2 O exposure for gold and soot. Symbols represent the experimental data and solid lines the exponential fits. Comparison of the exposures required to reach the same $R_{\\rm XPS}$ on both substrates was used to determine the H 2 O sticking coefficient on soot relative to gold. Analytical inversion of the fitted curves was subsequently used to convert the XPS signal measured during UV irradiation into an instantaneous water coverage."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.09308v1/figure1.png",
+        "thumbnailAlt": "Comparison of the XPS- and RAIRS-derived evolution of water ice during UV irradiation on gold and soot. (A) Coverage derived from XPS measurements. (B) Coverage derived from RAIRS. Porous ice films with different initial coverages were deposited and irradiated at 12 K (solid lines) and 60 K (dashed ",
+        "catchupDate": "2026-11-09"
+      }
+    ],
+    "cross": [
+      {
+        "absId": "2611.08539",
+        "title": "Predicting next-week VIIRS fire detections in Bolivia: a reproducible benchmark with temporal and geographic evaluation",
+        "summary": "Weekly detection forecasts could help prioritize fire monitoring across Bolivia. We estimate the probability of at least one fire detection by the Visible Infrared Imaging Radiometer Suite (VIIRS) on the Suomi National Polar-orbiting Partnership satellite in each 0.05-degree cell during the following 7 days. Primary models were fixed before test scoring. Calibrated LightGBM, a gradient-boosted decision-tree model, reaches 2023-2025 temporal-test average precision (AP) of 0.323 (95% block-bootstrap interval 0.222-0.383), compared with 0.167 for climatology and 0.143 for persistence. Its paired AP gain over climatology is 0.1567 (0.0998-0.2179). A separately selected geographic model reaches AP 0.384 versus 0.181 for persistence in regions excluded from fitting. In the temporal-test population, reviewing the highest-ranked 5% and 10% of eligible area would have covered 38.4% and 55.8% of cell-weeks with detections. Probabilities still overestimate detection frequency in the highest-probability group. Retrospective rainfall provides no clear AP improvement; the primary validation comparisons for vegetation, land cover and their combination are inconclusive. Positive secondary or exploratory intervals do not change those decisions. Evaluation requires complete target and recent-history observations and measures satellite detections, not individual fires, causes or burned area. Prospective evaluation should archive inputs at each weekly issue and measure ranking, calibration and the usefulness of selected cells for monitoring decisions.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.08539",
+        "htmlUrl": "https://arxiv.org/html/2611.08539v1",
+        "authors": [
+          "Victor Hugo Cuellar Flores"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.08539v1/figures/dataset_weekly.png",
+            "caption": "(a) Weekly national detections."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08539v1/figures/dataset_seasonal.png",
+            "caption": "(b) Seasonal detection rate."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08539v1/figures/dataset_partitions.png",
+            "caption": ": Temporal partitions and excluded boundary weeks. Gray marks identify forecasts whose target crosses a partition boundary."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08539v1/figures/results_reliability.png",
+            "caption": "(a) Temporal-test calibration."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08539v1/figures/results_map.png",
+            "caption": "(b) Predictions and observed detections."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.08539v1/figures/dataset_weekly.png",
+        "thumbnailAlt": "(a) Weekly national detections.",
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2611.08583",
+        "title": "DarkMatterFM-Registry: A Machine-Readable Registry of Dark-Matter Models Extracted from the arXiv Literature",
+        "summary": "To use a dark-matter model one needs to know what defines it, which observables it affects, which codes and likelihoods evaluate it, and under what assumptions a published bound applies. That information is scattered across tens of thousands of papers. We present DarkMatterFM-Registry, a machine-readable registry of dark-matter models extracted from arXiv full texts by a staged large-language-model (LLM) pipeline: 6,145 structured model cards, validated against a seven-file JSON Schema suite, ranked by expected value for observational follow-up, and enriched for the top ~2,000 with observables, constraints, and theory-to-observable routes. Schema checks pass 97.8% of cards, and an LLM-judged accuracy study on a stratified card sample finds 81% of section verdicts correct, 18% partially correct, and none hallucinated. As a first application we turn the registry into a priority-weighted roadmap of 25 concrete projects the community could build. The roadmap is built by judging every computational step of every enriched model's theory-to-observable routes as available, partial, or missing, and aggregating the resulting typed gaps weighted by model priority. We find that what blocks the most high-priority models is not missing theory but missing shared infrastructure: model files for existing relic-abundance solvers, a general non-cold Boltzmann-code framework, reusable indirect-detection likelihoods, and a Lyman-$\\alpha$ forest likelihood for non-cold dark matter (the largest gap for structure-formation probes). The model cards, schemas, roadmap, and ranking are released making the project reproducible and the cards available for the community.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.08583",
+        "htmlUrl": "https://arxiv.org/html/2611.08583v1",
+        "authors": [
+          "Ioana A. Zelko",
+          "Jo Bovy",
+          "Nolan Koblischke"
+        ],
+        "categories": [
+          "astro-ph.CO",
+          "astro-ph.IM",
+          "hep-ph"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.08583v1/fig_gaps.svg",
+            "caption": "The capability-gap roadmap. (a) The 5,166 gap entries by kind of missing capability and by how badly the gap blocks the model’s evaluation; a software-tool gap is a prediction code, such as a Boltzmann or relic-abundance solver, that does not exist or does not cover the model’s regime. (b) The ten projects that unblock the most follow-up value, in total and through structure-formation observables alone (numbers: models unblocked). A Lyman- α \\alpha forest likelihood for non-cold dark matter is the largest structure-formation gap.",
+            "captionLatex": "The capability-gap roadmap. (a) The 5,166 gap entries by kind of missing capability and by how badly the gap blocks the model’s evaluation; a software-tool gap is a prediction code, such as a Boltzmann or relic-abundance solver, that does not exist or does not cover the model’s regime. (b) The ten projects that unblock the most follow-up value, in total and through structure-formation observables alone (numbers: models unblocked). A Lyman- $\\alpha$ forest likelihood for non-cold dark matter is the largest structure-formation gap."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08583v1/fig_pipeline.svg",
+            "caption": "Construction of the registry and of the capability-gap roadmap. Every stage emits a versioned data product; the two orange stages are the application demonstrated in this paper. Counts are those of the release snapshot."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.08583v1/fig_gaps.svg",
+        "thumbnailAlt": "The capability-gap roadmap. (a) The 5,166 gap entries by kind of missing capability and by how badly the gap blocks the model’s evaluation; a software-tool gap is a prediction code, such as a Boltzmann or relic-abundance solver, that does not exist or does not cover the model’s regime. (b) The ten p",
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2611.08596",
+        "title": "Phentax: A JAX implementation of the IMRPhenomTHM waveform model",
+        "summary": "The upcoming Laser Interferometer Space Antenna (LISA) is expected to be sensitive to thousands of white dwarf (WD) binaries in our galaxy, extreme mass ratio inspirals (EMRIs) of stellar-mass compact objects into massive black holes, stellar-mass black hole binaries (SOBHBs) in their early inspiral phase, and, crucially, massive black hole binaries (MBHBs) with masses in the range of $10^4$-$10^7 M_\\odot$. The presence of such a large number of signals requires joint inference of all parameters across all sources present in the data, an approach referred to as \"global fit\". This requires evaluating hundreds of thousands of waveform templates, which can be computationally expensive. To address this challenge, we present $\\texttt{Phentax}$, a $\\texttt{JAX}$ re-implementation of the $\\texttt{IMRPhenomTHM}$ waveform model. This is a state-of-the-art time-domain phenomenological waveform model for comparable-mass binary black holes that includes the effects of higher-order modes. Given this, $\\texttt{IMRPhenomTHM}$ is one of the models currently used to simulate and analyze MBHB signals in LISA. With $\\texttt{Phentax}$, we provide a fast, easy-to-batch, and differentiable implementation of this waveform model to accelerate the development of LISA global fit algorithms.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.08596",
+        "htmlUrl": "https://arxiv.org/html/2611.08596v1",
+        "authors": [
+          "Alessandro Santini",
+          "Diganta Bandopadhyay",
+          "Jonathan Gair"
+        ],
+        "categories": [
+          "gr-qc",
+          "astro-ph.HE",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.08596v1/figures/gpu/timings_Mt_q.png",
+            "caption": "(a) GPU timings"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08596v1/figures/cpu/timings_Mt_q.png",
+            "caption": "(b) CPU timings"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08596v1/figures/gpu/timings_batch_size.png",
+            "caption": "(a) GPU timings"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08596v1/figures/cpu/timings_batch_size.png",
+            "caption": "(b) CPU timings"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08596v1/figures/tf/sft_vs_fresnel.png",
+            "caption": ": Comparison of the h + h_{+} polarization in the time-frequency domain, between the analytic Fresnel-based time-frequency representation and a short-Fourier transform computed from h + ​ ( t ) h_{+}(t) . Runtime cost for a signal of this length: ∼ 150 \\sim 150 microseconds.",
+            "captionLatex": ": Comparison of the $h_{+}$ polarization in the time-frequency domain, between the analytic Fresnel-based time-frequency representation and a short-Fourier transform computed from $h_{+}(t)$ . Runtime cost for a signal of this length: $\\sim 150$ microseconds."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.08596v1/figures/gpu/timings_Mt_q.png",
+        "thumbnailAlt": "(a) GPU timings",
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2611.08824",
+        "title": "Interferometric survey of stellar parameters. Reliable methodology for a direct measurement of the angular diameter in exoplanet host stars",
+        "summary": "Since their pioneer observations more than thirty years ago, exoplanets have been a major topic among the astrophysics community. Despite their ubiquity, our knowledge of planetary parameters and internal compositions still mostly relies on stellar quantities estimated through evolutionary models, which suffer from a calibration bias, preventing the community to have accurate discussions on the diversity of planets across the Universe. We use our sample to demonstrate the current best reachable precision of the CHARA Array to be $\\sim$ 2% on radius determination, with an error budget dominated by the uncertainty on the angular diameter, while systematics are shown to be of the order of 1% thanks to our methodology. While the precision matches values found in the literature, we demonstrate the uniqueness of the present study in the relevance of the results put forward. Finally, we show that our methods naturally translate into an improved accuracy of the planetary parameters, along with an improvement in precision by $\\sim$ 50% in radius and $\\sim$ 30% in mass.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.08824",
+        "htmlUrl": "https://arxiv.org/html/2611.08824v1",
+        "authors": [
+          "H. Nowacki",
+          "D. Mourard",
+          "N. Ebrahimkutty",
+          "R.V. Ibañez Bustos",
+          "J. Jonák",
+          "M. Vrard",
+          "G. Schaefer",
+          "P. Berio",
+          "J. Dejonghe",
+          "F. Morand",
+          "N. Nardetto",
+          "D. Salabert",
+          "M. Bailleul",
+          "O. Creevey",
+          "S. Deheuvels",
+          "A. Domiciano de Souza",
+          "R. Ligi",
+          "A. Meilland",
+          "K. Perraut",
+          "M. Wittkowski",
+          "J.D. Monnier",
+          "S. Kraus",
+          "N. Anugu",
+          "M. Gutierrez",
+          "N. Ibrahim"
+        ],
+        "categories": [
+          "astro-ph.SR",
+          "astro-ph.EP",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.08824v1/HD219134_V2model.jpg",
+            "caption": "Left: Spatial frequencies probed by our polychromatic observations of HD 219134 represented in a u-v plane. Colors are consistent in all plots and are summarized in the bottom colorbar. Right: Polychromatic visibilities squared of HD 219134 as a function of spatial frequency (top) superimposed to their best limb-darkened disk model (grey shaded area encompasses the ± 1 ​ σ \\pm 1\\sigma best model computed at 1.6 μ \\mu m). Residuals of the best model to the data, expressed in units of uncertainties (bottom)",
+            "captionLatex": "Left: Spatial frequencies probed by our polychromatic observations of HD 219134 represented in a u-v plane. Colors are consistent in all plots and are summarized in the bottom colorbar. Right: Polychromatic visibilities squared of HD 219134 as a function of spatial frequency (top) superimposed to their best limb-darkened disk model (grey shaded area encompasses the $\\pm 1\\sigma$ best model computed at 1.6 $\\mu$ m). Residuals of the best model to the data, expressed in units of uncertainties (bottom)"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08824v1/Reliability.jpg",
+            "caption": "Precision of the angular diameter against the fidelity of the model of the data for each target. Black symbols correspond to the polychromatic values. Blue, red and green symbols correspond to R-, H- and K-band values, respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08824v1/Error_methods.jpg",
+            "caption": "Result of our test of the convergence methods for uncertainties estimation. Top : error of the fitted angular diameter with respect to the actual value tested, in units of σ \\sigma , in log scale, as a function of the UD diameter tested (in mas). Bottom : Relative uncertainty on the diameter fitted shown in log scale as a function of the UD diameter tested (in mas). The green, red and blue colors refer to noise levels of 0.1, 0.05, 0.01, respectively. The solid curves represent the theoretical lower bound on the diameter uncertainty. Star, circle and square markers correspond to the different methods tested, which are the χ 2 \\chi^{2} grid exploration, the gradient descent and the MCMC, respectively.",
+            "captionLatex": "Result of our test of the convergence methods for uncertainties estimation. Top : error of the fitted angular diameter with respect to the actual value tested, in units of $\\sigma$ , in log scale, as a function of the UD diameter tested (in mas). Bottom : Relative uncertainty on the diameter fitted shown in log scale as a function of the UD diameter tested (in mas). The green, red and blue colors refer to noise levels of 0.1, 0.05, 0.01, respectively. The solid curves represent the theoretical lower bound on the diameter uncertainty. Star, circle and square markers correspond to the different methods tested, which are the $\\chi^{2}$ grid exploration, the gradient descent and the MCMC, respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08824v1/relprec_R.jpg",
+            "caption": "Relative precision of the stellar radius of the EHS sample presented in this work, as a function of the angular diameter measured in our polychromatic, multi-epoch approach. The vertical lines show the resolution limit of SPICA (dotted) and MIRC-X (dashed), defined as λ m ​ i ​ n / B m ​ a ​ x \\lambda_{min}/B_{max} . The color codes for the absolute distance of χ r 2 \\chi^{2}_{r} to unity.",
+            "captionLatex": "Relative precision of the stellar radius of the EHS sample presented in this work, as a function of the angular diameter measured in our polychromatic, multi-epoch approach. The vertical lines show the resolution limit of SPICA (dotted) and MIRC-X (dashed), defined as $\\lambda_{min}/B_{max}$ . The color codes for the absolute distance of $\\chi^{2}_{r}$ to unity."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08824v1/lit_comp.jpg",
+            "caption": "Comparison of our stellar radii with values from the literature. The y-axis represents the difference between our value and each value found in the literature for a given target, in units of our uncertainty on the radius, in a log scale."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08824v1/HR_S01.jpg",
+            "caption": "Hertzsprung-Russel diagram including the EHS sample presented here. Their diameter is proportional to the stellar radius derived in this work and their color corresponds to the distance of their angular diameter’s χ r 2 \\chi^{2}_{r} to unity, truncated to 1. Values and errors in temperature are the ones derived from this work. The gray hatched region corresponds to the full span of the main-sequence obtained from the MESA models.",
+            "captionLatex": "Hertzsprung-Russel diagram including the EHS sample presented here. Their diameter is proportional to the stellar radius derived in this work and their color corresponds to the distance of their angular diameter’s $\\chi^{2}_{r}$ to unity, truncated to 1. Values and errors in temperature are the ones derived from this work. The gray hatched region corresponds to the full span of the main-sequence obtained from the MESA models."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08824v1/HD219134_LT.jpg",
+            "caption": "Outputs of the EXO code for the complete analysis of HD 219134 and its two transiting planets. For all plots, the power/likelihood is represented by the color scale in the center and its cumulated sum over each axis on the top and right side. The white cross marks the most likely value. The solid, dashed and dotted black lines highlight the 1-, 2- and 3- σ \\sigma contours, respectively. Left: Joint likelihood function of stellar luminosity and effective temperature. Center-left: Joint likelihood function of stellar mass and radius. Center-right: Joint probability density function of mass and radius of HD 219134 b. Right: Joint probability density function of mass and radius of HD 219134 c.",
+            "captionLatex": "Outputs of the EXO code for the complete analysis of HD 219134 and its two transiting planets. For all plots, the power/likelihood is represented by the color scale in the center and its cumulated sum over each axis on the top and right side. The white cross marks the most likely value. The solid, dashed and dotted black lines highlight the 1-, 2- and 3- $\\sigma$ contours, respectively. Left: Joint likelihood function of stellar luminosity and effective temperature. Center-left: Joint likelihood function of stellar mass and radius. Center-right: Joint probability density function of mass and radius of HD 219134 b. Right: Joint probability density function of mass and radius of HD 219134 c."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08824v1/Family_picture.jpg",
+            "caption": "Representation of three of the targets discussed in the present work. Each star’s diameter is proportional to its angular diameter, with a square-root limb-darkening. The dashed white circles represent the full resolution capacity of each instrument, their diameter is defined as λ m ​ i ​ n / B m ​ a ​ x \\lambda_{min}/B_{max} .",
+            "captionLatex": "Representation of three of the targets discussed in the present work. Each star’s diameter is proportional to its angular diameter, with a square-root limb-darkening. The dashed white circles represent the full resolution capacity of each instrument, their diameter is defined as $\\lambda_{min}/B_{max}$ ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.08824v1/HD219134_V2model.jpg",
+        "thumbnailAlt": "Left: Spatial frequencies probed by our polychromatic observations of HD 219134 represented in a u-v plane. Colors are consistent in all plots and are summarized in the bottom colorbar. Right: Polychromatic visibilities squared of HD 219134 as a function of spatial frequency (top) superimposed to th",
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2611.08880",
+        "title": "A pipeline for identifying astrophysical signals and instrumental glitches in LISA data",
+        "summary": "The Laser Interferometer Space Antenna (LISA) is a space-based gravitational wave detector scheduled for launch in the 2030s by the European Space Agency. Operating in the 0.1 mHz to 0.1 Hz band, LISA will observe a variety of astrophysical sources including but not limited to supermassive black hole mergers, extreme mass ratio inspirals, and white dwarf binaries. LISA will yield new insights, including supermassive black hole formation, new tests of general relativity, population studies of white dwarfs and others. Like all interferometric gravitational wave detectors, LISA data is expected to contain non-astrophysical transients, commonly referred to as glitches. We introduce a two step pipeline that consists of a search algorithm for detecting potential transients in simulated LISA data followed by a machine learning model that classifies the detected transients as gravitational waves or instrumental glitches. This is important for MBHBs with very high masses (around $10^6\\ M_{\\odot}$) which are transients that could be morphologically similar to LISA glitches in the data. Initial results demonstrate a promising ability to classify detected events with an accuracy close to $98\\%$. The pipeline also shows the ability to analyze a month of data in under 2 minutes on a laptop. This shows an eventual utility of our pipeline for enabling accurate rapid alerts from low latency searches. It could also support model selection in global-fit analyses by providing an initial summary of the location and type of individual signals. This paper also discusses challenges encountered during training, including limitations of the current framework.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.08880",
+        "htmlUrl": "https://arxiv.org/html/2611.08880v1",
+        "authors": [
+          "Aryamann Rao",
+          "Jess McIver",
+          "Rhiannon Udall",
+          "Natalia Korsakova",
+          "Malvina Bellotti"
+        ],
+        "categories": [
+          "gr-qc",
+          "astro-ph.HE",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.08880v1/pipeline.png",
+            "caption": "A flowchart describing our proposed pipeline for transient search and classification for LISA. The pipeline consists of two parts: a search algorithm and a machine learning classifier. The former takes as input, the LISA TDI channels ( Section I.2 ). It divides this data into 6 hour segments and generates Q-transforms ( Section III.1 ) of each. Any excess of energy is classified as a transient ( Section III.2 ) and the Q-transforms containing transients are passed on to the classifier ( Section IV.2 ).The classifier is a CNN that processes each input image and outputs two scores: its confidence that a GW is present and its confidence that a glitch is present. The scores each range from 0 to 1 with a higher number indicating a greater likelihood of the corresponding transient type being present in the image."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08880v1/search_algorithm.png",
+            "caption": "The two panels on the left show Q-transform representations with different Q Q values of the same GW and glitch simulation (see Section II ). It can be seen that a lower Q Q value, better represents shorter duration transients (glitch at t = 7 t=7 hours in this case). On the other hand, longer duration transients (GW merging close to t = 5 t=5 hours) are better represented by higher Q Q values. The red contours divide areas where the energy ( Equation 11 ) is greater than 8 and less than 8. The rightmost panel displays a histogram of the time distribution for all triggers in both images overlaid with the Gaussian KDE. Note that the histogram had no role in computing the KDE and is simply shown for comparison. Peaks with a prominence exceeding 0.05 in density are identified as transients, and the times at which they occur are recorded as transients.",
+            "captionLatex": "The two panels on the left show Q-transform representations with different $Q$ values of the same GW and glitch simulation (see Section II ). It can be seen that a lower $Q$ value, better represents shorter duration transients (glitch at $t=7$ hours in this case). On the other hand, longer duration transients (GW merging close to $t=5$ hours) are better represented by higher $Q$ values. The red contours divide areas where the energy ( Equation 11 ) is greater than 8 and less than 8. The rightmost panel displays a histogram of the time distribution for all triggers in both images overlaid with the Gaussian KDE. Note that the histogram had no role in computing the KDE and is simply shown for comparison. Peaks with a prominence exceeding 0.05 in density are identified as transients, and the times at which they occur are recorded as transients."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08880v1/search_filtering.png",
+            "caption": "Top left: Sampled glitch model parameter values from their respective distributions in Table 1 . Bottom left: Sampled GW chirp mass and luminosity distance values from their respective distributions in Table 1 . In either panel, the blue circles represent the simulations where the transient was recovered by our search algorithm and the orange crosses denote the cases where it was not. In the left panel, the blue triangles represent the fit results of the LPF glitches [ 8 ] . It can be seen that our search algorithm can successfully recover most of them. Top right: Two histograms showing the distribution of matched filter SNRs of the injected glitches. Each histogram is colored based on the ability of the search to recover the injected signals lying within the SNR bin. Bottom right: Same as top right but with the distribution of matched filter SNRs of injected GWs of merging MBHBs."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08880v1/mixed_filtering.png",
+            "caption": "A histogram of separation times (in hours) between injected transients for simulations in which both transients were recovered and those in which at least one transient was missed. A negative separation denotes cases where the glitch was injected before the GW. The black dashed lines denote an absolute separation of 0.5 hours."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08880v1/model_architecture.png",
+            "caption": "A pictorial representation of the CNN used in our study. The classifier takes as input, images with a shape of 128 × 128 × 4 128\\times 128\\times 4 and outputs a 2 × 1 2\\times 1 column vector containing the scores for each transient being present in the image. For a given transient, a score of 1 indicates presence and a score of 0 indicates absence. The shapes of the output of each layer is also shown where w w is a variable hyperparameter. It must be noted that the boxes used to represent the layers are not shown to scale with respect to their labeled shapes.",
+            "captionLatex": "A pictorial representation of the CNN used in our study. The classifier takes as input, images with a shape of $128\\times 128\\times 4$ and outputs a $2\\times 1$ column vector containing the scores for each transient being present in the image. For a given transient, a score of 1 indicates presence and a score of 0 indicates absence. The shapes of the output of each layer is also shown where $w$ is a variable hyperparameter. It must be noted that the boxes used to represent the layers are not shown to scale with respect to their labeled shapes."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08880v1/model_performance.png",
+            "caption": "The first row shows the training progress in terms of the evolution of the training and validation loss over iterations. The left plot in the second row shows the post-training ROC of the classifier on the testing set. Since a ROC curve is defined for binary classification, we plot four one-vs-rest ROC curves, each showing how well the classifier distinguishes one of the four possible cases from all the remaining cases. The right plot in the second row shows the confusion matrix on the testing set after training was complete. Each entry shows the percentage of samples from a given true class that are classified into each predicted class."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.08880v1/time_centering.png",
+            "caption": "The y y axis denotes the mean output p i p_{i} ( Equation 16 ) on batches of images containing transients at the same offset (denoted on the x x axis). The error bars denote the Standard Error of the Mean (SEM).",
+            "captionLatex": "The $y$ axis denotes the mean output $p_{i}$ ( Equation 16 ) on batches of images containing transients at the same offset (denoted on the $x$ axis). The error bars denote the Standard Error of the Mean (SEM)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.08880v1/pipeline.png",
+        "thumbnailAlt": "A flowchart describing our proposed pipeline for transient search and classification for LISA. The pipeline consists of two parts: a search algorithm and a machine learning classifier. The former takes as input, the LISA TDI channels ( Section I.2 ). It divides this data into 6 hour segments and gen",
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2611.09128",
+        "title": "Estimations for strong and weak hot Jupiter magnetism: A Python package with interpolators and scaling laws",
+        "summary": "Hot Jupiters (HJs) are commonly thought to host the strongest dynamo-generated magnetic fields among exoplanets, exceeding Jupiter's by up to an order of magnitude, which can potentially induce observable star-planet interaction (SPI) and planetary radio emission. However, while several indirect, model-dependent estimates of HJ magnetic fields have been reported from SPIs and recent transmission spectroscopy diagnostics, no unambiguous direct (radio) detection has yet been achieved. We aim to provide a range of magnetic field estimates for HJs, considering the mechanisms responsible for inflation and the convective flux entering the magnetic field scaling law. Given that their dynamos operate in the fast-rotating regime (Rossby number <~ 0.1), we combine one-dimensional evolutionary interior models with magnetic field scaling laws under two limiting heating scenarios: deep and shallow energy depositions. The deep-heating scenario maximizes convective heat flux in the dynamo and predicts strong magnetic fields of up to ~100 G, whereas shallow heating, which is arguably more realistic for most proposed physical mechanisms, weakens convection and yields much weaker fields of O(1) G. The strong field scenario is compatible with SPI indirect detections, and the weak field scenario is in agreement with recent atmospheric constraints. We derive scaling law relations based on observables (planetary mass, radius, and/or incident stellar flux): Bstrong = 19 M_P^0.6 R_P^1.7 G; Bweak = 0.8 M_P^1.5 R_P^-1.2 G. These predictions provide a framework for interpreting future atmospheric wind measurements, SPI signatures, and radio observations, which may ultimately discriminate between competing interior-heating scenarios.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.09128",
+        "htmlUrl": "https://arxiv.org/html/2611.09128v1",
+        "authors": [
+          "Albert Elias-López",
+          "Aline Vidotto",
+          "Daniele Viganò",
+          "J. R. Fuentes",
+          "Simon Müller",
+          "Emily Sandford"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.09128v1/Images/hj_diagrams.png",
+            "caption": ": Schematic illustration of the planetary models; the radial scales and relative thicknesses of the different layers are not to scale and are chosen for illustrative purposes. Top: unheated case ( ϵ = 0 \\epsilon=0 ), with an intrinsic cooling luminosity denoted by Q c , ϵ = 0 Q_{c,\\epsilon=0} . Bottom: internally heated models, ϵ inner \\epsilon_{\\rm inner} (left) and ϵ outer \\epsilon_{\\rm outer} (right). The blue (green) region indicates the location of heat deposition for ϵ inner \\epsilon_{\\rm inner} ( ϵ outer \\epsilon_{\\rm outer} ), resulting in Q c > Q c , ϵ = 0 Q_{\\rm c}>Q_{c,\\epsilon=0} ( Q c < Q c , ϵ = 0 Q_{\\rm c}<Q_{c,\\epsilon=0} ). The colored areas indicate the convective regions. For ϵ outer \\epsilon_{\\rm outer} , additional stably stratified layers may develop in the deep interior, depending on the planetary mass and the amount of injected heat. The radial scales shown in the figure are the planet radius R P R_{\\rm P} , the irradiation depth R irr R_{\\rm irr} , the radiative–convective boundary R RCB R_{\\rm RCB} , the dynamo radius R dyn R_{\\rm dyn} (see Sect. 2.4 ), and the heating boundary R heat R_{\\rm heat} .",
+            "captionLatex": ": Schematic illustration of the planetary models; the radial scales and relative thicknesses of the different layers are not to scale and are chosen for illustrative purposes. Top: unheated case ( $\\epsilon=0$ ), with an intrinsic cooling luminosity denoted by $Q_{c,\\epsilon=0}$ . Bottom: internally heated models, $\\epsilon_{\\rm inner}$ (left) and $\\epsilon_{\\rm outer}$ (right). The blue (green) region indicates the location of heat deposition for $\\epsilon_{\\rm inner}$ ( $\\epsilon_{\\rm outer}$ ), resulting in $Q_{\\rm c}>Q_{c,\\epsilon=0}$ ( $Q_{\\rm c} 2.4 ), and the heating boundary $R_{\\rm heat}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09128v1/Images/diff_depths_prof_reynolds_mag_rot_long.png",
+            "caption": ": Interior radial profiles of the density (top), convective heat flux (middle; Eq. 7 ), and magnetic Reynolds number (bottom; Eq. 9 ) for irradiated-only ( ϵ = 0 \\epsilon=0 ; black) and internally heated ( ϵ inner \\epsilon_{\\rm inner} and ϵ outer \\epsilon_{\\rm outer} ; blue and green) models. Different line styles denote different incident stellar fluxes, F irr F_{\\rm irr} (in erg ​ cm − 2 ​ s − 1 \\mathrm{erg\\,cm^{-2}\\,s^{-1}} ). Thick and thin lines show convective and radiative regions, respectively. Crosses mark the base of the stellar irradiation layer, while the remaining symbols indicate the different R dyn R_{\\rm dyn} definitions (see Sect. 2.4 ).",
+            "captionLatex": ": Interior radial profiles of the density (top), convective heat flux (middle; Eq. 7 ), and magnetic Reynolds number (bottom; Eq. 9 ) for irradiated-only ( $\\epsilon=0$ ; black) and internally heated ( $\\epsilon_{\\rm inner}$ and $\\epsilon_{\\rm outer}$ ; blue and green) models. Different line styles denote different incident stellar fluxes, $F_{\\rm irr}$ (in $\\mathrm{erg\\,cm^{-2}\\,s^{-1}}$ ). Thick and thin lines show convective and radiative regions, respectively. Crosses mark the base of the stellar irradiation layer, while the remaining symbols indicate the different $R_{\\rm dyn}$ definitions (see Sect. 2.4 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09128v1/Images/population_grid.png",
+            "caption": ": Left: grid of input parameters used in our evolutionary models. Each colored slice corresponds to models with different planetary masses. Right: schematic overview of our modeling framework. For each combination of incident stellar flux, planetary mass, orbital period, and heating efficiency (quantities in green), we compute planetary interior models and estimate the corresponding dynamo and surface dipolar magnetic fields. These models are then used to construct interpolation grids that estimate the heating efficiency and magnetic field strengths of observed HJs from their measured irradiation, mass, radius, and orbital period (quantities in red). Approximate analytical scaling laws provide a faster, albeit less accurate, alternative."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09128v1/Images/bdyn_vs_radius.png",
+            "caption": ": Interpolated magnetic field estimates at the dynamo radius (top) and planetary surface (bottom), for the HJ population, as a function of R P R_{\\rm P} . The size of the markers scales with ( F irr ) 1 / 2 (F_{\\rm irr})^{1/2} (with F irr F_{\\rm irr} ranging from 1.1 × 10 7 \\times 10^{7} to 1.4 × 10 10 \\times 10^{10} erg cm -2 s -1 ). Blue and green markers show the ϵ inner \\epsilon_{\\rm inner} and ϵ outer \\epsilon_{\\rm outer} estimates, respectively.",
+            "captionLatex": ": Interpolated magnetic field estimates at the dynamo radius (top) and planetary surface (bottom), for the HJ population, as a function of $R_{\\rm P}$ . The size of the markers scales with $(F_{\\rm irr})^{1/2}$ (with $F_{\\rm irr}$ ranging from 1.1 $\\times 10^{7}$ to 1.4 $\\times 10^{10}$ erg cm -2 s -1 ). Blue and green markers show the $\\epsilon_{\\rm inner}$ and $\\epsilon_{\\rm outer}$ estimates, respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09128v1/Images/general_comparison_b_rms_dyn.png",
+            "caption": ": Scaling-law fits for the predicted magnetic field strengths. The top panels show the ϵ inner \\epsilon_{\\rm inner} (strong-field) models, while the bottom panels correspond to the ϵ outer \\epsilon_{\\rm outer} (weak-field) models. The lighter colored points indicate planets with radii within 5% of the non-inflated models ( R obs ≤ 1.05 ​ R ϵ = 0 R_{\\rm obs}\\leq 1.05\\,R_{\\epsilon=0} ), which are not included in the fits. The dashed lines show x = y x=y . In the x-axis labels, M P M_{\\rm P} and R P R_{\\rm P} are in Jupiter units, ϵ ​ π ​ R P 2 ​ F irr \\epsilon\\pi R_{\\rm P}^{2}F_{\\rm irr} in units of L J \\mathrm{L_{J}} , and F irr F_{\\rm irr} in units of 10 9 10^{9} erg cm -2 s -1 . The fitted coefficients and their uncertainties are given in Table 1 .",
+            "captionLatex": ": Scaling-law fits for the predicted magnetic field strengths. The top panels show the $\\epsilon_{\\rm inner}$ (strong-field) models, while the bottom panels correspond to the $\\epsilon_{\\rm outer}$ (weak-field) models. The lighter colored points indicate planets with radii within 5% of the non-inflated models ( $R_{\\rm obs}\\leq 1.05\\,R_{\\epsilon=0}$ ), which are not included in the fits. The dashed lines show $x=y$ . In the x-axis labels, $M_{\\rm P}$ and $R_{\\rm P}$ are in Jupiter units, $\\epsilon\\pi R_{\\rm P}^{2}F_{\\rm irr}$ in units of $\\mathrm{L_{J}}$ , and $F_{\\rm irr}$ in units of $10^{9}$ erg cm -2 s -1 . The fitted coefficients and their uncertainties are given in Table 1 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09128v1/Images/literature_comparison.png",
+            "caption": ": Comparison of our interpolated magnetic field estimates and indirect magnetic field constraints reported in the literature. We show 2 ​ B dip , surf 2B_{\\rm dip,surf} when comparing with the Vidotto et al. (2010) ; Cauley et al. (2019) and Turner et al. (2021) SPI estimates, and 10 ​ B dip , surf 10B_{\\rm dip,surf} when comparing with the Seidel et al. (2026) atmospheric maximum estimations (see text). Both the exoplanetary parameters and the magnetic estimates are shown in App. F .",
+            "captionLatex": ": Comparison of our interpolated magnetic field estimates and indirect magnetic field constraints reported in the literature. We show $2B_{\\rm dip,surf}$ when comparing with the Vidotto et al. (2010) ; Cauley et al. (2019) and Turner et al. (2021) SPI estimates, and $10B_{\\rm dip,surf}$ when comparing with the Seidel et al. (2026) atmospheric maximum estimations (see text). Both the exoplanetary parameters and the magnetic estimates are shown in App. F ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09128v1/Images/bdyn_vs_reiners09_law.png",
+            "caption": ": Comparison between the B rms , dyn B_{\\rm rms,dyn} values predicted by the Reiners et al. (2009) scaling law (x-axis) and the interpolated ones (y-axis) for each planet. For the R09 prediction, we assume that the internal luminosity is equal to the total injected heating power, L P = ϵ ​ π ​ R P 2 ​ F irr L_{\\rm P}=\\epsilon\\pi R_{\\rm P}^{2}F_{\\rm irr} , as in Yadav & Thorngren (2017) . The dashed line indicates perfect agreement with the R09 prediction.",
+            "captionLatex": ": Comparison between the $B_{\\rm rms,dyn}$ values predicted by the Reiners et al. (2009) scaling law (x-axis) and the interpolated ones (y-axis) for each planet. For the R09 prediction, we assume that the internal luminosity is equal to the total injected heating power, $L_{\\rm P}=\\epsilon\\pi R_{\\rm P}^{2}F_{\\rm irr}$ , as in Yadav & Thorngren (2017) . The dashed line indicates perfect agreement with the R09 prediction."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09128v1/Images/heat_eff_vs_flux_err.png",
+            "caption": ": Interpolated heating efficiencies for the internal heat deposition mechanism, ϵ inner \\epsilon_{\\rm inner} , as a function of incident stellar flux. Marker size scales with R P 2 R_{\\rm P}^{2} . The dashed line shows the ϵ Th18 \\epsilon_{\\rm Th18} relation from Thorngren & Fortney (2018) (Eq. 17 ).",
+            "captionLatex": ": Interpolated heating efficiencies for the internal heat deposition mechanism, $\\epsilon_{\\rm inner}$ , as a function of incident stellar flux. Marker size scales with $R_{\\rm P}^{2}$ . The dashed line shows the $\\epsilon_{\\rm Th18}$ relation from Thorngren & Fortney (2018) (Eq. 17 )."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.09128v1/Images/hj_diagrams.png",
+        "thumbnailAlt": ": Schematic illustration of the planetary models; the radial scales and relative thicknesses of the different layers are not to scale and are chosen for illustrative purposes. Top: unheated case ( ϵ = 0 \\epsilon=0 ), with an intrinsic cooling luminosity denoted by Q c , ϵ = 0 Q_{c,\\epsilon=0} . Bott",
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2611.09198",
+        "title": "New optimisations for exact, scalable 2D Gaussian process inference, with applications to astronomical time-series",
+        "summary": "Astronomical datasets often consist of a grid of datapoints in two or more dimensions, such as images, spectroscopic time-series, and imaging time-series. Gaussian processes (GPs) are a powerful tool for dealing with correlated noise in these data, arising from both astrophysical and instrumental systematics. Despite this, popular GP optimisations such as celerite are largely restricted to 1D datasets. Extensions to 2D data typically come with limited flexibility or poor scaling. As a motivating example, this limitation is significant for transiting exoplanet spectroscopy with JWST, as current analyses typically assume each spectroscopic light curve is statistically independent, despite many potential sources of wavelength-correlation, including detector readout noise and stellar granulation. This introduces a potential bias in atmospheric retrievals which is typically ignored. To solve this problem, we present new, exact GP optimisations implemented in the JAX-based package luas, which extend 1D GP optimisations to multidimensional data using Kronecker product algebra. These GP optimisations are highly flexible, permit efficient analysis of 2D datasets containing millions of datapoints, and in many cases have a cheaper cost than transit light curve modelling. These optimisations are key to pushing the limits of exoplanet spectroscopy to smaller targets around bright host stars, as we increasingly hit instrumental and astrophysical noise floors. We suggest further applications to the analysis of ground-based high resolution spectroscopic time-series, extreme precision radial velocities, and high-contrast imaging, drawing on the connection that certain 2D GP models represent a probabilistic generalisation of PCA. Applications may even extend to machine learning and geostatistics, as we present novel optimisations for the Linear Mixing Model and the Linear Model of Coregionalisation.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.09198",
+        "htmlUrl": "https://arxiv.org/html/2611.09198v1",
+        "authors": [
+          "Mark Fortune",
+          "Neale P. Gibson",
+          "Benjamin Pope"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.IM",
+          "stat.CO"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.09198v1/images/benchmarking/matrix_decomp_cost.png",
+            "caption": "Runtime to decompose matrices using an M4 MacBook Air and an NVIDIA A100 GPU for eigendecomposition (using jax.numpy.linalg.eigh ), general Cholesky decomposition (using jax.scipy.linalg.cholesky ), and quasiseparable Cholesky decomposition of an exponential kernel (using tinygp ). The GPU is typically slower for small matrices, but outperforms the CPU for larger matrices by exploiting more parallel workers."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09198v1/images/visualise_readout.png",
+            "caption": "Simulated spectroscopic time-series of an exoplanet eclipse with measurement covariance added following the kernel function given in Equation 19 . Note the vertical streaks in the residuals which resemble real JWST/NIRCam data reductions, such as in Ahrer et al., (2023) . Despite simulating with very low white noise, the white light curve appears particularly noisy (compare with Figures 3 , 4 , 5 which have the same amplitude of white noise), a consequence of how wavelength correlations bin down gradually compared to white noise."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09198v1/images/visualise_granulation_low_rank_in_wavelength.png",
+            "caption": "Same as Figure 2 but injecting a stellar granulation signal following the kernel in Equation 20 . The wavelength-dependence α ⁡ ( λ ) \\alpha(\\lambda) follows the model in Morris et al., (2020) with an arbitrary scaling, while the time-dependence is stochastic and follows an exponential kernel in time. The systematics have the same shape in all light curves, but their amplitude is largest at optical wavelengths and gradually weakens into near-infrared wavelengths.",
+            "captionLatex": "Same as Figure 2 but injecting a stellar granulation signal following the kernel in Equation 20 . The wavelength-dependence $\\alpha(\\lambda)$ follows the model in Morris et al., (2020) with an arbitrary scaling, while the time-dependence is stochastic and follows an exponential kernel in time. The systematics have the same shape in all light curves, but their amplitude is largest at optical wavelengths and gradually weakens into near-infrared wavelengths."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09198v1/images/visualise_settling_low_rank_in_time.png",
+            "caption": "Analogous plot to Figure 3 but with the kernel function flipped, injecting a low-rank term whose amplitude follows a deterministic exponential decay in time, but treating the amplitude in wavelength as a GP following a squared exponential kernel. An example use case is fitting spectroscopic light curves with wavelength-dependent settling, imposing that the settling amplitude varies gradually between wavelengths as a GP, but still explicitly defining how the settling varies in time within the function β ⁡ ( t ) \\beta(t) . Adding this term to the GP covariance matrix allows us to analytically marginalise out the wavelength-dependent settling amplitude.",
+            "captionLatex": "Analogous plot to Figure 3 but with the kernel function flipped, injecting a low-rank term whose amplitude follows a deterministic exponential decay in time, but treating the amplitude in wavelength as a GP following a squared exponential kernel. An example use case is fitting spectroscopic light curves with wavelength-dependent settling, imposing that the settling amplitude varies gradually between wavelengths as a GP, but still explicitly defining how the settling varies in time within the function $\\beta(t)$ . Adding this term to the GP covariance matrix allows us to analytically marginalise out the wavelength-dependent settling amplitude."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09198v1/images/visualise_WSS.png",
+            "caption": "Similar to Figures 2 , 3 , and 4 , but with systematics simulated using a 2D kernel term (a squared exponential in wavelength times an exponential kernel in time), with a short wavelength length scale to simulate systematics that are close to independent for each light curve. This is similar to what is currently modelled when fitting a GP to each spectroscopic light curve independently. The height scale could also be varied in wavelength, in case there are specific wavelengths with strong systematics."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09198v1/images/residuals_transformed_paper.png",
+            "caption": "The MultiLowRankKernel can separate low-rank components based on different time correlations, while PCA can struggle to distinguish them when they have a similar amplitude. The left plot shows simulated systematics generated with a sum of N α = 2 N_{\\alpha}=2 low-rank kernel terms, an exponential time kernel with a constant 100 100 ppm amplitude in wavelength, and a simple harmonic oscillator time kernel with wavelength amplitudes 𝜶 λ \\bm{\\alpha}_{\\lambda} varying linearly from 172 ppm to -172 ppm (i.e. it is anti-correlated between the top and bottom light curves, and zero in the middle light curve). The time-dependence of the injected signals is overplotted in grey in both the middle and right plots (with a rescaling applied): the two largest PCA components recover a mixture of these two signals as they have similar amplitudes (middle plot), while the best-fit MultiLowRankKernel model fits for the wavelength-dependence of these components and separates their time-dependence almost exactly (right plot), visualised using the transformed residuals 𝐫 ~ = 𝐊 transf − 1 ​ 𝐫 \\tilde{\\mathbf{r}}=\\mathbf{K}_{\\mathrm{transf}}^{-1}\\mathbf{r} , as this projects each systematics component onto separate light curves.",
+            "captionLatex": "The MultiLowRankKernel can separate low-rank components based on different time correlations, while PCA can struggle to distinguish them when they have a similar amplitude. The left plot shows simulated systematics generated with a sum of $N_{\\alpha}=2$ low-rank kernel terms, an exponential time kernel with a constant $100$ ppm amplitude in wavelength, and a simple harmonic oscillator time kernel with wavelength amplitudes $\\bm{\\alpha}_{\\lambda}$ varying linearly from 172 ppm to -172 ppm (i.e. it is anti-correlated between the top and bottom light curves, and zero in the middle light curve). The time-dependence of the injected signals is overplotted in grey in both the middle and right plots (with a rescaling applied): the two largest PCA components recover a mixture of these two signals as they have similar amplitudes (middle plot), while the best-fit MultiLowRankKernel model fits for the wavelength-dependence of these components and separates their time-dependence almost exactly (right plot), visualised using the transformed residuals $\\tilde{\\mathbf{r}}=\\mathbf{K}_{\\mathrm{transf}}^{-1}\\mathbf{r}$ , as this projects each systematics component onto separate light curves."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09198v1/images/sq_exp_eigenvectors.png",
+            "caption": "Left: Number of eigenvalues λ > 10 − 12 \\lambda>10^{-12} for a covariance matrix built using a squared exponential kernel on N N regularly sampled input locations, with h = 1 h=1 and length scale given relative to the full input range. Longer length scales result in very few significant eigenvectors. Right: Nine most significant eigenvectors for the case of N = 256 N=256 and length scale equal to the input range. The square root of the eigenvalue λ \\sqrt{\\lambda} gives the standard deviation of the Gaussian prior placed on that eigenvector by the GP log-likelihood.",
+            "captionLatex": "Left: Number of eigenvalues $\\lambda>10^{-12}$ for a covariance matrix built using a squared exponential kernel on $N$ regularly sampled input locations, with $h=1$ and length scale given relative to the full input range. Longer length scales result in very few significant eigenvectors. Right: Nine most significant eigenvectors for the case of $N=256$ and length scale equal to the input range. The square root of the eigenvalue $\\sqrt{\\lambda}$ gives the standard deviation of the Gaussian prior placed on that eigenvector by the GP log-likelihood."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09198v1/images/training_on_grids.png",
+            "caption": "Figure D1: GP regression and prediction requires the training points 𝐲 \\mathbf{y} to lie on a complete input grid, which is satisfied in the left and middle plots, but not the rightmost plot. The prediction locations 𝐲 ∗ \\mathbf{y}_{*} are not required to lie on a grid, but we do require the combined training and prediction locations to lie on a grid, which all plots satisfy.",
+            "captionLatex": "Figure D1: GP regression and prediction requires the training points $\\mathbf{y}$ to lie on a complete input grid, which is satisfied in the left and middle plots, but not the rightmost plot. The prediction locations $\\mathbf{y}_{*}$ are not required to lie on a grid, but we do require the combined training and prediction locations to lie on a grid, which all plots satisfy."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.09198v1/images/benchmarking/matrix_decomp_cost.png",
+        "thumbnailAlt": "Runtime to decompose matrices using an M4 MacBook Air and an NVIDIA A100 GPU for eigendecomposition (using jax.numpy.linalg.eigh ), general Cholesky decomposition (using jax.scipy.linalg.cholesky ), and quasiseparable Cholesky decomposition of an exponential kernel (using tinygp ). The GPU is typica",
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2611.09657",
+        "title": "Advances in High-Precision Astrometry for Exoplanet Detection for Astrometric Missions",
+        "summary": "High-precision astrometry is a cornerstone for detecting Earth-like exoplanets in the habitable zones of nearby solar-type stars and probing the nature of dark matter in galactic environments. Achieving sub-microarcsecond accuracy requires unprecedented control over detector morphology, optical distortion, and astrometric measurement techniques. This paper reviews recent progress in characterizing large format detector at the micropixel scale level, calibrating optical distortion using reference stars, and refining differential astrometry methods to detect the faint astrometric signatures of Earth-mass exoplanets. We highlight the latest developments in the RETINA project, which aims to advance the TRL of GIGAPYX 220 MP CMOS detectors from Pyxalis which are critical components for future space missions such as ESA's Theia and NASA's Habitable Worlds Observatory (HWO). The project focuses on precise calibration methods, including Young's fringe projection, to monitor pixel geometry and intra-pixel response across gigapixel-scale focal planes. By integrating these advancements, RETINA seeks to enable astrometric detection of Earth-mass exoplanets with a precision of few tens of micropixels on the focal plane. We discuss the technical strategies, laboratory validations, and system-level integration required to achieve these goals, emphasizing the synergy between detector technology, optical calibration, and mission design. These innovations pave the way for next-generation astrometric instruments capable of transforming our understanding of exoplanetary systems and dark matter dynamics.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.09657",
+        "htmlUrl": null,
+        "authors": [
+          "Fabien Malbet",
+          "Jerôme Amiaux",
+          "Florence Ardellier-Desages",
+          "Eric Doumayrou",
+          "Pierre-Antoine Frugier",
+          "Pierre-Olivier Lagage",
+          "Alain Léger",
+          "Manon Lizzana",
+          "Jérôme Martignac",
+          "Julien Michelot",
+          "Fabrice Pancher",
+          "Thibault Pichon",
+          "Samuel Ronayette",
+          "Hugo Rousset",
+          "Sebastien Soler",
+          "Eric Thiébaut"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.IM",
+          "astro-ph.SR"
+        ],
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2611.09827",
+        "title": "Effects of a Nuclear Detonation in Low Earth Orbit",
+        "summary": "More than 13,000 satellites operate in low Earth orbit (LEO), and concern has grown that nuclear weapons could be used in space to target them. Beyond the initial X-ray burst, electrons released by radioactive fission products can become trapped in Earth's magnetic field, repeatedly exposing satellites as an artificial radiation belt. Here we couple prompt radiation, electron trapping and belt evolution to satellite failures, collisions and atmospheric drag. For a 1-Mt detonation at 500km over the South Atlantic, repeated belt exposure disables approximately 98% of modeled satellites within one week in our central case. Tripling the assumed radiation tolerance delays widespread failure by only days: approximately 97% are still disabled within two weeks. The loss of maneuverability sharply increases collision risk, with approximately 20 collisions expected within two years. Drag removes many disabled spacecraft from lower altitudes, but replacement satellites could remain exposed to radiation and debris for years. These findings show how a single detonation could devastate orbital infrastructure and support efforts to prevent the deployment and use of nuclear weapons in space.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.09827",
+        "htmlUrl": "https://arxiv.org/html/2611.09827v1",
+        "authors": [
+          "Zachary Petersen",
+          "Hong Qin",
+          "Sarah Thiele",
+          "Sébastien Philippe"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.09827v1/fig1_belt_overlays.png",
+            "caption": "Burst location changes the geometry and intensity of the artificial radiation belt. Peak shell-average dose rate behind 2 mm of aluminium after a 1-Mt detonation, shown in the magnetic meridian of each burst for the central source of 1.29 emitted electrons per fission before trapping. (a) A burst at 485 km over 40.75 ∘ 40.75^{\\circ} N, 35.5 ∘ 35.5^{\\circ} W, selected near the highest instantaneous satellite density in the January catalogue to maximize prompt exposure. (b) A burst at 500 km over 20 ∘ 20^{\\circ} S, 35 ∘ 35^{\\circ} W, near the South Atlantic Anomaly, selected to produce an intense belt overlapping populated LEO altitudes. Red crosses mark the burst locations; red shading illustrates the approximately 2,400-km vacuum range within which prompt X-ray fluence exceeds the adopted 40 J m -2 failure threshold 10 . The blue band marks 200–2000-km altitudes, and black curves show L = 2 L=2 and L = 3 L=3 . The display uses a centered-dipole projection; injection shells, trapping and belt intensities use IGRF-14 for 14 January 2026 16 . The burst in (a) populates shells L = 1.74 L=1.74 –2.19, with a peak dose rate of approximately 12 rad s -1 ; the burst in (b) populates more compact shells, L = 1.31 L=1.31 –1.51, producing a peak of approximately 30 rad s -1 .",
+            "captionLatex": "Burst location changes the geometry and intensity of the artificial radiation belt. Peak shell-average dose rate behind 2 mm of aluminium after a 1-Mt detonation, shown in the magnetic meridian of each burst for the central source of 1.29 emitted electrons per fission before trapping. (a) A burst at 485 km over $40.75^{\\circ}$ N, $35.5^{\\circ}$ W, selected near the highest instantaneous satellite density in the January catalogue to maximize prompt exposure. (b) A burst at 500 km over $20^{\\circ}$ S, $35^{\\circ}$ W, near the South Atlantic Anomaly, selected to produce an intense belt overlapping populated LEO altitudes. Red crosses mark the burst locations; red shading illustrates the approximately 2,400-km vacuum range within which prompt X-ray fluence exceeds the adopted 40 J m -2 failure threshold 10 . The blue band marks 200–2000-km altitudes, and black curves show $L=2$ and $L=3$ . The display uses a centered-dipole projection; injection shells, trapping and belt intensities use IGRF-14 for 14 January 2026 16 . The burst in (a) populates shells $L=1.74$ –2.19, with a peak dose rate of approximately 12 rad s -1 ; the burst in (b) populates more compact shells, $L=1.31$ –1.51, producing a peak of approximately 30 rad s -1 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09827v1/fig2_burst_location_map.png",
+            "caption": "Burst location determines whether electrons remain trapped and the intensity of the resulting belt. Peak shell-average dose rate behind 2 mm of aluminium as a function of burst latitude and longitude for a 1-Mt detonation at 500 km, using the central source of 1.29 emitted electrons per fission and IGRF-14 for 14 January 2026 16 . White contours mark 1, 10, 20 and 30 rad s -1 ; uncolored cells lie below the displayed 0.1 rad s -1 limit or outside the calculation domain. For bursts near the magnetic equator over parts of the Indian Ocean and Indonesia, injected electrons reach shells whose mirror points descend below the 120-km atmospheric boundary over the South Atlantic Anomaly, preventing persistent trapping. This loss along the full drift path is accounted for through the drift loss cone 19 , 12 . Injection over the South Atlantic can instead populate compact shells overlapping LEO, producing particularly intense belts. The cross marks the reference burst at 20 ∘ 20^{\\circ} S, 35 ∘ 35^{\\circ} W over the South Atlantic Anomaly.",
+            "captionLatex": "Burst location determines whether electrons remain trapped and the intensity of the resulting belt. Peak shell-average dose rate behind 2 mm of aluminium as a function of burst latitude and longitude for a 1-Mt detonation at 500 km, using the central source of 1.29 emitted electrons per fission and IGRF-14 for 14 January 2026 16 . White contours mark 1, 10, 20 and 30 rad s -1 ; uncolored cells lie below the displayed 0.1 rad s -1 limit or outside the calculation domain. For bursts near the magnetic equator over parts of the Indian Ocean and Indonesia, injected electrons reach shells whose mirror points descend below the 120-km atmospheric boundary over the South Atlantic Anomaly, preventing persistent trapping. This loss along the full drift path is accounted for through the drift loss cone 19 , 12 . Injection over the South Atlantic can instead populate compact shells overlapping LEO, producing particularly intense belts. The cross marks the reference burst at $20^{\\circ}$ S, $35^{\\circ}$ W over the South Atlantic Anomaly."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09827v1/fig3_time_dependence.png",
+            "caption": "Repeated exposure to the artificial belt disables nearly the entire modeled fleet. (a) Cumulative fraction of the 13,306-object fleet disabled after a 1-Mt detonation at 500 km over 20 ∘ 20^{\\circ} S, 35 ∘ 35^{\\circ} W, for a 40 krad(Si) failure threshold behind 2 mm of aluminium. The line denotes the central source of 1.29 emitted electrons per fission; shading spans the lower and upper sources of 0.40 and 5.21, each combined with the calculated trapping efficiency. Electron counts are derived from beta-activity histories calculated with ONIX 15 . Prompt X-rays disable 2.9% at t = 0 t=0 . Numbered markers identify the snapshots in (b) . (b) Fleet status at 0, 1, 3 and 7 days in the central source case, with satellite positions propagated to each snapshot time. Gray denotes operational objects and red denotes radiation-disabled objects. Losses rise from approximately 3% initially to 25%, 78% and 98%, respectively. Results for both tolerance thresholds and all three source cases are given in Supplementary Table S2 .",
+            "captionLatex": "Repeated exposure to the artificial belt disables nearly the entire modeled fleet. (a) Cumulative fraction of the 13,306-object fleet disabled after a 1-Mt detonation at 500 km over $20^{\\circ}$ S, $35^{\\circ}$ W, for a 40 krad(Si) failure threshold behind 2 mm of aluminium. The line denotes the central source of 1.29 emitted electrons per fission; shading spans the lower and upper sources of 0.40 and 5.21, each combined with the calculated trapping efficiency. Electron counts are derived from beta-activity histories calculated with ONIX 15 . Prompt X-rays disable 2.9% at $t=0$ . Numbered markers identify the snapshots in (b) . (b) Fleet status at 0, 1, 3 and 7 days in the central source case, with satellite positions propagated to each snapshot time. Gray denotes operational objects and red denotes radiation-disabled objects. Losses rise from approximately 3% initially to 25%, 78% and 98%, respectively. Results for both tolerance thresholds and all three source cases are given in Supplementary Table S2 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09827v1/fig4_combined_temporal_effects.svg",
+            "caption": "Radiation failures produce an early collision surge followed by altitude-dependent clearance. Results for a 1-Mt detonation at 500 km over 20 ∘ 20^{\\circ} S, 35 ∘ 35^{\\circ} W, with the central electron source and a uniform 40 krad(Si) threshold behind 2 mm of aluminium. (a) Avoidance-modified global CRASH Clock, the inverse instantaneous expected collision rate across all modeled pairs, including catastrophic and cratering outcomes, rocket-body encounters and debris–debris impacts 13 . Small plots show the clock during the first 15 days and the cumulative probability of at least one collision. The dashed line marks the initial no-maneuvering reference calculated using the same catalogue and geometric cross-sections. (b) Cumulative expected satellite–satellite and satellite–debris collisions. Rocket-body and debris–debris encounters contribute to the reported totals but are omitted from this panel. (c) Intact radiation-disabled payloads, pre-existing catalogued debris and new collision fragments, weighted by the fraction of each orbit spent below 2000 km. Debris counts refer to characteristic lengths of at least 10 cm. Solid curves in (a)–(c) use the central solar-flux path; shading spans results from the NASA/MSFC 5th- and 95th-percentile paths, which alter atmospheric density and drag. These ranges show sensitivity to atmospheric forcing, not statistical confidence intervals. (d) Expected pre-existing debris and new fragments per 50-km altitude band, shown in grayscale and color, respectively. Both distributions use logarithmic scales spanning 1–2000 objects per band. New fragments receive breakup velocity kicks, and both debris populations move between altitudes under orbit-averaged drag 14 , 21 . Geometric cross-sections and masses depend on object class and Starlink generation. Atmospheric forcing follows the NASA/MSFC solar-flux paths and CIRA density profiles 22 , 23 ; model assumptions are detailed in Methods.",
+            "captionLatex": "Radiation failures produce an early collision surge followed by altitude-dependent clearance. Results for a 1-Mt detonation at 500 km over $20^{\\circ}$ S, $35^{\\circ}$ W, with the central electron source and a uniform 40 krad(Si) threshold behind 2 mm of aluminium. (a) Avoidance-modified global CRASH Clock, the inverse instantaneous expected collision rate across all modeled pairs, including catastrophic and cratering outcomes, rocket-body encounters and debris–debris impacts 13 . Small plots show the clock during the first 15 days and the cumulative probability of at least one collision. The dashed line marks the initial no-maneuvering reference calculated using the same catalogue and geometric cross-sections. (b) Cumulative expected satellite–satellite and satellite–debris collisions. Rocket-body and debris–debris encounters contribute to the reported totals but are omitted from this panel. (c) Intact radiation-disabled payloads, pre-existing catalogued debris and new collision fragments, weighted by the fraction of each orbit spent below 2000 km. Debris counts refer to characteristic lengths of at least 10 cm. Solid curves in (a)–(c) use the central solar-flux path; shading spans results from the NASA/MSFC 5th- and 95th-percentile paths, which alter atmospheric density and drag. These ranges show sensitivity to atmospheric forcing, not statistical confidence intervals. (d) Expected pre-existing debris and new fragments per 50-km altitude band, shown in grayscale and color, respectively. Both distributions use logarithmic scales spanning 1–2000 objects per band. New fragments receive breakup velocity kicks, and both debris populations move between altitudes under orbit-averaged drag 14 , 21 . Geometric cross-sections and masses depend on object class and Starlink generation. Atmospheric forcing follows the NASA/MSFC solar-flux paths and CIRA density profiles 22 , 23 ; model assumptions are detailed in Methods."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09827v1/figS1_leo_population_altitude.svg",
+            "caption": "Figure S1: Altitude distribution of the objects used for the radiation calculation. Counts of the 13,306 selected objects at 08:00 UTC on 14 January 2026, propagated from the retained CelesTrak elements 1 . Bars use 25-km bins; the blue band highlights 500–600 km. Altitude is evaluated at the burst time."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.09827v1/figS2_orbit_collision_rate_relative_to_background.png",
+            "caption": "Figure S2: Altitude and time determine the relative collision hazard for an inserted satellite. Instantaneous rate for a payload in a circular orbit divided by its rate in the matched no-detonation model. Both calculations use the same 9 × 2.8 × 0.2 9\\times 2.8\\times 0.2 -m geometric proxy. (a) Non-maneuvering payload, with avoidance credit only against operational partners. (b) Maneuvering payload, with an assumed 99% avoidance benefit against every modeled partner. Blue denotes a ratio below one and red above one; white denotes equal rates. Triangular color-bar extensions mark values outside 0.01–100. Gray cells, if present, have no positive control rate. Both models use the January inventory, central solar forcing and identical test geometry. Radiation failure of the test payload and debris below 10 cm are excluded. Rates below the control reflect fewer collision targets and do not establish that operations could safely resume.",
+            "captionLatex": "Figure S2: Altitude and time determine the relative collision hazard for an inserted satellite. Instantaneous rate for a payload in a circular orbit divided by its rate in the matched no-detonation model. Both calculations use the same $9\\times 2.8\\times 0.2$ -m geometric proxy. (a) Non-maneuvering payload, with avoidance credit only against operational partners. (b) Maneuvering payload, with an assumed 99% avoidance benefit against every modeled partner. Blue denotes a ratio below one and red above one; white denotes equal rates. Triangular color-bar extensions mark values outside 0.01–100. Gray cells, if present, have no positive control rate. Both models use the January inventory, central solar forcing and identical test geometry. Radiation failure of the test payload and debris below 10 cm are excluded. Rates below the control reflect fewer collision targets and do not establish that operations could safely resume."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.09827v1/fig1_belt_overlays.png",
+        "thumbnailAlt": "Burst location changes the geometry and intensity of the artificial radiation belt. Peak shell-average dose rate behind 2 mm of aluminium after a 1-Mt detonation, shown in the magnetic meridian of each burst for the central source of 1.29 emitted electrons per fission before trapping. (a) A burst at",
+        "catchupDate": "2026-11-09"
+      }
+    ],
+    "repl": [
+      {
+        "absId": "2605.13983",
+        "title": "Rapid and robust simulation-based inference for kilonovae",
+        "summary": "With the next generation of both electromagnetic and gravitational wave observatories beginning to come online, rapid analysis methods for kilonova data are becoming increasingly important in astronomy. Traditional Bayesian parameter estimation using Markov chain Monte Carlo (MCMC) is time-consuming and relies on explicit likelihood approximations that can break down when modeling uncertainties are significant. We develop a simulation-based inference (SBI) framework for kilonova parameter estimation using density-estimation likelihood-free inference. The framework uses a Gaussian process emulator trained on $\\sim 1300$ POSSIS simulations. We demonstrate that SBI provides a rapid alternative to MCMC that is robust to likelihood misspecification. The standard Gaussian likelihood approximation fails to capture the non-Gaussian, correlated structure of emulator uncertainty; SBI learns this structure directly from forward simulations. Simulation studies show that the SBI method accurately recovers injected parameters, while the MCMC suffers from systematic bias caused by likelihood misspecification. This problem persists when analyzing AT2017gfo, where a subset of the MCMC posteriors pile up at prior boundaries and the SBI posteriors do not. The SBI framework infers a total ejecta mass of $\\sim 0.087 M_{\\odot}$ dominated by lanthanide-poor ejecta and excludes toroidal and peanut ejecta geometries at the 99th percentile for both components. The SBI framework generates $\\sim 2 \\times 10^{4}$ posterior samples in seconds.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2605.13983",
+        "htmlUrl": null,
+        "authors": [
+          "Stephanie M. Brown",
+          "Mattia Bulla",
+          "Hiranya V. Peiris",
+          "Nikhil Sarin",
+          "Daniel Mortlock",
+          "Stephen Thorp",
+          "Gurjeet Jagwani",
+          "Stephan Rosswog",
+          "Samaya Nissanke"
+        ],
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.HE",
+          "hep-ph"
+        ],
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2608.10302",
+        "title": "WindsoCC: reconstructing the wind-driven halo in MagAO-X images using wavefront sensor telemetry",
+        "summary": "The wind-driven halo (WDH) is a persistent, low spatial frequency noise artifact that arises due to the servo-lag error inherent to all adaptive optics (AO) instruments. Spatial filtering may be employed to overcome this artifact, however, filtering out the WDH while simultaneously preserving signal from an extended astrophysical object of interest is exceptionally challenging. Additionally, since the WDH changes in intensity and position angle through an observation, data-driven algorithms (e.g., KLIP) that are commonly used to subtract the starlight need to be overly-aggressive to remove both the static and dynamic noise components. Since wavefront sensors (WFSs) continuously track the closed-loop residual wavefront error, WFS telemetry presents the ideal resource for combating this type of noise artifact through postprocessing. Using archival WFS telemetry from MagAO-X, which is the ``extreme\" AO instrument for the 6.5-meter Magellan-Clay telescope, we demonstrate a novel workflow for WDH reconstruction and removal in individual coronagraphic science images. MagAO-X is equipped with a pyramid WFS capable of recording wavefront telemetry at a high-cadence which is saved during data acquisition. Given this, we detail how our WFS data processing pipeline, windsoCC, cross-correlates the recorded closed-loop wavefront to measure the wind vectors of several turbulent layers of the atmosphere above Las Campanas Observatory. We then make use of the wind parameters learned through windsoCC to reconstruct the WDH footprint by leveraging a parametric model. Notably, we demonstrate a dramatic improvement in object recovery using on-sky MagAO-X images of the disk around HR~4796A at visible wavelengths.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2608.10302",
+        "htmlUrl": "https://arxiv.org/html/2608.10302v2",
+        "authors": [
+          "Jay K. Kueny",
+          "Jared R. Males",
+          "Alycia J. Weinberger",
+          "Laird M. Close",
+          "Joseph D. Long",
+          "Joshua Liberman",
+          "Sebastiaan Haffert",
+          "Eden McEwen",
+          "Maggie Y. Kautz",
+          "Olivier Guyon",
+          "Logan Pearce",
+          "Parker T. Johnson",
+          "Katie Twitchell",
+          "Jialin Li",
+          "Alex Hedglen",
+          "Avalon Gower",
+          "Warren Foster",
+          "Jhen Lumbres",
+          "Lauren Schatz"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2608.10302v2/windsocc_pipeline.png",
+            "caption": "Flowchart illustrating the various operations performed in the windsocc pipeline. This workflow is explained in detail in Section 3 . We inset small thumbnail images illustrating data products at the intermediate steps. We use standard ANSI flowchart shapes to denote processing steps, manual operations, data products, etc. The final outputs include a human-readable text file that contains the information on each detected wind layer and the MF response cubes."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.10302v2/camwfs_20230313_wind_track_clusters.svg",
+            "caption": "Clustering analysis on wind layer velocities and directions extracted by the windsocc pipeline using the dataset collected on UT 2023 Mar 12. The vertical and horizontal axes show the V-component ( v ​ sin ⁡ θ v\\sin\\theta ) and U-component ( v ​ cos ⁡ θ v\\cos\\theta ) of the wind direction vectors respectively. We used the Hierarchical Density-Based Spatial Clustering of Applications with Noise (HBDSCAN) algorithm to facilitate cluster identification in this feature space. We assign colors to the identified groups according to the legend on top of the plots and the relative opacity of the assigned colors represents the probability of individual points belonging to that colored cluster. We illustrate points identified as noise by HBDSCAN as light gray dots. For reference, we plot the altitudes in kilometers of wind properties using historical wind data from the ERA5 dataset.",
+            "captionLatex": "Clustering analysis on wind layer velocities and directions extracted by the windsocc pipeline using the dataset collected on UT 2023 Mar 12. The vertical and horizontal axes show the V-component ( $v\\sin\\theta$ ) and U-component ( $v\\cos\\theta$ ) of the wind direction vectors respectively. We used the Hierarchical Density-Based Spatial Clustering of Applications with Noise (HBDSCAN) algorithm to facilitate cluster identification in this feature space. We assign colors to the identified groups according to the legend on top of the plots and the relative opacity of the assigned colors represents the probability of individual points belonging to that colored cluster. We illustrate points identified as noise by HBDSCAN as light gray dots. For reference, we plot the altitudes in kilometers of wind properties using historical wind data from the ERA5 dataset."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.10302v2/camsci1_r_20230312_13_backend_file_mcmc_BestModel_Plot.png",
+            "caption": "WDH forward modeling results using the KLIP-reduced image of HR 4796A from the observations collected on UT 2023 Mar 12. Top left: The best-fitting model consisting of a sum of 4 individual WDH models. Top right: KLIP-reduced image made using 1 KLIP mode. Bottom left: The best WDH model after forward-modeling through the KLIP algorithm. Bottom right: Residuals image made from subtract the best forward model from the KLIP-reduced image."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.10302v2/klip_wdh_effect.png",
+            "caption": "Top row: Example of the effect of the WDH on MagAO-X images reduced using KLIP-ADI. The top left panel is the reduced image of HR 4796A at i ′ i^{\\prime} -band using data collected on UT 2023 Mar 10. The top right panel shows the reduced r ′ r^{\\prime} -band image using data collected on UT 2023 Mar 13. We subtracted the PSF from both images using 1 KLIP mode. For both images, overlay the wind vector corresponding to the jet stream as the white arrow. Bottom row: Reduced images of HR 4796A after removing the WDH from individual science frames and then subtracting the PSF using a single KLIP mode.",
+            "captionLatex": "Top row: Example of the effect of the WDH on MagAO-X images reduced using KLIP-ADI. The top left panel is the reduced image of HR 4796A at $i^{\\prime}$ -band using data collected on UT 2023 Mar 10. The top right panel shows the reduced $r^{\\prime}$ -band image using data collected on UT 2023 Mar 13. We subtracted the PSF from both images using 1 KLIP mode. For both images, overlay the wind vector corresponding to the jet stream as the white arrow. Bottom row: Reduced images of HR 4796A after removing the WDH from individual science frames and then subtracting the PSF using a single KLIP mode."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2608.10302v2/windsocc_pipeline.png",
+        "thumbnailAlt": "Flowchart illustrating the various operations performed in the windsocc pipeline. This workflow is explained in detail in Section 3 . We inset small thumbnail images illustrating data products at the intermediate steps. We use standard ANSI flowchart shapes to denote processing steps, manual operati",
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2608.11659",
+        "title": "Towards Genuine Coexistence: Per-Satellite Emission and Radiation Limits to Protect Radio Astronomy and Geodetic VLBI at 1-14 GHz from Satellite Constellations",
+        "summary": "Geodetic very long baseline interferometry (VLBI) is a vulnerable application of the radio astronomy service (RAS): it provides the fundamental link between the celestial and terrestrial reference frames, and is the only technique that uniquely determines UT1-UTC. The next-generation geodetic VLBI Global Observing System (VGOS) achieves millimetre accuracy by synthesising group delay across 3-14 GHz using 32x32 MHz channels, most of which lie outside RAS primary allocations. The SNIFFLES-I survey (Indermuehle et al 2026) measured intended emissions, unwanted emissions (spurious emissions, notably harmonics), and unintended electromagnetic radiation (UEMR) of NGSO systems from 1-26 GHz. On this basis we model the equivalent power flux density (EPFD) of current and future constellations and compare against protection criteria of ITU-R RA.769. The analysis extends to frequencies without radio astronomy allocations where SNIFFLES-I made detections. For geodetic VLBI, we run a Monte-Carlo EPFD model at the AuScope VGOS stations and scale the aggregate from the present catalogued fleet (~12000 satellites) to the hundreds of thousands on file with a validated method. Inverting the EPFD analysis against the interpolated RA.769 thresholds yields maximum tolerable per-satellite levels for spurious emissions and for UEMR, expressed as a field-strength limit in dB(uV/m) at 10 m for standard-setting bodies. We treat proposed orbital-data-centres in Sun-synchronous orbit as a distinctively UEMR-dominated case. We find that already today the single-dish protection criteria are exceeded in two primary RAS bands. For geodetic VLBI, the dominant threat is spurious emission from the 2620 MHz Direct-to-device (DTD) downlink, whose second harmonic at 5240 MHz already causes at least 59% data loss today. (Abstract modified for arxiv limits)",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2608.11659",
+        "htmlUrl": "https://arxiv.org/html/2608.11659v3",
+        "authors": [
+          "Balthasar Indermuehle",
+          "Lucia McCallum",
+          "Emma van der Wateren",
+          "Hayo Hase",
+          "Benjamin Winkel",
+          "Liroy Lourenco",
+          "Federico Di Vruno",
+          "Michael Lindqvist",
+          "Gregory Hellbourg",
+          "Gyula Jozsa"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2608.11659v3/figures/fig_slim_interp.png",
+            "caption": "The RA.769 protection thresholds interpolated across 1–14 GHz (linear in dB against log 10 ⁡ ν \\log_{10}\\nu , hence straight segments on the logarithmic frequency axis): the VLBI criterion (interference below 1% of the receiver noise power) above and the single-dish continuum criterion (interference perturbing the far smaller post-integration noise fluctuation by no more than 10%), some 40 dB 40\\text{\\,}\\mathrm{d}\\mathrm{B} more stringent, below. Circles mark the discrete band centres RA.769 tabulates; triangles mark the measured satellite emission or radiation features of Table 5 at the threshold applying to each. Tan bands mark the four VGOS sub-bands, the blue band the legacy X-band.",
+            "captionLatex": "The RA.769 protection thresholds interpolated across 1–14 GHz (linear in dB against $\\log_{10}\\nu$ , hence straight segments on the logarithmic frequency axis): the VLBI criterion (interference below 1% of the receiver noise power) above and the single-dish continuum criterion (interference perturbing the far smaller post-integration noise fluctuation by no more than 10%), some $40\\text{\\,}\\mathrm{d}\\mathrm{B}$ more stringent, below. Circles mark the discrete band centres RA.769 tabulates; triangles mark the measured satellite emission or radiation features of Table 5 at the threshold applying to each. Tan bands mark the four VGOS sub-bands, the blue band the legacy X-band."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.11659v3/figures/fig_angular_decomp.png",
+            "caption": "Cumulative fraction of the aggregate EPFD power versus the off-boresight angle of the contributing satellites, from the RA.1631 receiving pattern. Solid curves show the typical pointing (mean of the per-pointing split, which drives the persistent data-loss statistic); dashed curves the power-weighted mean (set by rare bright main-beam transits). Dotted verticals mark each dish’s half-power beamwidth. The mean is concentrated near boresight, while the typical pointing is a near sidelobe sum. A count-based breach attribution (Section 4 ) shows single-dish continuum losses are driven by the far-sidelobe floor, and VLBI losses by contributions within ∼ \\sim 5 ° 5\\text{\\,}\\mathrm{\\SIUnitSymbolDegree} of boresight. Equation ( 4 ) defines the two curves.",
+            "captionLatex": "Cumulative fraction of the aggregate EPFD power versus the off-boresight angle of the contributing satellites, from the RA.1631 receiving pattern. Solid curves show the typical pointing (mean of the per-pointing split, which drives the persistent data-loss statistic); dashed curves the power-weighted mean (set by rare bright main-beam transits). Dotted verticals mark each dish’s half-power beamwidth. The mean is concentrated near boresight, while the typical pointing is a near sidelobe sum. A count-based breach attribution (Section 4 ) shows single-dish continuum losses are driven by the far-sidelobe floor, and VLBI losses by contributions within $\\sim$ $5\\text{\\,}\\mathrm{\\SIUnitSymbolDegree}$ of boresight. Equation ( 4 ) defines the two curves."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.11659v3/figures/fig_epfd_validation.png",
+            "caption": "Observational validation of the EPFD model: a 2 098 s 2\\,098\\text{\\,}\\mathrm{s} parked stare at azimuth 180 ° 180\\text{\\,}\\mathrm{\\SIUnitSymbolDegree} , elevation 15 ° 15\\text{\\,}\\mathrm{\\SIUnitSymbolDegree} (ATCA, 10.7 10.7\\text{\\,} – 12.3 GHz 12.3\\text{\\,}\\mathrm{G}\\mathrm{H}\\mathrm{z} , 2026 July 2) against the model forecast for the same pointing, fleet and epoch (40 Monte-Carlo realisations of the 2 000 s 2\\,000\\text{\\,}\\mathrm{s} window). Left: exceedance distribution of the instantaneous aggregate; the measurement (black) tracks the forecast (red) through the full observable range above the receiver noise floor (grey, measured in the emission-free 10.6 10.6\\text{\\,} – 10.7 GHz 10.7\\text{\\,}\\mathrm{G}\\mathrm{H}\\mathrm{z} RAS band); below the noise floor, the aggregate is not measurable. The model exceeds the measurement only in the extreme tail, where each satellite is modelled at its beam-on worst case. Right: the 2 000 s 2\\,000\\text{\\,}\\mathrm{s} mean aggregate, the quantity the RA.769 data-loss statistics are built from: the histogram is the forecast spread over realisations (a tail-dominated statistic, hence broad), and the measured value (black line) falls at its 32nd percentile.",
+            "captionLatex": "Observational validation of the EPFD model: a $2\\,098\\text{\\,}\\mathrm{s}$ parked stare at azimuth $180\\text{\\,}\\mathrm{\\SIUnitSymbolDegree}$ , elevation $15\\text{\\,}\\mathrm{\\SIUnitSymbolDegree}$ (ATCA, $10.7\\text{\\,}$ – $12.3\\text{\\,}\\mathrm{G}\\mathrm{H}\\mathrm{z}$ , 2026 July 2) against the model forecast for the same pointing, fleet and epoch (40 Monte-Carlo realisations of the $2\\,000\\text{\\,}\\mathrm{s}$ window). Left: exceedance distribution of the instantaneous aggregate; the measurement (black) tracks the forecast (red) through the full observable range above the receiver noise floor (grey, measured in the emission-free $10.6\\text{\\,}$ – $10.7\\text{\\,}\\mathrm{G}\\mathrm{H}\\mathrm{z}$ RAS band); below the noise floor, the aggregate is not measurable. The model exceeds the measurement only in the extreme tail, where each satellite is modelled at its beam-on worst case. Right: the $2\\,000\\text{\\,}\\mathrm{s}$ mean aggregate, the quantity the RA.769 data-loss statistics are built from: the histogram is the forecast spread over realisations (a tail-dominated statistic, hence broad), and the measured value (black line) falls at its 32nd percentile."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.11659v3/figures/fig_cdf_5240_now.png",
+            "caption": "Cumulative distribution of the aggregate spectral EPFD at Hobart for the 5 240 MHz 5\\,240\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z} Starlink DTD second harmonic (present fleet, ATCA level). The single-dish (Continuum) RA.769 limit is exceeded by the whole distribution ( 100 % 100\\% loss); the VLBI limit is exceeded over 68 % 68\\% of the distribution. (Y-factor calibrated; a lower bound, as this harmonic compresses the calibrating receiver.)",
+            "captionLatex": "Cumulative distribution of the aggregate spectral EPFD at Hobart for the $5\\,240\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z}$ Starlink DTD second harmonic (present fleet, ATCA level). The single-dish (Continuum) RA.769 limit is exceeded by the whole distribution ( $100\\%$ loss); the VLBI limit is exceeded over $68\\%$ of the distribution. (Y-factor calibrated; a lower bound, as this harmonic compresses the calibrating receiver.)"
+          },
+          {
+            "url": "https://arxiv.org/html/2608.11659v3/figures/fac_uemr_sky.png",
+            "caption": "Modelled aggregate- EPFD sky coverage (present fleet, ATCA level; a simulation output, not a measured map of the sky) of the 2 656 MHz 2\\,656\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z} Starlink unintended-radiation detection, the brightest S-band UEMR forest detection, at each tested facility (polar all-sky maps: zenith at centre, horizon at rim, north at top; each panel labelled with the facility and radiating-satellite count). Murriyang is sparser because its 30 deg 30\\text{\\,}\\mathrm{d}\\mathrm{e}\\mathrm{g} elevation limit excludes the low-elevation pointings. ASKAP, observing only 0.7–1.8 GHz , does not see this detection.",
+            "captionLatex": "Modelled aggregate- EPFD sky coverage (present fleet, ATCA level; a simulation output, not a measured map of the sky) of the $2\\,656\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z}$ Starlink unintended-radiation detection, the brightest S-band UEMR forest detection, at each tested facility (polar all-sky maps: zenith at centre, horizon at rim, north at top; each panel labelled with the facility and radiating-satellite count). Murriyang is sparser because its $30\\text{\\,}\\mathrm{d}\\mathrm{e}\\mathrm{g}$ elevation limit excludes the low-elevation pointings. ASKAP, observing only 0.7–1.8 GHz , does not see this detection."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.11659v3/figures/fac_harm_sky.png",
+            "caption": "As Figure 5 , but for the 5 240 MHz 5\\,240\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z} DTD second harmonic, whose single-dish data loss reaches 100 % 100\\% at every facility.",
+            "captionLatex": "As Figure 5 , but for the $5\\,240\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z}$ DTD second harmonic, whose single-dish data loss reaches $100\\%$ at every facility."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.11659v3/figures/breach_vs_N_vlbi.png",
+            "caption": "Predicted VLBI data loss versus total NGSO constellation size (ATCA measured levels, worst AuScope station) for each SNIFFLES-I emission or radiation detection, swept from the present fleet to 2 000 000 2\\,000\\,000 satellites, with the emission/radiation-bandwidth correction of Section 4.4 applied. The vertical dotted line marks today’s modelled population ( ∼ \\sim 12 000 12\\,000 ). The bright DTD payload dominates: the 2 620 MHz 2\\,620\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z} intended downlink ( 4.3 MJy 4.3\\text{\\,}\\mathrm{M}\\mathrm{J}\\mathrm{y} , compressed) is at 100 % 100\\% loss at the present fleet, the 5 240 5\\,240\\text{\\,} and 7 860 MHz 7\\,860\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z} harmonics exceed the threshold at the present fleet, the 5 240 MHz 5\\,240\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z} second harmonic reaching 100 % 100\\% loss by ∼ \\sim 100 000 100\\,000 satellites, and the 2 595 MHz 2\\,595\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z} LO fundamental ( 1.7 MJy 1.7\\text{\\,}\\mathrm{M}\\mathrm{J}\\mathrm{y} , compressed) breaches by ∼ \\sim 44 000 44\\,000 . The incidental narrowband platform UEMR ( 2 656 2\\,656\\text{\\,} , 2 700 2\\,700\\text{\\,} , 8 599 MHz 8\\,599\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z} ), diluted against the 32 MHz 32\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z} channel, stays near zero across the modelled range; only 2 700 MHz 2\\,700\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z} rises appreciably, and only beyond ∼ \\sim 640 000 640\\,000 satellites. All detections shown are ATCA-measured.",
+            "captionLatex": "Predicted VLBI data loss versus total NGSO constellation size (ATCA measured levels, worst AuScope station) for each SNIFFLES-I emission or radiation detection, swept from the present fleet to $2\\,000\\,000$ satellites, with the emission/radiation-bandwidth correction of Section 4.4 applied. The vertical dotted line marks today’s modelled population ( $\\sim$ $12\\,000$ ). The bright DTD payload dominates: the $2\\,620\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z}$ intended downlink ( $4.3\\text{\\,}\\mathrm{M}\\mathrm{J}\\mathrm{y}$ , compressed) is at $100\\%$ loss at the present fleet, the $5\\,240\\text{\\,}$ and $7\\,860\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z}$ harmonics exceed the threshold at the present fleet, the $5\\,240\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z}$ second harmonic reaching $100\\%$ loss by $\\sim$ $100\\,000$ satellites, and the $2\\,595\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z}$ LO fundamental ( $1.7\\text{\\,}\\mathrm{M}\\mathrm{J}\\mathrm{y}$ , compressed) breaches by $\\sim$ $44\\,000$ . The incidental narrowband platform UEMR ( $2\\,656\\text{\\,}$ , $2\\,700\\text{\\,}$ , $8\\,599\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z}$ ), diluted against the $32\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z}$ channel, stays near zero across the modelled range; only $2\\,700\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z}$ rises appreciably, and only beyond $\\sim$ $640\\,000$ satellites. All detections shown are ATCA-measured."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.11659v3/figures/fig_sky_5240.png",
+            "caption": "Polar all-sky map (zenith at centre, horizon at rim; N at top) of the average aggregate EPFD at Hobart for the 5 240 MHz 5\\,240\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z} DTD second harmonic at the present fleet.",
+            "captionLatex": "Polar all-sky map (zenith at centre, horizon at rim; N at top) of the average aggregate EPFD at Hobart for the $5\\,240\\text{\\,}\\mathrm{M}\\mathrm{H}\\mathrm{z}$ DTD second harmonic at the present fleet."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2608.11659v3/figures/fig_slim_interp.png",
+        "thumbnailAlt": "The RA.769 protection thresholds interpolated across 1–14 GHz (linear in dB against log 10 ⁡ ν \\log_{10}\\nu , hence straight segments on the logarithmic frequency axis): the VLBI criterion (interference below 1% of the receiver noise power) above and the single-dish continuum criterion (interference",
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2609.01665",
+        "title": "Amortized Opacity Marginalization Improves C/O Interval Calibration for Brown-Dwarf Retrievals",
+        "summary": "Molecular line lists disagree by enough to shift the carbon-to-oxygen ratio (C/O) retrieved from a brown-dwarf spectrum, so a retrieval that assumes one set of lists leaves a dominant systematic out of its error bars. Marginalizing over that choice the classical way repeats the full retrieval under K opacity realizations for every object. We move the cost into simulation. While generating the training set for a neural posterior estimator (NPE), we multiply each molecule's opacity by a smooth random field and draw the line list from a mixture. The network then learns a posterior that is already marginalized over the opacity prior. On 2,048 held-out simulated JWST/NIRSpec G395H spectra with perturbed opacities, the nominal 90% C/O intervals of a standard NPE contain the true value 43.3% of the time. A marginalized network with the same architecture and training budget reaches 82.4%. Three-seed ensembles reach 61.4% without marginalization and 89.4% with it. The standard ensemble is calibrated on unperturbed spectra, so its shortfall comes from the opacity error. An ablation credits most of the gain to the continuous field; line-list swaps alone leave coverage at the control's level. Real JWST bad-pixel masks cost the marginalized ensemble about a quarter of its coverage, and retraining with mask augmentation restores it. Applied to 14 late-T and Y dwarfs, the mask-augmented ensemble contains the C/O of 0.53 that Hood et al. (2024) report for the T8 benchmark 2MASS J0415-0935, which every fixed-opacity network excludes. With 90% intervals spanning about 0.43 of the prior width, this agreement is a consistency check.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2609.01665",
+        "htmlUrl": "https://arxiv.org/html/2609.01665v4",
+        "authors": [
+          "Kellen Heraty"
+        ],
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.EP",
+          "astro-ph.SR",
+          "cs.LG"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2609.01665v4/calibration.svg",
+            "caption": "(a) Empirical against nominal C/O coverage on the 2,048-spectrum test half; points below the dotted diagonal are overconfident. (b) C/O coverage at nominal 0.90 when the continuous field of the held-out spectra is rescaled relative to the amplitude the networks were trained on, with about 450 spectra per point (Section 4.5 ). Values are read from the released result files."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.01665v4/sbc_tarp.svg",
+            "caption": "Simulation-based calibration on the 2,048-spectrum test half, with 400 posterior draws per seed. Left three panels: C/O PIT histograms, which are flat (dashed line) for a calibrated posterior; the two marginalized panels share an expanded vertical scale. The χ 2 \\chi^{2} values here are for the C/O histogram alone (20 bins, 19 degrees of freedom). The control is strongly U-shaped, which means overconfident (rank mean 0.673, χ 2 = 6315 \\chi^{2}=6315 ); a single marginalized seed is closer to uniform (rank mean 0.416, χ 2 = 328 \\chi^{2}=328 ); the three-seed ensemble is closer still but keeps an asymmetric bias (rank mean 0.427, χ 2 = 146 \\chi^{2}=146 ). Right: TARP expected coverage minus nominal (50 reference points), where zero is exact joint calibration; curve colors match the panel titles. The maximum deviation is 0.0049 for the ensemble, 0.0218 for a single seed and 0.0348 for the control.",
+            "captionLatex": "Simulation-based calibration on the 2,048-spectrum test half, with 400 posterior draws per seed. Left three panels: C/O PIT histograms, which are flat (dashed line) for a calibrated posterior; the two marginalized panels share an expanded vertical scale. The $\\chi^{2}$ values here are for the C/O histogram alone (20 bins, 19 degrees of freedom). The control is strongly U-shaped, which means overconfident (rank mean 0.673, $\\chi^{2}=6315$ ); a single marginalized seed is closer to uniform (rank mean 0.416, $\\chi^{2}=328$ ); the three-seed ensemble is closer still but keeps an asymmetric bias (rank mean 0.427, $\\chi^{2}=146$ ). Right: TARP expected coverage minus nominal (50 reference points), where zero is exact joint calibration; curve colors match the panel titles. The maximum deviation is 0.0049 for the ensemble, 0.0218 for a single seed and 0.0348 for the control."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.01665v4/deployment_maskaug.svg",
+            "caption": "C/O coverage at nominal 0.90 on 1,024 perturbed held-out simulations for three-seed marginalized ensembles trained without (light) and with (dark) mask augmentation, scored on the same spectra. The masks come from the 14 real spectra of Section 5 . Masking costs the un-augmented ensemble about a quarter of its coverage; the mask-augmented ensemble stays above nominal."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.01665v4/real_sample.svg",
+            "caption": "Retrieved C/O for the 14 objects of Table 10 , one combined G395H spectrum each, ordered by median SNR (in parentheses). Navy: the mask-augmented three-seed ensemble, median and 68% interval. Orange: median of the fixed-opacity control, seed 0. Gold band: the Hood et al. (2024) value for the T8 benchmark J0415. Objects left of the dashed line fall below the training SNR range and are drawn faded."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2609.01665v4/calibration.svg",
+        "thumbnailAlt": "(a) Empirical against nominal C/O coverage on the 2,048-spectrum test half; points below the dotted diagonal are overconfident. (b) C/O coverage at nominal 0.90 when the continuous field of the held-out spectra is rescaled relative to the amplitude the networks were trained on, with about 450 spectr",
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2610.05523",
+        "title": "Grid Optimization for Wide Field Modulation Collimators",
+        "summary": "Wide-field localization of transient sources such as gamma-ray bursts (GRBs) places new demands on the grid design of modulation collimators, whose usable field of view (FOV) is normally limited by self-vignetting. A grid slat thick enough to be opaque at the energies of interest also clips off-axis rays, shrinking the effective slit width and ultimately defining the FOV itself. Historical bigrid or rotating-modulation-collimator (RMC) designs have been designed with this trade-off as an unavoidable consequence of geometric optics. We explore whether the cross-sectional shape of the grid slats can be optimized for wide FOV applications. We derive a general transmission-function framework for a bigrid pair in terms of an effective slit width that depends on slat geometry and use it to compare four slat cross sections: the conventional rectangular slat, an idealized diamond profile, a hexagonal profile that approximates photochemical etching, and the circular wire grids of early X-ray astronomy. We show that for the same bigrid pitch and thickness, a diamond profile extends the FOV and eliminates clipping throughout most of the field. We also demonstrate that a hexagonal profile achievable with standard tungsten etching factors captures many of the benefits of the idealized diamond profile. Extending the analysis to the four-phase demodulation, we show that slat shape directly sets the extent of the resulting phase-space blind spots, and that the diamond profile removes them entirely across a target FOV where the rectangular baseline cannot. We further show that finite grid opacity is a largely separable effect. Leakage through the grid leaves the geometric blind-spot boundaries unchanged. These results identify slat cross-sectional shape as a design parameter that can substantially increase throughput and widen the blind-spot-free field of view of a wide-field modulation collimator.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.05523",
+        "htmlUrl": "https://arxiv.org/html/2610.05523v2",
+        "authors": [
+          "Steven E. Boggs"
+        ],
+        "categories": [
+          "astro-ph.IM",
+          "astro-ph.HE"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.05523v2/figure1.png",
+            "caption": "Transmission through a bigrid pair can be characterized by the effective width w ′ w^{\\prime} of the grid slits, and the relative offset y y between the grids. When y = 0 y=0 the slits are perfectly aligned, allowing the fraction w ′ / p w^{\\prime}/p of the source photons to transmit through the grid. When y = p y=p the grids are perfectly anti-aligned and the transmission is zero. If w ′ < p / 2 w^{\\prime}<p/2 , the transmission will be zero for a range of y y offsets.",
+            "captionLatex": "Transmission through a bigrid pair can be characterized by the effective width $w^{\\prime}$ of the grid slits, and the relative offset $y$ between the grids. When $y=0$ the slits are perfectly aligned, allowing the fraction $w^{\\prime}/p$ of the source photons to transmit through the grid. When $y=p$ the grids are perfectly anti-aligned and the transmission is zero. If $w^{\\prime}<p/2$ , the transmission will be zero for a range of $y$ offsets."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.05523v2/figure2.png",
+            "caption": "Transmission function [Eq. 3 ] for varying values of the critical phase ϕ c \\phi_{c} . The finite thickness of a grid clips photons coming in from off-axis, decreasing ϕ c \\phi_{c} and flattening the transmission through the grids.",
+            "captionLatex": "Transmission function [Eq. 3 ] for varying values of the critical phase $\\phi_{c}$ . The finite thickness of a grid clips photons coming in from off-axis, decreasing $\\phi_{c}$ and flattening the transmission through the grids."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.05523v2/figure3.png",
+            "caption": "The effective slit width w ′ w^{\\prime} for rectangular slats. The rays clipped by the slat corners are shown here for θ > 0 \\theta>0 , which effectively reduces the width of the slit from w w to w ′ w^{\\prime} .",
+            "captionLatex": "The effective slit width $w^{\\prime}$ for rectangular slats. The rays clipped by the slat corners are shown here for $\\theta>0$ , which effectively reduces the width of the slit from $w$ to $w^{\\prime}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.05523v2/figure4.png",
+            "caption": "The effective slit width for diamond slats. The clipped rays are shown here for θ > θ t \\theta>\\theta_{t} , reducing the effective width of the slit. For θ ≤ θ t \\theta\\leq\\theta_{t} , the effective width does not depend on the source angle, and is just w ′ = w w^{\\prime}=w , the physical width of the slit.",
+            "captionLatex": "The effective slit width for diamond slats. The clipped rays are shown here for $\\theta>\\theta_{t}$ , reducing the effective width of the slit. For $\\theta\\leq\\theta_{t}$ , the effective width does not depend on the source angle, and is just $w^{\\prime}=w$ , the physical width of the slit."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.05523v2/figure5.png",
+            "caption": "The effective slit width for hexagon slats. The clipped rays are shown here for θ > θ t \\theta>\\theta_{t} , reducing the effective width of the slit. For θ ≤ θ t \\theta\\leq\\theta_{t} , the effective width does not depend on the source angle, and is just w ′ = w w^{\\prime}=w , the physical width of the slit, similar to diamond slats.",
+            "captionLatex": "The effective slit width for hexagon slats. The clipped rays are shown here for $\\theta>\\theta_{t}$ , reducing the effective width of the slit. For $\\theta\\leq\\theta_{t}$ , the effective width does not depend on the source angle, and is just $w^{\\prime}=w$ , the physical width of the slit, similar to diamond slats."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.05523v2/figure6.png",
+            "caption": "The effective slit width w ′ w^{\\prime} for circular slats (wires). Rays are clipped when tangential to the circle, reducing the effective width of the slit. Similar to the rectangular grid, rays are clipped ( w ′ < w w^{\\prime}<w ) for all angles θ > 0 \\theta>0",
+            "captionLatex": "The effective slit width $w^{\\prime}$ for circular slats (wires). Rays are clipped when tangential to the circle, reducing the effective width of the slit. Similar to the rectangular grid, rays are clipped ( $w^{\\prime} 0$"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.05523v2/figure7.png",
+            "caption": "Peak transmission ( w ′ / p w^{\\prime}/p ) as a function of the source off-axis angle θ \\theta . Shown for comparison is the target FOV ( Ω = 60 ∘ \\Omega=60^{\\circ} ), defined by the rectangular grid for comparison to the other geometries utilizing the same grid pitch p p and thickness t t . The diamond grid shows superior performance at all source angles.",
+            "captionLatex": "Peak transmission ( $w^{\\prime}/p$ ) as a function of the source off-axis angle $\\theta$ . Shown for comparison is the target FOV ( $\\Omega=60^{\\circ}$ ), defined by the rectangular grid for comparison to the other geometries utilizing the same grid pitch $p$ and thickness $t$ . The diamond grid shows superior performance at all source angles."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.05523v2/figure8.png",
+            "caption": "Grid transmission for a four-phase module, where the four bigrids are offset in phase by π / 2 \\pi/2 relative to each other. (Top) When the response is not flattened ( ϕ c = π \\phi_{c}=\\pi ) all four bigrid phases measure modulated source counts for every value of source phase ϕ \\phi . (Middle) For intermediate values of ϕ c \\phi_{c} , only a subset of the bigrids will measure modulated counts for a given source phase, while the other bigrids will be “blind” to that particular source position. (Bottom) When ϕ c < π / 4 \\phi_{c}<\\pi/4 , there will be regions of the source phase where none of the bigrids will measure modulated source counts, leading to blind spots in the FOV.",
+            "captionLatex": "Grid transmission for a four-phase module, where the four bigrids are offset in phase by $\\pi/2$ relative to each other. (Top) When the response is not flattened ( $\\phi_{c}=\\pi$ ) all four bigrid phases measure modulated source counts for every value of source phase $\\phi$ . (Middle) For intermediate values of $\\phi_{c}$ , only a subset of the bigrids will measure modulated counts for a given source phase, while the other bigrids will be “blind” to that particular source position. (Bottom) When $\\phi_{c}<\\pi/4$ , there will be regions of the source phase where none of the bigrids will measure modulated source counts, leading to blind spots in the FOV."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.05523v2/figure1.png",
+        "thumbnailAlt": "Transmission through a bigrid pair can be characterized by the effective width w ′ w^{\\prime} of the grid slits, and the relative offset y y between the grids. When y = 0 y=0 the slits are perfectly aligned, allowing the fraction w ′ / p w^{\\prime}/p of the source photons to transmit through the gri",
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2609.22653",
+        "title": "The Science Potential of Characterizing Gas Giant Exoplanets with HWO",
+        "summary": "With the ability to directly image Earth-like exoplanets and search their atmospheres for biosignatures, the upcoming Habitable Worlds Observatory (HWO) will also collect high signal-to-noise ratio (S/N) reflected-light photometry and spectra of nearby gas giant exoplanets. Such high-quality data would allow investigations into the formation and evolution of low-mass, low-temperature gas giants, and could enable the detection of exomoons around these planets. We use the EXOSIMS direct imaging mission simulator to model HWO observations of Jupiter-radius gas giants at Earth-like and Jupiter-like instellations around the 164 stars in the ExEP target list. We find that HWO should be able to achieve S/N $\\geq$ 5 broadband visible-light detections of gas giants in this instellation range within 5 minutes of integration. 10 hours of R=1000 near-IR spectroscopy with HWO should reveal water, methane, and ammonia absorption features in the atmospheres of Jupiter-like gas giants. HWO time-series photometry should exceed 1% flux precision in one hour for any Earth-instellation gas giants around ExEP stars, and for Jupiter-like gas giants at $d\\leq$ 7 parsecs. Time-series light curves at this cadence and precision could, over tens of hours, reveal rotation-induced variability comparable to Jupiter's. Eclipses of Mars-sized exomoons may be detectable in high-cadence light curves of Jupiter sized planets in the habitable zones of ExEP stars at $d\\leq$ 10 parsecs. For any hypothetical Earth-like exomoons with oxygen-rich atmospheres at $d\\leq$ 7 parsecs from the Solar System, HWO might be able to detect the spectral signature of molecular oxygen amid the parent planet's photon noise in deep ($\\sim$400 hour integration) spectroscopic HWO observations at R=1000. Such moons, if they exist, represent additional habitable worlds that HWO could investigate for biosignatures.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2609.22653",
+        "htmlUrl": "https://arxiv.org/html/2609.22653v2",
+        "authors": [
+          "Beck Dacus",
+          "Jean-Baptiste Ruffio",
+          "Quinn Konopacky",
+          "Renyu Hu",
+          "Tyler D. Robinson",
+          "Mary Anne Limbach",
+          "Kielan Hoch",
+          "Katelyn Horstman",
+          "Bruce Macintosh",
+          "Dimitri Mawet",
+          "Michael W. McElwain",
+          "Bertrand Mennesson",
+          "Charley Noecker",
+          "Marshall D. Perrin",
+          "Laurent Pueyo",
+          "Dmitry Savransky",
+          "Corey Spohn",
+          "Sarah Steiger",
+          "Connor Vancil",
+          "Ji Wang",
+          "Nicole Wolff",
+          "Shelley Wright"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2609.22653v2/figure_1.png",
+            "caption": "Properties of the ExEP candidate target stars [ 93 ] in our simulation as a function of their distance from the Sun. (a.) Electron count rate from each star prior to the coronagraph , assuming λ c \\lambda_{c} = 550nm and BW = 20% (see Figure 2 ). The color of each point represents the bolometric luminosity of that star in units of solar luminosities. (b.) Angular separation corresponding to a planet at quadrature phase around each star, assuming 1 (green) and 5 (red) Earth-equivalent instellation distances (see Section 2.1 ) Horizontal dashed lines indicating 3 and 30 λ / D \\lambda/D are for a telescope with a 7.87-meter diameter at a wavelength of 550nm (see Section 3 .)",
+            "captionLatex": "Properties of the ExEP candidate target stars [ 93 ] in our simulation as a function of their distance from the Sun. (a.) Electron count rate from each star prior to the coronagraph , assuming $\\lambda_{c}$ = 550nm and BW = 20% (see Figure 2 ). The color of each point represents the bolometric luminosity of that star in units of solar luminosities. (b.) Angular separation corresponding to a planet at quadrature phase around each star, assuming 1 (green) and 5 (red) Earth-equivalent instellation distances (see Section 2.1 ) Horizontal dashed lines indicating 3 and 30 $\\lambda/D$ are for a telescope with a 7.87-meter diameter at a wavelength of 550nm (see Section 3 .)"
+          },
+          {
+            "url": "https://arxiv.org/html/2609.22653v2/figure_2.svg",
+            "caption": "Properties of the planets used in our EXOSIMS simulations. (a.) Geometric albedo of Solar System planets as a function of wavelength. Solid lines are spectral models broadened to R = 1000, while square markers are albedo measurements from [ [ 71 ] ], sampled at 0.4 nm intervals. The golden shaded region is the range of wavelengths from which the count rates in (b.) where calculated. (b.) Electron count rate for Solar System planets as a function of distance from the Sun (includes off-axis coronagraph transmission). Each planet receives the same instellation from its host star as its Solar System counterpart does from the Sun. Lines represent the median value in each distance bin (4-pc-wide bins at 1-parsec intervals, smoothed with a Gaussian filter), while the shaded regions are bounded by the 16th and 84th percentiles in the same bins."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.22653v2/figure_3.png",
+            "caption": "Template albedo spectra used when simulating observations of HZ Jupiters (red) and a Jupiter twins (blue), convolved to a spectral resolution of 10,000. Top panel: full albedo spectra with cloud reflection, Rayleigh scattering, and molecular absorption included. Bottom three panels: Albedo changes in each spectrum caused by the presence of methane, ammonia, and water, respectively. In each panel, zero albedo or albedo change is denoted with a horizontal dotted line."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.22653v2/figure_4.png",
+            "caption": "Graphical representation of the four moon-planet mutual events that could be used to search for exomoons (sizes and distances not to scale). Left and center: cartoon of the star-planet-moon-observer system, where for clarity all four components are assumed to be in the same plane (this is not a necessary assumption in our simulations). The jagged lines represent large distances separating members of the system. Labels and arcs in different colors highlight at what point in the moon’s orbit each event occurs. Right: simulated light curves of each event, plotted in the corresponding colors. The moon is assumed to be the size of Earth, orbiting a Jupiter-sized planet with an orbital period equivalent to Io’s. The beige shaded region corresponds to the starlight reflected from the planet while the green shaded region represents the light reflected by the moon. (Image credit for Sun/Jupiter/Titan: NASA/SDO; NASA/JPL-Caltech/SwRI/MSSS/Gerald Eichstädt; ESA)"
+          },
+          {
+            "url": "https://arxiv.org/html/2609.22653v2/figure_5.svg",
+            "caption": "Noise counts from astrophysical sources, normalized to the total counts from each gas giant planet, in simulated HWO observations as a function of heliocentric distance. The integration time used in these simulations was 10 hours, with a central wavelength of 550nm ad a bandpass width of 20%. The standard deviation of the counts from each source is Poisson distributed, i.e. the square root of the total number of counts from each source. Data are binned in 1 pc increments with a bin width of 4 pc, then smoothed with a Gaussian filter. Colored lines trace the median values of each bin, and shaded regions are bounded by the 16th and 84th percentiles."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.22653v2/figure_6.svg",
+            "caption": "Similar to Figure 5 , but for noise sources that are functions of instrument properties and postprocessing. Counts for speckles and dark current are photon noise, but speckle residual counts are given by the total speckle counts times the gain g g , in this case set to 10 − 2 10^{-2} . High speckle intensity and high dark current are grouped together to reduce overlap between their respective counts; in our simulations, these sources are varied independently. Data are binned in 1 pc increments with a bin width of 4 pc, then smoothed with a Gaussian filter. Colored lines trace the median values of each bin, and shaded regions are bounded by the 16th and 84th percentiles.",
+            "captionLatex": "Similar to Figure 5 , but for noise sources that are functions of instrument properties and postprocessing. Counts for speckles and dark current are photon noise, but speckle residual counts are given by the total speckle counts times the gain $g$ , in this case set to $10^{-2}$ . High speckle intensity and high dark current are grouped together to reduce overlap between their respective counts; in our simulations, these sources are varied independently. Data are binned in 1 pc increments with a bin width of 4 pc, then smoothed with a Gaussian filter. Colored lines trace the median values of each bin, and shaded regions are bounded by the 16th and 84th percentiles."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.22653v2/figure_7.svg",
+            "caption": "Detection S/N of gas giants in simulated HWO observations as a function of heliocentric distance. Planets are observed in a 20% bandpass centered at 550nm, and an integration time of 10 hours is used. Data are binned in 1 pc increments with a bin width of 4 pc, then smoothed with a Gaussian filter. Colored lines trace the median values of each bin, and shaded regions are bounded by the 16th and 84th percentiles."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.22653v2/figure_8.svg",
+            "caption": "Mean S/N per spectral resolving element (Eq 2 ) for each type of simulated planet as a function of spectral resolution and integration time. Panels in the left column correspond to HZ Jupiters, and those in the right column correspond to Jupiter twins. Integration times for the top and bottom rows are 10 and 400 hours, respectively. Each line style/color corresponds to a different spectral resolution. Data are binned in 1 pc increments with a bin width of 4 pc, then smoothed with a Gaussian filter. Colored lines trace the median values of each bin, and shaded regions are bounded by the 16th and 84th percentiles."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2609.22653v2/figure_1.png",
+        "thumbnailAlt": "Properties of the ExEP candidate target stars [ 93 ] in our simulation as a function of their distance from the Sun. (a.) Electron count rate from each star prior to the coronagraph , assuming λ c \\lambda_{c} = 550nm and BW = 20% (see Figure 2 ). The color of each point represents the bolometric lum",
+        "catchupDate": "2026-11-09"
+      },
+      {
+        "absId": "2610.20772",
+        "title": "Optimal Strategies for Gravitational-Wave Memory Detection with Noise Marginalization in Pulsar Timing Arrays",
+        "summary": "Current pulsar timing arrays could detect gravitational wave memory, which would provide a unique test of general relativity. In order to optimize our searches for gravitational wave memory in pulsar timing arrays, we integrate the optimal frequentist statistics for GW memory into the \\texttt{enterprise} code suite. We additionally test a noise marginalized version of this statistic, and compare it's effectiveness to the simpler maximum posterior method. We perform these tests on simulated pulsar timing array with red and white noise content, as well as the NANOGrav $15$-year data set. We find no significant variations in our detection statistics between the noise-marginalized and the maximum-posterior methods for the simulated datasets, and only small variations in the NANOGrav $15$-year comparisons. We conclude that for realistic PTAs the noise-marginalization method could be useful for assigning a false alarm probability to Bayesian results, though the maximum posterior method is sufficient for identifying potentially detectable signals.",
+        "published": "2026-11-09T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.20772",
+        "htmlUrl": "https://arxiv.org/html/2610.20772v2",
+        "authors": [
+          "Rand Burnette",
+          "Xavier Siemens"
+        ],
+        "categories": [
+          "gr-qc",
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.20772v2/BayesZoom_FAP_Plot.svg",
+            "caption": "The False Alarm Probabilities for the NANOGrav 15yr data set plotted with the Bayesian posterior distribution for t 0 t_{0} found in [ 4 ] .",
+            "captionLatex": "The False Alarm Probabilities for the NANOGrav 15yr data set plotted with the Bayesian posterior distribution for $t_{0}$ found in [ 4 ] ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.20772v2/BayesZoom_FAP_Plot.svg",
+        "thumbnailAlt": "The False Alarm Probabilities for the NANOGrav 15yr data set plotted with the Bayesian posterior distribution for t 0 t_{0} found in [ 4 ] .",
+        "catchupDate": "2026-11-09"
+      }
+    ]
+  },
+  "figuresVersion": 2
+}

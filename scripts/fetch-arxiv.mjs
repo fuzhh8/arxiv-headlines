@@ -14,11 +14,15 @@ const CATEGORIES = [
 ];
 
 const KEEP_DAYS    = 180;   // days of history to retain
+const LOOKBACK_DAYS = 14;   // scheduled runs backfill gaps this far back
 const RETRY_MAX    = 3;     // retries per request
 const RETRY_DELAY  = 5000;  // base delay for API throttling/backoff
 const USER_AGENT   = 'arxiv-headlines-bot/1.0 (https://github.com/fuzhh8/arxiv-headlines)';
 const THUMBNAIL_WORKERS = 2;
+const REFRESH_HOURS = 3;     // re-read the current day at most this often
+const FIGURES_VERSION = 2;  // bump when extractFigures() learns new markup
 const thumbnailCache = new Map();
+const failedFigureIds = new Set();   // transient failures worth retrying
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_ROOT = join(__dirname, '..', 'data');
@@ -98,12 +102,14 @@ async function fetchWithRetry(url, options = {}, attempt = 0) {
     if (!resp.ok) {
       const error = new Error(`HTTP ${resp.status}`);
       error.retryAfter = Number(resp.headers.get('retry-after')) || 0;
+      // Other 4xx responses (e.g. dates outside arXiv's 90-day window) are final.
+      error.permanent = resp.status >= 400 && resp.status < 500 && ![408, 425, 429].includes(resp.status);
       throw error;
     }
 
     return resp;
   } catch (e) {
-    if (attempt < RETRY_MAX - 1) {
+    if (!e.permanent && attempt < RETRY_MAX - 1) {
       console.warn(`  ↻ Retry ${attempt + 1}/${RETRY_MAX - 1} for ${url.slice(0, 80)}…`);
       const retryAfterMs = (Number(e.retryAfter) || 0) * 1000;
       const backoff = Math.max(retryAfterMs, RETRY_DELAY * (attempt + 1));
@@ -210,7 +216,8 @@ function extractFigures(html, htmlUrl, limit = 8) {
 
   while ((figureMatch = figurePattern.exec(html)) !== null && figures.length < limit) {
     const figure = figureMatch[1];
-    const imageMatch = figure.match(/<img\b(?=[^>]*\bltx_graphics\b)[^>]*\bsrc\s*=\s*["']([^"']+)["'][^>]*>/i);
+    // arXiv embeds raster figures as <img src> but vector ones as <object data="*.svg">.
+    const imageMatch = figure.match(/<(?:img\b(?=[^>]*\bltx_graphics\b)[^>]*\ssrc|object\b(?=[^>]*\bltx_graphics\b)(?=[^>]*image\/svg\+xml)[^>]*\sdata)\s*=\s*["']([^"']+)["'][^>]*>/i);
     if (!imageMatch) continue;
 
     const captionMatch = figure.match(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/i);
@@ -257,6 +264,7 @@ async function fetchPaperThumbnail(paper) {
       const resp = await fetchWithRetry(paper.htmlUrl);
       return extractFirstFigure(await resp.text(), paper.htmlUrl);
     } catch (e) {
+      if (!e.permanent) failedFigureIds.add(paper.absId);
       console.warn(`  ⚠ Thumbnail unavailable for ${paper.absId}: ${e.message}`);
       return null;
     }
@@ -268,9 +276,9 @@ async function fetchPaperThumbnail(paper) {
 
 async function enrichWithThumbnails(papers, options = {}) {
   const queue = [...papers.values()].filter(paper => paper.htmlUrl);
-  const pending = new Map(queue.map(paper => [paper.absId, paper]));
-  let found = 0;
-  let processed = 0;
+  const pending = new Map(queue.filter(paper => !paper.figures?.length).map(paper => [paper.absId, paper]));
+  let processed = queue.length - pending.size;
+  let found = processed;
 
   options.onProgress?.({ processed, total: queue.length, found });
 
@@ -305,7 +313,7 @@ async function enrichWithThumbnails(papers, options = {}) {
   }
 
   await Promise.all(
-    Array.from({ length: Math.min(THUMBNAIL_WORKERS, queue.length) }, () => worker())
+    Array.from({ length: Math.min(THUMBNAIL_WORKERS, pending.size) }, () => worker())
   );
   console.log(`  🖼 Thumbnails: ${found}/${queue.length} HTML papers`);
   return { processed, total: queue.length, found };
@@ -344,6 +352,11 @@ async function fetchCategory(catCode, ymd, options = {}) {
     );
   }
 
+  const listed = idsBySection.new.length + idsBySection.cross.length + idsBySection.repl.length;
+  if (listed < declaredTotal) {
+    throw new Error(`Incomplete catchup page for ${catCode}/${ymd}: ${listed} of ${declaredTotal} entries`);
+  }
+
   if (allIds.length === 0) {
     console.log(`  ℹ No papers found for ${catCode}/${ymd}`);
     return {
@@ -365,6 +378,15 @@ async function fetchCategory(catCode, ymd, options = {}) {
     throw new Error(
       `Catchup metadata parser returned 0 of ${allIds.length} papers for ${catCode}/${ymd}; refusing to overwrite cached data`
     );
+  }
+
+  // A re-read of the same day only needs figures for papers it had not seen.
+  if (options.previous?.figuresVersion === FIGURES_VERSION) {
+    for (const old of Object.values(options.previous.papersBySection).flat()) {
+      const paper = metaMap.get(old.absId);
+      if (!paper || !old.figures?.length || paper.htmlUrl !== old.htmlUrl) continue;
+      Object.assign(paper, { figures: old.figures, thumbnailUrl: old.thumbnailUrl, thumbnailAlt: old.thumbnailAlt });
+    }
   }
 
   let figureCounts = { processed: 0, total: 0, found: 0 };
@@ -390,6 +412,7 @@ async function fetchCategory(catCode, ymd, options = {}) {
     date:            ymd,
     generatedAt:     new Date().toISOString(),
     figuresStatus:   options.includeFigures === false ? 'pending' : 'complete',
+    figuresVersion:  FIGURES_VERSION,
     figureCounts,
     counts: {
       new:   papersBySection.new.length,
@@ -444,6 +467,62 @@ function shouldUpdateLatest(latestPath, ymd) {
   }
 }
 
+function isProvisionalEmpty(payload, today = todayYmd()) {
+  return payload.date >= today && Object.values(payload.counts).every(count => count === 0);
+}
+
+function readCachedDay(dataRoot, catCode, ymd) {
+  try {
+    const payload = JSON.parse(readFileSync(join(dataRoot, categoryToDir(catCode), `${ymd}.json`), 'utf8'));
+    return payload?.schemaVersion === 1 && payload?.status === 'ok' &&
+      payload?.category === catCode && payload?.date === ymd ? payload : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+// arXiv sometimes publishes a day's list in stages, so a list read on the day
+// itself may be partial. Keep re-reading it until once after the day has ended.
+function needsFetch(payload, ymd, now) {
+  if (!payload) return true;
+  const readAt = Date.parse(payload.generatedAt) || 0;
+  const dayEnd = Date.parse(`${ymd}T00:00:00Z`) + 24 * 3600000;
+  return readAt < dayEnd && (now >= dayEnd || now - readAt >= REFRESH_HOURS * 3600000);
+}
+
+const countPapers = payload => Object.values(payload.counts).reduce((sum, count) => sum + count, 0);
+
+// Newest first, so today's papers are never delayed by a backfill.
+function findMissingTargets(dataRoot, now = Date.now(), lookbackDays = LOOKBACK_DAYS) {
+  const targets = [];
+  const today = new Date(now).toISOString().slice(0, 10);
+  for (let offset = 0; offset <= lookbackDays; offset++) {
+    const day = new Date(`${today}T00:00:00Z`);
+    day.setUTCDate(day.getUTCDate() - offset);
+    if (day.getUTCDay() === 0 || day.getUTCDay() === 6) continue;
+    const ymd = day.toISOString().slice(0, 10);
+    for (const catCode of CATEGORIES) {
+      if (needsFetch(readCachedDay(dataRoot, catCode, ymd), ymd, now)) targets.push({ catCode, ymd });
+    }
+  }
+  return targets;
+}
+
+// One failing category must not discard the ones that succeeded.
+async function fetchTargets(targets, { fetcher = fetchAndStoreCategory, pauseMs = 1000 } = {}) {
+  const failures = [];
+  for (const { catCode, ymd } of targets) {
+    try {
+      await fetcher(catCode, ymd);
+    } catch (e) {
+      console.error(`  ❌ ${catCode}/${ymd}: ${e.message}`);
+      failures.push({ catCode, ymd, message: e.message });
+    }
+    await sleep(pauseMs); // rate-limit between categories
+  }
+  return failures;
+}
+
 function writeJsonAtomic(path, value) {
   const temporary = `${path}.${process.pid}.tmp`;
   writeFileSync(temporary, JSON.stringify(value, null, 2), 'utf8');
@@ -457,12 +536,26 @@ async function fetchAndStoreCategory(catCode, ymd, options = {}) {
   const outDir = join(dataRoot, categoryToDir(catCode));
   mkdirSync(outDir, { recursive: true });
 
+  const previous = readCachedDay(dataRoot, catCode, ymd);
   const result = await fetchCategory(catCode, ymd, {
+    previous,
     includeFigures: options.includeFigures,
     onProgress: options.onProgress
   });
   if (!result) {
     throw new Error(`arXiv did not return data for ${catCode}/${ymd}`);
+  }
+
+  // Losing a paper or two is a correction; losing most of them is a bad read.
+  if (previous && countPapers(result) < countPapers(previous) * 0.8) {
+    throw new Error(`${catCode}/${ymd} shrank from ${countPapers(previous)} to ${countPapers(result)} papers; keeping the cached list`);
+  }
+
+  // arXiv may simply not have announced today's papers yet. Never freeze that
+  // empty answer in the cache; a later run records it once the day has passed.
+  if (isProvisionalEmpty(result)) {
+    console.log(`  ⏳ ${catCode}/${ymd} has no papers yet; not caching`);
+    return { ...result, provisional: true };
   }
 
   const dated = join(outDir, `${ymd}.json`);
@@ -553,19 +646,86 @@ async function enrichAndStoreCategoryFigures(catCode, ymd, options = {}) {
   return payload;
 }
 
+// Re-read figures for cached days written by an older extractor. Each paper is
+// read once per date and shared by every category; existing figures survive a
+// failed read, and finished dates are stamped so an interrupted run can resume.
+async function refreshCachedFigures(dates = [], { dataRoot = DATA_ROOT, enrich = enrichWithThumbnails } = {}) {
+  const files = new Map();
+  for (const catCode of CATEGORIES) {
+    const dir = join(dataRoot, categoryToDir(catCode));
+    let names = [];
+    try { names = readdirSync(dir); } catch (_) {}
+    for (const name of names) {
+      const ymd = name.match(/^(\d{4}-\d{2}-\d{2})\.json$/)?.[1];
+      if (!ymd || (dates.length && !dates.includes(ymd))) continue;
+      const payload = JSON.parse(readFileSync(join(dir, name), 'utf8'));
+      if (payload.schemaVersion !== 1 || payload.figuresVersion >= FIGURES_VERSION) continue;
+      files.set(ymd, [...(files.get(ymd) || []), join(dir, name)]);
+    }
+  }
+
+  const incomplete = [];
+  for (const ymd of [...files.keys()].sort().reverse()) {
+    const paths = files.get(ymd);
+    const papers = new Map();
+    const read = path => JSON.parse(readFileSync(path, 'utf8'));
+    for (const path of paths) {
+      for (const paper of Object.values(read(path).papersBySection).flat()) {
+        if (!papers.has(paper.absId)) papers.set(paper.absId, { absId: paper.absId, htmlUrl: paper.htmlUrl });
+      }
+    }
+    console.log(`  🖼 ${ymd}: re-reading ${papers.size} papers`);
+    await enrich(papers);
+
+    const failed = [...papers.keys()].filter(id => failedFigureIds.has(id)).length;
+    if (failed) incomplete.push(`${ymd} (${failed})`);
+    for (const path of paths) {
+      const payload = read(path);
+      const updated = new Set();
+      for (const paper of Object.values(payload.papersBySection).flat()) {
+        const { figures, thumbnailUrl, thumbnailAlt } = papers.get(paper.absId) || {};
+        if (figures) Object.assign(paper, { figures, thumbnailUrl, thumbnailAlt });
+        if (paper.figures?.length) updated.add(paper.absId);
+      }
+      if (payload.figureCounts) payload.figureCounts.found = updated.size;
+      payload.figuresGeneratedAt = new Date().toISOString();
+      if (!failed) payload.figuresVersion = FIGURES_VERSION;
+      writeJsonAtomic(path, payload);
+
+      const latest = join(dirname(path), 'latest.json');
+      try {
+        if (read(latest).date === ymd) writeJsonAtomic(latest, payload);
+      } catch (_) {}
+    }
+  }
+  return incomplete;
+}
+
 // ── Main ──────────────────────────────────────────────────────────────────────
 async function main() {
-  let ymd = process.argv[2] || todayYmd();
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(ymd)) {
-    throw new Error('Optional date must use YYYY-MM-DD format');
+  const refreshFigures = process.argv[2] === '--refresh-figures';
+  const requested = process.argv.slice(refreshFigures ? 3 : 2);
+  if (requested.some(ymd => !/^\d{4}-\d{2}-\d{2}$/.test(ymd))) {
+    throw new Error('Optional dates must use YYYY-MM-DD format');
   }
-  ymd = prevWeekday(ymd);
-  console.log(`\n🚀 arXiv fetch started — target date: ${ymd}\n`);
 
-  for (const catCode of CATEGORIES) {
-    await fetchAndStoreCategory(catCode, ymd);
+  if (refreshFigures) {
+    const incomplete = await refreshCachedFigures(requested);
+    if (incomplete.length) throw new Error(`Some papers could not be read; rerun to retry: ${incomplete.join(', ')}`);
+    console.log('\n✨ All figures refreshed!\n');
+    return;
+  }
 
-    await sleep(1000); // rate-limit between categories
+  // Explicit dates are always refetched; otherwise fill whatever is missing.
+  const targets = requested.length
+    ? requested.map(prevWeekday).flatMap(ymd => CATEGORIES.map(catCode => ({ catCode, ymd })))
+    : findMissingTargets(DATA_ROOT);
+  console.log(`\n🚀 arXiv fetch started — ${targets.length} category/day target(s)\n`);
+
+  const failures = await fetchTargets(targets);
+  if (failures.length) {
+    // Non-zero exit keeps the run visibly red; the workflow still commits the rest.
+    throw new Error(`${failures.length}/${targets.length} target(s) failed; the next run retries them`);
   }
 
   console.log('\n✨ All done!\n');
@@ -576,6 +736,11 @@ export {
   categoryToDir,
   enrichAndStoreCategoryFigures,
   fetchAndStoreCategory,
+  fetchTargets,
+  findMissingTargets,
+  needsFetch,
+  isProvisionalEmpty,
+  refreshCachedFigures,
   parseCatchupHtml,
   parseCatchupPapers,
   extractFigures,

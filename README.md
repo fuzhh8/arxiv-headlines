@@ -1,7 +1,9 @@
 # arxiv-headlines
 
-Cache-first arXiv headlines site. A scheduled GitHub Action fetches each
-category once per weekday and stores same-origin JSON under `data/`. When the
+Cache-first arXiv headlines site. A scheduled GitHub Action runs
+several times per weekday, fetches whichever categories are missing from the
+last 14 days, re-reads each day until once after it has ended (arXiv can publish
+a list in stages), and stores same-origin JSON under `data/`. When the
 site is run with its Node server, selecting an uncached date automatically
 fetches that category from arXiv, stores the result locally, and reloads it into
 the page. The paper list is returned first; research figures continue through a
@@ -19,17 +21,17 @@ stores it before rendering. When an arXiv HTML version is available, the server
 stores up to eight research figures and their captions for lazy-loaded card
 previews and the full figure gallery.
 
-The interface also includes advanced sorting/filtering, dedicated favorite/
-to-read/read views, click-to-load PDF review, and direct arXiv, PDF, and NASA ADS
-links. Paper lists are paginated (24 per page by default, configurable to 12 or
-48) so week-long feeds do not render hundreds of cards, figures, and MathJax
-expressions at once. The right detail panel and PDF preview are off by default;
-both can be enabled under Settings. Custom date ranges are limited to the three
+Papers are shown as a wall of figures; opening one slides its figures, abstract
+and links in beside the wall, and papers already opened are dimmed. The interface
+also includes sorting/filtering, Read later/Read/Favorites views, a light and a
+dark appearance, and direct arXiv, PDF, and NASA ADS links. Paper lists are
+paginated (96 per page by default, configurable to 48 or 192) so week-long feeds
+do not render thousands of figures and MathJax expressions at once. Custom date ranges are limited to the three
 calendar months ending on the selected date, and the control shows its earliest
 valid start date. Cache reads are concurrency-limited so broad ranges do not
 issue an unbounded burst of browser requests.
 
-Favorites, To read, and Read remain available locally by default. In Settings,
+Favorites, Read later, and Read remain available locally by default. In Settings,
 users can opt into cross-device sync: the site generates a private sync code,
 which must be copied to the other device. The code is the access credential, so
 it should not be shared publicly. The Render API hashes it before selecting the
@@ -110,16 +112,22 @@ supported because browsers block the JSON cache requests from `file://` pages.
 Do not use `python -m http.server` if you want automatic on-demand fetching;
 that server can only serve existing files and does not provide `/api/fetch`.
 
-Refresh today's cache locally:
+Fetch every category/day missing from the last 14 days:
 
 ```bash
 node scripts/fetch-arxiv.mjs
 ```
 
-Backfill a specific date:
+Refetch specific dates (arXiv only serves the past 90 days):
 
 ```bash
-node scripts/fetch-arxiv.mjs 2026-09-11
+node scripts/fetch-arxiv.mjs 2026-12-03 2026-12-04
+```
+
+Re-read figures for cached days after the extractor improves (resumable):
+
+```bash
+node scripts/fetch-arxiv.mjs --refresh-figures
 ```
 
 Run parser tests:

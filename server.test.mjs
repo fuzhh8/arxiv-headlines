@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { once } from 'node:events';
 import { createArxivServer } from './server.mjs';
+import { mergeUserStates, validateUserState } from './user-store.mjs';
 
 function payloadFor(category, date) {
   return {
@@ -261,4 +262,46 @@ test('returns metadata first and reports background figure progress', async () =
   assert.equal(enrichCalls, 1);
   assert.deepEqual(observedPriorityIds, ['2609.00002', '2609.00001']);
   assert.ok(testDataRoot);
+});
+
+test('a removal on one device survives a stale save from another', async () => {
+  const syncCode = 'this_is_a_private_sync_code_12345';
+  const save = (baseUrl, state) => fetch(`${baseUrl}/api/user-state/save`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ syncCode, state })
+  }).then(response => response.json());
+
+  await withServer(async ({ baseUrl }) => {
+    const id = '2609.00001';
+    const old = { favorites: [id], readingStates: { [id]: 'queue' }, favoriteClock: { [id]: 1000 }, readingClock: { [id]: 1000 } };
+    await save(baseUrl, old);
+    await save(baseUrl, { favorites: [], readingStates: {}, favoriteClock: { [id]: 2000 }, readingClock: { [id]: 2000 } });
+    const stale = await save(baseUrl, old);
+    assert.deepEqual(stale.state.favorites, []);
+    assert.deepEqual(stale.state.readingStates, {});
+
+    const readded = await save(baseUrl, { ...old, favoriteClock: { [id]: 3000 } });
+    assert.deepEqual(readded.state.favorites, [id]);
+
+    // Simultaneous saves, and lists far larger than the default body limit.
+    const many = Array.from({ length: 1500 }, (_, i) => `2610.${String(i).padStart(5, '0')}`);
+    const clock = Object.fromEntries(many.map(paper => [paper, 4000]));
+    const [, last] = await Promise.all([
+      save(baseUrl, { favorites: many, favoriteClock: clock }),
+      save(baseUrl, { favorites: ['2611.00001'] })
+    ]);
+    assert.equal(last.ok, true);
+    const final = await save(baseUrl, {});
+    assert.equal(final.state.favorites.length, 1502);
+  });
+});
+
+test('lists saved before change times existed are still combined', () => {
+  const merged = mergeUserStates(
+    validateUserState({ favorites: ['2609.00001'], readingStates: { '2609.00003': 'queue' } }),
+    validateUserState({ favorites: ['2609.00002'], readingStates: { '2609.00003': 'read' } })
+  );
+  assert.deepEqual(merged.favorites.sort(), ['2609.00001', '2609.00002']);
+  assert.deepEqual(merged.readingStates, { '2609.00003': 'read' });
 });

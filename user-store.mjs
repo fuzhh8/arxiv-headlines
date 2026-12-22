@@ -17,6 +17,50 @@ function normalisePaperId(value) {
   return /^\d{4}\.\d{4,5}$|^[a-z-]+(?:\.[A-Z]+)?\/\d{7}$/i.test(id) ? id : '';
 }
 
+const CLOCK_SKEW_MS = 5 * 60 * 1000;
+
+// Clocks record when each paper was last added or removed. An ID with a clock
+// but no entry is a deletion, which lets it win over another device's old copy.
+function validateClock(input) {
+  const limit = Date.now() + CLOCK_SKEW_MS;
+  return Object.fromEntries(Object.entries(input || {})
+    .map(([id, time]) => [normalisePaperId(id), Math.min(Number(time), limit)])
+    .filter(([id, time]) => id && Number.isFinite(time) && time > 0)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, MAX_SAVED_PAPERS * 2));
+}
+
+// Keep in step with mergeSyncStates() in index.html.
+export function mergeUserStates(left, right) {
+  const merged = { favorites: [], readingStates: {}, favoriteClock: {}, readingClock: {} };
+  const sides = [left, right].map(state => ({
+    favorites: new Set(state?.favorites || []),
+    readingStates: state?.readingStates || {},
+    favoriteClock: state?.favoriteClock || {},
+    readingClock: state?.readingClock || {}
+  }));
+  const [a, b] = sides;
+
+  for (const id of new Set(sides.flatMap(side => [...side.favorites, ...Object.keys(side.favoriteClock)]))) {
+    const ta = a.favoriteClock[id] || 0;
+    const tb = b.favoriteClock[id] || 0;
+    const keep = ta === tb ? a.favorites.has(id) || b.favorites.has(id) : (ta > tb ? a : b).favorites.has(id);
+    if (keep) merged.favorites.push(id);
+    if (ta || tb) merged.favoriteClock[id] = Math.max(ta, tb);
+  }
+  for (const id of new Set(sides.flatMap(side => [...Object.keys(side.readingStates), ...Object.keys(side.readingClock)]))) {
+    const ta = a.readingClock[id] || 0;
+    const tb = b.readingClock[id] || 0;
+    const values = [a.readingStates[id], b.readingStates[id]];
+    const state = ta === tb
+      ? (values.includes('read') ? 'read' : values[0] || values[1])
+      : (ta > tb ? values[0] : values[1]);
+    if (state) merged.readingStates[id] = state;
+    if (ta || tb) merged.readingClock[id] = Math.max(ta, tb);
+  }
+  return merged;
+}
+
 export function validateUserState(input) {
   const favorites = [...new Set(
     (Array.isArray(input?.favorites) ? input.favorites : [])
@@ -31,7 +75,13 @@ export function validateUserState(input) {
     if (Object.keys(readingStates).length >= MAX_SAVED_PAPERS) break;
   }
 
-  return { schemaVersion: 1, favorites, readingStates };
+  return {
+    schemaVersion: 1,
+    favorites,
+    readingStates,
+    favoriteClock: validateClock(input?.favoriteClock),
+    readingClock: validateClock(input?.readingClock)
+  };
 }
 
 export function createUserStore({ root, cacheStore }) {
@@ -39,6 +89,9 @@ export function createUserStore({ root, cacheStore }) {
   const remoteEnabled = cacheStore?.enabled &&
     typeof cacheStore.readObject === 'function' &&
     typeof cacheStore.writeObject === 'function';
+
+  // Serialise read-merge-write per sync code so simultaneous saves both survive.
+  const saving = new Map();
 
   async function readLocal(key) {
     try {
@@ -66,11 +119,21 @@ export function createUserStore({ root, cacheStore }) {
     },
 
     async saveState(syncCode, state) {
-      const value = { ...validateUserState(state), updatedAt: new Date().toISOString() };
       const key = stateObjectKey(syncCode);
-      if (remoteEnabled) await cacheStore.writeObject(key, value);
-      else await writeLocal(key, value);
-      return value;
+      const task = (saving.get(key) || Promise.resolve()).catch(() => {}).then(async () => {
+        const stored = remoteEnabled ? await cacheStore.readObject(key) : await readLocal(key);
+        const merged = mergeUserStates(stored ? validateUserState(stored) : null, validateUserState(state));
+        const value = { ...validateUserState(merged), updatedAt: new Date().toISOString() };
+        if (remoteEnabled) await cacheStore.writeObject(key, value);
+        else await writeLocal(key, value);
+        return value;
+      });
+      saving.set(key, task);
+      try {
+        return await task;
+      } finally {
+        if (saving.get(key) === task) saving.delete(key);
+      }
     },
   };
 }

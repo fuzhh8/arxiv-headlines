@@ -15,6 +15,7 @@ import {
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DEFAULT_ROOT = __dirname;
 const MAX_BODY_BYTES = 16 * 1024;
+const MAX_USER_STATE_BYTES = 2 * 1024 * 1024;
 
 const MIME_TYPES = {
   '.css': 'text/css; charset=utf-8',
@@ -39,13 +40,13 @@ function sendJson(res, statusCode, value) {
   res.end(body);
 }
 
-async function readJsonBody(req) {
+async function readJsonBody(req, maxBytes = MAX_BODY_BYTES) {
   const chunks = [];
   let size = 0;
 
   for await (const chunk of req) {
     size += chunk.length;
-    if (size > MAX_BODY_BYTES) throw new Error('Request body is too large');
+    if (size > maxBytes) throw new Error('Request body is too large');
     chunks.push(chunk);
   }
 
@@ -232,7 +233,7 @@ function createOnDemandFetcher({ dataRoot, fetcher, enricher, cacheStore }) {
       if (!isValidCachedPayload(payload, category, date)) {
         throw new Error('Fetcher returned an invalid cache payload');
       }
-      if (cacheStore.enabled) {
+      if (cacheStore.enabled && !payload.provisional) {
         try {
           await cacheStore.write(payload);
         } catch (error) {
@@ -339,7 +340,7 @@ export function createArxivServer(options = {}) {
           sendJson(res, 405, { ok: false, error: 'Use POST to save reading lists' });
           return;
         }
-        const body = await readJsonBody(req);
+        const body = await readJsonBody(req, MAX_USER_STATE_BYTES);
         const syncCode = validateSyncCode(body.syncCode);
         const state = await userStore.saveState(syncCode, validateUserState(body.state));
         sendJson(res, 200, { ok: true, state, durable: userStore.durable });
