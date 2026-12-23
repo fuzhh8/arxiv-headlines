@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 34,
     "total": 34,
-    "found": 33
+    "found": 35
   },
   "counts": {
     "new": 10,
@@ -1587,7 +1587,48 @@
           "astro-ph.CO",
           "gr-qc"
         ],
-        "catchupDate": "2026-09-16"
+        "catchupDate": "2026-09-16",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2605.23538v1/CPU_diagram.svg",
+            "caption": "Sequential CPU based likelihood evaluation scheme. The process uses serial evaluation over events, pixels and samples, whereby the KDE construction iterates over each sample, then pixel-level distributions are interpolated and integrated, and the single-event likelihoods are log-summed. Dashed lines indicate elements which must wait to be evaluated in the sequential scheme."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.23538v1/GPU_diagram.svg",
+            "caption": "Parallel GPU based likelihood evaluation scheme. The strength of this implementation is to leverage many parallel threads in order to simultaneous process events, pixels and samples. The parallelised KDE construction, interpolation and integration, and log-sum reduction work in tandem to produce a significant performance upgrade relative to the sequential implementation."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.23538v1/cpu_vs_gpu_comparison.svg",
+            "caption": "Mean single likelihood evaluations times for the CPU and GPU implementations as a function of events, averaged over 100 evaluations. Both curves use the full set of GW event samples for a direct comparison. GPU values are calculated using an Nvidia H100 GPU. Top panel : Evaluations of both the numerator and denominator of the likelihood. For the legacy CPU implementation the evaluation of selection effects becomes a dominant cost. Bottom panel : Evaluations of the numerator only, where the linear scaling of the legacy CPU implementation is clear."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.23538v1/performance_metrics.svg",
+            "caption": "Top panel : Likelihood evaluation times for the GPU code as a function of GW event catalog size, with different pixel downsampling limits, averaged over 100 evaluations. By decreasing the maximum number of samples used the mean evaluation time can be decrease by a further factor of 2 2 for the largest catalog size. Bottom panel : Maximum memory usage as a function of downsampling limits when using a full event catalog of 2000 GW sources. Event a conservative downsampling can significantly reduce the total memory required by the code. These values were produced enforcing a minimum number of pixels per event of 5 5 .",
+            "captionLatex": "Top panel : Likelihood evaluation times for the GPU code as a function of GW event catalog size, with different pixel downsampling limits, averaged over 100 evaluations. By decreasing the maximum number of samples used the mean evaluation time can be decrease by a further factor of $2$ for the largest catalog size. Bottom panel : Maximum memory usage as a function of downsampling limits when using a full event catalog of 2000 GW sources. Event a conservative downsampling can significantly reduce the total memory required by the code. These values were produced enforcing a minimum number of pixels per event of $5$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.23538v1/compare_md_full.png",
+            "caption": "Corner plot of recovered hyperparameters using a simulated set of 2000 2000 GW events at O5 sensitivity using the MultiPeak mass model, analysed with the GPU version. A subset of the total 15 hyperparameters are included here, of which the most cosmologically informative are chosen along with H 0 H_{0} . The blue (orange) posteriors pertain to analysis using all (2500) samples allowed in each pixel. Both sets of posteriors are in good agreement and recover the injected values, shown by the green lines.",
+            "captionLatex": "Corner plot of recovered hyperparameters using a simulated set of $2000$ GW events at O5 sensitivity using the MultiPeak mass model, analysed with the GPU version. A subset of the total 15 hyperparameters are included here, of which the most cosmologically informative are chosen along with $H_{0}$ . The blue (orange) posteriors pertain to analysis using all (2500) samples allowed in each pixel. Both sets of posteriors are in good agreement and recover the injected values, shown by the green lines."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.23538v1/compare_gwtc4_full.png",
+            "caption": "Comparison of posteriors produced using the legacy CPU implementation and the GPU implementation of gwcosmo for a dark siren analysis with GWTC-4.0 using the FullPop-4.0 mass model. The blue posteriors represent the CPU analysis, while the orange (green) posteriors show analysis using all (2500) allowed samples per pixel. The posteriors demonstrate excellent agreement between all three analyses, with the GPU analysis using all samples. We determine agreement between the posteriors by calculating a bootstrap noise threshold using the CPU posterior (described in Appendix B ), which we find to be 118.7 ​ mbits 118.7\\,\\mathrm{mbits} . We find that in comparison with this, maximum marginal KL values for the GPU ( 96.0 ​ mbits 96.0\\,\\mathrm{mbits} ) and GPU downsampled ( 86.4 ​ mbits 86.4\\,\\mathrm{mbits} ) both fall beneath this, indicating agreement between the posteriors. These three analyses converged in 768 hours, 96 hours and 15 hours for the CPU, GPU and downsampled GPU results respectively.",
+            "captionLatex": "Comparison of posteriors produced using the legacy CPU implementation and the GPU implementation of gwcosmo for a dark siren analysis with GWTC-4.0 using the FullPop-4.0 mass model. The blue posteriors represent the CPU analysis, while the orange (green) posteriors show analysis using all (2500) allowed samples per pixel. The posteriors demonstrate excellent agreement between all three analyses, with the GPU analysis using all samples. We determine agreement between the posteriors by calculating a bootstrap noise threshold using the CPU posterior (described in Appendix B ), which we find to be $118.7\\,\\mathrm{mbits}$ . We find that in comparison with this, maximum marginal KL values for the GPU ( $96.0\\,\\mathrm{mbits}$ ) and GPU downsampled ( $86.4\\,\\mathrm{mbits}$ ) both fall beneath this, indicating agreement between the posteriors. These three analyses converged in 768 hours, 96 hours and 15 hours for the CPU, GPU and downsampled GPU results respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.23538v1/kdes_residuals.svg",
+            "caption": "Left panel : H 0 H_{0} posteriors for systematic test cases, in descending order: maximum allowed samples per pixel, KDE bandwidth estimator, KDE grid resolution, floating point precision, minimum number of effective samples. The fiducial case is shown with the dashed black line, against which the KL divergence are calculated, whilst different tests are shown in different colours Right panel : Residuals for H 0 H_{0} posteriors for systematic test cases, calculated against the fiducial case represented by the black dashed line.",
+            "captionLatex": "Left panel : $H_{0}$ posteriors for systematic test cases, in descending order: maximum allowed samples per pixel, KDE bandwidth estimator, KDE grid resolution, floating point precision, minimum number of effective samples. The fiducial case is shown with the dashed black line, against which the KL divergence are calculated, whilst different tests are shown in different colours Right panel : Residuals for $H_{0}$ posteriors for systematic test cases, calculated against the fiducial case represented by the black dashed line."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.23538v1/kl_toy_model_hist.svg",
+            "caption": "KL divergences calculated from two identical normal distributions, using N samples = 7000 N_{\\mathrm{samples}}=7000 in order to show the scatter from using a finite number of samples. This was calculated 1000 1000 times, and the 90 ​ t ​ h 90th percentile, denoted by the orange dashed line, was found to be 5.96 ​ mbits 5.96\\,\\mathrm{mbits} even when comparing identical distributions.",
+            "captionLatex": "KL divergences calculated from two identical normal distributions, using $N_{\\mathrm{samples}}=7000$ in order to show the scatter from using a finite number of samples. This was calculated $1000$ times, and the $90th$ percentile, denoted by the orange dashed line, was found to be $5.96\\,\\mathrm{mbits}$ even when comparing identical distributions."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2605.23538v1/CPU_diagram.svg",
+        "thumbnailAlt": "Sequential CPU based likelihood evaluation scheme. The process uses serial evaluation over events, pixels and samples, whereby the KDE construction iterates over each sample, then pixel-level distributions are interpolated and integrated, and the single-event likelihoods are log-summed. Dashed lines"
       },
       {
         "absId": "2606.12137",

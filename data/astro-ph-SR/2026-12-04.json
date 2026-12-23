@@ -10,7 +10,7 @@
   "figureCounts": {
     "processed": 44,
     "total": 44,
-    "found": 44
+    "found": 46
   },
   "counts": {
     "new": 25,
@@ -893,7 +893,45 @@
           "astro-ph.SR",
           "astro-ph.GA"
         ],
-        "catchupDate": "2026-12-04"
+        "catchupDate": "2026-12-04",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.05617v1/astrometry_summary_v7_sid_4557629495620225792.svg",
+            "caption": "Astrometric orbit of Gaia BH27 from a joint fit of Gaia and ground-based astrometry. Top left: motion of the WD on the sky. Blue curve shows the best-fit model, while the dashed line shows the motion of the barycenter. For ground-based datasets with multiple images, we average by season and band for visualization only. Top right: the photocenter orbit with parallax and proper motion removed. Thin blue curves show 40 posterior samples; gray lines connect each measurement to the model at the same time. Labels indicate the year of each observation. Bottom left: right ascension and declination of the ground-based data versus time, with barycenter motion subtracted. Bottom right: along-scan residuals of the Gaia DR4 epoch astrometry from a single-star (5-parameter) model and from the orbit (12-parameter) model. The orbit provides an excellent fit, with reduced χ 2 = 0.92 \\chi^{2}=0.92 .",
+            "captionLatex": "Astrometric orbit of Gaia BH27 from a joint fit of Gaia and ground-based astrometry. Top left: motion of the WD on the sky. Blue curve shows the best-fit model, while the dashed line shows the motion of the barycenter. For ground-based datasets with multiple images, we average by season and band for visualization only. Top right: the photocenter orbit with parallax and proper motion removed. Thin blue curves show 40 posterior samples; gray lines connect each measurement to the model at the same time. Labels indicate the year of each observation. Bottom left: right ascension and declination of the ground-based data versus time, with barycenter motion subtracted. Bottom right: along-scan residuals of the Gaia DR4 epoch astrometry from a single-star (5-parameter) model and from the orbit (12-parameter) model. The orbit provides an excellent fit, with reduced $\\chi^{2}=0.92$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05617v1/rotation_timing_sid_4557629495620225792.png",
+            "caption": "Rotational modulation of the WD and its light-travel delay. Left and middle panels show light curves from ZTF and Gaia phased to the most significant period. In the left panels, the light curve uses timestamps in a solar system barycentric frame. Periodic modulation is evident, but its amplitude is low. In the middle panel, we correct for light travel time delays predicted by the astrometric orbit. This removes orbital smearing and produces a higher variability amplitude. Right panel shows arrival-time delays of the modulation in a barycentric frame. Black curve and gray band show the prediction of the astrometric orbit. The observed time delays are in good agreement with the astrometric prediction. Small but coherent residuals are evident in the bottom right panel; these may trace slow changes in light curve shape."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05617v1/corner_sid_4557629495620225792.svg",
+            "caption": "Posterior distributions of the orbital period, eccentricity, companion mass, inclination, and parallax from the Gaia DR4 epoch astrometry alone (orange), the ground-based astrometry together with the arrival times of the rotational modulation (green), and the ground-based and Gaia astrometry together (blue). Contours enclose 68% (thick) and 95% (thin) of the samples. In the Gaia -only fit, the period runs up against the upper bound of its prior, 10 4 10^{4} d. The ground-based fit uses no Gaia data except the reference frame and no prior on the parallax. Its parallax comes from comparing the angular size of the orbit with its size in light-travel time, and its companion mass is strongly anticorrelated with the parallax. The Gaia -only and joint parallax distributions coincide. The companion mass marginalizes over M 1 = 1.10 ± 0.05 ​ M ⊙ M_{1}=1.10\\pm 0.05\\,M_{\\odot} . Titles give the median and the 16th and 84th percentiles of the joint fit.",
+            "captionLatex": "Posterior distributions of the orbital period, eccentricity, companion mass, inclination, and parallax from the Gaia DR4 epoch astrometry alone (orange), the ground-based astrometry together with the arrival times of the rotational modulation (green), and the ground-based and Gaia astrometry together (blue). Contours enclose 68% (thick) and 95% (thin) of the samples. In the Gaia -only fit, the period runs up against the upper bound of its prior, $10^{4}$ d. The ground-based fit uses no Gaia data except the reference frame and no prior on the parallax. Its parallax comes from comparing the angular size of the orbit with its size in light-travel time, and its companion mass is strongly anticorrelated with the parallax. The Gaia -only and joint parallax distributions coincide. The companion mass marginalizes over $M_{1}=1.10\\pm 0.05\\,M_{\\odot}$ . Titles give the median and the 16th and 84th percentiles of the joint fit."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05617v1/fig_spectrum_sed.svg",
+            "caption": "Left: DESI spectrum of Gaia BH27 (black) and the best-fit magnetic C+H model (orange). Labels mark lines that are clearly detected. Right: spectral energy distribution. Points show SDSS and Pan-STARRS1 photometry, the thin black line shows the DESI spectrum in 20 Å bins. Bottom panel shows the photometric residuals. We find that the WD has a warm ( T eff ≈ 16,500 T_{\\rm eff}\\approx 16,500 K), carbon-dominated atmosphere, a high surface gravity log ⁡ g ≈ 8.85 \\log g\\approx 8.85 , and a few-MG surface magnetic field.",
+            "captionLatex": "Left: DESI spectrum of Gaia BH27 (black) and the best-fit magnetic C+H model (orange). Labels mark lines that are clearly detected. Right: spectral energy distribution. Points show SDSS and Pan-STARRS1 photometry, the thin black line shows the DESI spectrum in 20 Å bins. Bottom panel shows the photometric residuals. We find that the WD has a warm ( $T_{\\rm eff}\\approx 16,500$ K), carbon-dominated atmosphere, a high surface gravity $\\log g\\approx 8.85$ , and a few-MG surface magnetic field."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05617v1/fig_cmd_radius.png",
+            "caption": "Left: Gaia color–magnitude diagram of WDs within 100 pc (gray), with Gaia BH27 (filled orange star) and Gaia BH21 (open orange star). Solid black lines show C/O-core cooling models from Bédard et al. (2020) . Dashed lines show the He-core models of Althaus et al. (2013) . Tracks are labeled by mass, and dots mark every 0.5 Gyr of cooling. Middle: the same region, with tracks computed with the colors of our C+H atmosphere models (green; log ⁡ ( C / H ) = 1.7 \\log({\\rm C/H})=1.7 ) and the radii of the same cooling sequences. Right: radius versus T eff T_{\\rm eff} , with the same cooling sequences. The implied cooling age of the WD is ≈ 0.7 \\approx 0.7 Gyr. The WD in Gaia BH21 has a much lower mass, implying formation through binary envelope stripping, and a cooling age of ≈ 1 \\approx 1 Gyr.",
+            "captionLatex": "Left: Gaia color–magnitude diagram of WDs within 100 pc (gray), with Gaia BH27 (filled orange star) and Gaia BH21 (open orange star). Solid black lines show C/O-core cooling models from Bédard et al. (2020) . Dashed lines show the He-core models of Althaus et al. (2013) . Tracks are labeled by mass, and dots mark every 0.5 Gyr of cooling. Middle: the same region, with tracks computed with the colors of our C+H atmosphere models (green; $\\log({\\rm C/H})=1.7$ ) and the radii of the same cooling sequences. Right: radius versus $T_{\\rm eff}$ , with the same cooling sequences. The implied cooling age of the WD is $\\approx 0.7$ Gyr. The WD in Gaia BH21 has a much lower mass, implying formation through binary envelope stripping, and a cooling age of $\\approx 1$ Gyr."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05617v1/bh_comparison_dist.svg",
+            "caption": "Gaia BH27 (filled star) compared to the 26 BH binaries with robust orbits from Gaia DR4 ( Gaia Collaboration et al., 2026b ) . An open star marks Gaia BH21, the other known WD + BH binary. Left: extinction-corrected absolute magnitude versus distance. Dotted lines show constant apparent magnitudes G = 12 G=12 , 16, and 20 in the absence of extinction. Right: orbital period versus distance. Distances and absolute magnitudes use parallaxes corrected for the zero point. Extinctions for the comparison sample are from the 3D dust maps of Green et al. (2019) and Edenhofer et al. (2024) , except for Gaia BH15, for which we adopt A V = 4.2 A_{V}=4.2 from Gaia Collaboration et al. (2026b) .",
+            "captionLatex": "Gaia BH27 (filled star) compared to the 26 BH binaries with robust orbits from Gaia DR4 ( Gaia Collaboration et al., 2026b ) . An open star marks Gaia BH21, the other known WD + BH binary. Left: extinction-corrected absolute magnitude versus distance. Dotted lines show constant apparent magnitudes $G=12$ , 16, and 20 in the absence of extinction. Right: orbital period versus distance. Distances and absolute magnitudes use parallaxes corrected for the zero point. Extinctions for the comparison sample are from the 3D dust maps of Green et al. (2019) and Edenhofer et al. (2024) , except for Gaia BH15, for which we adopt $A_{V}=4.2$ from Gaia Collaboration et al. (2026b) ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05617v1/finding_chart_sid_4557629495620225792.png",
+            "caption": "Example images of Gaia BH27 from each survey we analyze. Top left panel shows a 150 ​ \\arcsec × 120 ​ \\arcsec 150\\arcsec\\times 120\\arcsec SDSS r r -band image; box marks the 40 ​ \\arcsec × 32 ​ \\arcsec 40\\arcsec\\times 32\\arcsec region shown in the other panels. Orange ticks mark the WD, which moves 1 \\farcs 2 to the southwest between the SDSS and ZTF images. We resample the images without interpolation, so the native pixels of each survey are visible. The G = 8.3 G=8.3 star 49 \\arcsec to the west produces the halo and diffraction spikes in the SDSS image and the interpolated bleed trail north of the WD in the DECam image.",
+            "captionLatex": "Example images of Gaia BH27 from each survey we analyze. Top left panel shows a $150\\arcsec\\times 120\\arcsec$ SDSS $r$ -band image; box marks the $40\\arcsec\\times 32\\arcsec$ region shown in the other panels. Orange ticks mark the WD, which moves 1 \\farcs 2 to the southwest between the SDSS and ZTF images. We resample the images without interpolation, so the native pixels of each survey are visible. The $G=8.3$ star 49 \\arcsec to the west produces the halo and diffraction spikes in the SDSS image and the interpolated bleed trail north of the WD in the DECam image."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.05617v1/astrometry_summary_v7_sid_4557629495620225792.svg",
+        "thumbnailAlt": "Astrometric orbit of Gaia BH27 from a joint fit of Gaia and ground-based astrometry. Top left: motion of the WD on the sky. Blue curve shows the best-fit model, while the dashed line shows the motion of the barycenter. For ground-based datasets with multiple images, we average by season and band for"
       },
       {
         "absId": "2612.05717",
@@ -2868,7 +2906,33 @@
           "astro-ph.SR",
           "nucl-th"
         ],
-        "catchupDate": "2026-12-04"
+        "catchupDate": "2026-12-04",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2605.23317v1/generic_diff_density.svg",
+            "caption": ": Local non-thermal differential photon source, d ​ n ˙ γ cas / d ​ ω \\mathrm{d}\\dot{n}_{\\gamma}^{\\rm cas}/\\mathrm{d}\\omega , defined in Eq. ( 13 ), generated by the Compton cascade of the two pp-chain injection lines and evaluated at a representative solar-core radius. The blue curve shows the 5.49 MeV deuterium-capture contribution; the red curve shows the 511 keV positron-annihilation contribution; and the black curve shows their sum. Each contribution includes the primary monoenergetic line and the broad lower-energy continuum populated by repeated Compton scatterings.",
+            "captionLatex": ": Local non-thermal differential photon source, $\\mathrm{d}\\dot{n}_{\\gamma}^{\\rm cas}/\\mathrm{d}\\omega$ , defined in Eq. ( 13 ), generated by the Compton cascade of the two pp-chain injection lines and evaluated at a representative solar-core radius. The blue curve shows the 5.49 MeV deuterium-capture contribution; the red curve shows the 511 keV positron-annihilation contribution; and the black curve shows their sum. Each contribution includes the primary monoenergetic line and the broad lower-energy continuum populated by repeated Compton scatterings."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.23317v1/total_flux_DP.svg",
+            "caption": ": Total integrated transverse dark-photon number flux at Earth from pp-chain sources as a function of the mass (black), compared with the contribution of the 5.49 MeV primary line alone in the same realistic solar model (green). This last is the realistic-solar-model counterpart of the one-zone estimate of Ref. [ 14 ] . The contributions of the 5.49 MeV (dashed red) and 511 keV (dashed blue) channels, including their Compton cascades, are also shown."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.23317v1/solar_features_triple.svg",
+            "caption": "Figure S1 : Profile of temperature, density and plasma frequency of the solar model [ 18 ] adopted in our work."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.23317v1/shell_injections.svg",
+            "caption": "Figure S2 : Radial shell injection rates relevant for the non-thermal cascade: 5.49 MeV photons from deuterium capture (orange), positrons from pp reactions (blue), and the corresponding 511 keV annihilation photons (dashed purple). The 5.49 MeV source almost overlaps the positron profile (hence, it is not visible in the plot) because it is dominated by pp reactions; the inset shows the smaller pep contribution separately."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.23317v1/double_compton_ff.svg",
+            "caption": "Figure S3 : Left: Rates of interaction of inverse bremsstrahlung (in blue) and Compton scattering (in black) evaluated at r = 0.1 ​ R ⊙ r=0.1\\;R_{\\odot} as a function of the photon energy. Right: Value of the ratio ξ n \\xi_{n} evaluated for injection energies 511 ​ keV 511\\;\\,\\mathrm{keV} (blue) and 5.49 ​ MeV 5.49\\;\\text{MeV} (black).",
+            "captionLatex": "Figure S3 : Left: Rates of interaction of inverse bremsstrahlung (in blue) and Compton scattering (in black) evaluated at $r=0.1\\;R_{\\odot}$ as a function of the photon energy. Right: Value of the ratio $\\xi_{n}$ evaluated for injection energies $511\\;\\,\\mathrm{keV}$ (blue) and $5.49\\;\\text{MeV}$ (black)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2605.23317v1/generic_diff_density.svg",
+        "thumbnailAlt": ": Local non-thermal differential photon source, d ​ n ˙ γ cas / d ​ ω \\mathrm{d}\\dot{n}_{\\gamma}^{\\rm cas}/\\mathrm{d}\\omega , defined in Eq. ( 13 ), generated by the Compton cascade of the two pp-chain injection lines and evaluated at a representative solar-core radius. The blue curve shows the 5.49"
       },
       {
         "absId": "2606.12617",

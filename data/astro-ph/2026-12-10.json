@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 152,
     "total": 152,
-    "found": 150
+    "found": 151
   },
   "counts": {
     "new": 77,
@@ -7320,7 +7320,49 @@
           "astro-ph.HE",
           "astro-ph.IM"
         ],
-        "catchupDate": "2026-12-10"
+        "catchupDate": "2026-12-10",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2608.17568v1/flowchart_NMMA_Colibri.png",
+            "caption": "Overview of the NMMA--Astro-COLIBRI pipeline. Photometric alerts from ZTF and LSST are ingested via the Fink broker, while ATLAS data flow directly into the Astro-COLIBRI archive. A user selects a transient of interest through the Astro-COLIBRI interface, triggering automated Bayesian inference with NMMA against a library of eleven supernova and five kilonova models."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.17568v1/figures/Astro-COLIBRI_SN2021ugl_lightcurve_2021-07-23_2021-09-30_created2026-07-27_ATLAS_ZTF_LSST.png",
+            "caption": "Raw archived photometry of SN 2021ugl as retrieved from the Astro-COLIBRI optical light-curve archive, combining ZTF ( g g , r r ) and ATLAS ( c c , o o ) detections and upper limits (ULs, downward triangles) prior to any quality filtering or fitting. The dotted vertical line marks the first reported detection. This is the raw data product passed to the pipeline described above; Section V presents the corresponding NMMA best-fit light curves.",
+            "captionLatex": "Raw archived photometry of SN 2021ugl as retrieved from the Astro-COLIBRI optical light-curve archive, combining ZTF ( $g$ , $r$ ) and ATLAS ( $c$ , $o$ ) detections and upper limits (ULs, downward triangles) prior to any quality filtering or fitting. The dotted vertical line marks the first reported detection. This is the raw data product passed to the pipeline described above; Section V presents the corresponding NMMA best-fit light curves."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.17568v1/figures/nmma_settings_dialog_kn.png",
+            "caption": "The NMMA--Astro-COLIBRI fitting-settings dialog presented to the user before a fit is submitted. The user selects one of the eleven supernova models or five kilonova models (with an inline description and a link to the reference publication), the survey(s) to fit (ZTF/ATLAS/LSST), the analysis time window, and whether to sample the Galactic color excess E ⁡ ( B − V ) E(B\\!-\\!V) ; sampler and interpolation choices are exposed under collapsible “Advanced” sections for users who wish to override the server defaults. Unmodified fields fall back to the defaults described in Section IV .",
+            "captionLatex": "The NMMA--Astro-COLIBRI fitting-settings dialog presented to the user before a fit is submitted. The user selects one of the eleven supernova models or five kilonova models (with an inline description and a link to the reference publication), the survey(s) to fit (ZTF/ATLAS/LSST), the analysis time window, and whether to sample the Galactic color excess $E(B\\!-\\!V)$ ; sampler and interpolation choices are exposed under collapsible “Advanced” sections for users who wish to override the server defaults. Unmodified fields fall back to the defaults described in Section IV ."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.17568v1/figures/models_selection.png",
+            "caption": "The NMMA--Astro-COLIBRI model-comparison dialog, listing the eleven supernova and five kilonova models available for a joint fit (Sections IV.2 – IV.3 ), each identified by its model key and a short physical description. The user checks two or more models and submits them as a batch via Run Comparison ; once all fits complete, the back-end ranks the selected models by their log Bayes factor (Equation 5 ). A job-ID field allows a previously submitted comparison to be retrieved without resubmission."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.17568v1/figures/SN_2021ugl_compare_6days_UL.png",
+            "caption": "Early-time classification of SN 2021ugl restricted to the first ∼ 6 \\sim\\!6 days of ZTF g g - and r r -band photometry (available 3 August 2021, ten days before spectroscopic confirmation). Top : fit including pre-trigger and same-night ULs. Bottom : detections-only fit. In both configurations, the empirical Type IIb template v19-1993j-corr (green) and the analytic shock-cooling model Piro2021 (light purple) track the declining shock-cooling phase sampled from the first detection, whereas the kilonova template Bu2019lm (light blue) over-predicts the early-time brightness and is decisively rejected in both cases ( ln ⁡ ℬ = 9.12 \\ln\\mathcal{B}=9.12 detections-only, 9.83 9.83 with ULs; Table 5 ). Bottom sub-panels show the per-epoch residuals in units of σ \\sigma .",
+            "captionLatex": "Early-time classification of SN 2021ugl restricted to the first $\\sim\\!6$ days of ZTF $g$ - and $r$ -band photometry (available 3 August 2021, ten days before spectroscopic confirmation). Top : fit including pre-trigger and same-night ULs. Bottom : detections-only fit. In both configurations, the empirical Type IIb template v19-1993j-corr (green) and the analytic shock-cooling model Piro2021 (light purple) track the declining shock-cooling phase sampled from the first detection, whereas the kilonova template Bu2019lm (light blue) over-predicts the early-time brightness and is decisively rejected in both cases ( $\\ln\\mathcal{B}=9.12$ detections-only, $9.83$ with ULs; Table 5 ). Bottom sub-panels show the per-epoch residuals in units of $\\sigma$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.17568v1/figures/SN_2021ugl_compare_salt3_UL_6days.png",
+            "caption": "Early-time salt3 (Type Ia) fit to the first ∼ 6 \\sim\\!6 days of SN 2021ugl ZTF g , r g,r photometry, including the pre-trigger UL at − 4 -4 days (downward triangle) and the fitted trigger (dotted line, MJD 59419.23). Despite an apparently good match to the detections ( χ red 2 = 0.87 \\chi^{2}_{\\rm red}=0.87 ( g g ), 0.42 0.42 ( r r )), salt3 is decisively rejected by the Bayesian evidence ( ln ⁡ ℬ = 11.69 \\ln\\mathcal{B}=11.69 ; Table 5 ): a smooth monotonic curve cannot reproduce the shock-cooling decline sampled from t = 0 t=0 , and its three extra parameters dilute the evidence through the Occam factor. Goodness-of-fit and evidence rank this model very differently, the central methodological point of this work.",
+            "captionLatex": "Early-time salt3 (Type Ia) fit to the first $\\sim\\!6$ days of SN 2021ugl ZTF $g,r$ photometry, including the pre-trigger UL at $-4$ days (downward triangle) and the fitted trigger (dotted line, MJD 59419.23). Despite an apparently good match to the detections ( $\\chi^{2}_{\\rm red}=0.87$ ( $g$ ), $0.42$ ( $r$ )), salt3 is decisively rejected by the Bayesian evidence ( $\\ln\\mathcal{B}=11.69$ ; Table 5 ): a smooth monotonic curve cannot reproduce the shock-cooling decline sampled from $t=0$ , and its three extra parameters dilute the evidence through the Occam factor. Goodness-of-fit and evidence rank this model very differently, the central methodological point of this work."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.17568v1/figures/SN_2021ugl_compare_nugent-hyper_v19-1993j-corr_45-UL.png",
+            "caption": "Best-fit light curves overlaying v19-1993j-corr (Type IIb, preferred model) and nugent-hyper (best single-peaked alternative), fit to the full 47-day ZTF+ATLAS baseline. Top : full-baseline fit including the reported ULs (downward triangles) through the survival-function term of Equation 4 ; v19-1993j-corr reproduces the early shock-cooling peak, the day-0 dip, and the radioactively powered maximum near day 20 in all three bands, while nugent-hyper misses the early peak entirely, missing the first ZTF g g -band detection by several σ \\sigma and driving the ln ⁡ ℬ = 38.91 \\ln\\mathcal{B}=38.91 evidence gap of Table 6 . Bottom : detections-only fit, with the ULs removed, isolating their contribution to the model ranking; the preference for v19-1993j-corr persists ( ln ⁡ ℬ = 28.64 \\ln\\mathcal{B}=28.64 ), showing that the classification is driven by the shape of the detected light curve rather than by the ULs alone.",
+            "captionLatex": "Best-fit light curves overlaying v19-1993j-corr (Type IIb, preferred model) and nugent-hyper (best single-peaked alternative), fit to the full 47-day ZTF+ATLAS baseline. Top : full-baseline fit including the reported ULs (downward triangles) through the survival-function term of Equation 4 ; v19-1993j-corr reproduces the early shock-cooling peak, the day-0 dip, and the radioactively powered maximum near day 20 in all three bands, while nugent-hyper misses the early peak entirely, missing the first ZTF $g$ -band detection by several $\\sigma$ and driving the $\\ln\\mathcal{B}=38.91$ evidence gap of Table 6 . Bottom : detections-only fit, with the ULs removed, isolating their contribution to the model ranking; the preference for v19-1993j-corr persists ( $\\ln\\mathcal{B}=28.64$ ), showing that the classification is driven by the shape of the detected light curve rather than by the ULs alone."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.17568v1/figures/SN_2021ugl_compare_corner_nugent-hyper_v19-1993j-corr_45-UL.png",
+            "caption": "Posterior distributions of the parameters shared by both models ( D L D_{L} , τ \\tau , Δ ​ m \\Delta m , E ⁡ ( B − V ) E(B-V) ) for the full-baseline (with ULs) fits of v19-1993j-corr (green) and nugent-hyper (magenta), with 1 σ \\sigma /2 σ \\sigma /3 σ \\sigma credible contours. Dashed lines mark the median of each posterior; dotted lines mark the 16th/84th percentile bounds. Values above each 1D histogram give the median and asymmetric uncertainties, color-coded per model. The posteriors are well resolved within the prior volume, with the expected D L D_{L} - Δ ​ m \\Delta m anti-correlation from the brightness degeneracy (Section IV.1 ).",
+            "captionLatex": "Posterior distributions of the parameters shared by both models ( $D_{L}$ , $\\tau$ , $\\Delta m$ , $E(B-V)$ ) for the full-baseline (with ULs) fits of v19-1993j-corr (green) and nugent-hyper (magenta), with 1 $\\sigma$ /2 $\\sigma$ /3 $\\sigma$ credible contours. Dashed lines mark the median of each posterior; dotted lines mark the 16th/84th percentile bounds. Values above each 1D histogram give the median and asymmetric uncertainties, color-coded per model. The posteriors are well resolved within the prior volume, with the expected $D_{L}$ - $\\Delta m$ anti-correlation from the brightness degeneracy (Section IV.1 )."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2608.17568v1/flowchart_NMMA_Colibri.png",
+        "thumbnailAlt": "Overview of the NMMA--Astro-COLIBRI pipeline. Photometric alerts from ZTF and LSST are ingested via the Fink broker, while ATLAS data flow directly into the Astro-COLIBRI archive. A user selects a transient of interest through the Astro-COLIBRI interface, triggering automated Bayesian inference with"
       },
       {
         "absId": "2609.07404",

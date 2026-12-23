@@ -15,7 +15,8 @@ import {
   parseCatchupHtml,
   parseCatchupPapers,
   extractFigures,
-  extractFirstFigure
+  extractFirstFigure,
+  enrichWithThumbnails
 } from './fetch-arxiv.mjs';
 
 const catchupHtml = `
@@ -199,6 +200,57 @@ test('a re-read reuses known figures, rejects truncated pages and refuses to shr
     await assert.rejects(run(), /Incomplete catchup page/);
     listing = page([1, 2]);
     await assert.rejects(run(), /shrank from 5 to 2/);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('a version without an HTML page falls back to the nearest earlier one', async t => {
+  const asked = [];
+  t.mock.method(globalThis, 'fetch', async url => {
+    asked.push(String(url).replace('https://arxiv.org/', ''));
+    if (url.endsWith('/abs/2601.00001')) return new Response('[v1] Mon <b>[v2]</b> Tue <b>[v3]</b> Wed');
+    if (url.endsWith('/abs/2601.00002')) return new Response('<b>[v1]</b> Mon');
+    if (url.endsWith('/abs/2601.00003')) return new Response('[v1] Mon <b>[v2]</b> Tue');
+    if (/00001v1$|00003v1$/.test(url)) return new Response('<figure><img class="ltx_graphics" src="a.png"/></figure>');
+    return new Response('', { status: 404 });
+  });
+  const papers = new Map([
+    ['2601.00001', { absId: '2601.00001', htmlUrl: null }],
+    ['2601.00002', { absId: '2601.00002', htmlUrl: null }],
+    ['2601.00003', { absId: '2601.00003', htmlUrl: 'https://arxiv.org/html/2601.00003v2' }]
+  ]);
+  const counts = await enrichWithThumbnails(papers);
+  assert.equal(counts.found, 2);
+  assert.equal(papers.get('2601.00001').thumbnailUrl, 'https://arxiv.org/html/a.png');
+  assert.equal(papers.get('2601.00001').htmlUrl, null);
+  assert.equal(papers.get('2601.00002').figures, undefined);
+  assert.ok(papers.get('2601.00003').figures.length);
+  assert.deepEqual(asked.filter(path => path.includes('00001')), ['abs/2601.00001', 'html/2601.00001v2', 'html/2601.00001v1']);
+  assert.deepEqual(asked.filter(path => path.includes('00002')), ['abs/2601.00002']);
+});
+
+test('a re-read keeps stored figures when the new version has none', async t => {
+  const root = mkdtempSync(join(tmpdir(), 'arxiv-keep-'));
+  let link = '<a href="https://arxiv.org/html/2602.00001v1">html</a>';
+  t.mock.method(globalThis, 'fetch', async url => {
+    if (String(url).includes('/catchup/')) {
+      return new Response(`<h3>New submissions</h3><dl><dt><a href="/abs/2602.00001">x</a> ${link}</dt>
+        <dd><div class="list-title">Title: Paper</div><p class="mathjax">Abstract</p></dd></dl> Total of 1 entries`);
+    }
+    if (url.endsWith('v1')) return new Response('<figure><img class="ltx_graphics" src="a.png"/></figure>');
+    return new Response('', { status: 404 });
+  });
+  const run = () => fetchAndStoreCategory('astro-ph', '2026-12-01', { dataRoot: root, prune: false });
+  try {
+    const first = (await run()).papersBySection.new[0];
+    assert.equal(first.figures.length, 1);
+    for (const next of ['', '<a href="https://arxiv.org/html/2602.00001v2">html</a>']) {
+      link = next;
+      const again = await run();
+      assert.deepEqual(again.papersBySection.new[0].figures, first.figures);
+      assert.equal(again.figureCounts.found, 1);
+    }
   } finally {
     rmSync(root, { recursive: true, force: true });
   }

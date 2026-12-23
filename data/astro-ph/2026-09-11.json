@@ -6049,7 +6049,50 @@
         "categories": [
           "astro-ph.GA"
         ],
-        "catchupDate": "2026-09-11"
+        "catchupDate": "2026-09-11",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2208.11705v1/Figures/Methods/setupV3b-scaled.png",
+            "caption": "Layout sketch of the simulation setup. The simulation domain is an elongated cuboid measuring 128 ​ pc × 32 ​ pc × 32 ​ pc {128\\,\\mathrm{pc}\\times 32\\,\\mathrm{pc}\\times 32\\,\\mathrm{pc}} . Inflow and magnetic field are aligned with the x {x} -direction. The volume-rendering shows the turbulent density structure of the forming molecular cloud near the collision interface. The density is displayed in units of g ​ cm − 3 \\mathrm{g}\\,\\mathrm{cm}^{-3} .",
+            "captionLatex": "Layout sketch of the simulation setup. The simulation domain is an elongated cuboid measuring ${128\\,\\mathrm{pc}\\times 32\\,\\mathrm{pc}\\times 32\\,\\mathrm{pc}}$ . Inflow and magnetic field are aligned with the ${x}$ -direction. The volume-rendering shows the turbulent density structure of the forming molecular cloud near the collision interface. The density is displayed in units of $\\mathrm{g}\\,\\mathrm{cm}^{-3}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2208.11705v1/Figures/Methods/scanpattern.png",
+            "caption": "2D-sketch visualizing the 3D algorithm to identify neighbouring cells on the adaptive mesh. White and green cells fulfil all selection criteria, while grey cells are not considered further as they do not fulfil one or more criterion. The dark grey lines are cell boundaries, while the dark purple lines indicate cell boundaries where the resolution changes. The cell whose neighbours should be found is coloured in blue, its centre is marked by the dark blue circle. The other circles represent the spawned neighbour sampling points of the blue cell. Their positions are chosen such that also neighbouring cells on a higher refinement level would be properly sampled. The neighbour sampling points which are marked by filled circles are accepted, and the green cells are hence marked as valid neighbours. The process is then iteratively repeated for all valid neighbours. In this way, connected groups, i.e. subsets of all candidate cells are identified in an iterative process. The groups which contain more than 100 cells are finally accepted as clumps or cores, respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2208.11705v1/Figures/Sim/coldens-x-CMRmap-scaled.jpg",
+            "caption": "Compilation of the face-on total gas column densities for all simulations. Left to right are selected points in time: t = 5 ​ Myr {t={5}\\,\\mathrm{Myr}} , t = 10 ​ Myr {t={10}\\,\\mathrm{Myr}} , t = 15 ​ Myr {t={15}\\,\\mathrm{Myr}} and t = 20 ​ Myr {t={20}\\,\\mathrm{Myr}} . Top to bottom are the simulation runs CF-B ​ 0.01 \\text{CF-B}0.01 , CF-B ​ 1.25 \\text{CF-B}1.25 , CF-B ​ 2.50 \\text{CF-B}2.50 and CF-B ​ 5.00 \\text{CF-B}5.00 . The detected clumps are indicated by the black contour.",
+            "captionLatex": "Compilation of the face-on total gas column densities for all simulations. Left to right are selected points in time: ${t={5}\\,\\mathrm{Myr}}$ , ${t={10}\\,\\mathrm{Myr}}$ , ${t={15}\\,\\mathrm{Myr}}$ and ${t={20}\\,\\mathrm{Myr}}$ . Top to bottom are the simulation runs $\\text{CF-B}0.01$ , $\\text{CF-B}1.25$ , $\\text{CF-B}2.50$ and $\\text{CF-B}5.00$ . The detected clumps are indicated by the black contour."
+          },
+          {
+            "url": "https://arxiv.org/html/2208.11705v1/pdf-temp_p2histo-mass-epanechnikov-sampled_V2.svg",
+            "caption": "Mass-weighted temperature PDF of the simulation domain at 5, 10, 15 and 20 Myr. Thermal instability allows for less gas at intermediate temperatures of 300 ​ K < T < 4000 ​ K 300\\,\\mathrm{K}<T<4000\\,\\mathrm{K} when increasing the magnetic field strength.",
+            "captionLatex": "Mass-weighted temperature PDF of the simulation domain at 5, 10, 15 and 20 Myr. Thermal instability allows for less gas at intermediate temperatures of $300\\,\\mathrm{K}<T<4000\\,\\mathrm{K}$ when increasing the magnetic field strength."
+          },
+          {
+            "url": "https://arxiv.org/html/2208.11705v1/5-figSimStatPanelB.svg",
+            "caption": "Top: Total H 2 mass and CO mass contained in the simulation domain versus time. H 2 formation begins at around t = 2.5 ​ Myr {t={2.5}\\,\\mathrm{Myr}} . CO formation begins at around t = 14 ​ Myr {t={14}\\,\\mathrm{Myr}} . Bottom: Dense mass versus time; The rate of CO formation closely follows the amount of dense gas in the simulation domain.",
+            "captionLatex": "Top: Total H 2 mass and CO mass contained in the simulation domain versus time. H 2 formation begins at around ${t={2.5}\\,\\mathrm{Myr}}$ . CO formation begins at around ${t={14}\\,\\mathrm{Myr}}$ . Bottom: Dense mass versus time; The rate of CO formation closely follows the amount of dense gas in the simulation domain."
+          },
+          {
+            "url": "https://arxiv.org/html/2208.11705v1/6-t-clstat.svg",
+            "caption": "Top panel: Total clump mass (solid) and core mass (dotted) vs. time 2nd panel: Number of clumps (solid) and cores (dotted) vs. time. 3rd panel: Average mass of clumps (solid) and cores (dotted) vs. time. Bottom panel: Ratio of total core and total clump mass vs. time. The highest magnetization simulation, CF-B ​ 5.00 \\text{CF-B}5.00 , produces the largest number of clumps as well as cores, while the low magnetization simulation, CF-B ​ 0.01 \\text{CF-B}0.01 , produces the highest average clump mass.",
+            "captionLatex": "Top panel: Total clump mass (solid) and core mass (dotted) vs. time 2nd panel: Number of clumps (solid) and cores (dotted) vs. time. 3rd panel: Average mass of clumps (solid) and cores (dotted) vs. time. Bottom panel: Ratio of total core and total clump mass vs. time. The highest magnetization simulation, $\\text{CF-B}5.00$ , produces the largest number of clumps as well as cores, while the low magnetization simulation, $\\text{CF-B}0.01$ , produces the highest average clump mass."
+          },
+          {
+            "url": "https://arxiv.org/html/2208.11705v1/7-effpdf-V2.svg",
+            "caption": "Top: Core formation efficiency versus the projected visual extinction A V , 2 ​ D A_{\\mathrm{V,2D}} at t = 20 ​ Myr {t={20}\\,\\mathrm{Myr}} . Bottom: Core formation efficiency versus the 3D-extinction A V , 3 ​ D A_{\\mathrm{V,3D}} at t = 20 ​ Myr {t={20}\\,\\mathrm{Myr}} , as obtained from the TreeRay/OpticalDepth module. The grey line indicates the value found in the observational study from Könyves et al. (2015) . We see that our data is in excellent agreement with the observations if we consider the projected column densities. However, almost all the mass is contained in cores when we consider the three-dimensional extinction, A V , 3 ​ D > 8 ​ mag A_{\\mathrm{V,3D}}>8\\,\\mathrm{mag} . We note that this reflects our core detection criterion.",
+            "captionLatex": "Top: Core formation efficiency versus the projected visual extinction $A_{\\mathrm{V,2D}}$ at ${t={20}\\,\\mathrm{Myr}}$ . Bottom: Core formation efficiency versus the 3D-extinction $A_{\\mathrm{V,3D}}$ at ${t={20}\\,\\mathrm{Myr}}$ , as obtained from the TreeRay/OpticalDepth module. The grey line indicates the value found in the observational study from Könyves et al. (2015) . We see that our data is in excellent agreement with the observations if we consider the projected column densities. However, almost all the mass is contained in cores when we consider the three-dimensional extinction, $A_{\\mathrm{V,3D}}>8\\,\\mathrm{mag}$ . We note that this reflects our core detection criterion."
+          },
+          {
+            "url": "https://arxiv.org/html/2208.11705v1/8-Larson.svg",
+            "caption": "Top: σ 3 ​ D \\sigma_{\\mathrm{3D}} -size relation, where the dashed grey line represents Larson’s first relation ( Larson, 1981 ) . The dashed dark grey line represents the revised relation found by Heyer & Brunt (2004) . The less massive clumps roughly follow the revised relation. Bottom: Mass-size relation. The coloured solid lines indicate least squares linear regressions in logspace for the σ \\sigma -size relations and for the mass-size relations of the objects identified in the respective simulations at t = 20 ​ Myr {t={20}\\,\\mathrm{Myr}} . The resultant slopes γ σ \\gamma_{\\sigma} and γ M \\gamma_{M} are listed in Tab. 2 .",
+            "captionLatex": "Top: $\\sigma_{\\mathrm{3D}}$ -size relation, where the dashed grey line represents Larson’s first relation ( Larson, 1981 ) . The dashed dark grey line represents the revised relation found by Heyer & Brunt (2004) . The less massive clumps roughly follow the revised relation. Bottom: Mass-size relation. The coloured solid lines indicate least squares linear regressions in logspace for the $\\sigma$ -size relations and for the mass-size relations of the objects identified in the respective simulations at ${t={20}\\,\\mathrm{Myr}}$ . The resultant slopes $\\gamma_{\\sigma}$ and $\\gamma_{M}$ are listed in Tab. 2 ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2208.11705v1/Figures/Methods/setupV3b-scaled.png",
+        "thumbnailAlt": "Layout sketch of the simulation setup. The simulation domain is an elongated cuboid measuring 128 ​ pc × 32 ​ pc × 32 ​ pc {128\\,\\mathrm{pc}\\times 32\\,\\mathrm{pc}\\times 32\\,\\mathrm{pc}} . Inflow and magnetic field are aligned with the x {x} -direction. The volume-rendering shows the turbulent densit"
       },
       {
         "absId": "2311.14812",
@@ -7010,7 +7053,50 @@
         "categories": [
           "astro-ph.GA"
         ],
-        "catchupDate": "2026-09-11"
+        "catchupDate": "2026-09-11",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2606.12254v1/17_galaxies_RGB_75.jpg",
+            "caption": "Color-composite images of the 17 galaxies studied in this paper. Color scheme chosen to generate these images: Red = (FUV + NUV)/2, Green = FUV × \\times 1.5, Blue = NUV × \\times 1.5.",
+            "captionLatex": "Color-composite images of the 17 galaxies studied in this paper. Color scheme chosen to generate these images: Red = (FUV + NUV)/2, Green = FUV $\\times$ 1.5, Blue = NUV $\\times$ 1.5."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.12254v1/5457_completeness_cmd.svg",
+            "caption": "Synthetic Starburst99 v/s observed UV CMD for NGC 5457 which is used for the age estimation of SFCs (refer Section III.2 ). The synthetic colors and magnitudes derived for different ages and masses are represented by the four tracks. The numbers written adjacent to the 10 6 M ⊙ M_{\\odot} track denote the synthetic SFC age in Myrs. The observed SFCs with their dust attenuation uncorrected/corrected colors and magnitudes are represented by the orange/blue points. The right hand side plot shows the FUV magnitude histogram for the SFCs in NGC 5457. The horizontal black dashed line denotes the completeness limits of SFCs and it corresponds to 20.40 FUV magnitude and ∼ \\sim 14 Myr for an SFC of 10 4 M ⊙ M_{\\odot} (refer Section III.6 ).",
+            "captionLatex": "Synthetic Starburst99 v/s observed UV CMD for NGC 5457 which is used for the age estimation of SFCs (refer Section III.2 ). The synthetic colors and magnitudes derived for different ages and masses are represented by the four tracks. The numbers written adjacent to the 10 6 $M_{\\odot}$ track denote the synthetic SFC age in Myrs. The observed SFCs with their dust attenuation uncorrected/corrected colors and magnitudes are represented by the orange/blue points. The right hand side plot shows the FUV magnitude histogram for the SFCs in NGC 5457. The horizontal black dashed line denotes the completeness limits of SFCs and it corresponds to 20.40 FUV magnitude and $\\sim$ 14 Myr for an SFC of 10 4 $M_{\\odot}$ (refer Section III.6 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.12254v1/N5457_AV_map.png",
+            "caption": "A V A_{V} map for NGC 5457’s SFCs positions. Similar A V A_{V} maps for the remaining 16 galaxies are presented in Appendix E .",
+            "captionLatex": "$A_{V}$ map for NGC 5457’s SFCs positions. Similar $A_{V}$ maps for the remaining 16 galaxies are presented in Appendix E ."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.12254v1/SFC_AV_distribution.svg",
+            "caption": "Violin plots for the A V A_{V} distribution of the observed SFCs in our 17 galaxies, arranged left to right in the increasing order of median A V A_{V} values. The central, top, and bottom bars represent the median, maximum, and minimum A V A_{V} values for the galaxy, respectively.",
+            "captionLatex": "Violin plots for the $A_{V}$ distribution of the observed SFCs in our 17 galaxies, arranged left to right in the increasing order of median $A_{V}$ values. The central, top, and bottom bars represent the median, maximum, and minimum $A_{V}$ values for the galaxy, respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.12254v1/AV_gradients.svg",
+            "caption": "Radial A V A_{V} gradients with respect to the normalized galactocentric radius for our sample galaxies, separated by morphology.",
+            "captionLatex": "Radial $A_{V}$ gradients with respect to the normalized galactocentric radius for our sample galaxies, separated by morphology."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.12254v1/N0628_IR1_AV_maps.png",
+            "caption": "Illustrative figures showing the comparison of A V A_{V} measurements in NGC 0628 using MUSE-based HII regions (derived using the Balmer decrement method) and the method outlined by MB16 and used in this paper. This analysis is performed only in those parts of NGC 0628 that were covered in MUSE observations. Top row: Spatial maps of A V A_{V} values measured at the location of the SFCs according to MUSE (left) and the MB16 method (right, this work). Bottom left: Histogram of A V A_{V} values measured with MUSE (in green) and the MB16 method (skyblue) - the mean and the range of A V A_{V} values match quite well between the two methods. Bottom right: Radial profile of A V A_{V} values measured with the two methods - we observe mutually consistent trends between the two methods.",
+            "captionLatex": "Illustrative figures showing the comparison of $A_{V}$ measurements in NGC 0628 using MUSE-based HII regions (derived using the Balmer decrement method) and the method outlined by MB16 and used in this paper. This analysis is performed only in those parts of NGC 0628 that were covered in MUSE observations. Top row: Spatial maps of $A_{V}$ values measured at the location of the SFCs according to MUSE (left) and the MB16 method (right, this work). Bottom left: Histogram of $A_{V}$ values measured with MUSE (in green) and the MB16 method (skyblue) - the mean and the range of $A_{V}$ values match quite well between the two methods. Bottom right: Radial profile of $A_{V}$ values measured with the two methods - we observe mutually consistent trends between the two methods."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.12254v1/N1566_IR1_AV_maps.png",
+            "caption": "Same as Figure 6 , but for NGC 1566. All 4 plots (spatial maps, mean value, range of values and radial profile) indicate towards a reasonable match between the A V A_{V} values derived using the MUSE-based and MB16-based method.",
+            "captionLatex": "Same as Figure 6 , but for NGC 1566. All 4 plots (spatial maps, mean value, range of values and radial profile) indicate towards a reasonable match between the $A_{V}$ values derived using the MUSE-based and MB16-based method."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.12254v1/Fitted_age_gradients1.svg",
+            "caption": "Radial SFC age gradients with respect to the normalized galactocentric radius for our sample galaxies, separated by morphology. The gradients are fitted with a linear function and the best fit slopes are written in the legend."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2606.12254v1/17_galaxies_RGB_75.jpg",
+        "thumbnailAlt": "Color-composite images of the 17 galaxies studied in this paper. Color scheme chosen to generate these images: Red = (FUV + NUV)/2, Green = FUV × \\times 1.5, Blue = NUV × \\times 1.5."
       },
       {
         "absId": "2606.13359",
@@ -7818,7 +7904,47 @@
           "astro-ph.HE",
           "astro-ph.SR"
         ],
-        "catchupDate": "2026-09-11"
+        "catchupDate": "2026-09-11",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2509.12164v2/Fig1.png",
+            "caption": "Experimental setup and data from experiments with background density n e ( u ) = 5 × 10 18 n_{e}^{(u)}=5\\times 10^{18} cm -3 and magnetic field B ( u ) = 10.5 B^{(u)}=10.5 T. a) 3-D model of experimental setup. Drive laser beams are shown in blue and optical Thomson scattering probe in red. b) Schematic of fundamental experimental operation.",
+            "captionLatex": "Experimental setup and data from experiments with background density $n_{e}^{(u)}=5\\times 10^{18}$ cm -3 and magnetic field $B^{(u)}=10.5$ T. a) 3-D model of experimental setup. Drive laser beams are shown in blue and optical Thomson scattering probe in red. b) Schematic of fundamental experimental operation."
+          },
+          {
+            "url": "https://arxiv.org/html/2509.12164v2/Fig2.png",
+            "caption": "OTS spectra and plasma evolution in shock and null experiments (no upstream gas or no magnetic field). a) EPW CCD spectral image of the shock experiment. A notch filter is used to remove the IAW feature. b) IAW CCD spectral image of the shock experiment. c) EPW fit at 6.9 ns. d) IAW fit. The instrument response function is shown as the black curve in (c) and (d). e) Electron density. f) Ion flow velocity. In the case of the shock experiments, circle markers indicate the flow velocity of carbon ions, whereas solid line denotes hydrogen. g) Left axis: Electron temperature (black, grey). Right axis: Ion temperature (red)."
+          },
+          {
+            "url": "https://arxiv.org/html/2509.12164v2/Fig3.png",
+            "caption": "a) Upstream IAW spectrum at t = 8.2 ​ ns t=8.2\\,\\rm{ns} compared to form factor calculations for different conditions. b) Upstream and downstream partial pressures. Dashed bars denote inferred values.",
+            "captionLatex": "a) Upstream IAW spectrum at $t=8.2\\,\\rm{ns}$ compared to form factor calculations for different conditions. b) Upstream and downstream partial pressures. Dashed bars denote inferred values."
+          },
+          {
+            "url": "https://arxiv.org/html/2509.12164v2/Fig4.png",
+            "caption": "a) Parameterized electron density and data. b) Parameterized ion temperature and data. Grey shaded region denotes band of uncertainty on the downstream ion temperature. c) Comparison of measured electron temperature to adiabatic and collisional-adiabatic heating model. Grey band is calculated by considering extreme values of T i T_{i} in the downstream.",
+            "captionLatex": "a) Parameterized electron density and data. b) Parameterized ion temperature and data. Grey shaded region denotes band of uncertainty on the downstream ion temperature. c) Comparison of measured electron temperature to adiabatic and collisional-adiabatic heating model. Grey band is calculated by considering extreme values of $T_{i}$ in the downstream."
+          },
+          {
+            "url": "https://arxiv.org/html/2509.12164v2/Fig5.svg",
+            "caption": "Scatter plot of downstream temperature ratio T e / T i T_{e}/T_{i} vs magnetosonic Mach number M ms \\rm M_{ms} showing heliospheric and astrophysical shock measurements [ 51 , 22 ] together with the results from this work, marked with a red star. Also shown are MHD predictions for different upstream β \\beta , including the case T e ( u ) = T i ( u ) T_{e}^{(u)}=T_{i}^{(u)} (grayscale dotted line), the experimental condition T e ( u ) / T i ( u ) = 7.5 T_{e}^{(u)}/T_{i}^{(u)}=7.5 (dashed black line), and a series of PIC simulations by [ 58 ] (circle markers with solid line), with different upstream β \\beta (grayscale).",
+            "captionLatex": "Scatter plot of downstream temperature ratio $T_{e}/T_{i}$ vs magnetosonic Mach number $\\rm M_{ms}$ showing heliospheric and astrophysical shock measurements [ 51 , 22 ] together with the results from this work, marked with a red star. Also shown are MHD predictions for different upstream $\\beta$ , including the case $T_{e}^{(u)}=T_{i}^{(u)}$ (grayscale dotted line), the experimental condition $T_{e}^{(u)}/T_{i}^{(u)}=7.5$ (dashed black line), and a series of PIC simulations by [ 58 ] (circle markers with solid line), with different upstream $\\beta$ (grayscale)."
+          },
+          {
+            "url": "https://arxiv.org/html/2509.12164v2/SM_fig1.png",
+            "caption": "Example of CCD spectra. (a) Uncorrected EPW spectra. (b) Uncorrected IAW spectra. (c) Calibrated EPW spectra. (d) Calibrated IAW spectra."
+          },
+          {
+            "url": "https://arxiv.org/html/2509.12164v2/SM_fig2.png",
+            "caption": "(a) Example of EPW spectral lineout. (b) Same as panel (a) but with automated background. (c) Background-corrected lineout. (d) Final fit."
+          },
+          {
+            "url": "https://arxiv.org/html/2509.12164v2/SM_fig3.png",
+            "caption": "Downstream partial pressures (left) and inferred downstream ion temperature (right) as function of downstream carbon fraction."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2509.12164v2/Fig1.png",
+        "thumbnailAlt": "Experimental setup and data from experiments with background density n e ( u ) = 5 × 10 18 n_{e}^{(u)}=5\\times 10^{18} cm -3 and magnetic field B ( u ) = 10.5 B^{(u)}=10.5 T. a) 3-D model of experimental setup. Drive laser beams are shown in blue and optical Thomson scattering probe in red. b) Schem"
       },
       {
         "absId": "2510.00997",

@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 41,
     "total": 41,
-    "found": 41
+    "found": 43
   },
   "counts": {
     "new": 12,
@@ -1544,7 +1544,50 @@
           "stat.AP",
           "stat.ML"
         ],
-        "catchupDate": "2026-11-03"
+        "catchupDate": "2026-11-03",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2506.12230v1/Chapter_2_Fig1.svg",
+            "caption": "1: Illustration of deterministic versus random variables. The dashed vertical line represents a true (deterministic) value of some quantity. The blue curve shows the probability distribution of measured values when accounting for uncertainties. Individual red dots represent specific measurements, which scatter around the true value due to various sources of uncertainty. This demonstrates how a fundamentally deterministic quantity becomes a random variable when we consider measurement or other uncertainties."
+          },
+          {
+            "url": "https://arxiv.org/html/2506.12230v1/Chapter_2_Fig2.svg",
+            "caption": "2: Visualization of a standard normal (Gaussian) distribution with mean μ = 0 \\mu=0 and standard deviation σ = 1 \\sigma=1 . The dashed vertical line indicates the mean ( μ \\mu ), which corresponds to the peak of the distribution. The green arrow shows one standard deviation ( σ \\sigma ) from the mean, a key measure of the distribution’s spread. The Gaussian distribution is symmetric around its mean, with approximately 68% of the probability mass falling within one standard deviation of the mean. This distribution naturally emerges when many small, independent effects combine additively, making it ubiquitous in astronomical measurements due to the Central Limit Theorem.",
+            "captionLatex": "2: Visualization of a standard normal (Gaussian) distribution with mean $\\mu=0$ and standard deviation $\\sigma=1$ . The dashed vertical line indicates the mean ( $\\mu$ ), which corresponds to the peak of the distribution. The green arrow shows one standard deviation ( $\\sigma$ ) from the mean, a key measure of the distribution’s spread. The Gaussian distribution is symmetric around its mean, with approximately 68% of the probability mass falling within one standard deviation of the mean. This distribution naturally emerges when many small, independent effects combine additively, making it ubiquitous in astronomical measurements due to the Central Limit Theorem."
+          },
+          {
+            "url": "https://arxiv.org/html/2506.12230v1/Chapter_2_Fig3.svg",
+            "caption": "3: Visualization of a Poisson distribution with mean rate parameter λ = 5 \\lambda=5 . The discrete probability mass function is shown as blue bars, with the mean value indicated by the dashed vertical line. A key property of the Poisson distribution is that its standard deviation equals λ \\sqrt{\\lambda} (shown by the orange arrow), making the distribution relatively more spread out for smaller values of λ \\lambda and more concentrated for larger values. This distribution naturally describes counting processes in astronomy, such as photon arrivals, cosmic ray hits, or galaxy counts in small volumes, where events occur independently at a constant average rate.",
+            "captionLatex": "3: Visualization of a Poisson distribution with mean rate parameter $\\lambda=5$ . The discrete probability mass function is shown as blue bars, with the mean value indicated by the dashed vertical line. A key property of the Poisson distribution is that its standard deviation equals $\\sqrt{\\lambda}$ (shown by the orange arrow), making the distribution relatively more spread out for smaller values of $\\lambda$ and more concentrated for larger values. This distribution naturally describes counting processes in astronomy, such as photon arrivals, cosmic ray hits, or galaxy counts in small volumes, where events occur independently at a constant average rate."
+          },
+          {
+            "url": "https://arxiv.org/html/2506.12230v1/Chapter_2_Fig4.svg",
+            "caption": "4: Illustration of how the Poisson distribution (blue bars) approaches a Gaussian distribution (red line) as the mean rate parameter λ \\lambda increases. For small λ \\lambda (e.g., λ = 1 \\lambda=1 ), the distribution is highly discrete and skewed. As λ \\lambda increases ( λ = 5 , 10 \\lambda=5,10 ), the distribution becomes more symmetric and the discrete nature is less pronounced. By λ = 50 \\lambda=50 , the Poisson distribution is nearly indistinguishable from a Gaussian distribution with the same mean and variance ( σ 2 = λ \\sigma^{2}=\\lambda ). This convergence, a consequence of the Central Limit Theorem, explains why photon counting statistics can often be approximated by Gaussian distributions when count rates are high.",
+            "captionLatex": "4: Illustration of how the Poisson distribution (blue bars) approaches a Gaussian distribution (red line) as the mean rate parameter $\\lambda$ increases. For small $\\lambda$ (e.g., $\\lambda=1$ ), the distribution is highly discrete and skewed. As $\\lambda$ increases ( $\\lambda=5,10$ ), the distribution becomes more symmetric and the discrete nature is less pronounced. By $\\lambda=50$ , the Poisson distribution is nearly indistinguishable from a Gaussian distribution with the same mean and variance ( $\\sigma^{2}=\\lambda$ ). This convergence, a consequence of the Central Limit Theorem, explains why photon counting statistics can often be approximated by Gaussian distributions when count rates are high."
+          },
+          {
+            "url": "https://arxiv.org/html/2506.12230v1/Chapter_2_Fig5.svg",
+            "caption": "5: Visualization of a power law distribution using the Salpeter Initial Mass Function (IMF) as an example. The Initial Mass Function (IMF) describes the distribution of stellar masses at birth—essentially how many stars of each mass are formed in a given population. The distribution follows ξ ⁡ ( M ) ∝ M − α \\xi(M)\\propto M^{-\\alpha} with α = 2.35 \\alpha=2.35 (Salpeter’s value), plotted on logarithmic scales. The vertical dashed lines indicate the physical limits of stellar masses ( M min M_{\\mathrm{min}} and M max M_{\\mathrm{max}} ). This power law behavior emerges from the scale-invariant nature of the star formation process, where the same physical mechanisms operate across many orders of magnitude in mass. The negative slope indicates that lower-mass stars are much more numerous than high-mass stars, with the frequency decreasing by a factor of ∼ \\sim 10 2.35 = 222 10^{2.35}=222 for every factor of 10 increase in mass. The distribution is normalized over the finite mass range, though it appears as a simple straight line in log-log space.",
+            "captionLatex": "5: Visualization of a power law distribution using the Salpeter Initial Mass Function (IMF) as an example. The Initial Mass Function (IMF) describes the distribution of stellar masses at birth—essentially how many stars of each mass are formed in a given population. The distribution follows $\\xi(M)\\propto M^{-\\alpha}$ with $\\alpha=2.35$ (Salpeter’s value), plotted on logarithmic scales. The vertical dashed lines indicate the physical limits of stellar masses ( $M_{\\mathrm{min}}$ and $M_{\\mathrm{max}}$ ). This power law behavior emerges from the scale-invariant nature of the star formation process, where the same physical mechanisms operate across many orders of magnitude in mass. The negative slope indicates that lower-mass stars are much more numerous than high-mass stars, with the frequency decreasing by a factor of $\\sim$ $10^{2.35}=222$ for every factor of 10 increase in mass. The distribution is normalized over the finite mass range, though it appears as a simple straight line in log-log space."
+          },
+          {
+            "url": "https://arxiv.org/html/2506.12230v1/Chapter_2_Fig6.svg",
+            "caption": "6: Illustration of joint and conditional probability distributions using stellar temperature and luminosity. The left panel shows the joint distribution p ⁡ ( T , L ) p(T,L) describing the probability density of finding stars with different combinations of temperature and luminosity. The red plane indicates a slice through the joint distribution at a fixed temperature T = 6000 T=6000 K. The right panel shows the corresponding conditional distribution p ⁡ ( L | T = 6000 ​ K ) p(L|T=6000\\text{K}) , representing the probability distribution of stellar luminosities for stars with temperature T = 6000 T=6000 K.",
+            "captionLatex": "6: Illustration of joint and conditional probability distributions using stellar temperature and luminosity. The left panel shows the joint distribution $p(T,L)$ describing the probability density of finding stars with different combinations of temperature and luminosity. The red plane indicates a slice through the joint distribution at a fixed temperature $T=6000$ K. The right panel shows the corresponding conditional distribution $p(L|T=6000\\text{K})$ , representing the probability distribution of stellar luminosities for stars with temperature $T=6000$ K."
+          },
+          {
+            "url": "https://arxiv.org/html/2506.12230v1/Chapter_2_Fig7.svg",
+            "caption": "7: Visualization of marginalization for a bivariate Gaussian distribution. The central panel shows contours of a joint probability distribution p ⁡ ( x , y ) p(x,y) with positive correlation ( ρ = 0.7 \\rho=0.7 ). The top and right panels show the marginal distributions p ⁡ ( x ) p(x) and p ⁡ ( y ) p(y) respectively, obtained by integrating the joint distribution over the other variable. The green arrows indicate the marginalization process: integrating over y y (vertical arrow) gives the marginal distribution of x x (top panel), while integrating over x x (horizontal arrow) gives the marginal distribution of y y (right panel). This illustrates how marginalization reduces a multivariate distribution to its component distributions by accounting for all possible values of the marginalized variables.",
+            "captionLatex": "7: Visualization of marginalization for a bivariate Gaussian distribution. The central panel shows contours of a joint probability distribution $p(x,y)$ with positive correlation ( $\\rho=0.7$ ). The top and right panels show the marginal distributions $p(x)$ and $p(y)$ respectively, obtained by integrating the joint distribution over the other variable. The green arrows indicate the marginalization process: integrating over $y$ (vertical arrow) gives the marginal distribution of $x$ (top panel), while integrating over $x$ (horizontal arrow) gives the marginal distribution of $y$ (right panel). This illustrates how marginalization reduces a multivariate distribution to its component distributions by accounting for all possible values of the marginalized variables."
+          },
+          {
+            "url": "https://arxiv.org/html/2506.12230v1/Chapter_2_Fig8.svg",
+            "caption": "8: Visualization of dependent versus independent variables. Left panels show a case where the variables x x and y y are independent — note how the conditional distributions p ⁡ ( y | x ) p(y|x) remain identical regardless of the value of x x . This means knowing x x provides no information about y y . Right panels show dependent variables where p ⁡ ( y | x ) p(y|x) changes with different values of x x , demonstrating that knowledge of x x informs our expectations about y y . Top panels show the conditional distributions for two different values of x x (solid blue line: x = 1 x=1 , dashed red line: x = − 1 x=-1 ). Bottom panels show the corresponding joint distributions with vertical lines indicating where the conditional slices were taken.",
+            "captionLatex": "8: Visualization of dependent versus independent variables. Left panels show a case where the variables $x$ and $y$ are independent — note how the conditional distributions $p(y|x)$ remain identical regardless of the value of $x$ . This means knowing $x$ provides no information about $y$ . Right panels show dependent variables where $p(y|x)$ changes with different values of $x$ , demonstrating that knowledge of $x$ informs our expectations about $y$ . Top panels show the conditional distributions for two different values of $x$ (solid blue line: $x=1$ , dashed red line: $x=-1$ ). Bottom panels show the corresponding joint distributions with vertical lines indicating where the conditional slices were taken."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2506.12230v1/Chapter_2_Fig1.svg",
+        "thumbnailAlt": "1: Illustration of deterministic versus random variables. The dashed vertical line represents a true (deterministic) value of some quantity. The blue curve shows the probability distribution of measured values when accounting for uncertainties. Individual red dots represent specific measurements, wh"
       },
       {
         "absId": "2511.19594",
@@ -1987,7 +2030,49 @@
           "astro-ph.GA",
           "astro-ph.IM"
         ],
-        "catchupDate": "2026-11-03"
+        "catchupDate": "2026-11-03",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2502.18577v2/obstms20_epsl0.50_trueP,q,e,i,m1,omega,T0=300.0,0.7,0.4,6.0,1.05,0.52,90.0_wdbs5000,7,45000,50002025-01-13-17-45-31_pctl10.png",
+            "caption": "Result of the prediction of orbital parameters using the MCMC approach. The black dashed lines in each 1d subgraph respectively indicate the position of the 15th, 50th, and 85th percentiles."
+          },
+          {
+            "url": "https://arxiv.org/html/2502.18577v2/DtajrvList_cdf_BS.svg",
+            "caption": "Result of the prediction of orbital parameters using the MCMC approach. The black dashed lines in each 1d subgraph respectively indicate the position of the 15th, 50th, and 85th percentiles."
+          },
+          {
+            "url": "https://arxiv.org/html/2502.18577v2/DtajrvList_binary_cdf_epoch_2,15,30_.svg",
+            "caption": "CDC of D ​ t ​ a ​ j ​ r ​ v ​ L ​ i ​ s ​ t DtajrvList of binary star samples with different epochs.",
+            "captionLatex": "CDC of $DtajrvList$ of binary star samples with different epochs."
+          },
+          {
+            "url": "https://arxiv.org/html/2502.18577v2/DtajrvList_binary_cdf_epsilon_0.1,0.5,1,2,4.svg",
+            "caption": "CDC of D ​ t ​ a ​ j ​ r ​ v ​ L ​ i ​ s ​ t DtajrvList of binary star samples with different ε \\varepsilon .",
+            "captionLatex": "CDC of $DtajrvList$ of binary star samples with different $\\varepsilon$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2502.18577v2/DtajrvList_single_cdf_epsilon_0.1,0.5,1,2,4.svg",
+            "caption": "CDC of D ​ t ​ a ​ j ​ r ​ v ​ L ​ i ​ s ​ t DtajrvList of single star samples with different ε \\varepsilon .",
+            "captionLatex": "CDC of $DtajrvList$ of single star samples with different $\\varepsilon$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2502.18577v2/DtajrvList_cdf_pi_-1.5,-1.0,0.5_.svg",
+            "caption": "The cumulative curves of D ​ t ​ a ​ j ​ r ​ v ​ L ​ i ​ s ​ t DtajrvList with different π \\pi .",
+            "captionLatex": "The cumulative curves of $DtajrvList$ with different $\\pi$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2502.18577v2/DtajrvList_cdf_binaries_diff_pi_kappa_eta.svg",
+            "caption": "The difference of the cumulative distribution curves of D ​ t ​ a ​ j ​ r ​ v ​ L ​ i ​ s ​ t DtajrvList of binary star samples generated with different π , κ \\pi,\\kappa and η \\eta .",
+            "captionLatex": "The difference of the cumulative distribution curves of $DtajrvList$ of binary star samples generated with different $\\pi,\\kappa$ and $\\eta$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2502.18577v2/DtajrvList_cdf_binaries_diff_pi_kappa_eta_fbin.svg",
+            "caption": "The difference of the cumulative distribution curves of D ​ t ​ a ​ j ​ r ​ v ​ L ​ i ​ s ​ t DtajrvList of binary star samples generated with different ( π , κ , η ) (\\pi,\\kappa,\\eta) and f b ​ i ​ n f_{bin} .",
+            "captionLatex": "The difference of the cumulative distribution curves of $DtajrvList$ of binary star samples generated with different $(\\pi,\\kappa,\\eta)$ and $f_{bin}$ ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2502.18577v2/obstms20_epsl0.50_trueP,q,e,i,m1,omega,T0=300.0,0.7,0.4,6.0,1.05,0.52,90.0_wdbs5000,7,45000,50002025-01-13-17-45-31_pctl10.png",
+        "thumbnailAlt": "Result of the prediction of orbital parameters using the MCMC approach. The black dashed lines in each 1d subgraph respectively indicate the position of the 15th, 50th, and 85th percentiles."
       },
       {
         "absId": "2510.11132",

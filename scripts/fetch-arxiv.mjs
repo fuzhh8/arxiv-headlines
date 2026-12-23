@@ -19,6 +19,7 @@ const RETRY_MAX    = 3;     // retries per request
 const RETRY_DELAY  = 5000;  // base delay for API throttling/backoff
 const USER_AGENT   = 'arxiv-headlines-bot/1.0 (https://github.com/fuzhh8/arxiv-headlines)';
 const THUMBNAIL_WORKERS = 2;
+const EARLIER_VERSIONS = 3;  // how far back to look for a version with an HTML page
 const REFRESH_HOURS = 3;     // re-read the current day at most this often
 const FIGURES_VERSION = 2;  // bump when extractFigures() learns new markup
 const thumbnailCache = new Map();
@@ -255,14 +256,37 @@ function extractFirstFigure(html, htmlUrl) {
   };
 }
 
+// A replacement often has no HTML page although an earlier version does. Its
+// figures may have been revised since, but they are the closest ones available.
+async function fetchEarlierFigures(absId) {
+  const page = await (await fetchWithRetry(`https://arxiv.org/abs/${absId}`)).text();
+  const latest = Math.max(1, ...[...page.matchAll(/\[v(\d+)\]/g)].map(match => Number(match[1])));
+  for (let version = latest - 1; version >= Math.max(1, latest - EARLIER_VERSIONS); version--) {
+    const url = `https://arxiv.org/html/${absId}v${version}`;
+    try {
+      const found = extractFirstFigure(await (await fetchWithRetry(url)).text(), url);
+      if (found) return found;
+    } catch (e) {
+      if (!e.permanent) throw e;
+    }
+  }
+  return null;
+}
+
 async function fetchPaperThumbnail(paper) {
-  if (!paper.htmlUrl) return null;
   if (thumbnailCache.has(paper.absId)) return thumbnailCache.get(paper.absId);
 
   const task = (async () => {
     try {
-      const resp = await fetchWithRetry(paper.htmlUrl);
-      return extractFirstFigure(await resp.text(), paper.htmlUrl);
+      if (paper.htmlUrl) {
+        try {
+          const resp = await fetchWithRetry(paper.htmlUrl);
+          return extractFirstFigure(await resp.text(), paper.htmlUrl);
+        } catch (e) {
+          if (!e.permanent) throw e;
+        }
+      }
+      return await fetchEarlierFigures(paper.absId);
     } catch (e) {
       if (!e.permanent) failedFigureIds.add(paper.absId);
       console.warn(`  ⚠ Thumbnail unavailable for ${paper.absId}: ${e.message}`);
@@ -275,7 +299,7 @@ async function fetchPaperThumbnail(paper) {
 }
 
 async function enrichWithThumbnails(papers, options = {}) {
-  const queue = [...papers.values()].filter(paper => paper.htmlUrl);
+  const queue = [...papers.values()];
   const pending = new Map(queue.filter(paper => !paper.figures?.length).map(paper => [paper.absId, paper]));
   let processed = queue.length - pending.size;
   let found = processed;
@@ -315,7 +339,7 @@ async function enrichWithThumbnails(papers, options = {}) {
   await Promise.all(
     Array.from({ length: Math.min(THUMBNAIL_WORKERS, pending.size) }, () => worker())
   );
-  console.log(`  🖼 Thumbnails: ${found}/${queue.length} HTML papers`);
+  console.log(`  🖼 Thumbnails: ${found}/${queue.length} papers`);
   return { processed, total: queue.length, found };
 }
 
@@ -393,7 +417,15 @@ async function fetchCategory(catCode, ymd, options = {}) {
   if (options.includeFigures !== false) {
     figureCounts = await enrichWithThumbnails(metaMap, { onProgress: options.onProgress });
   } else {
-    figureCounts.total = [...metaMap.values()].filter(paper => paper.htmlUrl).length;
+    figureCounts.total = metaMap.size;
+  }
+
+  // Figures already stored are never given up because a later read found none.
+  for (const old of Object.values(options.previous?.papersBySection || {}).flat()) {
+    const paper = metaMap.get(old.absId);
+    if (!paper || paper.figures?.length || !old.figures?.length) continue;
+    Object.assign(paper, { figures: old.figures, thumbnailUrl: old.thumbnailUrl, thumbnailAlt: old.thumbnailAlt });
+    figureCounts.found++;
   }
 
   const papersBySection = { new: [], cross: [], repl: [] };
@@ -733,6 +765,7 @@ async function main() {
 
 export {
   CATEGORIES,
+  enrichWithThumbnails,
   categoryToDir,
   enrichAndStoreCategoryFigures,
   fetchAndStoreCategory,

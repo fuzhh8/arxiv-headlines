@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 16,
     "total": 16,
-    "found": 16
+    "found": 17
   },
   "counts": {
     "new": 2,
@@ -643,7 +643,51 @@
           "astro-ph.HE",
           "hep-ph"
         ],
-        "catchupDate": "2026-11-09"
+        "catchupDate": "2026-11-09",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2605.13983v3/cassini.png",
+            "caption": ": Velocity densities in the v y v_{y} - v z v_{z} plane for single-component ejecta models 1 day after the merger, with densities described by Cassini ovals as in Eq. 1 . Models are shown for increasing values of the shape parameter q q (from left to right) and share the same total ejecta mass, m ej = 0.1 ​ M ⊙ m_{\\rm ej}=0.1\\,{\\rm M}_{\\odot} , and mass-weighted averaged ejecta velocity, v ej = 0.2 ​ c v_{\\rm ej}=0.2\\,c . The models are symmetric about the z z axis and the merger plane is defined by the x x - y y plane.",
+            "captionLatex": ": Velocity densities in the $v_{y}$ - $v_{z}$ plane for single-component ejecta models 1 day after the merger, with densities described by Cassini ovals as in Eq. 1 . Models are shown for increasing values of the shape parameter $q$ (from left to right) and share the same total ejecta mass, $m_{\\rm ej}=0.1\\,{\\rm M}_{\\odot}$ , and mass-weighted averaged ejecta velocity, $v_{\\rm ej}=0.2\\,c$ . The models are symmetric about the $z$ axis and the merger plane is defined by the $x$ - $y$ plane."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.13983v3/BO_points_3x3_corner_lines_grayscale_R43_fs15.png",
+            "caption": ": Physical parameters (mass, m ej m_{\\rm ej} ; electron fraction, Y e Y_{\\rm e} ; velocity, v ej v_{\\rm ej} ; and shape, q q ) of points added to the training set as a function of optimization iteration. Wind ejecta points ( m ej ≥ 0.02 ​ M ⊙ m_{\\rm ej}\\geq 0.02\\,{\\rm M}_{\\odot} ) are shown as dots, and dynamical ejecta points ( m ej < 0.02 ​ M ⊙ m_{\\rm ej}<0.02\\,{\\rm M}_{\\odot} ) are shown as crosses. The original training grid is shown as lines.",
+            "captionLatex": ": Physical parameters (mass, $m_{\\rm ej}$ ; electron fraction, $Y_{\\rm e}$ ; velocity, $v_{\\rm ej}$ ; and shape, $q$ ) of points added to the training set as a function of optimization iteration. Wind ejecta points ( $m_{\\rm ej}\\geq 0.02\\,{\\rm M}_{\\odot}$ ) are shown as dots, and dynamical ejecta points ( $m_{\\rm ej}"
+          },
+          {
+            "url": "https://arxiv.org/html/2605.13983v3/8x4_highmass_grizy_lvr_hist_predicted_normal_annotated.png",
+            "caption": ": Logarithm of the ratio of emulator-to-data uncertainty in flux, sorted by wavelength (left to right) and binned time (bottom to top). Values > 0 >0 indicate that emulator error dominates the likelihood, while values < 0 <0 indicate that observational uncertainty dominates. Predicted emulator error for BEO models with m ej > 0.02 ​ M ⊙ m_{\\rm ej}>0.02\\,{\\rm M}_{\\odot} for grid-only model (grey) and grid+BEO (purple). Light vertical dashed lines indicate log 10 ⁡ ( σ model / σ data ) = − 1 \\log_{10}(\\sigma_{\\rm{model}}/\\sigma_{\\rm{data}})=-1 and 1 1 and the heavy dashed line shows log 10 ⁡ ( σ model / σ data ) = 0 \\log_{10}(\\sigma_{\\rm{model}}/\\sigma_{\\rm{data}})=0 or equivalently σ model = σ data \\sigma_{\\rm{model}}=\\sigma_{\\rm{data}} . The distributions contain 62 BEO parameter sets, each of which is evaluated at 13 viewing angles. The number of data points differs between panels because the AT2017gfo observations are not uniform in time or wavelength. We therefore show density-normalized histograms using 20 bins in each panel. The median improvement is indicated.",
+            "captionLatex": ": Logarithm of the ratio of emulator-to-data uncertainty in flux, sorted by wavelength (left to right) and binned time (bottom to top). Values $>0$ indicate that emulator error dominates the likelihood, while values $ 0.02\\,{\\rm M}_{\\odot}$ for grid-only model (grey) and grid+BEO (purple). Light vertical dashed lines indicate $\\log_{10}(\\sigma_{\\rm{model}}/\\sigma_{\\rm{data}})=-1$ and $1$ and the heavy dashed line shows $\\log_{10}(\\sigma_{\\rm{model}}/\\sigma_{\\rm{data}})=0$ or equivalently $\\sigma_{\\rm{model}}=\\sigma_{\\rm{data}}$ . The distributions contain 62 BEO parameter sets, each of which is evaluated at 13 viewing angles. The number of data points differs between panels because the AT2017gfo observations are not uniform in time or wavelength. We therefore show density-normalized histograms using 20 bins in each panel. The median improvement is indicated."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.13983v3/8x4_validation_histograms_residuals_normal_complete_annot.png",
+            "caption": ": Distribution of the ratio of empirical-to-predicted emulator error, ( f pred − f true ) / σ model (f_{\\mathrm{pred}}-f_{\\mathrm{true}})/\\sigma_{\\mathrm{model}} for the points in Fig. 3 where f true f_{\\mathrm{true}} is the true value, f pred f_{\\mathrm{pred}} is the GP prediction, and σ model = Var ⁡ ( f pred ) \\sigma_{\\mathrm{model}}=\\sqrt{\\mathrm{Var}(f_{\\mathrm{pred}})} . Values are binned by wavelength (left to right) and observation time (bottom to top). Grey: grid-only model; purple: grid+BEO model. Numbers beside each histogram indicate the percentage of values with ( f pred − f true ) / σ model < − 10 (f_{\\mathrm{pred}}-f_{\\mathrm{true}})/\\sigma_{\\mathrm{model}}<-10 . Light vertical dashed lines indicate ( f pred − f true ) / σ model = − 1 , 1 (f_{\\rm{pred}}-f_{\\rm{true}})/\\sigma_{\\rm{model}}=-1,1 and the heavy dashed line shows ( f pred − f true ) / σ model = 0 (f_{\\rm{pred}}-f_{\\rm{true}})/\\sigma_{\\rm{model}}=0 . The distributions contain 62 BEO parameter sets, each of which is evaluated at 13 viewing angles. The number of data points differs between panels because the AT2017gfo observations are not uniform in time or wavelength. We therefore show density-normalized histograms using 20 bins in each panel.",
+            "captionLatex": ": Distribution of the ratio of empirical-to-predicted emulator error, $(f_{\\mathrm{pred}}-f_{\\mathrm{true}})/\\sigma_{\\mathrm{model}}$ for the points in Fig. 3 where $f_{\\mathrm{true}}$ is the true value, $f_{\\mathrm{pred}}$ is the GP prediction, and $\\sigma_{\\mathrm{model}}=\\sqrt{\\mathrm{Var}(f_{\\mathrm{pred}})}$ . Values are binned by wavelength (left to right) and observation time (bottom to top). Grey: grid-only model; purple: grid+BEO model. Numbers beside each histogram indicate the percentage of values with $(f_{\\mathrm{pred}}-f_{\\mathrm{true}})/\\sigma_{\\mathrm{model}}"
+          },
+          {
+            "url": "https://arxiv.org/html/2605.13983v3/25Band_LOO_KDE_with_normal_fs15.png",
+            "caption": ": Ratio of empirical error, defined as the difference between predicted flux f pred f_{\\mathrm{pred}} and true flux f true f_{\\mathrm{true}} , to predicted uncertainty, σ model = Var ⁡ ( f pred ) \\sigma_{\\mathrm{model}}=\\sqrt{\\mathrm{Var}(f_{\\mathrm{pred}})} for all bands in the emulator. The red curve shows a unit normal distribution for comparison, and the shaded bands show the 1 , 2 , 1,2, and 3 ​ σ 3\\,\\sigma intervals.",
+            "captionLatex": ": Ratio of empirical error, defined as the difference between predicted flux $f_{\\mathrm{pred}}$ and true flux $f_{\\mathrm{true}}$ , to predicted uncertainty, $\\sigma_{\\mathrm{model}}=\\sqrt{\\mathrm{Var}(f_{\\mathrm{pred}})}$ for all bands in the emulator. The red curve shows a unit normal distribution for comparison, and the shaded bands show the $1,2,$ and $3\\,\\sigma$ intervals."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.13983v3/3band_anpe_sampling_distribution_R43_10K_fs15_t246.png",
+            "caption": ": Sampling distribution (blue histogram) around t o ​ b ​ s ≃ 2.5 t_{obs}\\simeq 2.5 d in the u , g , and H bands. The model uncertainty (red) and the total uncertainty (blue) are shown as Gaussian distributions with mean equal to the empirical mean of the sampling distribution and variance equal to σ m 2 \\sigma^{2}_{m} and σ tot 2 = σ m 2 + σ d 2 \\sigma^{2}_{\\text{tot}}=\\sigma^{2}_{m}+\\sigma^{2}_{d} , respectively.",
+            "captionLatex": ": Sampling distribution (blue histogram) around $t_{obs}\\simeq 2.5$ d in the u , g , and H bands. The model uncertainty (red) and the total uncertainty (blue) are shown as Gaussian distributions with mean equal to the empirical mean of the sampling distribution and variance equal to $\\sigma^{2}_{m}$ and $\\sigma^{2}_{\\text{tot}}=\\sigma^{2}_{m}+\\sigma^{2}_{d}$ , respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.13983v3/total_mass_posterior_compare_bias_2row_fs15.png",
+            "caption": ": Posterior bias assessment for the kilonova total mass. Each row shows results from 1,000 independent synthetic datasets with known injected parameters. Top row: Parameters for synthetic datasets are randomly drawn from the SBI posterior for AT2017gfo. Bottom row: Parameters for synthetic datasets are fixed to the median posterior values from AT2017gfo. Left: kernel density estimations of posterior predictions for 25 random synthetic data sets. Center: distribution of 1,000 MAP values ( M tot MAP M_{\\rm tot}^{\\rm MAP} ) recovered from synthetic datasets. Right: distribution of normalized bias ( M tot MAP − M tot true ) / σ post (M_{\\rm tot}^{\\rm MAP}-M_{\\rm tot}^{\\rm true})/\\sigma_{\\rm post} . Vertical dashed blue lines show the true (injected) parameter value; black lines show the distribution mean.",
+            "captionLatex": ": Posterior bias assessment for the kilonova total mass. Each row shows results from 1,000 independent synthetic datasets with known injected parameters. Top row: Parameters for synthetic datasets are randomly drawn from the SBI posterior for AT2017gfo. Bottom row: Parameters for synthetic datasets are fixed to the median posterior values from AT2017gfo. Left: kernel density estimations of posterior predictions for 25 random synthetic data sets. Center: distribution of 1,000 MAP values ( $M_{\\rm tot}^{\\rm MAP}$ ) recovered from synthetic datasets. Right: distribution of normalized bias $(M_{\\rm tot}^{\\rm MAP}-M_{\\rm tot}^{\\rm true})/\\sigma_{\\rm post}$ . Vertical dashed blue lines show the true (injected) parameter value; black lines show the distribution mean."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.13983v3/cornerplot_simulated_at2017gfo_efinal_all_fs15_purple_gray_w_inj_vals.png",
+            "caption": ": Posterior distributions from a simulation recovery using an MCMC sampler (purple) and the ANPE (grey). The true parameter values are shown in red. Titles report the median and the 16th and 84th percentiles of each posterior. Contours indicate the 1 σ \\sigma and 2 σ \\sigma credible regions. The true injected parameter values are written in red.",
+            "captionLatex": ": Posterior distributions from a simulation recovery using an MCMC sampler (purple) and the ANPE (grey). The true parameter values are shown in red. Titles report the median and the 16th and 84th percentiles of each posterior. Contours indicate the 1 $\\sigma$ and 2 $\\sigma$ credible regions. The true injected parameter values are written in red."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2605.13983v3/cassini.png",
+        "thumbnailAlt": ": Velocity densities in the v y v_{y} - v z v_{z} plane for single-component ejecta models 1 day after the merger, with densities described by Cassini ovals as in Eq. 1 . Models are shown for increasing values of the shape parameter q q (from left to right) and share the same total ejecta mass, m ej"
       },
       {
         "absId": "2608.10302",

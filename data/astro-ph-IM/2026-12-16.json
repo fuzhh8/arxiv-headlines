@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 33,
     "total": 33,
-    "found": 33
+    "found": 34
   },
   "counts": {
     "new": 14,
@@ -1768,7 +1768,46 @@
           "astro-ph.EP",
           "astro-ph.IM"
         ],
-        "catchupDate": "2026-12-16"
+        "catchupDate": "2026-12-16",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.24882v1/scheme_cnn.svg",
+            "caption": "An overview of the architecture of the CNN used in this work for transit parameter estimation. The network passes input LC through a four-layer 1D convolutional network. For depth, we use average pooling, while for duration, we concatenate average and standard deviation pooling. For mid-transit time, the feature map passes directly to a SoftArgmax head. For each parameter, the network predicts μ \\mu and the log-uncertainty log ⁡ σ \\log{\\sigma} .",
+            "captionLatex": "An overview of the architecture of the CNN used in this work for transit parameter estimation. The network passes input LC through a four-layer 1D convolutional network. For depth, we use average pooling, while for duration, we concatenate average and standard deviation pooling. For mid-transit time, the feature map passes directly to a SoftArgmax head. For each parameter, the network predicts $\\mu$ and the log-uncertainty $\\log{\\sigma}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24882v1/figures_nn_ls/comparison_snr_stellar_combined.png",
+            "caption": "Epoch failure rate on the simulated data as a function of white-noise SNR (left) and stellar variability amplitude σ ⋆ \\sigma_{\\star} (right) for the CNN and the Trapezoidal-LS baseline.",
+            "captionLatex": "Epoch failure rate on the simulated data as a function of white-noise SNR (left) and stellar variability amplitude $\\sigma_{\\star}$ (right) for the CNN and the Trapezoidal-LS baseline."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24882v1/figures_nn_ls/depth_pred_vs_true.png",
+            "caption": "Comparison between predicted and true transit depth for confirmed TESS planets, obtained with the CNN and the Trapezoidal-LS baseline. The dashed line indicates the one-to-one relation."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24882v1/figures_nn_ls/dur_pred_vs_true.png",
+            "caption": "Comparison between predicted and true transit duration for confirmed TESS planets, obtained with the CNN and the Trapezoidal-LS baseline. The dashed line indicates the one-to-one relation. Points saturating at the grid boundaries in the baseline correspond to catastrophic failures where the fit converges on stellar variability features rather than the true transit."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24882v1/figures_nn_ls/result_confirmed_planet.png",
+            "caption": "Comparison of CNN and Trapezoidal-LS predictions for three confirmed TESS planets. Left column: CNN predictions with 1 ​ σ 1\\sigma uncertainties. Right column: Trapezoidal-LS baseline predictions. In each panel, solid vertical lines mark the true mid-transit time, dot-dashed lines the predicted mid-transit time, and dotted lines the predicted transit edges. Predicted depth and duration, together with the true values, are annotated above each panel.",
+            "captionLatex": "Comparison of CNN and Trapezoidal-LS predictions for three confirmed TESS planets. Left column: CNN predictions with $1\\sigma$ uncertainties. Right column: Trapezoidal-LS baseline predictions. In each panel, solid vertical lines mark the true mid-transit time, dot-dashed lines the predicted mid-transit time, and dotted lines the predicted transit edges. Predicted depth and duration, together with the true values, are annotated above each panel."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24882v1/figures_candidates/radius_histogram.png",
+            "caption": "Distribution of our candidate radii, measured in Jupiter radii."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24882v1/figures_candidates/stellar_radius_vs_planet_radius.png",
+            "caption": "Distribution of stellar radius and candidate radius for our candidates and for confirmed planets from ExoFOP-TESS."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24882v1/figures_candidates/tessmag_vs_depth.png",
+            "caption": "Distribution of TESS magnitude and transit depth for our candidates and for confirmed planets from ExoFOP-TESS."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.24882v1/scheme_cnn.svg",
+        "thumbnailAlt": "An overview of the architecture of the CNN used in this work for transit parameter estimation. The network passes input LC through a four-layer 1D convolutional network. For depth, we use average pooling, while for duration, we concatenate average and standard deviation pooling. For mid-transit time"
       },
       {
         "absId": "2611.15350",
