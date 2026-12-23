@@ -24,7 +24,10 @@ previews and the full figure gallery.
 Papers are shown as a wall of figures; opening one slides its figures, abstract
 and links in beside the wall, and papers already opened are dimmed. The interface
 also includes sorting/filtering, Read later/Read/Favorites views, a light and a
-dark appearance, and direct arXiv, PDF, and NASA ADS links. Paper lists are
+dark appearance, and direct arXiv, PDF, and NASA ADS links. Telescopes, the kind of
+work, and public code or data are read automatically from titles and abstracts
+and can be filtered. A search for a topic or author can be followed; follows
+are matched on whole words and full names, and their papers are listed first. Paper lists are
 paginated (96 per page by default, configurable to 48 or 192) so week-long feeds
 do not render thousands of figures and MathJax expressions at once. Custom date ranges are limited to the three
 calendar months ending on the selected date, and the control shows its earliest

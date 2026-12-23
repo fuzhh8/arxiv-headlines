@@ -2,7 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#d5d6d2" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101213" />
   <title>arXiv Headlines</title>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <!-- Loaded without blocking: the page must not wait where Google Fonts is slow. -->
@@ -28,20 +30,21 @@
       --table: light-dark(#d5d6d2, #101213); --paper: light-dark(#fff, #1f2224);
       --ink: light-dark(#16181a, #eceeed); --muted: light-dark(#53595e, #a3aaae);
       --line: light-dark(#dcdcd8, #363b3e); --soft: light-dark(#ececea, #2d3235);
-      --hit: light-dark(#ffe27a, #6d5600);
+      --hit: #ffdf6b;
       --display: "Archivo", "Arial Narrow", "Segoe UI", system-ui, sans-serif;
       --gutter: clamp(16px, 2.4vw, 36px);
     }
     :root[data-theme="light"] { color-scheme: light; }
     :root[data-theme="dark"] { color-scheme: dark; }
     [hidden] { display: none !important; }
-    .narrow-only { display: none; }
+    .narrow-only, .icon, .sheet-head, .sheet-done, .more-toggle { display: none; }
+    .icon { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
     body { background: var(--table); color: var(--ink); font: 16px/1.5 "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
     button, input, select { font: inherit; color: inherit; }
     button { cursor: pointer; border: 0; background: none; }
     button:disabled { opacity: .35; cursor: default; }
     a { color: inherit; text-underline-offset: 3px; }
-    mark { background: var(--hit); color: inherit; }
+    mark { background: var(--hit); color: #17181a; }
     mjx-container svg { max-width: 100%; }
     :focus-visible { outline: 3px solid light-dark(#1f5fd0, #8db4ff); outline-offset: 2px; }
 
@@ -56,26 +59,38 @@
     .day-step input { padding: 0 14px; border: 0; font-size: 15px; }
     .tools { display: flex; align-items: center; gap: 8px; position: relative; flex: 0 1 560px; margin-left: auto; align-self: flex-end; }
     .search-wrap { flex: 1; position: relative; }
-    .search-wrap input { width: 100%; height: 44px; padding: 0 78px 0 16px; border: 0; border-radius: 22px; background: var(--paper); }
-    .search-clear, .search-help { position: absolute; top: 4px; width: 36px; height: 36px; border-radius: 50%; }
-    .search-clear { right: 38px; visibility: hidden; } .search-clear.visible { visibility: visible; }
-    .search-help { right: 5px; color: var(--muted); font-weight: 700; }
+    .search-wrap input { width: 100%; height: 44px; padding: 0 44px 0 16px; border: 0; border-radius: 22px; background: var(--paper); }
+    .search-clear { position: absolute; top: 4px; width: 36px; height: 36px; border-radius: 50%; }
+    .search-clear { right: 5px; visibility: hidden; } .search-clear.visible { visibility: visible; }
     .tool-button { height: 44px; padding: 0 16px; border-radius: 22px; background: var(--paper); font-weight: 600; font-size: 15px; white-space: nowrap; }
     .filter-count:not(:empty) { display: inline-block; min-width: 20px; border-radius: 10px; background: var(--ink); color: var(--paper); font-size: 13px; margin-left: 4px; }
-    .settings-panel, .filter-panel, .search-help-panel {
+    .settings-panel, .filter-panel {
       position: absolute; top: calc(100% + 8px); right: 0; z-index: 40; width: min(400px, calc(100vw - 32px));
       max-height: min(75vh, 640px); overflow-y: auto; padding: 18px; background: var(--paper); border-radius: 6px; box-shadow: 0 12px 40px #0005;
     }
-    .search-help-panel p { margin-top: 8px; font-size: 14px; } .search-help-panel code { background: var(--soft); padding: 1px 5px; }
+    .field-title { margin-bottom: 7px; font-size: 14px; font-weight: 700; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .chip { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 13px; border-radius: 18px; background: var(--soft); font-size: 14px; font-weight: 500; }
+    .chip small { font-size: 12px; color: var(--muted); } .chip.empty { opacity: .5; }
+    .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); font-weight: 600; } .chip[aria-pressed="true"] small { color: inherit; opacity: .8; }
+    .chip.more { background: none; padding: 0 6px; text-decoration: underline; text-underline-offset: 3px; }
+    .filter-note { margin: -4px 0 16px; color: var(--muted); font-size: 13px; } .filter-action:disabled { opacity: .45; cursor: default; }
+    .sync-box { margin: 4px 0 14px; padding: 14px; border: 1px solid var(--line); border-radius: 10px; } .sync-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+    .sync-badge { padding: 2px 10px; border-radius: 12px; background: var(--soft); font-size: 13px; font-weight: 600; } .sync-badge.on { background: light-dark(#d9efdf, #1d4a2c); color: light-dark(#14552a, #c4f0d1); } .sync-badge.problem { background: light-dark(#fbe0e3, #5a1f29); color: light-dark(#8f1023, #ffd3d8); }
+    .sync-code { width: 100%; height: 42px; margin-bottom: 10px; padding: 0 10px; border: 0; border-radius: 6px; background: var(--soft); font: 14px ui-monospace, Consolas, monospace; text-overflow: ellipsis; }
+    #syncJoin { margin-top: 14px; }
+    .settings-more { border-top: 1px solid var(--line); font-size: 14px; } .settings-more summary { padding: 13px 0; font-weight: 700; cursor: pointer; } .settings-more p { margin-bottom: 8px; } .settings-more ul { margin: 0 0 14px; padding: 0; list-style: none; } .settings-more li { margin-bottom: 7px; } .settings-more code { padding: 1px 5px; background: var(--soft); }
+    .settings-contact { padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+    .follow-chip.filter-chip { background: var(--paper); color: var(--ink); border: 1px solid var(--line); }
     .field { display: block; margin-bottom: 14px; font-size: 14px; font-weight: 600; }
     .field input, .field select, .custom-start-wrap input { display: block; width: 100%; height: 42px; margin-top: 5px; padding: 0 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--paper); font-size: 16px; font-weight: 400; }
     .segments { display: flex; gap: 4px; margin: 5px 0 14px; padding: 4px; border-radius: 8px; background: var(--soft); }
     .segments button { flex: 1; min-height: 36px; border-radius: 5px; font-size: 14px; font-weight: 600; }
     .segments button.active { background: var(--ink); color: var(--paper); }
     .custom-start-wrap { display: block; margin-bottom: 14px; font-size: 14px; font-weight: 600; } .custom-range-hint { color: var(--muted); font-weight: 400; }
-    .settings-heading { font-size: 16px; font-weight: 700; margin: 8px 0 4px; } .settings-note { color: var(--muted); font-size: 14px; margin-bottom: 8px; }
-    .settings-actions { display: flex; gap: 8px; } .settings-actions button, .filter-action { min-height: 42px; padding: 0 14px; border-radius: 21px; background: var(--soft); font-weight: 600; font-size: 14px; }
-    .settings-status { font-size: 14px; margin: 8px 0; } .settings-status.error, .settings-status.is-error { color: light-dark(#b3142c, #ff96a3); }
+    .settings-note { color: var(--muted); font-size: 14px; margin-bottom: 10px; }
+    .settings-actions { display: flex; flex-wrap: wrap; gap: 8px; } .settings-actions button, .filter-action { min-height: 42px; padding: 0 14px; border-radius: 21px; background: var(--soft); font-weight: 600; font-size: 14px; } .settings-actions .primary { background: var(--ink); color: var(--paper); }
+    .settings-status { font-size: 14px; } .settings-status:not(:empty) { margin-top: 10px; } .settings-status.error, .settings-status.is-error { color: light-dark(#b3142c, #ff96a3); }
 
     /* Subjects, lists and progress stay in reach while scrolling */
     .nav-row { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 8px 20px; padding: 8px var(--gutter); background: var(--table); }
@@ -89,6 +104,20 @@
     .progress-strip button { height: 40px; padding: 0 16px; border-radius: 20px; background: var(--ink); color: var(--paper); font-weight: 600; }
     .progress-strip-track { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: light-dark(#bfc0bb, #2b2f32); }
     .progress-strip-track i { display: block; height: 100%; background: var(--ink); transition: width .3s; }
+
+    /* Followed topics and authors */
+    .follow-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 14px var(--gutter) 0; }
+    .follow-list { display: contents; }
+    .follow-chip { display: inline-flex; align-items: center; gap: 7px; height: 38px; padding-left: 14px; border-radius: 19px; background: var(--ink); color: var(--paper); font-size: 14px; font-weight: 600; max-width: 100%; }
+    .follow-chip small { font-size: 13px; font-weight: 400; opacity: .8; } .follow-chip button { flex: none; width: 34px; height: 38px; font-size: 12px; }
+    .follow-search { min-height: 38px; max-width: 100%; padding: 0 16px; border: 2px solid var(--ink); border-radius: 19px; font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+    .paper-facts { margin-top: 6px; font-size: 13px; line-height: 1.4; opacity: .8; }
+    .paper-follow { display: inline-block; margin-top: 8px; padding: 2px 9px; border-radius: 4px; background: var(--ink); color: var(--paper); font-size: 13px; font-weight: 600; }
+    .author { text-align: left; border-radius: 3px; } .author:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .author[aria-pressed="true"] { padding: 0 7px; background: var(--ink); color: var(--paper); font-weight: 600; }
+
+    .search-notice { margin: 4px 0 -4px; color: var(--muted); font-size: 15px; }
+    .text-button { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; min-height: 32px; }
 
     /* The wall */
     #content { padding: 10px var(--gutter) 100px; min-height: 70vh; }
@@ -117,7 +146,14 @@
     .card-actions { position: absolute; top: 8px; right: 8px; display: flex; gap: 5px; opacity: 0; transition: opacity .12s; }
     .paper-card:is(:hover, :focus-within) .card-actions { opacity: 1; }
     .icon-btn { height: 36px; min-width: 36px; padding: 0 12px; border-radius: 18px; background: #16181a; color: #fff; font-size: 13px; font-weight: 600; } .icon-btn.active { background: #fff; color: #16181a; box-shadow: 0 0 0 2px #16181a; }
-    @media (hover: none) { .card-actions { display: none; } .paper-card:hover { transform: none; } }
+    /* Touch: no hover, so one bookmark stays visible on every tile */
+    @media (hover: none) {
+      .paper-card:hover { transform: none; box-shadow: 0 1px 2px #0003; }
+      .card-actions { top: auto; right: 0; bottom: 0; opacity: 1; } .card-actions .icon-btn:not(:first-child), .icon-btn span { display: none; }
+      .card-actions .icon-btn, .card-actions .icon-btn.active { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; background: none; box-shadow: none; color: inherit; }
+      .icon-btn .icon { display: block; width: 21px; height: 21px; } .icon-btn.active .icon { fill: currentColor; }
+      .paper-copy > :last-child { padding-right: 34px; }
+    }
 
     .info, .status, .error, .search-no-results, .fav-empty { padding: 14px 18px; margin-bottom: 14px; background: var(--paper); max-width: 760px; }
     .status, .info { font-size: 15px; } .error { border: 2px solid #c21f3a; }
@@ -138,14 +174,42 @@
     .quickview-caption { margin-top: 8px; font-size: 13px; color: var(--muted); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
     .quickview-thumbs { display: flex; gap: 8px; overflow-x: auto; margin-top: 12px; padding: 3px; } .quickview-thumbs button { flex: 0 0 76px; height: 58px; background: #fff; border: 1px solid var(--line); } .quickview-thumbs button[aria-pressed="true"] { outline: 3px solid var(--ct); outline-offset: -1px; } .quickview-thumbs img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .preview-title { font: 700 clamp(25px, 3vw, 34px)/1.1 var(--display); font-stretch: 84%; margin: 20px 0 10px; text-wrap: balance; }
+    .preview-facts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+    .preview-facts button { min-height: 32px; padding: 0 12px; border-radius: 16px; background: color-mix(in srgb, var(--ink) 9%, transparent); color: var(--ink); font-size: 14px; font-weight: 600; }
+    .filter-note { margin: 0 0 14px; color: var(--muted); font-size: 13px; line-height: 1.4; }
     .preview-meta { font-size: 14px; color: var(--muted); } .preview-meta b { color: var(--ct); }
     .preview-abstract { margin-top: 18px; font-size: 17px; line-height: 1.66; } .preview-abstract strong { font-weight: 600; color: var(--ct); }
     .paper-quickview-links { display: flex; gap: 20px; margin-top: 20px; font-weight: 600; }
     .paper-quickview-foot { display: flex; align-items: center; gap: 8px; padding: 12px clamp(12px, 4vw, 34px) max(12px, env(safe-area-inset-bottom)); border-top: 1px solid var(--line); }
-    .paper-quickview-foot > div { display: flex; gap: 8px; flex: 1; } .paper-quickview-foot button { height: 46px; padding: 0 16px; border-radius: 23px; background: var(--soft); font-weight: 600; font-size: 15px; white-space: nowrap; }
+    .paper-quickview-foot > div { display: flex; gap: 8px; flex: 1; } .paper-quickview-foot button { flex: none; height: 46px; padding: 0 16px; border-radius: 23px; background: var(--soft); font-weight: 600; font-size: 15px; white-space: nowrap; }
     .paper-quickview-foot button.active { background: var(--c); color: #fff; } #quickNext { background: var(--ink); color: var(--paper); }
     .key-hint { margin-left: 6px; opacity: .6; font-size: 12px; font-weight: 400; }
     .briefing-done { padding: 12vh 0; } .briefing-done h2 { font: 750 40px/1.05 var(--display); font-stretch: 80%; margin-bottom: 12px; } .briefing-done button { height: 46px; padding: 0 24px; margin-top: 20px; border-radius: 23px; background: var(--ink); color: var(--paper); font-weight: 600; }
+
+    /* Without a figure, the title on the subject colour takes its place */
+    .paper-quickview-dialog.no-figure .quickview-media { background: var(--c); color: #fff; padding: 22px; margin-bottom: 16px; }
+    .no-figure .preview-title { margin: 0; }
+
+    /* On a computer the paper fills the screen: figures left, text right */
+    @media (min-width: 900px), (orientation: landscape) and (min-width: 640px) and (max-height: 520px) {
+      .paper-quickview-dialog { width: 100%; display: grid; grid-template: auto minmax(0, 1fr) auto / minmax(0, 1.55fr) minmax(400px, 1fr); }
+      .paper-quickview-head { grid-area: 1 / 2; } .paper-quickview-foot { grid-area: 3 / 2; }
+      .paper-quickview-body { display: contents; }
+      .quickview-media { grid-area: 1 / 1 / -1 / 2; display: flex; flex-direction: column; padding: 24px; background: var(--table); overflow: hidden; }
+      .quickview-figure { flex: 1 1 0; min-height: 0; padding: 18px; border: 0; }
+      .quickview-figure img { height: 100%; }
+      .quickview-caption { flex: none; margin-top: 14px; font-size: 15px; }
+      .quickview-thumbs { flex: none; } .quickview-thumbs button { flex-basis: 96px; height: 72px; }
+      .quickview-text { grid-area: 2 / 2; overflow-y: auto; overscroll-behavior: contain; overflow-anchor: none; padding: 0 34px 32px; }
+      .quickview-text .preview-title { margin-top: 8px; }
+      .paper-quickview-dialog.no-figure .quickview-media { justify-content: center; padding: 6vw; margin: 0; }
+      .no-figure .preview-title { font-size: clamp(38px, 4.4vw, 76px); line-height: 1.03; }
+      .paper-quickview-dialog.is-done { grid-template-columns: minmax(0, 1fr) auto; }
+      .briefing-done { grid-area: 1 / 1 / -1 / -1; align-self: center; justify-self: center; padding: 24px; }
+      .is-done .paper-quickview-head { z-index: 1; align-self: start; }
+    }
+    @media (min-width: 900px) and (max-width: 1399px) { .paper-quickview-foot { padding-inline: 20px; } .paper-quickview-foot button { padding: 0 13px; } .key-hint { display: none; } }
+    @media (min-width: 1500px) { .preview-abstract { font-size: 19px; } .preview-meta { font-size: 16px; } .quickview-text .preview-title { font-size: 40px; } }
 
     /* Figure gallery */
     .figure-modal { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 22px; background: #0c0d0eeb; color: #fff; }
@@ -164,23 +228,76 @@
       .nav-row { flex-wrap: wrap; } .nav-row .category-tabs:first-child { flex: 1 1 100%; }
     }
     @media (max-width: 760px) {
+      :root { --bar: calc(58px + env(safe-area-inset-bottom)); }
       .wide-only { display: none; } .narrow-only { display: inline; }
-      .header { padding-top: 12px; gap: 10px; } .dayline { flex-basis: 100%; justify-content: space-between; } .brand { font-size: 14px; }
-      .day-step input { width: 44px; padding: 0 11px; color: transparent; } .day-step input::-webkit-calendar-picker-indicator { margin: 0; }
-      .tools { flex: 1 1 100%; } .tool-button { padding: 0 13px; }
-      .nav-row { gap: 6px 8px; } .saved-tabs { flex: 1 1 0; } .saved-tabs .category-tab { padding: 0 8px; font-size: 13px; }
-      .progress-strip { gap: 8px; } .progress-strip button { padding: 0 13px; } .progress-strip-text { font-size: 13px; }
-      .wall, .wall-col { gap: 9px; } .paper-visual { padding: 6px 6px 2px; } .paper-copy { padding: 8px 10px 11px; } .paper-title { font-size: 15px; } .paper-byline { font-size: 12px; }
-      .no-figure .paper-copy { padding: 12px; } .no-figure .paper-title { font-size: 17px; } .paper-key { display: none; }
-      .quickview-figure img { height: 32vh; } .key-hint { display: none; } .paper-quickview-foot, .paper-quickview-foot > div { gap: 6px; } .paper-quickview-foot button { padding: 0 12px; font-size: 14px; }
+      .header { padding-top: max(10px, env(safe-area-inset-top)); padding-bottom: 6px; gap: 10px; } .dayline { flex-basis: 100%; justify-content: space-between; gap: 0 8px; } .brand { font-size: 13px; }
+      .day-step { gap: 4px; } .day-step button, .day-step input { width: 44px; height: 44px; border-radius: 22px; }
+      .day-step input { padding: 0 11px; color: transparent; } .day-step input::-webkit-calendar-picker-indicator { margin: 0; }
+      .in-saved .day-step { display: none; }
+      .tools { flex: 1 1 100%; } .tool-button { position: relative; display: grid; place-items: center; width: 44px; padding: 0; } .tool-button .icon { display: block; }
+      .tool-button .filter-count { position: absolute; margin: 0; } .filter-count:not(:empty) { top: -4px; right: -4px; min-width: 20px; height: 20px; margin: 0; line-height: 20px; box-shadow: 0 0 0 2px var(--table); }
+      .search-wrap input { padding-right: 46px; } .search-clear { top: 0; right: 0; width: 44px; height: 44px; }
+
+      /* Subjects stay on top, everything else moves within reach of the thumb */
+      .nav-row { padding-block: 6px; } .category-tab { height: 44px; border-radius: 22px; padding: 0 16px; font-size: 15px; }
+      .nav-row .category-tabs:first-child { margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter); }
+      .in-saved .nav-row { padding: 0; } .in-saved #categoryTabs { display: none; }
+      .saved-tabs { position: fixed; inset: auto 0 0; z-index: 2; display: flex; gap: 0; height: var(--bar); margin: 0; padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); background: var(--paper); border-top: 1px solid var(--line); }
+      .saved-tabs .category-tab, .saved-tabs .category-tab.active { position: relative; flex: 1 1 0; min-width: 0; height: 58px; padding: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border-radius: 0; background: none; color: var(--muted); font-size: 12px; font-weight: 500; }
+      .saved-tabs .category-tab.active { color: var(--ink); font-weight: 700; } .saved-tabs .icon { display: block; } .saved-tabs .active .icon { stroke-width: 2.4; }
+      .fav-count-badge { position: absolute; top: 4px; left: calc(50% + 8px); min-width: 18px; padding: 0 5px; border-radius: 9px; background: var(--ink); color: var(--paper); font-size: 11px; line-height: 18px; font-weight: 600; opacity: 1; }
+      .fav-count-badge[data-count="0"] { display: none; }
+      .progress-strip { position: fixed; right: var(--gutter); bottom: calc(var(--bar) + 12px); z-index: 1; gap: 8px; height: 48px; padding: 0 18px; border-radius: 24px; background: var(--ink); color: var(--paper); box-shadow: 0 4px 16px #0005; overflow: hidden; }
+      .progress-strip button { order: -1; height: 48px; padding: 0; background: none; color: inherit; font-size: 15px; } .progress-strip button::after { content: ""; position: absolute; inset: 0; }
+      .progress-strip-text { font-size: 13px; opacity: .8; } .progress-strip-track { background: none; } .progress-strip-track i { background: currentColor; opacity: .55; }
+      .back-to-top { visibility: hidden; }
+      #content { padding: 4px var(--gutter) calc(var(--bar) + 80px); }
+      .section-title { margin: 26px 0 10px; font-size: 23px; } .pagination { justify-content: center; } .pagination-summary { flex-basis: 100%; margin: 0; text-align: center; }
+
+      /* Panels rise from the bottom */
+      .tools:has(:is(.filter-panel, .settings-panel):not([hidden]))::before { content: ""; position: fixed; inset: 0; z-index: 35; background: #0f1112a6; }
+      body:has(:is(.filter-panel, .settings-panel):not([hidden])) { overflow: hidden; }
+      .settings-panel, .filter-panel { position: fixed; inset: auto 0 0; width: auto; max-height: 86dvh; padding: 0 18px max(18px, env(safe-area-inset-bottom)); border-radius: 18px 18px 0 0; overscroll-behavior: contain; animation: rise .2s ease-out; }
+      @keyframes rise { from { transform: translateY(60px); opacity: .3; } }
+      .sheet-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; margin: 0 -18px 6px; padding: 8px 8px 8px 18px; background: var(--paper); font-size: 18px; }
+      .sheet-head button { width: 44px; height: 44px; font-size: 17px; }
+      .field input, .field select, .custom-start-wrap input, .sync-code { height: 48px; } .segments button { min-height: 44px; } .chip { min-height: 44px; padding: 0 15px; border-radius: 22px; font-size: 15px; } .chips { gap: 8px; } .sync-code { font-size: 16px; } .settings-more summary { padding: 16px 0; }
+      .sheet-foot { position: sticky; bottom: calc(-1 * max(18px, env(safe-area-inset-bottom))); display: flex; gap: 8px; margin: 0 -18px; padding: 10px 18px max(14px, env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid var(--line); }
+      .settings-actions button, .filter-action { min-height: 48px; border-radius: 24px; font-size: 15px; } .sheet-done { display: block; flex: 1; background: var(--ink); color: var(--paper); }
+
+      .follow-bar { padding-top: 6px; gap: 6px; } #filterBar { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } #filterBar > * { flex: none; } .follow-chip, .follow-search { height: 44px; border-radius: 22px; } .follow-chip button { width: 44px; height: 44px; } .text-button { min-height: 44px; }
+      .wall, .wall-col { gap: 9px; } .paper-card { scroll-margin: 70px 0 calc(var(--bar) + 70px); } .paper-visual { padding: 6px 6px 2px; } .paper-copy { padding: 9px 11px 12px; } .paper-title { font-size: 16px; }
+      .paper-facts { font-size: 12px; }
+      .no-figure .paper-copy { padding: 12px; } .no-figure .paper-title { font-size: 18px; } .paper-key { display: none; }
+
+      /* One paper: the abstract should start on the first screen */
+      .paper-quickview-dialog { width: 100%; padding-top: env(safe-area-inset-top); touch-action: pan-y pinch-zoom; } .paper-quickview-head { padding-block: 2px; }
+      .quickview-figure { padding: 4px; } .quickview-figure img { height: 27dvh; } .quickview-caption { -webkit-line-clamp: 2; }
+      .quickview-thumbs { touch-action: pan-x; scrollbar-width: none; margin-top: 8px; } .quickview-thumbs button { flex-basis: 64px; height: 48px; }
+      .preview-title { font-size: 24px; margin-top: 14px; } .preview-facts button { min-height: 40px; border-radius: 20px; } .preview-abstract { margin-top: 14px; }
+      .preview-meta .author { padding: 5px 0; } .preview-meta .author[aria-pressed="true"] { padding: 5px 9px; }
+      .more-authors:not(.is-open) { display: none; } .more-toggle { display: inline; padding: 5px 4px; color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; } .more-authors.is-open + .more-toggle { display: none; }
+      .paper-quickview-links { flex-wrap: wrap; gap: 8px; } .paper-quickview-links :is(a, button) { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 22px; background: var(--soft); font-weight: 600; font-size: 15px; text-decoration: none; }
+      .key-hint { display: none; } .paper-quickview-foot { gap: 6px; padding-top: 10px; } .paper-quickview-foot > div { gap: 6px; } .paper-quickview-foot button { height: 48px; padding: 0 12px; font-size: 14px; border-radius: 24px; } .paper-quickview-foot button:not(#quickNext) { min-width: 44px; }
     }
+    /* A phone on its side has little height to spare */
+    @media (orientation: landscape) and (max-height: 520px) and (min-width: 640px) {
+      .nav-row { position: static; } .saved-tabs .category-tab, .saved-tabs .category-tab.active { height: 48px; } :root { --bar: calc(48px + env(safe-area-inset-bottom)); }
+      .paper-quickview-dialog { grid-template-columns: minmax(0, 1fr) minmax(350px, 1fr); padding: 0 env(safe-area-inset-right) 0 env(safe-area-inset-left); }
+      .paper-quickview-head { padding: 0 6px 0 18px; } .quickview-text { padding: 0 18px 16px; } .quickview-text .preview-title { font-size: 22px; margin-top: 0; }
+      .quickview-media { padding: 10px; } .quickview-figure { padding: 4px; } .quickview-figure img { height: 100%; } .quickview-caption { margin-top: 6px; font-size: 13px; -webkit-line-clamp: 2; }
+      .quickview-thumbs { margin-top: 6px; } .quickview-thumbs button { flex-basis: 60px; height: 42px; }
+      .paper-quickview-foot { gap: 5px; padding: 6px 12px max(6px, env(safe-area-inset-bottom)); } .paper-quickview-foot > div { gap: 5px; } .paper-quickview-foot button { height: 44px; padding: 0 10px; font-size: 14px; }
+      .no-figure .preview-title, .quickview-media .preview-title { font-size: 28px; }
+    }
+    @media (max-width: 374px) { .paper-quickview-foot { padding-inline: 8px; } .paper-quickview-foot button { padding: 0 9px; font-size: 13px; } .saved-tabs .category-tab { font-size: 11px; } }
     @media (max-width: 650px), (orientation: landscape) and (max-width: 950px) and (max-height: 520px) {
       .figure-modal { height: 100dvh; padding: 0; place-items: stretch; overscroll-behavior: contain; }
       .figure-dialog { position: absolute; inset: 0; width: 100%; height: 100%; grid-template-rows: minmax(0, 1fr) auto; padding: max(10px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-right)) max(76px, calc(env(safe-area-inset-bottom) + 66px)) max(10px, env(safe-area-inset-left)); }
       .figure-modal-head { position: absolute; top: max(16px, env(safe-area-inset-top)); left: 16px; padding: 4px 10px; border-radius: 14px; background: #0c0d0ed0; pointer-events: none; }
       .figure-modal-head .figure-nav { display: none; }
       .figure-modal-title { display: none; }
-      .figure-stage.is-fit { touch-action: pinch-zoom; } .figure-modal-foot { gap: 8px; } .figure-caption { max-height: 3em; font-size: 13px; }
+      .figure-stage.is-fit { touch-action: pinch-zoom; } .figure-modal-foot { gap: 8px; } .figure-caption { max-height: 5.6em; font-size: 14px; line-height: 1.4; }
       .figure-mobile-close-bottom {
         position: absolute; z-index: 10; display: flex; align-items: center; justify-content: center; touch-action: manipulation;
         left: max(10px, env(safe-area-inset-left)); right: max(10px, env(safe-area-inset-right));
@@ -211,70 +328,94 @@
   </div>
   <div class="tools">
     <div class="search-wrap">
-      <input type="text" id="searchInput" placeholder="Search" autocomplete="off" aria-label="Search papers" />
+      <input type="text" id="searchInput" placeholder="Topic, author or ID" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="Search papers" />
       <button class="search-clear" id="searchClear" type="button" aria-label="Clear search">✕</button>
-      <button class="search-help" id="searchHelpButton" type="button" aria-label="Advanced search help" aria-expanded="false" aria-controls="searchHelpPanel">?</button>
-      <div class="search-help-panel" id="searchHelpPanel" hidden>
-        <strong>Advanced search</strong>
-          <p>All words: <code>black hole merger</code></p>
-          <p>Exact phrase: <code>"dark matter"</code></p>
-          <p>Fields: <code>title:planet</code> <code>author:smith</code> <code>abstract:dust</code> <code>cat:astro-ph.ga</code> <code>id:2609</code></p>
-          <p>Exclude: <code>-review</code> or <code>-title:survey</code></p>
-          <p>Either term: <code>exoplanet OR biosignature</code></p>
-          <p>Abbreviations such as <code>GW</code>, <code>BH</code>, <code>SMBH</code>, <code>DM</code>, <code>CMB</code>, <code>NS</code> and <code>AGN</code> are expanded automatically.</p>
-      </div>
     </div>
-    <button class="tool-button" id="filtersButton" type="button" aria-expanded="false" aria-controls="filterPanel">Filters <span class="filter-count" id="filterCount"></span></button>
+    <button class="tool-button" id="filtersButton" type="button" aria-expanded="false" aria-controls="filterPanel" aria-label="Filters"><span class="wide-only">Filters</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg> <span class="filter-count" id="filterCount"></span></button>
     <div class="filter-panel" id="filterPanel" hidden>
-      <div class="field">Days shown</div>
-      <div class="segments range-toggle" role="group" aria-label="Date range">
-        <button type="button" class="range-btn active" data-range="1" onclick="setDateRange(1)">1 day</button>
-        <button type="button" class="range-btn" data-range="3" onclick="setDateRange(3)">3 days</button>
-        <button type="button" class="range-btn" data-range="7" onclick="setDateRange(7)">1 week</button>
-        <button type="button" class="range-btn" data-range="custom" onclick="setDateRange('custom')">Custom</button>
+      <div class="sheet-head"><strong>Filters</strong><button type="button" data-close-sheet aria-label="Close filters">✕</button></div>
+      <div id="rangeField">
+        <div class="field-title">Days shown</div>
+        <div class="segments range-toggle" role="group" aria-label="Days shown">
+          <button type="button" class="range-btn active" data-range="1" onclick="setDateRange(1)">1 day</button>
+          <button type="button" class="range-btn" data-range="3" onclick="setDateRange(3)">3 days</button>
+          <button type="button" class="range-btn" data-range="7" onclick="setDateRange(7)">1 week</button>
+          <button type="button" class="range-btn" data-range="custom" onclick="setDateRange('custom')">Custom</button>
+        </div>
+        <label class="custom-start-wrap" id="customStartWrap" for="rangeStart" hidden>Start
+          <input id="rangeStart" type="date" aria-label="Custom range start date" />
+          <span class="custom-range-hint" id="customRangeHint">Custom range is limited to 3 months.</span>
+        </label>
       </div>
-      <label class="custom-start-wrap" id="customStartWrap" for="rangeStart" hidden>Start
-        <input id="rangeStart" type="date" aria-label="Custom range start date" />
-        <span class="custom-range-hint" id="customRangeHint">Custom range is limited to 3 months.</span>
-      </label>
-      <label class="field" for="sortMode">Sort
-        <select id="sortMode"><option value="date-desc">Newest first</option><option value="date-asc">Oldest first</option><option value="title">Title A–Z</option></select>
-      </label>
-      <label class="field" for="categoryFilter">Subject
-        <select id="categoryFilter"><option value="all">All subjects</option></select>
-      </label>
-      <label class="field" for="readingFilter">Reading state
-        <select id="readingFilter"><option value="all">All papers</option><option value="unread">Unread</option><option value="queue">Read later</option><option value="read">Read</option><option value="favorite">Favorites</option></select>
-      </label>
-      <label class="field" for="imageFilter">Figures
-        <select id="imageFilter"><option value="all">All papers</option><option value="with">Has figures</option><option value="without">No figure</option></select>
-      </label>
-      <button class="filter-action" id="resetFilters" type="button">Reset filters</button>
+      <div id="filterGroups"></div>
+      <p class="filter-note">Kind of work, telescopes, code and data are read automatically from titles and abstracts, so some are missing or wrong.</p>
+      <div id="sortField">
+        <div class="field-title">Sort</div>
+        <div class="segments" role="group" aria-label="Sort">
+          <button type="button" data-sort="date-desc">Newest</button>
+          <button type="button" data-sort="date-asc">Oldest</button>
+          <button type="button" data-sort="title">Title A–Z</button>
+        </div>
+      </div>
+      <div class="sheet-foot">
+        <button class="filter-action" id="resetFilters" type="button">Reset</button>
+        <button class="filter-action sheet-done" id="showResults" type="button" data-close-sheet>Show papers</button>
+      </div>
     </div>
     <div class="settings-wrap" id="settingsWrap">
-      <button class="tool-button" id="settingsButton" type="button" aria-expanded="false" aria-controls="settingsPanel">Settings</button>
+      <button class="tool-button" id="settingsButton" type="button" aria-expanded="false" aria-controls="settingsPanel" aria-label="Settings"><span class="wide-only">Settings</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.49.49 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.48.48 0 0 0-.48-.41h-3.84a.47.47 0 0 0-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 0 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32a.49.49 0 0 0-.12-.61zM12 15.6a3.6 3.6 0 1 1 0-7.2 3.6 3.6 0 0 1 0 7.2z"/></svg></button>
       <div class="settings-panel" id="settingsPanel" hidden>
-        <div class="settings-heading">Appearance</div>
+        <div class="sheet-head"><strong>Settings</strong><button type="button" data-close-sheet aria-label="Close settings">✕</button></div>
+        <div class="field-title">Appearance</div>
         <div class="segments" role="group" aria-label="Appearance">
           <button type="button" data-appearance="auto" onclick="setAppearance('auto')">Automatic</button>
           <button type="button" data-appearance="light" onclick="setAppearance('light')">Light</button>
           <button type="button" data-appearance="dark" onclick="setAppearance('dark')">Dark</button>
         </div>
-        <label class="field" for="pageSizeSelect">Papers per page
-          <select id="pageSizeSelect"><option value="48">48</option><option value="96" selected>96</option><option value="192">192</option></select>
-        </label>
-        <div class="settings-heading">Sync reading lists</div>
-        <p class="settings-note">Sync Read later, Read and Favorites across devices with a private sync code. Keep the code somewhere safe.</p>
-        <label class="field" for="syncCodeInput">Sync code
-          <input id="syncCodeInput" type="text" autocomplete="off" spellcheck="false" placeholder="Create or paste a sync code" aria-describedby="syncStatus" />
-        </label>
-        <div class="settings-actions">
-          <button id="syncEnableButton" type="button">Enable sync</button>
-          <button id="syncCopyButton" type="button">Copy code</button>
+        <div class="field-title">Papers per page</div>
+        <div class="segments" role="group" aria-label="Papers per page">
+          <button type="button" data-page-size="48">48</button>
+          <button type="button" data-page-size="96">96</button>
+          <button type="button" data-page-size="192">192</button>
         </div>
-        <div class="settings-status" id="syncStatus" role="status"></div>
-        <div class="settings-heading">Contact</div>
-        <p class="settings-note">Zhihao Fu, <a href="mailto:zhfu@mpia.de">zhfu@mpia.de</a></p>
+        <section class="sync-box" aria-labelledby="syncTitle">
+          <div class="sync-head"><strong id="syncTitle">Sync between devices</strong><span class="sync-badge" id="syncBadge">Off</span></div>
+          <div id="syncOff">
+            <p class="settings-note">Keep Read later, Read, Favorites and followed topics the same on your phone and computer. No account needed.</p>
+            <div class="settings-actions">
+              <button class="primary" id="syncStart" type="button">Turn on sync</button>
+              <button id="syncHaveCode" type="button" aria-expanded="false" aria-controls="syncJoin">I have a code</button>
+            </div>
+            <form id="syncJoin" hidden>
+              <label class="field" for="syncCodeInput">Code from your other device
+                <input id="syncCodeInput" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="Paste the code" aria-describedby="syncStatus" />
+              </label>
+              <div class="settings-actions"><button class="primary" type="submit">Connect</button></div>
+            </form>
+          </div>
+          <div id="syncOn" hidden>
+            <p class="settings-note">On your other device, open Settings, choose “I have a code” and paste this one. Anyone with the code can see and change your lists.</p>
+            <input class="sync-code" id="syncCodeShown" type="text" readonly aria-label="Your sync code" />
+            <div class="settings-actions">
+              <button class="primary" id="syncCopyButton" type="button">Copy code</button>
+              <button id="syncNow" type="button">Sync now</button>
+              <button id="syncStop" type="button">Turn off</button>
+            </div>
+          </div>
+          <p class="settings-status" id="syncStatus" role="status"></p>
+        </section>
+        <details class="settings-more">
+          <summary>Search tips</summary>
+          <p>Just type. Plurals, spelling variants, small typos and abbreviations such as <code>GW</code>, <code>AGN</code> and <code>FRB</code> are understood. After a search, choose <b>Follow</b> to list its papers first every day.</p>
+          <p>For a precise search:</p>
+          <ul>
+            <li><code>"dark matter"</code> exact phrase</li>
+            <li><code>title:planet</code> <code>author:smith</code> <code>abstract:dust</code> <code>cat:astro-ph.ga</code> <code>id:2609</code> one field</li>
+            <li><code>-review</code> or <code>-title:survey</code> leave out</li>
+            <li><code>exoplanet OR biosignature</code> either one</li>
+          </ul>
+        </details>
+        <p class="settings-contact">Zhihao Fu, <a href="mailto:zhfu@mpia.de">zhfu@mpia.de</a></p>
       </div>
     </div>
   </div>
@@ -289,6 +430,13 @@
     <div class="progress-strip-track" aria-hidden="true"><i></i></div>
   </div>
 </div>
+
+<div class="follow-bar" id="followBar" hidden>
+  <span class="follow-list" id="followList"></span>
+  <button class="follow-search" id="followSearch" type="button" hidden></button>
+</div>
+
+<div class="follow-bar" id="filterBar" hidden></div>
 
 <main id="content"></main>
 
@@ -403,9 +551,11 @@
   let syncSaveInFlight = false;
   let syncSaveQueued = false;
   let sortMode = 'date-desc';
-  let categoryFilter = 'all';
-  let readingFilter = 'all';
-  let imageFilter = 'all';
+  let filters = {};             // chosen values by group, see FILTER_GROUPS
+  let savedFilters = {};        // the same for the reading lists, so they always open complete
+  let showAllFacilities = false;
+  let listedPapers = [];
+  let searchPool = [];
   let pageSize = 96;
   let currentPage = 1;
   let galleryPaper = null;
@@ -484,12 +634,20 @@
     return new Promise(resolve => setTimeout(resolve, ms));
   }
 
+  const GREEK = {
+    'α': 'alpha', 'β': 'beta', 'γ': 'gamma', 'δ': 'delta', 'ε': 'epsilon', 'ζ': 'zeta', 'η': 'eta', 'θ': 'theta',
+    'κ': 'kappa', 'λ': 'lambda', 'μ': 'mu', 'ν': 'nu', 'ξ': 'xi', 'π': 'pi', 'ρ': 'rho', 'σ': 'sigma', 'τ': 'tau',
+    'φ': 'phi', 'χ': 'chi', 'ψ': 'psi', 'ω': 'omega'
+  };
+  const GREEK_NAMES = new Set(Object.values(GREEK));
+
   function normalizeSearchText(value) {
     return String(value || '')
       .normalize('NFKD')
       .replace(/\p{M}/gu, '')
-      .replace(/\\[a-zA-Z]+/g, ' ')
+      .replace(/\\([a-zA-Z]+)/g, (match, name) => GREEK_NAMES.has(name.toLowerCase()) ? ` ${name} ` : ' ')
       .toLowerCase()
+      .replace(/[α-ω]/g, letter => ` ${GREEK[letter] || ''} `)
       .replace(/[^a-z0-9\u3400-\u9fff]+/g, ' ')
       .trim();
   }
@@ -499,25 +657,56 @@
     cat: 'category'
   });
 
-  const SEARCH_ABBREVIATIONS = Object.freeze({
-    gw: ['gravitational wave', 'gravitational waves'],
-    bh: ['black hole', 'black holes'],
-    smbh: ['supermassive black hole', 'supermassive black holes'],
-    dm: ['dark matter'],
-    cmb: ['cosmic microwave background'],
-    ns: ['neutron star', 'neutron stars'],
-    eos: ['equation of state'],
-    agn: ['active galactic nucleus', 'active galactic nuclei'],
-    sn: ['supernova', 'supernovae']
-  });
+  // Different ways of writing the same thing; searching one finds them all.
+  const SEARCH_CONCEPTS = [
+    ['gw', 'gravitational wave'], ['bh', 'black hole'], ['smbh', 'supermassive black hole', 'massive black hole'],
+    ['dm', 'dark matter'], ['cmb', 'cosmic microwave background'], ['ns', 'neutron star'],
+    ['eos', 'equation of state'], ['agn', 'active galactic nucleus'], ['sn', 'sne', 'supernova'],
+    ['exoplanet', 'extrasolar planet', 'exoplanetary'], ['frb', 'fast radio burst'], ['grb', 'gamma ray burst'],
+    ['lrd', 'little red dot'], ['tde', 'tidal disruption event'], ['wd', 'white dwarf'], ['bd', 'brown dwarf'],
+    ['lyman alpha', 'ly alpha', 'lya'], ['h0', 'h 0', 'hubble constant'], ['jwst', 'james webb'],
+    ['hst', 'hubble space telescope'], ['igm', 'intergalactic medium'], ['cgm', 'circumgalactic medium'],
+    ['icm', 'intracluster medium'], ['ism', 'interstellar medium'], ['imf', 'initial mass function'],
+    ['sfr', 'star formation rate'], ['bao', 'baryon acoustic oscillation'], ['rv', 'radial velocity'],
+    ['mhd', 'magnetohydrodynamic'], ['qpo', 'quasi periodic oscillation'], ['ppd', 'protoplanetary disk'],
+    ['eor', 'epoch of reionization'], ['lss', 'large scale structure'], ['cme', 'coronal mass ejection'],
+    ['ml', 'machine learning'], ['milky way', 'mw'], ['qso', 'quasar'], ['xrb', 'x ray binary']
+  ];
+  const SEARCH_STOPWORDS = new Set('a an the of in on for with and to from by at as is are do does how what which via using between into its'.split(' '));
+  const STEM_EXCEPTIONS = {
+    spectra: 'spectrum', spectral: 'spectrum', supernovae: 'supernova', kilonovae: 'kilonova', novae: 'nova',
+    nuclei: 'nucleus', nebulae: 'nebula', radii: 'radius', disc: 'disk', discs: 'disk', analyses: 'analysis',
+    haloes: 'halo', lens: 'lens', lenses: 'lens', gas: 'gas', gases: 'gas', bias: 'bias', mars: 'mars', less: 'less',
+    formation: 'form', formations: 'form', merger: 'merg', mergers: 'merg'
+  };
+  const stemCache = new Map();
 
-  const SEARCH_FIELD_WEIGHTS = Object.freeze({
-    title: 6,
-    author: 4,
-    abstract: 1.6,
-    category: 3,
-    id: 4.5
-  });
+  // Bring plurals, tenses and British spellings to one form.
+  function stemWord(word) {
+    if (word.length <= 3 || /\d/.test(word)) return word;
+    if (stemCache.has(word)) return stemCache.get(word);
+    let stem = Object.hasOwn(STEM_EXCEPTIONS, word) ? STEM_EXCEPTIONS[word] : '';
+    if (!stem) {
+      stem = word.replace(/our(s?)$/, 'or$1');
+      if (stem.length >= 7) stem = stem.replace(/is(e|ed|es|ing|ation|ations)$/, 'iz$1');
+      if (/ies$/.test(stem) && stem.length > 4) stem = stem.replace(/ies$/, 'y');
+      else if (/(ss|x|ch|sh)es$/.test(stem)) stem = stem.slice(0, -2);
+      else if (/[^siu]s$/.test(stem)) stem = stem.slice(0, -1);
+      const bare = stem.replace(/(ing|ed)$/, '');
+      if (bare !== stem && bare.length >= 4 && /[aeiouy]/.test(bare)) stem = bare.length >= 6 ? bare.replace(/([lnprt])\1$/, '$1') : bare;
+      if (stem.length >= 8) stem = stem.replace(/(er|et)ic$/, '$1');
+      if (stem.length >= 5) stem = stem.replace(/e$/, '');
+    }
+    stemCache.set(word, stem);
+    return stem;
+  }
+
+  const stemText = value => normalizeSearchText(value).split(' ').filter(Boolean).map(stemWord).join(' ');
+  const SEARCH_CONCEPT_STEMS = SEARCH_CONCEPTS.map(names => [...new Set(names.map(stemText))]);
+
+  function conceptVariants(stems) {
+    return [...new Set([stems, ...SEARCH_CONCEPT_STEMS.filter(names => names.includes(stems)).flat()])];
+  }
 
   const paperSearchIndexCache = new WeakMap();
 
@@ -553,6 +742,7 @@
   function editDistanceWithin(left, right, limit) {
     if (Math.abs(left.length - right.length) > limit) return false;
     let previous = Array.from({ length: right.length + 1 }, (_, index) => index);
+    let beforePrevious = null;
     for (let row = 1; row <= left.length; row++) {
       const current = [row];
       let rowMin = row;
@@ -563,94 +753,328 @@
           previous[column] + 1,
           previous[column - 1] + cost
         );
+        // Two swapped letters are one slip.
+        if (row > 1 && column > 1 && left[row - 1] === right[column - 2] && left[row - 2] === right[column - 1]) {
+          current[column] = Math.min(current[column], beforePrevious[column - 2] + 1);
+        }
         rowMin = Math.min(rowMin, current[column]);
       }
       if (rowMin > limit) return false;
+      beforePrevious = previous;
       previous = current;
     }
     return previous[right.length] <= limit;
   }
 
-  function scoreSearchText(searchText, term) {
-    if (!searchText || !term) return 0;
-    const variants = [term, ...(SEARCH_ABBREVIATIONS[term] || [])];
-    let best = 0;
+  // Fields are stored as " stem stem " so whole words and phrases are plain lookups.
+  function getPaperSearchIndex(paper) {
+    if (paperSearchIndexCache.has(paper)) return paperSearchIndexCache.get(paper);
+    const index = {
+      title: ` ${stemText(paper?.title)} `,
+      author: ` ${(paper?.authors || []).map(stemText).join(' | ')} `,
+      abstract: ` ${stemText(paper?.summary)} `,
+      category: ` ${normalizeSearchText((paper?.categories || []).join(' '))} `,
+      id: ` ${normalizeSearchText(paper?.absId)} `
+    };
+    index.words = new Set(`${index.title}${index.author}${index.abstract}`.split(' ').filter(word => word && word !== '|'));
+    paperSearchIndexCache.set(paper, index);
+    return index;
+  }
 
-    for (const variant of variants) {
-      if (searchText === variant) best = Math.max(best, 18);
-      else if (variant.includes(' ') && searchText.includes(variant)) best = Math.max(best, 15);
-      else {
-        const words = searchText.split(' ');
-        if (words.includes(variant)) best = Math.max(best, 12);
-        else if (variant.length >= 3 && searchText.includes(variant)) best = Math.max(best, 9);
-        else if (variant.length >= 3 && words.some(word => word.startsWith(variant))) best = Math.max(best, 7);
-        else if (variant.length >= 3) {
-          const limit = variant.length >= 7 ? 2 : 1;
-          if (words.some(word => editDistanceWithin(word, variant, limit))) best = Math.max(best, 4);
-        }
+  let searchCorpus = null;
+
+  // Word counts across the listed papers: they tell typos from real words, and rare words from common ones.
+  function getSearchCorpus(papers) {
+    const key = `${papers.length}:${papers[0]?.absId}:${papers.at(-1)?.absId}`;
+    if (searchCorpus?.key === key && searchCorpus.first === papers[0]) return searchCorpus;
+    const counts = new Map();
+    for (const paper of papers) {
+      for (const word of getPaperSearchIndex(paper).words) counts.set(word, (counts.get(word) || 0) + 1);
+    }
+    searchCorpus = { key, first: papers[0], papers, counts };
+    return searchCorpus;
+  }
+
+  // The closest real word to one that no paper contains.
+  function correctSearchWord(typed, corpus) {
+    if (typed.length < 4 || /[\d ]/.test(typed)) return '';
+    if (!corpus.vocabulary) {
+      corpus.vocabulary = new Map();
+      for (const paper of corpus.papers) {
+        const words = normalizeSearchText(`${paper.title} ${paper.summary} ${(paper.authors || []).join(' ')}`).split(' ');
+        for (const word of new Set(words)) corpus.vocabulary.set(word, (corpus.vocabulary.get(word) || 0) + 1);
       }
+    }
+    const limit = typed.length >= 7 ? 2 : 1;
+    let best = '';
+    let bestRank = Infinity;
+    for (const [word, count] of corpus.vocabulary) {
+      if (word[0] !== typed[0] || Math.abs(word.length - typed.length) > limit) continue;
+      const distance = [1, 2].find(value => value <= limit && editDistanceWithin(word, typed, value));
+      if (!distance) continue;
+      const rank = distance - Math.min(count, 500) / 1000;
+      if (rank < bestRank) { best = word; bestRank = rank; }
     }
     return best;
   }
 
-  function getPaperSearchIndex(paper) {
-    if (paper && typeof paper === 'object' && paperSearchIndexCache.has(paper)) {
-      return paperSearchIndexCache.get(paper);
+  function expandSearchTerm(stems, corpus, typed) {
+    const known = variant => variant.includes(' ')
+      ? corpus.papers.some(paper => { const index = getPaperSearchIndex(paper); return `${index.title}${index.abstract}`.includes(` ${variant} `); })
+      : corpus.counts.has(variant);
+    const variants = conceptVariants(stems).map(text => ({ text, weight: text === stems ? 1 : .9 }));
+    if (stems.includes(' ')) return { variants };
+    const isKnown = variants.some(variant => known(variant.text));
+    if (stems.length >= 5 || (!isKnown && stems.length >= 3)) variants.push({ text: stems, weight: .55, prefix: true });
+    if (isKnown || [...corpus.counts.keys()].some(word => stems.length >= 3 && word.startsWith(stems))) return { variants };
+
+    // "starforming" may be written as two words.
+    for (let at = 2; at <= stems.length - 3; at++) {
+      const pair = `${stemWord(stems.slice(0, at))} ${stemWord(stems.slice(at))}`;
+      if (pair.split(' ').every(word => corpus.counts.has(word)) && known(pair)) return { corrected: `${typed.slice(0, at)} ${typed.slice(at)}`, variants: [...variants, { text: pair, weight: .95 }] };
     }
-    const index = {
-      title: normalizeSearchText(paper?.title),
-      author: normalizeSearchText((paper?.authors || []).join(' ')),
-      abstract: normalizeSearchText(paper?.summary),
-      category: normalizeSearchText((paper?.categories || []).join(' ')),
-      id: normalizeSearchText(paper?.absId)
-    };
-    if (paper && typeof paper === 'object') paperSearchIndexCache.set(paper, index);
-    return index;
+    const corrected = correctSearchWord(typed, corpus);
+    if (!corrected) return { variants };
+    return { corrected, variants: [...variants, ...conceptVariants(stemWord(corrected)).map(text => ({ text, weight: .8 }))] };
   }
 
-  function scorePaperTerm(index, term) {
-    if (term.field !== 'all') {
-      return scoreSearchText(index[term.field] || '', term.normalized) * (SEARCH_FIELD_WEIGHTS[term.field] || 1);
+  // Turn the words typed into ideas: drop "of", join "exo planet", read "fast radio burst" as one.
+  function planSearchGroup(group, corpus) {
+    const terms = [];
+    const mentioned = text => corpus.papers.some(paper => { const index = getPaperSearchIndex(paper); return `${index.title}${index.abstract}`.includes(` ${text} `); });
+    // "proto-planetary" is read like "proto planetary"; category codes stay whole.
+    const words = group.flatMap(term => term.phrase || term.field !== 'all' || !/[^-]-[^-]/.test(term.value) || /^astro-ph/i.test(term.value)
+      ? [term]
+      : term.value.split('-').map(value => ({ ...term, value, normalized: normalizeSearchText(value) })).filter(part => part.normalized)
+    ).filter(term => term.phrase || term.field !== 'all' || !SEARCH_STOPWORDS.has(term.normalized));
+    const pending = words.length ? words : group;
+    for (let at = 0; at < pending.length;) {
+      const term = pending[at];
+      const stems = stemText(term.value);
+      if (term.phrase || term.field !== 'all') {
+        terms.push({ ...term, ...(term.phrase ? { variants: [{ text: stems, weight: 1 }] } : expandSearchTerm(stems, corpus, term.normalized)) });
+        at++;
+        continue;
+      }
+      let size = 1;
+      let joined = stems;
+      for (let length = Math.min(4, pending.length - at); length > 1; length--) {
+        const run = pending.slice(at, at + length);
+        if (run.some(item => item.phrase || item.field !== 'all')) continue;
+        const text = run.map(item => stemText(item.value)).join(' ');
+        const compact = stemWord(run.map(item => item.normalized).join(''));
+        if (SEARCH_CONCEPT_STEMS.some(names => names.includes(text))) { size = length; joined = text; break; }
+        // "M dwarf" and "X ray" only mean something together.
+        if (length === 2 && run[0].normalized.length === 1 && mentioned(text)) { size = 2; joined = text; break; }
+        if (length === 2 && corpus.counts.get(compact) > Math.min(...run.map(item => corpus.counts.get(stemText(item.value)) || 0))) { size = 2; joined = compact; break; }
+      }
+      terms.push({ field: 'all', value: pending.slice(at, at + size).map(item => item.value).join(' '), ...expandSearchTerm(joined, corpus, pending.slice(at, at + size).map(item => item.normalized).join(' ')) });
+      at += size;
     }
-    return Object.entries(SEARCH_FIELD_WEIGHTS).reduce((best, [field, weight]) => (
-      Math.max(best, scoreSearchText(index[field], term.normalized) * weight)
-    ), 0);
+    for (const term of terms) {
+      const count = Math.max(...term.variants.filter(variant => !variant.prefix).map(variant => corpus.counts.get(variant.text.split(' ').at(-1)) || 0));
+      term.rarity = 1 + Math.log((corpus.papers.length + 1) / (count + 1)) / 3;
+    }
+    return terms;
   }
 
-  function paperSearchScore(paper, queryOrParsed) {
-    const parsed = typeof queryOrParsed === 'string' ? parseAdvancedQuery(queryOrParsed) : queryOrParsed;
-    if (!parsed) return 1;
-    const index = getPaperSearchIndex(paper);
-    if (parsed.excludes.some(term => scorePaperTerm(index, term) > 0)) return 0;
-    if (!parsed.groups.length) return 1;
-
-    let bestGroupScore = 0;
-    for (const group of parsed.groups) {
-      const scores = group.map(term => scorePaperTerm(index, term));
-      if (scores.every(score => score > 0)) {
-        bestGroupScore = Math.max(bestGroupScore, scores.reduce((sum, score) => sum + score, 0) + group.length * 2);
+  function scoreSearchTerm(index, term) {
+    if (term.field === 'category' || term.field === 'id') return index[term.field].includes(term.normalized) ? 5 : 0;
+    const fields = term.field === 'all' ? [['title', 10], ['author', 8], ['abstract', 3]] : [[term.field, 8]];
+    let best = 0;
+    for (const { text, weight, prefix } of term.variants) {
+      for (const [field, value] of fields) {
+        const first = index[field].indexOf(prefix ? ` ${text}` : ` ${text} `);
+        if (first < 0) continue;
+        // Said more than once in the abstract means the paper is about it.
+        const repeated = field === 'abstract' && index[field].indexOf(prefix ? ` ${text}` : ` ${text} `, first + text.length) >= 0;
+        best = Math.max(best, value * weight + (repeated ? 1.5 : 0));
       }
     }
-    return bestGroupScore;
+    if (!best && term.field === 'all') {
+      const code = normalizeSearchText(term.value);
+      if (/^(\d{4}( \d*)?|astro ph.*)$/.test(code) && (index.id.startsWith(` ${code}`) || index.category.includes(` ${code} `))) return 5;
+    }
+    return best * (term.rarity || 1);
+  }
+
+  // Papers with every idea come first as results. When they are few, papers
+  // with most of the ideas follow as close matches instead of an empty page.
+  function searchPapers(papers, query) {
+    const parsed = parseAdvancedQuery(query);
+    const corpus = getSearchCorpus(papers);
+    const plans = parsed.groups.map(group => planSearchGroup(group, corpus));
+    const excludes = planSearchGroup(parsed.excludes, { ...corpus, counts: new Map(corpus.counts) })
+      .map(term => ({ ...term, variants: term.variants.filter(variant => !variant.prefix && variant.weight >= .9) }));
+    const results = [];
+    const close = [];
+    for (const paper of papers) {
+      const index = getPaperSearchIndex(paper);
+      if (excludes.some(term => scoreSearchTerm(index, term) > 0)) continue;
+      if (!plans.length) { results.push({ paper, score: 1 }); continue; }
+      let full = 0;
+      let partial = 0;
+      plans.forEach((plan, at) => {
+        const scores = plan.map(term => scoreSearchTerm(index, term));
+        const total = scores.reduce((sum, score) => sum + score, 0);
+        if (scores.every(score => score > 0)) {
+          const phrase = stemText(parsed.groups[at].map(term => term.value).join(' '));
+          const bonus = phrase.includes(' ') ? (index.title.includes(` ${phrase} `) ? 12 : index.abstract.includes(` ${phrase} `) ? 5 : 0) : 0;
+          full = Math.max(full, total + bonus);
+        } else {
+          const all = plan.reduce((sum, term) => sum + term.rarity, 0);
+          const found = plan.reduce((sum, term, i) => sum + (scores[i] > 0 ? term.rarity : 0), 0);
+          if (found / all >= .5) partial = Math.max(partial, total);
+        }
+      });
+      if (full) results.push({ paper, score: full });
+      else if (partial) close.push({ paper, score: partial });
+    }
+    const ranked = list => list.sort((a, b) => b.score - a.score).map(entry => entry.paper);
+    const terms = plans.flat();
+    return {
+      results: ranked(results),
+      close: results.length < 6 ? ranked(close).slice(0, 18) : [],
+      corrections: terms.filter(term => term.corrected).map(term => [term.value, term.corrected]),
+      highlights: terms.filter(term => ['all', 'title', 'author', 'abstract'].includes(term.field))
+        .flatMap(term => term.variants.map(variant => ({ words: variant.text.split(' '), prefix: variant.prefix })))
+    };
   }
 
   function paperMatchesSearch(paper, query) {
-    if (!String(query || '').trim()) return true;
-    return paperSearchScore(paper, query) > 0;
+    return !String(query || '').trim() || searchPapers([paper], query).results.length > 0;
   }
 
+  /* Facts read from the title and abstract: facilities, kind of work, public code or data */
+
+  // Names that are also ordinary words or people need telling context.
+  const FACILITIES = [
+    ['JWST', /\bJWST\b|James Webb|\bNIRSpec\b|\bNIRCam\b|\bNIRISS\b/],
+    ['Hubble', /\bHST\b|Hubble Space Telescope|Hubble (?:imaging|images|observations|data|spectr)|\bWFC3\b/],
+    ['Gaia', /\bGaia\b(?![- ](?:Sausage|Enceladus))/],
+    ['Euclid', /\bEuclid\b/],
+    ['Roman', /\bRoman(?:'s)? (?:Space|Telescope|Observatory|images|data|High|Galactic|Wide|Coronagraph|imaging|survey|mission)|Nancy Grace/i, /\b(?:Rubin|Euclid|JWST|Gaia|LSST|JASMINE),? (?:and |or )?Roman\b|\bRoman(?:,| and| or|\/) ?(?:Rubin|Euclid|JWST|WFI|Kepler|Gaia|LSST)/],
+    ['Rubin / LSST', /\bLSST\b|Vera C?\.? ?Rubin/, /\bRubin(?:'s)? (?:Observatory|data|DP\d|LSST|First|and (?:Roman|Euclid))|\bRubin, (?:Euclid|Roman)|(?:Euclid|Roman),? (?:and )?Rubin\b/],
+    ['ALMA', /\bALMA\b|Atacama Large Millimet/],
+    ['VLT', /\bVLTI?\b|Very Large Telescope|\bMUSE\b|\bESPRESSO\b|\bCRIRES\b|\bX-?[Ss]hooter\b/],
+    ['VLA', /\bJ?VLA\b|Very Large Array/],
+    ['Keck', /\bKeck\b(?! Array)/],
+    ['Gemini', /\bGemini[- /](?:North|South|Observatory|Planet|GMOS|telescope|`|‘)|\bGMOS\b|\bIGRINS\b/i],
+    ['Subaru', /\bSubaru\b|Hyper Suprime/],
+    ['DESI', /\bDESI\b/],
+    ['SDSS', /\bSDSS\b|Sloan Digital Sky|\bAPOGEE\b|\bMaNGA\b/],
+    ['DES', /\bDES\b|Dark Energy Survey/],
+    ['ZTF', /\bZTF\b|Zwicky Transient/],
+    ['TESS', /\bTESS\b|Transiting Exoplanet Survey/],
+    ['Kepler', /\bKepler (?:mission|space|data|light|photometry|field|stars|sample|telescope|planets)|\bK2 (?:mission|campaign)/i],
+    ['PLATO', /\bPLATO\b/],
+    ['Spitzer', /\bSpitzer\b/],
+    ['WISE', /\b(?:NEO|All)WISE\b|\bWISE\b(?! method)(?=[^.]*(?:catalog|photometr|infrared|W[1-4]\b|data|survey))/],
+    ['SPHEREx', /\bSPHEREx\b/],
+    ['Chandra', /\bChandra\b/],
+    ['XMM-Newton', /\bXMM\b/],
+    ['eROSITA', /\beROSITA\b/i],
+    ['XRISM', /\bXRISM\b/],
+    ['NuSTAR', /\bNuSTAR\b/i],
+    ['NICER', /\bNICER\b/],
+    ['Swift', /\bSwift\b(?=[-/ ](?:XRT|BAT|UVOT|observ|data|J\d|X-ray|and Fermi))|Neil Gehrels/],
+    ['Einstein Probe', /Einstein Probe/],
+    ['IXPE', /\bIXPE\b/],
+    ['Fermi', /\bFermi\b(?=[-/ ](?:LAT|GBM|Large|Gamma|observ|data|telescope|satellite|and Swift))/i],
+    ['Planck', /\bPlanck\b(?=[- '’]*(?:20\d\d|PR\d|release|data|satellite|CMB|collaboration|maps?|observations|results|likelihood|measurements|legacy|\+))/i],
+    ['ACT', /\bACT\b|Atacama Cosmology/],
+    ['SPT', /\bSPT(?:-3G|pol)?\b|South Pole Telescope/],
+    ['Simons Observatory', /Simons Observatory/],
+    ['LiteBIRD', /\bLiteBIRD\b/],
+    ['LIGO–Virgo–KAGRA', /\bLIGO\b|\bKAGRA\b|\bGWTC\b|\bLVK\b/],
+    ['LISA', /\bLISA\b/],
+    ['Einstein Telescope', /Einstein Telescope|Cosmic Explorer/],
+    ['EHT', /\bEHT\b|Event Horizon Telescope/],
+    ['CHIME', /\bCHIME\b/],
+    ['FAST', /\bFAST\b(?=[^.]*(?:telescope|radio|observ|H ?I\b|pulsar))|Five-hundred-meter/],
+    ['MeerKAT', /\bMeerKAT\b/i],
+    ['LOFAR', /\bLOFAR\b|\bLoTSS\b/],
+    ['ASKAP', /\bASKAP\b/],
+    ['SKA', /\bSKA(?:O|-Low|-Mid|1)?\b/i],
+    ['NOEMA', /\bNOEMA\b/],
+    ['IceCube', /\bIceCube\b/],
+    ['LHAASO', /\bLHAASO\b/],
+    ['Solar Orbiter', /Solar Orbiter/],
+    ['Parker Solar Probe', /Parker Solar Probe/],
+    ['SDO', /\bSDO\b|Solar Dynamics Observatory/]
+  ];
+
+  const RELEASE = /\bwe (?:also |publicly |will |hereby )*(?:release|provide|make|present|introduce|implement|contribute)\b|\b(?:is|are|will be|made|now) (?:made |freely |fully |openly |publicly |being )*(?:available|released|archived)\b|\breleased (?:as|under|at)\b|\bour (?:open[- ]source|publicly available|code|pipeline)|which we make available|contribute a publicly/i;
+  const OPEN = /publicly|open[- ]?source|github|gitlab|zenodo|\bPyPI\b|public release|available (?:at|on|as|online|through|via)\b|make available|we (?:also )?release\b|\bMIT license/i;
+  const NOT_OWN = /(?:not|previously|only) (?:yet |been )*(?:publicly )?available|(?:more than|over|other|existing|archival|using|combin\w+|from) (?:[\w-]+ ){0,3}(?:publicly available|public)\b/i;
+  const CODE_WORDS = /\b(?:code|codes|software|package|pipeline|framework|library|notebook|implementation|toolkit|tool|open[- ]source|PyPI|github)\b/i;
+  const DATA_WORDS = /\b(?:data|catalog(?:ue)?s?|datasets?|photometry|spectra|light curves|maps?|waveforms|samples?|tables|grids?|models|simulations|images|ages|contributions)\b/i;
+
+  const CODE_AND_DATA = /\b(?:code|software|package|corrections)\b(?: \w+){0,2}(?:,| and| with)(?: [\w-]+){0,4} (?:data|catalog(?:ue)?s?|photometry|ages|models|fits|images|examples|results)\b|\b(?:data|catalog(?:ue)?s?|fits|images|models)\b[^.]{0,25}(?:,| and)(?: the)?(?: \w+)? (?:code|software|pipeline)\b/i;
+
+  const KINDS = [
+    ['Review', /\b(?:we|this|the present) (?:review|chapter|white paper|lecture notes?|perspective)\b|\bwe (?:briefly )?(?:review|summari[sz]e) (?:the |recent |current |our )/gi, 3, /\breview\b|white paper|roadmap|\blectures?\b|\bstatus of\b|\bprospects and\b/i, 5],
+    ['Simulation', /\bsimulations?\b|\bsimulated\b|\bwe simulate\b|N-body|\bhydrodynamical?\b|magnetohydrodynamic|\bGRMHD\b|\bIllustris\w*|\bzoom-in\b|\bsubgrid\b|\bresolution runs?\b|\bradiative transfer calculations\b/gi, .9, /simulation|hydrodynamic|N-body/i, 2.5],
+    ['Observation', /\bwe (?:report|present|detect|obtain|observe|discover|measure|confirm)\w* [^.]{0,80}?(?:discover|detect|observ|spectr|photometr|imag|light curve|catalog|sample|candidate|survey)\w*|\bobservations? (?:of|with|from|obtained|taken|by)\b|\b(?:using|from|with|in) [^.]{0,40}(?:data|observations|spectroscopy|spectra|imaging|photometry|survey|catalog\w*)\b|\bsample of [^.]{0,30}(?:galax|star|quasar|planet|source|cluster|binar|AGN|dwarf)\w*|\bsignal-to-noise\b|\barchival\b|\bfollow-up\b|\bspectroscopic\b|\bphotometric\b|\blight ?curves?\b|\bradial velocit\w+|\bepochs?\b|\bwe (?:identify|combine|analy[sz]ed?)\b|\bcross-match\w*/gi, 1, /discover|\bdetect(?!or)|observations?\b|observed|survey|outburst|flare in|catalog|spectroscop|photometr|census|JWST|Gaia|HST|ALMA|candidates?\b/i, 1.5],
+    ['Theory', /\banalytic(?:al|ally)?\b|\bwe (?:derive|show that|argue|propose|consider|study|investigate)\b|\btheor(?:y|etical|ies)\b|\bLagrangian\b|\bformalism\b|\bperturbati(?:on|ve)\w*|\bscalar[- ]field\b|\bequations? of (?:state|motion)\b|\bpotential\b|\binflation\w*|\bmodified gravity\b|\bspacetimes?\b|\baxion\w*|\bcoupling\b|\bsemi-analytic\b|\bwe (?:calculate|compute|solve|demonstrate|construct)\b|\b(?:our|this|the|a) (?:toy |general |simple |physical |evolutionary )?model\b|\bpopulation synthesis\b|\bforecasts?\b|\bFisher\b|\bprimordial\b|\bnumerically\b|\bboundary\b/gi, .8, /theor(?:y|etical)|analytic|\bmodel(?:s|ling|ing)?\b|gravity|inflation|dark (?:energy|matter) from|axion|scalar|equation of state|spacetime|quantum|primordial black holes/i, 2],
+    ['Method', /\bwe (?:present|introduce|develop|propose|describe|implement|release)\w* [^.]{0,90}?(?:code|package|pipeline|software|framework|algorithm|method|library|emulator|tool|technique|network|simulator|instrument|approach)\w*|\bneural networks?\b|\b(?:machine|deep) learning\b|\bopen-source\b|\bcalibration\b|\bbenchmark\w*|\binstrument(?:s|al|ation)?\b|\bdetectors?\b|\bemulators?\b|\bsensors?\b|\breadout\b|\balgorithms?\b|\bwe (?:validate|test) (?:the|our|this) (?:method|pipeline|approach|framework)|\bcomputational(?:ly)?\b|\bthis (?:method|approach|technique)\b/gi, 1, /\bcode\b|pipeline|package|framework|toolkit|algorithm|neural|learning|calibrat|(?<!-)instrument|emulat|detector|telescope|\bmethods?\b|technique|software|simulator|^[A-Za-z0-9_-]+: /i, 2]
+  ];
+
+  const KIND_LABELS = { Method: 'Method or instrument' };
+  const paperFactsCache = new WeakMap();
+
+  function paperFacts(paper) {
+    if (paperFactsCache.has(paper)) return paperFactsCache.get(paper);
+    const title = String(paper?.title || '').replace(/\\text\w+\{([^}]*)\}/g, '$1');
+    const text = `${title}. ${paper?.summary || ''}`.replace(/\\text\w+\{([^}]*)\}/g, '$1').replace(/\s+/g, ' ');
+    const facilities = FACILITIES.filter(([, ...patterns]) => patterns.some(pattern => pattern.test(text))).map(([name]) => name);
+
+    const open = new Set();
+    for (const sentence of text.split(/(?<=[.!?])\s+(?=[A-Z])/)) {
+      if (!OPEN.test(sentence) || !RELEASE.test(sentence) || NOT_OWN.test(sentence)) continue;
+      const code = CODE_WORDS.test(sentence);
+      if (code) open.add('Public code');
+      // "a package for spectra" shares code; "code and spectra" shares both.
+      if (code ? CODE_AND_DATA.test(sentence) : DATA_WORDS.test(sentence)) open.add('Public data');
+    }
+
+    // Naming a telescope points to observations, unless the paper looks ahead to it.
+    const forecast = /forecast|will (?:be able|detect|observe|provide)|upcoming|future (?:survey|observation|mission|detector)|expected to|prospects/i.test(text);
+    const scores = KINDS.map(([name, pattern, each, inTitle, bonus]) => (
+      [name, Math.min(4, (text.match(pattern) || []).length) * each + (inTitle.test(title) ? bonus : 0) +
+        (name === 'Observation' && facilities.length && !forecast ? (FACILITIES.some(([, ...patterns]) => patterns.some(pattern => pattern.test(title))) ? 2 : 1) : 0)]
+    )).sort((a, b) => b[1] - a[1]);
+    // Say nothing when it is not clear.
+    const kind = scores[0][1] >= 1.6 && scores[0][1] - scores[1][1] >= .5 ? scores[0][0] : '';
+    const facts = { kind, facilities, open: [...open] };
+    paperFactsCache.set(paper, facts);
+    return facts;
+  }
+
+  let searchHighlights = [];
+  let searchCorrections = [];
+  let searchResults = [];
+
+  // Marks what actually matched, synonyms included, and leaves formulas intact.
   function highlightText(text, query) {
-    const escaped = escapeHtml(text);
-    const tokens = parseAdvancedQuery(query).groups
-      .flat()
-      .flatMap(term => term.phrase ? [term.value] : term.value.split(/\s+/))
-      .filter(token => token.length > 1);
-    if (!tokens.length) return escaped;
-    const pattern = tokens
-      .map(token => token.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
-      .sort((a, b) => b.length - a.length)
-      .join('|');
-    return escaped.replace(new RegExp(`(${pattern})`, 'gi'), '<mark>$1</mark>');
+    const source = String(text ?? '');
+    if (!query || !searchHighlights.length) return escapeHtml(source);
+    return source.split(/(\$[^$]*\$|\\\([\s\S]*?\\\))/).map((part, index) => {
+      if (index % 2) return escapeHtml(part);
+      const pieces = part.split(/([\p{L}\p{N}]+)/u);
+      const words = pieces.map((piece, at) => at % 2 ? stemText(piece) : '');
+      const marked = new Set();
+      for (const { words: wanted, prefix } of searchHighlights) {
+        // "Lyα" is one piece but reads as "ly alpha".
+        if (wanted.length > 1) words.forEach((word, at) => { if (word === wanted.join(' ')) marked.add(at); });
+        for (let at = 1; at + (wanted.length - 1) * 2 < pieces.length; at += 2) {
+          if (wanted.every((word, offset) => prefix ? words[at].startsWith(word) : words[at + offset * 2] === word)) {
+            wanted.forEach((_, offset) => marked.add(at + offset * 2));
+          }
+        }
+      }
+      return pieces.map((piece, at) => marked.has(at) ? `<mark>${escapeHtml(piece)}</mark>` : escapeHtml(piece)).join('');
+    }).join('');
   }
 
   function escapeLatexText(text) {
@@ -661,7 +1085,7 @@
   }
 
   function captionWithLatex(text) {
-    const source = cleanText(text || 'No caption available.');
+    const source = cleanText(text || 'No caption available.').replace(/^[\s:.]+/, '');
     if (!source) return 'No caption available.';
     const parts = source.match(/\$[^$]+\$|\\\([\s\S]*?\\\)|\s+|[^\s]+/g) || [];
     return parts.map(part => {
@@ -670,7 +1094,7 @@
       const parenMath = part.startsWith('\\(') && part.endsWith('\\)');
       const core = dollarMath ? part.slice(1, -1) : parenMath ? part.slice(2, -2) : part;
       const mathLike = dollarMath || parenMath ||
-        /[\\_^=<>±×÷≈≃≤≥∑∫√∞°⊙]|\d/.test(core) || /^[A-Za-z][,.;:]?$/.test(core);
+        /[\\_^=<>±×÷≈≃≤≥∑∫√∞°⊙]/.test(core) || (/\d/.test(core) && !/[A-Za-z]{2}/.test(core)) || /^[A-Za-z][,.;:]?$/.test(core);
       const latex = mathLike ? core : `\\text{${escapeLatexText(core)}}`;
       return `\\(${escapeHtml(latex)}\\)`;
     }).join('');
@@ -702,7 +1126,7 @@
     refreshCardState(absId);
 
     renderCategoryTabs();
-    if (readingFilter === 'favorite' || selectedCategory === FAV_TAB_CODE) rerenderCurrentView();
+    if (chosenFilters('state').length || selectedCategory === FAV_TAB_CODE) rerenderCurrentView();
   }
 
   /* Change times, so removals sync instead of coming back */
@@ -756,7 +1180,9 @@
     if (!strip) return;
     const total = viewOrder.length;
     const done = viewOrder.filter(isHandled).length;
+    renderFilters();
     strip.hidden = total === 0;
+    document.getElementById('showResults').textContent = total ? `Show ${total} paper${total === 1 ? '' : 's'}` : 'No papers match';
     strip.querySelector('button').textContent = !done ? 'Start' : done < total ? 'Continue' : 'Read again';
     strip.querySelector('i').style.width = `${total ? (done / total) * 100 : 0}%`;
     strip.querySelector('.progress-strip-text').innerHTML = `${done} of ${total}<span class="wide-only"> viewed</span>`;
@@ -766,6 +1192,113 @@
     const id = viewOrder.find(absId => !isHandled(absId)) || viewOrder[0];
     const paper = window.__PAPER_BY_ID__?.get(id);
     if (paper) openPaperQuickView(paper);
+  }
+
+  /* Followed topics and authors */
+
+  let follows = {};           // text -> time added, negative once removed
+  let followMatchers = [];
+  let followCounts = new Map();
+  let followsChangedInQuickView = false;
+
+  const followedTerms = () => Object.keys(follows).filter(text => follows[text] > 0);
+
+  function loadFollows() {
+    try { follows = JSON.parse(localStorage.getItem('arxivFollows') || '{}') || {}; } catch (_) {}
+    followMatchers = followedTerms().map(buildFollowMatcher);
+  }
+
+  function storeFollows() {
+    followMatchers = followedTerms().map(buildFollowMatcher);
+    try { localStorage.setItem('arxivFollows', JSON.stringify(follows)); } catch (_) {}
+  }
+
+  // Whole words only, unlike search: a follow that guesses would bury real matches.
+  function buildFollowMatcher(text) {
+    const variants = conceptVariants(stemText(text)).filter(Boolean);
+    const [first, ...rest] = normalizeSearchText(text).split(' ');
+    const surname = rest.filter((word, index) => word.length > 1 || index === rest.length - 1).join(' ');
+
+    // "Ana Ruiz" needs that first name; "A. Ruiz" accepts any first name in A.
+    const isAuthor = name => {
+      const author = normalizeSearchText(name);
+      return Boolean(surname) && author.endsWith(` ${surname}`) &&
+        (first.length === 1 ? author.startsWith(first) : author.startsWith(`${first} `));
+    };
+    const mentions = field => variants.some(variant => field.includes(` ${variant} `));
+    // 2: in the title or an author; 1: only mentioned in the abstract.
+    const level = paper => {
+      const index = getPaperSearchIndex(paper);
+      if (mentions(index.title) || (paper.authors || []).some(isAuthor)) return 2;
+      return mentions(index.abstract) ? 1 : 0;
+    };
+    return { text, level, matches: paper => level(paper) > 0 };
+  }
+
+  function followReasons(paper) {
+    return followMatchers.filter(matcher => matcher.matches(paper)).map(matcher => matcher.text);
+  }
+
+  function setFollow(rawText, on) {
+    const text = cleanText(rawText).slice(0, 80);
+    const normalized = normalizeSearchText(text);
+    if (normalized.length < 2) return;
+    // The same term typed with other capitals or punctuation is one follow.
+    for (const existing of followedTerms()) {
+      if (normalizeSearchText(existing) !== normalized) continue;
+      if (on) return;
+      follows[existing] = -Date.now();
+    }
+    if (on) follows[text] = Date.now();
+    storeFollows();
+    scheduleSavedListSync();
+    // Reordering the wall under an open paper would lose the reader's place.
+    if (quickViewPaper) followsChangedInQuickView = true;
+    else { currentPage = 1; renderFollowBar(); if (window.__LAST_RENDER_META__ && !document.getElementById('loadStatus')) rerenderCurrentView(); }
+  }
+
+  // A search for one topic or name can be followed; combined searches cannot.
+  function followableSearch(query) {
+    const { groups, excludes } = parseAdvancedQuery(query);
+    if (groups.length !== 1 || excludes.length) return '';
+    const terms = groups[0];
+    const special = terms.some(term => term.phrase || term.field !== 'all');
+    if (special && (terms.length > 1 || !['all', 'title', 'author', 'abstract'].includes(terms[0].field))) return '';
+    return cleanText(terms.map(term => term.value).join(' '));
+  }
+
+  function renderFollowBar() {
+    // Follow the word that was meant, not the typo.
+    const candidate = searchCorrections.reduce((text, [typed, used]) => text.replace(typed, () => used), followableSearch(searchQuery));
+    const followed = followedTerms().map(normalizeSearchText);
+    // Loose wording such as "hot jupiter spectra" finds papers, but as a follow it would find none.
+    const canFollow = normalizeSearchText(candidate).length > 1 && !followed.includes(normalizeSearchText(candidate)) &&
+      (!searchResults.length || searchResults.some(buildFollowMatcher(candidate).matches));
+    const button = document.getElementById('followSearch');
+    button.hidden = !canFollow;
+    button.textContent = canFollow ? `Follow “${candidate}”` : '';
+    button.dataset.text = candidate;
+    button.title = 'List matching papers first every day';
+    document.getElementById('followBar').hidden = SAVED_TAB_CODES.has(selectedCategory) || (!canFollow && !followed.length);
+    document.getElementById('followList').innerHTML = followedTerms().map(text => {
+      const label = escapeHtml(text).replace(/"/g, '&quot;');
+      return `<span class="follow-chip">${label} <small>${followCounts.get(text) || 0}</small><button type="button" data-unfollow="${label}" aria-label="Stop following ${label}">✕</button></span>`;
+    }).join('');
+  }
+
+  function renderAuthors(paper) {
+    const authors = (paper.authors || []).filter(Boolean);
+    if (!authors.length) return 'Unknown authors';
+    const followed = new Set(followedTerms().map(normalizeSearchText));
+    const shown = authors.slice(0, 20).map(name => {
+      const on = followed.has(normalizeSearchText(name));
+      const label = escapeHtml(name).replace(/"/g, '&quot;');
+      return `<button type="button" class="author" data-author="${label}" aria-pressed="${on}" title="${on ? 'Stop following' : 'Follow'} ${label}">${label}</button>`;
+    });
+    const all = shown.concat(authors.slice(20).map(escapeHtml));
+    if (all.length <= 5) return all.join(', ');
+    // Phones show the first three so the abstract is not pushed off the screen.
+    return `${all.slice(0, 3).join(', ')}<span class="more-authors">, ${all.slice(3).join(', ')}</span><button type="button" class="more-toggle">+${all.length - 3} more</button>`;
   }
 
   /* Reading states */
@@ -793,7 +1326,7 @@
     saveReadingStates();
     renderCategoryTabs();
     // Update in place so the page does not jump, unless this changes what is listed.
-    if (readingFilter !== 'all' || SAVED_TAB_CODES.has(selectedCategory)) rerenderCurrentView();
+    if (chosenFilters('state').length || SAVED_TAB_CODES.has(selectedCategory)) rerenderCurrentView();
     else refreshCardState(absId);
   }
 
@@ -804,15 +1337,29 @@
       favorites: [...favorites],
       readingStates: Object.fromEntries(readingStates),
       favoriteClock,
-      readingClock
+      readingClock,
+      follows
     };
   }
 
-  function setSettingsStatus(id, message, isError = false) {
-    const element = document.getElementById(id);
-    if (!element) return;
-    element.textContent = message;
-    element.classList.toggle('error', isError);
+  // state: off, busy, on or problem
+  function renderSync(state = validSyncCode(syncCode) ? 'on' : 'off', message = '') {
+    const connected = validSyncCode(syncCode);
+    document.getElementById('syncOff').hidden = connected;
+    document.getElementById('syncOn').hidden = !connected;
+    document.getElementById('syncCodeShown').value = connected ? syncCode : '';
+    const badge = document.getElementById('syncBadge');
+    badge.textContent = { off: 'Off', busy: 'Connecting…', on: 'On', problem: 'Not connected' }[state];
+    badge.className = `sync-badge ${state}`;
+    document.getElementById('syncNow').disabled = state === 'busy';
+    const status = document.getElementById('syncStatus');
+    status.textContent = message;
+    status.classList.toggle('error', state === 'problem');
+  }
+
+  function syncedMessage(durable) {
+    const time = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    return `Synced at ${time}.${durable ? '' : ' The server keeps only a temporary copy; your lists also stay on each device.'}`;
   }
 
   function validSyncCode(value) {
@@ -847,12 +1394,13 @@
   // time (saved before clocks existed) are combined. Keep in step with
   // mergeUserStates() in user-store.mjs.
   function mergeSyncStates(left, right) {
-    const merged = { favorites: [], readingStates: {}, favoriteClock: {}, readingClock: {} };
+    const merged = { favorites: [], readingStates: {}, favoriteClock: {}, readingClock: {}, follows: {} };
     const sides = [left, right].map(state => ({
       favorites: new Set(state?.favorites || []),
       readingStates: state?.readingStates || {},
       favoriteClock: state?.favoriteClock || {},
-      readingClock: state?.readingClock || {}
+      readingClock: state?.readingClock || {},
+      follows: state?.follows || {}
     }));
     const [a, b] = sides;
 
@@ -873,18 +1421,27 @@
       if (state) merged.readingStates[id] = state;
       if (ta || tb) merged.readingClock[id] = Math.max(ta, tb);
     }
+    // Followed topics: the time each was last changed, negative once removed.
+    for (const side of sides) {
+      for (const [text, time] of Object.entries(side.follows)) {
+        const known = merged.follows[text] || 0;
+        if (Math.abs(time) > Math.abs(known) || (time === -known && time > 0)) merged.follows[text] = time;
+      }
+    }
     return merged;
   }
 
   function mergeSavedLists(remote) {
     if (!remote) return;
-    const snapshot = () => JSON.stringify([[...favorites].sort(), [...readingStates].sort()]);
+    const snapshot = () => JSON.stringify([[...favorites].sort(), [...readingStates].sort(), followedTerms().sort()]);
     const before = snapshot();
     const merged = mergeSyncStates(savedListsPayload(), remote);
     favorites = new Set(merged.favorites);
     readingStates = new Map(Object.entries(merged.readingStates));
     favoriteClock = merged.favoriteClock;
     readingClock = merged.readingClock;
+    follows = merged.follows;
+    storeFollows();
     saveSyncClocks();
     if (snapshot() === before) return;
     try {
@@ -892,6 +1449,7 @@
       localStorage.setItem('arxivReadingStates', JSON.stringify(Object.fromEntries(readingStates)));
     } catch (_) {}
     renderCategoryTabs();
+    renderFollowBar();
     // A load in progress picks the merged lists up when it renders.
     if (!document.getElementById('loadStatus')) rerenderCurrentView();
   }
@@ -903,12 +1461,15 @@
       return;
     }
     syncSaveInFlight = true;
+    const code = syncCode;
     try {
-      const result = await postApiJson('/api/user-state/save', { syncCode, state: savedListsPayload() });
+      const result = await postApiJson('/api/user-state/save', { syncCode: code, state: savedListsPayload() });
+      // Turned off or switched to another code while waiting.
+      if (code !== syncCode) return;
       mergeSavedLists(result.state);
-      setSettingsStatus('syncStatus', result.durable ? 'Synced across devices.' : 'Saved locally on this server; configure R2 for durable sync.');
+      renderSync('on', syncedMessage(result.durable));
     } catch (error) {
-      setSettingsStatus('syncStatus', 'Saved locally on this device; sync is temporarily unavailable.', true);
+      if (code === syncCode) renderSync('problem', SYNC_PROBLEM);
       console.warn('Could not sync saved lists:', error);
     } finally {
       syncSaveInFlight = false;
@@ -925,43 +1486,51 @@
     syncTimer = setTimeout(() => { pushSavedLists(); }, 500);
   }
 
-  async function enableSavedListSync() {
-    const input = document.getElementById('syncCodeInput');
-    const candidate = String(input?.value || '').trim() || createSyncCode();
-    if (!validSyncCode(candidate)) {
-      setSettingsStatus('syncStatus', 'Use a sync code with at least 20 letters, numbers, _ or -.', true);
-      return;
-    }
+  const SYNC_PROBLEM = 'The sync server did not answer. Your lists are safe on this device and will sync after your next change, or choose Sync now.';
 
-    syncCode = candidate;
-    input.value = syncCode;
-    try { localStorage.setItem('arxivSyncCode', syncCode); } catch (_) {}
-    setSettingsStatus('syncStatus', 'Connecting your saved lists…');
+  // Loads the lists stored under the code, merges them and sends the result back.
+  async function connectSync() {
+    const code = syncCode;
+    renderSync('busy', 'The server may need up to a minute to wake up.');
     try {
-      const result = await postApiJson('/api/user-state/load', { syncCode });
+      const result = await postApiJson('/api/user-state/load', { syncCode: code });
+      if (code !== syncCode) return null;
       if (result.state) mergeSavedLists(result.state);
-      await pushSavedLists();
-      if (!result.state) setSettingsStatus('syncStatus', 'Sync enabled. Copy this code before using another device.');
+      renderSync('on', syncedMessage(result.durable));
+      return result;
     } catch (error) {
-      setSettingsStatus('syncStatus', 'Saved lists stay local; the sync service is unavailable.', true);
-      console.warn('Could not enable saved-list sync:', error);
+      if (code === syncCode) renderSync('problem', SYNC_PROBLEM);
+      console.warn('Could not reach saved-list sync:', error);
+      return null;
     }
+  }
+
+  async function startSync(code, joining) {
+    syncCode = code;
+    try { localStorage.setItem('arxivSyncCode', syncCode); } catch (_) {}
+    const result = await connectSync();
+    if (!result) return;
+    await pushSavedLists();
+    if (joining && !result.state && code === syncCode && !document.getElementById('syncStatus').classList.contains('error')) {
+      renderSync('on', 'Connected, but nothing was stored under this code yet. If you expected your lists, compare the code with your other device.');
+    }
+  }
+
+  // The lists stay on this device; the code goes back into the box so it is not lost.
+  function stopSync() {
+    clearTimeout(syncTimer);
+    document.getElementById('syncCodeInput').value = syncCode;
+    syncCode = '';
+    try { localStorage.removeItem('arxivSyncCode'); } catch (_) {}
+    renderSync('off', 'Sync is off on this device. Your lists stay here. Keep the code above if you want to connect again.');
+    document.getElementById('syncJoin').hidden = false;
+    document.getElementById('syncHaveCode').setAttribute('aria-expanded', 'true');
   }
 
   async function restoreSavedListSync() {
     try { syncCode = String(localStorage.getItem('arxivSyncCode') || '').trim(); } catch (_) {}
     if (!validSyncCode(syncCode)) return;
-    const input = document.getElementById('syncCodeInput');
-    if (input) input.value = syncCode;
-    try {
-      const result = await postApiJson('/api/user-state/load', { syncCode });
-      if (result.state) mergeSavedLists(result.state);
-      setSettingsStatus('syncStatus', result.durable ? 'Synced across devices.' : 'Sync is using temporary server storage.');
-      scheduleSavedListSync();
-    } catch (error) {
-      setSettingsStatus('syncStatus', 'Saved lists stay local; sync will retry after the next change.', true);
-      console.warn('Could not restore saved-list sync:', error);
-    }
+    if (await connectSync()) scheduleSavedListSync();
   }
 
   /* Settings */
@@ -975,9 +1544,7 @@
         customStartDate,
         selectedCategory,
         sortMode,
-        categoryFilter,
-        readingFilter,
-        imageFilter,
+        filters,
         pageSize
       }));
     } catch (_) {}
@@ -1001,11 +1568,10 @@
     if (s.dateRange) setDateRange(s.dateRange, false);
     if (s.selectedCategory) selectedCategory = s.selectedCategory;
     if (['date-desc', 'date-asc', 'title'].includes(s.sortMode)) sortMode = s.sortMode;
-    if (s.categoryFilter) categoryFilter = s.categoryFilter;
-    if (s.readingFilter) readingFilter = s.readingFilter;
-    if (s.imageFilter) imageFilter = s.imageFilter;
+    // Settings saved before filters could be combined held one value each.
+    const saved = s.filters || { state: s.readingFilter === 'unread' ? 'unviewed' : s.readingFilter, figures: s.imageFilter };
+    filters = Object.fromEntries(FILTER_GROUPS.map(({ key }) => [key, [].concat(saved[key] || []).filter(value => typeof value === 'string' && value !== 'all')]));
     if (PAGE_SIZES.includes(Number(s.pageSize))) pageSize = Number(s.pageSize);
-    document.getElementById('pageSizeSelect').value = String(pageSize);
   }
 
 
@@ -1121,9 +1687,20 @@
       SECTIONS.every(sec => Array.isArray(payload?.papersBySection?.[sec]));
   }
 
+  // arXiv abstracts carry text-mode LaTeX that MathJax leaves as raw code.
+  function plainLatexText(value) {
+    return String(value || '').split(/(\$[^$]*\$|\\\([\s\S]*?\\\))/).map((part, index) => index % 2 ? part : part
+      .replace(/\\(?:textit|textbf|textrm|textsc|texttt|emph|text|mbox)\s*\{([^{}]*)\}/g, '$1')
+      .replace(/\{\\(?:it|bf|rm|em|sc|tt)\s+([^{}]*)\}/g, '$1')
+      .replace(/\\[,;:]|\\ |~(?=\S)/g, (match, at, all) => match === '~' && !/[\p{L}.]$/u.test(all.slice(0, at)) ? '~' : ' ')
+      .replace(/\\([%&_#])/g, '$1')).join('');
+  }
+
   function revivePaper(paper, fallbackDate) {
     return {
       ...paper,
+      title: plainLatexText(paper.title),
+      summary: plainLatexText(paper.summary),
       published: paper?.published ? new Date(paper.published) : null,
       updated: paper?.updated ? new Date(paper.updated) : null,
       catchupDate: paper?.catchupDate || fallbackDate
@@ -1701,34 +2278,68 @@
 
   /* Filter */
 
-  function filterPapers(papers) {
-    const parsedSearch = searchQuery ? parseAdvancedQuery(searchQuery) : null;
-    const filtered = papers.map(p => ({
-      paper: p,
-      searchScore: parsedSearch ? paperSearchScore(p, parsedSearch) : 0
-    })).filter(({ paper: p, searchScore }) => {
-      const state = readingStates.get(p.absId) || 'unread';
-      const matchesSearch = !searchQuery || searchScore > 0;
-      const matchesCategory = categoryFilter === 'all' || p.categories?.includes(categoryFilter);
-      const matchesReading = readingFilter === 'all' ||
-        (readingFilter === 'favorite' ? favorites.has(p.absId) : state === readingFilter);
-      const hasFigure = paperFigures(p).length > 0;
-      const matchesImage = imageFilter === 'all' ||
-        (imageFilter === 'with' ? hasFigure : !hasFigure);
-      return matchesSearch && matchesCategory && matchesReading && matchesImage;
-    });
+  // Values within a group widen the list, groups narrow it. Subject tabs already
+  // cover the daily list, and a reading list is itself a reading status.
+  const FILTER_GROUPS = [
+    { key: 'state', title: 'Reading status', view: 'papers', options: [['unviewed', 'Not viewed'], ['queue', 'Read later'], ['read', 'Read'], ['favorite', 'Favorites']],
+      values: p => [isHandled(p.absId) ? '' : 'unviewed', readingStates.get(p.absId), favorites.has(p.absId) ? 'favorite' : ''] },
+    { key: 'subject', title: 'Subject', view: 'saved', options: CATEGORIES.slice(1).map(cat => [cat.code, cat.short]), values: p => p.categories || [] },
+    { key: 'kind', title: 'Kind of work', ranked: true, options: KINDS.map(([name]) => [name, KIND_LABELS[name] || name]), values: p => [paperFacts(p).kind] },
+    { key: 'facility', title: 'Telescope or survey', ranked: true, options: FACILITIES.map(([name]) => [name, name]), values: p => paperFacts(p).facilities },
+    { key: 'open', title: 'Code and data', options: [['Public code', 'Public code'], ['Public data', 'Public data']], values: p => paperFacts(p).open },
+    { key: 'figures', title: 'Figures', options: [['with', 'With figures'], ['without', 'No figures']], values: p => [paperFigures(p).length ? 'with' : 'without'] }
+  ];
 
-    return filtered.sort((aEntry, bEntry) => {
-      if (searchQuery && bEntry.searchScore !== aEntry.searchScore) {
-        return bEntry.searchScore - aEntry.searchScore;
-      }
-      const a = aEntry.paper;
-      const b = bEntry.paper;
+  function filterGroups() {
+    const view = SAVED_TAB_CODES.has(selectedCategory) ? 'saved' : 'papers';
+    return FILTER_GROUPS.filter(group => !group.view || group.view === view);
+  }
+
+  function viewFilters() {
+    return SAVED_TAB_CODES.has(selectedCategory) ? savedFilters : filters;
+  }
+
+  function chosenFilters(key) {
+    return filterGroups().some(group => group.key === key) ? viewFilters()[key] || [] : [];
+  }
+
+  function matchesFilters(p, except) {
+    return filterGroups().every(group => {
+      const chosen = viewFilters()[group.key] || [];
+      return group.key === except || !chosen.length || group.values(p).some(value => chosen.includes(value));
+    });
+  }
+
+  function runSearch(papers) {
+    const found = searchPapers(papers, searchQuery);
+    searchHighlights = found.highlights;
+    searchCorrections = found.corrections;
+    searchResults = found.results;
+    searchPool = [...found.results, ...found.close];
+    return { ...found, results: found.results.filter(p => matchesFilters(p)), close: found.close.filter(p => matchesFilters(p)) };
+  }
+
+  function filterPapers(papers) {
+    if (searchQuery) {
+      const { results, close } = runSearch(papers);
+      return [...results, ...close];
+    }
+    return papers.filter(p => matchesFilters(p)).sort((a, b) => {
       if (sortMode === 'title') return (a.title || '').localeCompare(b.title || '');
       const aDate = a.catchupDate || a.published?.toISOString?.() || '';
       const bDate = b.catchupDate || b.published?.toISOString?.() || '';
       return sortMode === 'date-asc' ? aDate.localeCompare(bDate) : bDate.localeCompare(aDate);
-    }).map(entry => entry.paper);
+    });
+  }
+
+  function searchNotice() {
+    const fixed = searchCorrections.map(([typed, used]) => `“${escapeHtml(typed)}” as “${escapeHtml(used)}”`);
+    const range = {
+      1: 'Only this day is searched. <button type="button" class="text-button" onclick="setDateRange(7)">Search the past week</button>',
+      7: 'The past week is searched. <button type="button" class="text-button" onclick="setDateRange(1)">Search only this day</button>'
+    }[currentDateRange] || '';
+    return fixed.length || range
+      ? `<p class="search-notice">${fixed.length ? `Reading ${fixed.join(', ')}. ` : ''}${range}</p>` : '';
   }
 
   function rerenderCurrentView() {
@@ -1795,6 +2406,19 @@
 
   let quickViewPaper = null;
 
+  function renderFactButtons(paper) {
+    const { kind, facilities, open } = paperFacts(paper);
+    const values = [kind, ...facilities, ...open].filter(Boolean);
+    return values.length ? `<div class="preview-facts" role="group" aria-label="Show papers that share">${values.map(value =>
+      `<button type="button" data-fact="${escapeHtml(value)}" title="Show only these papers">${escapeHtml(KIND_LABELS[value] || value)}</button>`).join('')}</div>` : '';
+  }
+
+  function factLine(paper) {
+    const { kind, facilities, open } = paperFacts(paper);
+    const extra = facilities.length - 3;
+    return [kind, ...facilities.slice(0, 3), extra > 0 ? `+${extra}` : '', ...open.map(value => value.toLowerCase())].filter(Boolean).join(', ');
+  }
+
   function openPaperQuickView(paper, trigger = document.activeElement) {
     if (!paper) return;
     const modal = document.getElementById('paperQuickView');
@@ -1802,26 +2426,31 @@
     quickViewPaper = paper;
     markSeen(paper.absId);
     const body = document.getElementById('paperQuickViewBody');
-    const authors = (paper.authors || []).filter(Boolean).join(', ') || 'Unknown authors';
     const figures = paperFigures(paper);
     const subject = paperSubject(paper);
     const adsUrl = `https://ui.adsabs.harvard.edu/abs/${encodeURIComponent(`arXiv:${paper.absId}`)}/abstract`;
-    modal.querySelector('.paper-quickview-dialog').style.setProperty('--c', subject.color);
+    const title = `<h2 class="preview-title" id="paperQuickViewTitle">${highlightText(paper.title || '', searchQuery)}</h2>`;
+    const dialog = modal.querySelector('.paper-quickview-dialog');
+    dialog.style.setProperty('--c', subject.color);
+    dialog.classList.toggle('no-figure', !figures.length);
+    dialog.classList.remove('is-done');
     window.MathJax?.typesetClear?.([body]);
     body.innerHTML = `
-      ${figures.length ? `<button class="quickview-figure" type="button" aria-label="Open figure full screen">
+      <div class="quickview-media">${figures.length ? `<button class="quickview-figure" type="button" aria-label="Open figure full screen">
         <img alt="" referrerpolicy="no-referrer" /></button>
-        <p class="quickview-caption"></p>` : ''}
+        <p class="quickview-caption"></p>` : title}
       ${figures.length > 1 ? `<div class="quickview-thumbs">${figures.map((figure, index) =>
-        `<button type="button" data-figure="${index}" aria-label="Show figure ${index + 1} of ${figures.length}"><img src="${escapeHtml(figure.url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.remove()" /></button>`).join('')}</div>` : ''}
-      <h2 class="preview-title" id="paperQuickViewTitle">${highlightText(paper.title || '', searchQuery)}</h2>
-      <div class="preview-meta"><b>${escapeHtml(subject.label)}</b>, ${escapeHtml(authors)}${paper.categories?.length ? ` (${escapeHtml(paper.categories.join(', '))})` : ''}</div>
+        `<button type="button" data-figure="${index}" aria-label="Show figure ${index + 1} of ${figures.length}"><img src="${escapeHtml(figure.url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentElement.remove()" /></button>`).join('')}</div>` : ''}</div>
+      <div class="quickview-text">${figures.length ? title : ''}
+      <div class="preview-meta"><b>${escapeHtml(subject.label)}</b>, ${renderAuthors(paper)}${paper.categories?.length ? ` (${escapeHtml(paper.categories.join(', '))})` : ''}</div>
+      ${renderFactButtons(paper)}
       <div class="preview-abstract">${renderAbstract(paper.summary)}</div>
       <div class="paper-quickview-links">
         <a href="https://arxiv.org/pdf/${escapeHtml(paper.absId)}.pdf" target="_blank" rel="noopener">PDF</a>
         <a href="${escapeHtml(paper.link)}" target="_blank" rel="noopener">arXiv</a>
         <a href="${escapeHtml(adsUrl)}" target="_blank" rel="noopener">NASA ADS</a>
-      </div>`;
+        ${navigator.share ? '<button type="button" class="narrow-only" data-share>Share</button>' : ''}
+      </div></div>`;
     if (figures.length) showQuickViewFigure(0);
     document.getElementById('paperQuickViewFoot').hidden = false;
     updateQuickViewControls();
@@ -1913,6 +2542,7 @@
     quickViewPaper = null;
     document.getElementById('quickPosition').textContent = '';
     document.getElementById('paperQuickViewFoot').hidden = true;
+    document.querySelector('.paper-quickview-dialog').classList.add('is-done');
     document.getElementById('paperQuickViewBody').innerHTML = `
       <div class="briefing-done">
         <h2 id="paperQuickViewTitle">You've reached the end</h2>
@@ -1926,11 +2556,18 @@
     const modal = document.getElementById('paperQuickView');
     if (!modal || modal.hidden) return;
     // Return to the paper just read, which may be far from the one first opened.
-    const last = quickViewPaper && document.querySelector(`.paper-card[data-absid="${CSS.escape(quickViewPaper.absId)}"]`);
+    const lastId = quickViewPaper?.absId;
+    let last = quickViewPaper && document.querySelector(`.paper-card[data-absid="${CSS.escape(quickViewPaper.absId)}"]`);
     modal.hidden = true;
     quickViewPaper = null;
     document.body.style.overflow = '';
     if (restoreFocus) {
+      if (followsChangedInQuickView) {
+        followsChangedInQuickView = false;
+        renderFollowBar();
+        rerenderCurrentView();
+        if (lastId) last = document.querySelector(`.paper-card[data-absid="${CSS.escape(lastId)}"]`);
+      }
       last?.scrollIntoView({ block: 'nearest' });
       (last || quickViewReturnFocus)?.focus?.({ preventScroll: true });
     }
@@ -1971,7 +2608,7 @@
       `<button class="icon-btn${active ? ' active' : ''}" type="button" aria-pressed="${active}"
          title="${title}" aria-label="${title}" onclick="event.stopPropagation();${call}">${label}</button>`;
     return `<div class="card-actions">
-      ${button(queued, 'Read later', `setReadingState('${id}','queue')`, queued ? 'Remove from read later' : 'Read later')}
+      ${button(queued, `<span>Read later</span>${ICONS.later}`, `setReadingState('${id}','queue')`, queued ? 'Remove from read later' : 'Read later')}
       ${button(isFav, '★', `toggleFavorite('${id}')`, isFav ? 'Remove from favorites' : 'Add to favorites')}
     </div>`;
   }
@@ -2004,6 +2641,8 @@
         <div class="paper-copy">
           <div class="paper-title">${highlightText(p.title, searchQuery)}</div>
           <div class="paper-byline"><b>${escapeHtml(subject.label)}</b>, ${highlightText(authors, searchQuery)}${date ? `, ${escapeHtml(date)}` : ''} <span class="paper-state">${paperStateLabel(p)}</span></div>
+          ${factLine(p) ? `<div class="paper-facts">${escapeHtml(factLine(p))}</div>` : ''}
+          ${sec === 'follow' ? `<div class="paper-follow">${escapeHtml(followReasons(p).join(', '))}</div>` : ''}
           ${figure ? '' : `<p class="paper-key">${highlightText(keySentence(p.summary) || cleanText(p.summary).replace(/^([\s\S]{0,200})\s[\s\S]*$/, (all, head) => all.length > 220 ? `${head}…` : all), searchQuery)}</p>`}
         </div>
         ${renderCardActions(p)}
@@ -2138,6 +2777,7 @@
     viewOrder = [];
     updateProgressStrip();
     updateHeadline();
+    renderFollowBar();
     window.MathJax?.typesetClear?.([content]);
 
     if (view.ids.length === 0) {
@@ -2168,6 +2808,7 @@
     }
 
     const allSavedPapers = view.ids.map(id => window.__PAPER_BY_ID__?.get(id)).filter(Boolean);
+    listedPapers = allSavedPapers;
     const savedPapers = filterPapers(allSavedPapers);
     viewOrder = savedPapers.map(paper => paper.absId);
     const totalPages = Math.max(1, Math.ceil(savedPapers.length / pageSize));
@@ -2180,7 +2821,7 @@
         <div class="section">
           <div class="section-title">${escapeHtml(view.label)} <span class="pill">${savedPapers.length === allSavedPapers.length ? allSavedPapers.length : `${savedPapers.length} of ${allSavedPapers.length}`}</span></div>
           ${savedPapers.length === 0
-            ? '<div class="info">No saved papers match the current filters.</div>'
+            ? '<div class="info">No saved papers match the current filters.' + clearFiltersButton() + '</div>'
             : renderWall(visiblePapers, 'saved')}
           ${renderPagination(savedPapers.length)}
         </div>
@@ -2219,19 +2860,50 @@
     content.innerHTML = html;
 
     const listPane = document.getElementById('listPane');
-    const groups = SECTIONS.filter(sec => meta.enabled[sec]).map(sec => ({
-      sec,
-      title: meta.fallbackUsed && sec === 'new' ? 'Submissions' : SECTION_LABELS[sec],
-      papers: filterPapers(meta.papersBySection[sec]),
-      unfilteredCount: meta.counts[sec]
-    }));
+    // Followed papers come first, each once. A search keeps its own ranking.
+    const followed = new Map();
+    followCounts = new Map();
+    for (const sec of SECTIONS.filter(sec => meta.enabled[sec])) {
+      for (const paper of meta.papersBySection[sec]) {
+        if (followed.has(paper.absId)) continue;
+        const reasons = followReasons(paper);
+        if (!reasons.length) continue;
+        followed.set(paper.absId, paper);
+        reasons.forEach(text => followCounts.set(text, (followCounts.get(text) || 0) + 1));
+      }
+    }
+    listedPapers = [...new Map(SECTIONS.filter(sec => meta.enabled[sec])
+      .flatMap(sec => meta.papersBySection[sec].map(paper => [paper.absId, paper]))).values()];
+    let search = null;
+    let groups;
+    if (searchQuery) {
+      search = runSearch(listedPapers);
+      groups = [
+        { sec: 'search', title: 'Results', papers: search.results, unfilteredCount: search.results.length },
+        { sec: 'search', title: 'Close matches', papers: search.close, unfilteredCount: search.close.length }
+      ].filter(group => group.papers.length);
+    } else groups = SECTIONS.filter(sec => meta.enabled[sec]).map(sec => {
+      const others = meta.papersBySection[sec].filter(paper => !followed.has(paper.absId));
+      return {
+        sec,
+        title: meta.fallbackUsed && sec === 'new' ? 'Submissions' : SECTION_LABELS[sec],
+        papers: filterPapers(others),
+        unfilteredCount: others.length
+      };
+    });
+    if (!searchQuery && followed.size) {
+      const strength = paper => Math.max(...followMatchers.map(matcher => matcher.level(paper)));
+      const ranked = [...followed.values()].sort((a, b) => strength(b) - strength(a));
+      groups.unshift({ sec: 'follow', title: 'Following', papers: filterPapers(ranked), unfilteredCount: followed.size });
+    }
+    renderFollowBar();
     const { totalItems, visibleGroups } = sliceSectionGroups(groups);
     viewOrder = [...new Set(groups.flatMap(group => group.papers.map(paper => paper.absId)))];
     listPane.innerHTML = totalItems === 0
       ? (SECTIONS.every(sec => !meta.counts[sec])
           ? '<div class="info">No papers to show for this date.</div>'
-          : '<div class="info">No papers match the current search and filters.</div>')
-      : visibleGroups.map(group => `
+          : `${search ? searchNotice() : ''}<div class="info">No papers match the current search and filters.${clearFiltersButton()}</div>`)
+      : (search ? searchNotice() : '') + visibleGroups.map(group => `
           <div class="section">
             <div class="section-title">${escapeHtml(group.title)}
               <span class="pill">${group.papers.length === group.unfilteredCount ? group.unfilteredCount : `${group.papers.length} of ${group.unfilteredCount}`}</span>
@@ -2246,14 +2918,62 @@
 
   /* Category tabs */
 
+  const icon = paths => `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">${paths}</svg>`;
+  const ICONS = {
+    papers: icon('<path d="M5 4h14v16H5zM8.5 8.5h7M8.5 12h7M8.5 15.5h4"/>'),
+    search: icon('<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>'),
+    later: icon('<path d="M7 4h10v16l-5-4-5 4z"/>'),
+    read: icon('<path d="m5 12.5 4.5 4.5L19 7.5"/>'),
+    favorite: icon('<path d="m12 4 2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/>')
+  };
+  let lastSubject = 'astro-ph';
+  let papersScroll = 0;
+  let papersPage = 1;
+
+  // A new list starts at its top, not wherever the last one was left.
+  function scrollToList() {
+    const top = document.querySelector('.header').offsetHeight;
+    if (window.scrollY > top) window.scrollTo(0, top);
+  }
+
+  async function showPapersTab() {
+    if (!SAVED_TAB_CODES.has(selectedCategory)) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+    selectedCategory = lastSubject;
+    currentPage = papersPage;
+    saveSettings();
+    renderCategoryTabs();
+    await loadPapers();
+    window.scrollTo(0, papersScroll);
+  }
+
+  function focusSearch() {
+    window.scrollTo(0, 0);
+    document.getElementById('searchInput').focus();
+  }
+
   function renderCategoryTabs() {
     const container = document.getElementById('categoryTabs');
     const savedContainer = document.getElementById('savedTabs');
 
     if (!container || !savedContainer) return;
 
+    const inSaved = SAVED_TAB_CODES.has(selectedCategory);
+    const tabsScroll = container.scrollLeft;
+    document.body.classList.toggle('in-saved', inSaved);
+    if (!inSaved) lastSubject = selectedCategory;
     container.innerHTML = '';
     savedContainer.innerHTML = '';
+
+    // Phones only: the bottom bar also leads back to the papers and to the search box.
+    for (const [label, icon, active, action] of [['Papers', ICONS.papers, !inSaved, showPapersTab], ['Search', ICONS.search, false, focusSearch]]) {
+      const tab = document.createElement('button');
+      tab.className = `category-tab narrow-only${active ? ' active' : ''}`;
+      tab.type = 'button';
+      tab.innerHTML = `${icon}<span>${label}</span>`;
+      if (label === 'Papers') tab.setAttribute('aria-pressed', String(active));
+      tab.onclick = action;
+      savedContainer.appendChild(tab);
+    }
 
     for (const cat of CATEGORIES) {
       const tab = document.createElement('button');
@@ -2269,29 +2989,40 @@
         currentPage = 1;
         saveSettings();
         renderCategoryTabs();
+        scrollToList();
         loadPapers();
       };
 
       container.appendChild(tab);
     }
+    container.scrollLeft = tabsScroll;
+    const activeTab = container.querySelector('.active');
+    if (activeTab) {
+      const { left, right } = activeTab.getBoundingClientRect();
+      const box = container.getBoundingClientRect();
+      if (left < box.left + 16) container.scrollLeft += left - box.left - 60;
+      else if (right > box.right - 16) container.scrollLeft += right - box.right + 60;
+    }
 
     const savedTabs = [
-      { code: TO_READ_TAB_CODE, icon: '', label: 'Read later', className: 'queue-tab', count: [...readingStates.values()].filter(state => state === 'queue').length },
-      { code: READ_TAB_CODE, icon: '', label: 'Read', className: 'read-tab', count: [...readingStates.values()].filter(state => state === 'read').length },
-      { code: FAV_TAB_CODE, icon: '', label: '<span class="wide-only">Favorites</span><span class="narrow-only" aria-hidden="true">★</span>', title: 'Favorites', className: 'fav-tab', count: favorites.size }
+      { code: TO_READ_TAB_CODE, icon: ICONS.later, label: 'Read later', className: 'queue-tab', count: [...readingStates.values()].filter(state => state === 'queue').length },
+      { code: READ_TAB_CODE, icon: ICONS.read, label: 'Read', className: 'read-tab', count: [...readingStates.values()].filter(state => state === 'read').length },
+      { code: FAV_TAB_CODE, icon: ICONS.favorite, label: 'Favorites', className: 'fav-tab', count: favorites.size }
     ];
 
     for (const item of savedTabs) {
       const tab = document.createElement('button');
       tab.className = `category-tab ${item.className}${selectedCategory === item.code ? ' active' : ''}`;
       tab.setAttribute('aria-pressed', selectedCategory === item.code);
-      if (item.title) tab.setAttribute('aria-label', `${item.title} ${item.count}`);
-      tab.innerHTML = `${item.label} <span class="fav-count-badge">${item.count}</span>`;
+      tab.setAttribute('aria-label', `${item.label} ${item.count}`);
+      tab.innerHTML = `${item.icon}<span>${item.label}</span> <span class="fav-count-badge" data-count="${item.count}">${item.count}</span>`;
       tab.onclick = () => {
+        if (!SAVED_TAB_CODES.has(selectedCategory)) { papersScroll = window.scrollY; papersPage = currentPage; }
         selectedCategory = item.code;
         currentPage = 1;
         saveSettings();
         renderCategoryTabs();
+        window.scrollTo(0, 0);
         renderSavedView(item.code);
       };
       savedContainer.appendChild(tab);
@@ -2314,25 +3045,87 @@
     }
   }
 
-  function applyAdvancedFilters() {
-    sortMode = document.getElementById('sortMode').value;
-    categoryFilter = document.getElementById('categoryFilter').value;
-    readingFilter = document.getElementById('readingFilter').value;
-    imageFilter = document.getElementById('imageFilter').value;
-    currentPage = 1;
-    const count = [categoryFilter !== 'all', readingFilter !== 'all', imageFilter !== 'all', sortMode !== 'date-desc'].filter(Boolean).length;
-    document.getElementById('filterCount').textContent = count ? String(count) : '';
-    saveSettings();
-    rerenderCurrentView();
+  function clearFiltersButton() {
+    return filterGroups().some(group => chosenFilters(group.key).length)
+      ? ' <button type="button" class="text-button" onclick="clearFilters()">Clear filters</button>' : '';
   }
 
-  function syncAdvancedFilterControls() {
-    document.getElementById('sortMode').value = sortMode;
-    document.getElementById('categoryFilter').value = categoryFilter;
-    document.getElementById('readingFilter').value = readingFilter;
-    document.getElementById('imageFilter').value = imageFilter;
-    const count = [categoryFilter !== 'all', readingFilter !== 'all', imageFilter !== 'all', sortMode !== 'date-desc'].filter(Boolean).length;
-    document.getElementById('filterCount').textContent = count ? String(count) : '';
+  // Draws the panel, the count on its button and the chosen filters above the list.
+  function renderFilters() {
+    const attr = value => escapeHtml(value).replace(/"/g, '&quot;');
+    const groups = filterGroups();
+    const chosen = groups.flatMap(({ key, options }) => chosenFilters(key).map(value => [key, value, options.find(option => option[0] === value)?.[1] || value]));
+    document.getElementById('filterCount').textContent = chosen.length ? String(chosen.length) : '';
+    document.getElementById('resetFilters').disabled = !chosen.length && sortMode === 'date-desc';
+    const bar = document.getElementById('filterBar');
+    bar.hidden = !chosen.length;
+    bar.innerHTML = chosen.map(([key, value, label]) =>
+      `<span class="follow-chip filter-chip">${escapeHtml(label)}<button type="button" data-filter="${key}" data-value="${attr(value)}" aria-label="Remove filter ${attr(label)}">✕</button></span>`).join('') +
+      (chosen.length > 1 ? '<button type="button" class="text-button" onclick="clearFilters()">Clear all</button>' : '');
+
+    const panel = document.getElementById('filterPanel');
+    if (panel.hidden) return;
+    document.getElementById('rangeField').hidden = SAVED_TAB_CODES.has(selectedCategory);
+    // Search results keep their own order.
+    document.getElementById('sortField').hidden = Boolean(searchQuery);
+    panel.querySelectorAll('[data-sort]').forEach(button => {
+      button.classList.toggle('active', button.dataset.sort === sortMode);
+      button.setAttribute('aria-pressed', String(button.dataset.sort === sortMode));
+    });
+
+    const pool = searchQuery ? searchPool : listedPapers;
+    const tally = (papers, values) => {
+      const counts = new Map();
+      papers.forEach(paper => new Set(values(paper)).forEach(value => value && counts.set(value, (counts.get(value) || 0) + 1)));
+      return counts;
+    };
+    const focused = document.activeElement?.closest?.('#filterGroups button')?.dataset;
+    document.getElementById('filterGroups').innerHTML = groups.map(group => {
+      // The order comes from the whole list, so chips stay put while others are chosen.
+      const all = tally(pool, group.values);
+      const now = tally(pool.filter(paper => matchesFilters(paper, group.key)), group.values);
+      const isOn = value => chosenFilters(group.key).includes(value);
+      let options = group.options.filter(([value]) => all.get(value) || isOn(value));
+      if (group.ranked) options.sort((a, b) => (all.get(b[0]) || 0) - (all.get(a[0]) || 0));
+      const total = options.length;
+      const short = group.key === 'facility' && total > 10;
+      if (short && !showAllFacilities) options = options.filter(([value], i) => i < 8 || isOn(value));
+      if (!total) return '';
+      return `<div class="field-title">${group.title}</div><div class="chips" role="group" aria-label="${group.title}">` + options.map(([value, label]) =>
+        `<button type="button" class="chip${now.get(value) ? '' : ' empty'}" data-filter="${group.key}" data-value="${attr(value)}" aria-pressed="${isOn(value)}">${escapeHtml(label)} <small>${now.get(value) || 0}</small></button>`).join('') +
+        (short ? `<button type="button" class="chip more" data-more aria-expanded="${showAllFacilities}">${showAllFacilities ? 'Show fewer' : `${total - options.length} more`}</button>` : '') + '</div>';
+    }).join('');
+    if (focused) [...document.querySelectorAll('#filterGroups button')].find(button =>
+      button.dataset.filter === focused.filter && button.dataset.value === focused.value)?.focus({ preventScroll: true });
+  }
+
+  function filtersChanged() {
+    currentPage = 1;
+    saveSettings();
+    rerenderCurrentView();
+    // Without a loaded list there is nothing to redraw, but the choice should still show.
+    renderFilters();
+  }
+
+  function toggleFilter(key, value) {
+    const chosen = viewFilters()[key] || [];
+    viewFilters()[key] = chosen.includes(value) ? chosen.filter(item => item !== value) : [...chosen, value];
+    filtersChanged();
+  }
+
+  function clearFilters() {
+    filterGroups().forEach(group => { viewFilters()[group.key] = []; });
+    filtersChanged();
+  }
+
+  // Choosing a fact in an open paper lists the papers that share it.
+  function filterByFact(value) {
+    const group = FILTER_GROUPS.find(({ key, options }) => ['facility', 'kind', 'open'].includes(key) && options.some(option => option[0] === value));
+    if (!group) return;
+    viewFilters()[group.key] = [value];
+    closePaperQuickView();
+    filtersChanged();
+    window.scrollTo(0, 0);
   }
 
   /* Main load */
@@ -2638,10 +3431,29 @@
   document.getElementById('paperQuickViewBody').addEventListener('click', event => {
     const thumb = event.target.closest('[data-figure]');
     const figure = event.target.closest('.quickview-figure');
-    if (thumb) showQuickViewFigure(Number(thumb.dataset.figure));
+    const author = event.target.closest('[data-author]');
+    if (event.target.closest('.more-toggle')) event.target.previousElementSibling.classList.add('is-open');
+    else if (event.target.closest('[data-share]')) {
+      navigator.share({ title: quickViewPaper.title, url: quickViewPaper.link }).catch(() => {});
+    } else if (author) {
+      const on = author.getAttribute('aria-pressed') !== 'true';
+      setFollow(author.dataset.author, on);
+      author.setAttribute('aria-pressed', String(on));
+      author.title = `${on ? 'Stop following' : 'Follow'} ${author.dataset.author}`;
+    } else if (thumb) showQuickViewFigure(Number(thumb.dataset.figure));
     else if (figure && quickViewPaper) openFigureGallery(quickViewPaper.absId, Number(figure.dataset.index));
   });
 
+  document.getElementById('followSearch').addEventListener('click', () => setFollow(document.getElementById('followSearch').dataset.text, true));
+  document.getElementById('followList').addEventListener('click', event => {
+    const button = event.target.closest('[data-unfollow]');
+    if (button) setFollow(button.dataset.unfollow, false);
+  });
+
+  document.getElementById('headerDate').addEventListener('click', () => {
+    if (SAVED_TAB_CODES.has(selectedCategory)) return;
+    try { document.getElementById('day').showPicker(); } catch (_) {}
+  });
   document.getElementById('dayPrev').addEventListener('click', () => stepDay(-1));
   document.getElementById('dayNext').addEventListener('click', () => stepDay(1));
 
@@ -2682,49 +3494,73 @@
     }
   });
 
-  document.getElementById('syncEnableButton').addEventListener('click', enableSavedListSync);
-  document.getElementById('syncCopyButton').addEventListener('click', async () => {
-    const code = String(document.getElementById('syncCodeInput').value || '').trim();
-    if (!validSyncCode(code)) {
-      setSettingsStatus('syncStatus', 'Enable sync first to create a sync code.', true);
-      return;
-    }
+  document.getElementById('syncStart').addEventListener('click', () => startSync(createSyncCode(), false));
+
+  document.getElementById('syncHaveCode').addEventListener('click', event => {
+    const form = document.getElementById('syncJoin');
+    form.hidden = !form.hidden;
+    event.currentTarget.setAttribute('aria-expanded', String(!form.hidden));
+    if (!form.hidden) document.getElementById('syncCodeInput').focus();
+  });
+
+  document.getElementById('syncJoin').addEventListener('submit', event => {
+    event.preventDefault();
+    const code = document.getElementById('syncCodeInput').value.trim();
+    if (validSyncCode(code)) { startSync(code, true); return; }
+    const status = document.getElementById('syncStatus');
+    status.textContent = code ? 'That does not look like a complete sync code. Copy it again from your other device.' : 'Paste the code from your other device first.';
+    status.classList.add('error');
+  });
+
+  document.getElementById('syncNow').addEventListener('click', async () => { if (await connectSync()) pushSavedLists(); });
+  document.getElementById('syncStop').addEventListener('click', stopSync);
+
+  document.getElementById('syncCopyButton').addEventListener('click', async event => {
+    const button = event.currentTarget;
     try {
-      await navigator.clipboard.writeText(code);
-      setSettingsStatus('syncStatus', 'Sync code copied. Paste it in Settings on your other device.');
+      await navigator.clipboard.writeText(syncCode);
+      button.textContent = 'Copied';
+      setTimeout(() => { button.textContent = 'Copy code'; }, 2000);
     } catch (_) {
-      const input = document.getElementById('syncCodeInput');
-      input.focus();
-      input.select();
-      setSettingsStatus('syncStatus', 'Select and copy the sync code, then paste it on your other device.');
+      const shown = document.getElementById('syncCodeShown');
+      shown.focus();
+      shown.select();
+      document.getElementById('syncStatus').textContent = 'The code is selected. Copy it from there.';
     }
   });
 
-  document.getElementById('pageSizeSelect').addEventListener('change', event => {
-    const nextSize = Number(event.target.value);
-    if (!PAGE_SIZES.includes(nextSize)) return;
-    pageSize = nextSize;
+  function markPageSize() {
+    document.querySelectorAll('[data-page-size]').forEach(button => {
+      const active = Number(button.dataset.pageSize) === pageSize;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+  }
+
+  document.querySelectorAll('[data-page-size]').forEach(button => button.addEventListener('click', () => {
+    pageSize = Number(button.dataset.pageSize);
     currentPage = 1;
+    markPageSize();
     saveSettings();
     rerenderCurrentView();
-  });
+  }));
 
   /* Search */
 
   const searchInput = document.getElementById('searchInput');
   const searchClear = document.getElementById('searchClear');
-  const searchHelpButton = document.getElementById('searchHelpButton');
-  const searchHelpPanel = document.getElementById('searchHelpPanel');
   let searchDebounce = null;
-
-  function setSearchHelpOpen(open) {
-    searchHelpPanel.hidden = !open;
-    searchHelpButton.setAttribute('aria-expanded', String(open));
-  }
 
   searchInput.addEventListener('input', () => {
     clearTimeout(searchDebounce);
     searchDebounce = setTimeout(() => applySearch(searchInput.value), 250);
+  });
+
+  searchInput.addEventListener('keydown', event => {
+    if (event.key !== 'Enter') return;
+    clearTimeout(searchDebounce);
+    applySearch(searchInput.value);
+    if (matchMedia('(hover: none)').matches) searchInput.blur();
   });
 
   searchClear.addEventListener('click', () => {
@@ -2733,51 +3569,46 @@
     searchInput.focus();
   });
 
-  searchHelpButton.addEventListener('click', event => {
-    event.stopPropagation();
-    setSearchHelpOpen(searchHelpPanel.hidden);
-  });
-
-  searchHelpPanel.addEventListener('click', event => event.stopPropagation());
-  document.addEventListener('click', () => setSearchHelpOpen(false));
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && !searchHelpPanel.hidden) {
-      setSearchHelpOpen(false);
-      searchHelpButton.focus();
-    }
-  });
-
   /* Advanced filters */
 
   const filtersButton = document.getElementById('filtersButton');
   const filterPanel = document.getElementById('filterPanel');
 
   function setFiltersOpen(open) {
+    const opening = open && filterPanel.hidden;
     filterPanel.hidden = !open;
+    if (opening) renderFilters();
     filtersButton.setAttribute('aria-expanded', String(open));
   }
 
   filtersButton.addEventListener('click', () => setFiltersOpen(filterPanel.hidden));
   document.addEventListener('click', event => {
-    if (!filterPanel.hidden && !filterPanel.contains(event.target) && !filtersButton.contains(event.target)) setFiltersOpen(false);
+    if (!filterPanel.hidden && !event.composedPath().some(node => node === filterPanel || node === filtersButton || node.id === 'filterBar')) setFiltersOpen(false);
   });
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && !filterPanel.hidden) { setFiltersOpen(false); filtersButton.focus(); }
   });
 
-  ['sortMode', 'categoryFilter', 'readingFilter', 'imageFilter'].forEach(id => {
-    document.getElementById(id).addEventListener('change', applyAdvancedFilters);
+  filterPanel.addEventListener('click', event => {
+    const button = event.target.closest('button');
+    if (button?.dataset.filter) toggleFilter(button.dataset.filter, button.dataset.value);
+    else if (button?.dataset.sort) { sortMode = button.dataset.sort; filtersChanged(); }
+    else if (button?.hasAttribute('data-more')) { showAllFacilities = !showAllFacilities; renderFilters(); }
+  });
+
+  document.getElementById('filterBar').addEventListener('click', event => {
+    const button = event.target.closest('[data-filter]');
+    if (button) toggleFilter(button.dataset.filter, button.dataset.value);
   });
 
   document.getElementById('resetFilters').addEventListener('click', () => {
     sortMode = 'date-desc';
-    categoryFilter = 'all';
-    readingFilter = 'all';
-    imageFilter = 'all';
-    currentPage = 1;
-    syncAdvancedFilterControls();
-    saveSettings();
-    rerenderCurrentView();
+    clearFilters();
+  });
+
+  document.getElementById('paperQuickViewBody').addEventListener('click', event => {
+    const fact = event.target.closest('[data-fact]');
+    if (fact) filterByFact(fact.dataset.fact);
   });
 
   /* Figure gallery */
@@ -2817,6 +3648,110 @@
 
   /* Back to top */
 
+  /* Phone habits: the back gesture closes what is open, swipes turn pages */
+
+  document.querySelectorAll('[data-close-sheet]').forEach(button => button.addEventListener('click', event => {
+    event.stopPropagation();
+    closeSheets();
+  }));
+
+  function closeSheets() {
+    setFiltersOpen(false);
+    setSettingsOpen(false);
+  }
+
+  const layers = ['figureModal', 'paperQuickView', 'filterPanel', 'settingsPanel'].map(id => document.getElementById(id));
+  const layerOpen = () => layers.some(layer => !layer.hidden);
+  let leavingLayer = false;
+
+  // While something is open there is one extra history entry for "back" to use up.
+  function syncLayerHistory() {
+    if (leavingLayer) return;
+    if (layerOpen() && !history.state?.layer) history.pushState({ layer: true }, '');
+    else if (!layerOpen() && history.state?.layer) { leavingLayer = true; history.back(); }
+  }
+
+  history.scrollRestoration = 'manual';
+  if (history.state?.layer) history.replaceState(null, '');
+  new MutationObserver(syncLayerHistory).observe(document.body, { subtree: true, attributeFilter: ['hidden'] });
+  window.addEventListener('popstate', () => {
+    if (leavingLayer) leavingLayer = false;
+    else if (!document.getElementById('figureModal').hidden) closeFigureGallery();
+    else if (!document.getElementById('paperQuickView').hidden) closePaperQuickView();
+    else closeSheets();
+    syncLayerHistory();
+  });
+
+  // Reports a single-finger flick; slow drags, pinches and zoomed pages are left alone.
+  function onSwipe(element, act) {
+    let start = null;
+    element.addEventListener('touchstart', event => {
+      const touch = event.touches[0];
+      const zoomed = (window.visualViewport?.scale || 1) > 1.05;
+      // The screen edge belongs to the system's own back gesture.
+      const edge = touch.clientX < 24 || touch.clientX > window.innerWidth - 24;
+      start = event.touches.length === 1 && !zoomed && !edge ? { x: touch.clientX, y: touch.clientY, time: Date.now(), target: event.target } : null;
+    }, { passive: true });
+    element.addEventListener('touchend', event => {
+      if (!start) return;
+      const { clientX, clientY } = event.changedTouches[0];
+      const dx = clientX - start.x;
+      const dy = clientY - start.y;
+      const { target, time } = start;
+      start = null;
+      if (Date.now() - time > 700 || String(window.getSelection())) return;
+      if (Math.abs(dx) > 55 && Math.abs(dx) > 2 * Math.abs(dy)) act(dx < 0 ? 1 : -1, target);
+      else if (dy > 90 && dy > 2 * Math.abs(dx)) act(0, target);
+    }, { passive: true });
+    element.addEventListener('touchcancel', () => { start = null; }, { passive: true });
+  }
+
+  function slideIn(element, direction) {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    element.animate?.([{ transform: `translateX(${direction * 48}px)`, opacity: .3 }, { transform: 'none', opacity: 1 }], { duration: 160, easing: 'ease-out' });
+  }
+
+  onSwipe(document.getElementById('paperQuickViewBody'), (direction, target) => {
+    if (!direction || !quickViewPaper || target.closest('.quickview-thumbs')) return;
+    const figure = target.closest('.quickview-figure');
+    if (figure && paperFigures(quickViewPaper).length > 1) {
+      const next = Number(figure.dataset.index) + direction;
+      if (!paperFigures(quickViewPaper)[next]) return;
+      showQuickViewFigure(next);
+      const thumb = document.querySelector(`.quickview-thumbs [data-figure="${next}"]`);
+      if (thumb) thumb.parentElement.scrollLeft = thumb.offsetLeft - thumb.parentElement.offsetLeft - 80;
+      slideIn(figure.querySelector('img'), direction);
+      return;
+    }
+    const before = quickViewPaper;
+    stepQuickView(direction);
+    if (quickViewPaper !== before) slideIn(document.getElementById('paperQuickViewBody'), direction);
+  });
+
+  onSwipe(document.getElementById('figureStage'), direction => {
+    if (galleryZoomMode !== 'fit') return;
+    if (!direction) { closeFigureGallery(); return; }
+    const button = document.getElementById(direction > 0 ? 'figureNext' : 'figurePrev');
+    if (button.disabled) return;
+    button.click();
+    slideIn(document.getElementById('figureImage'), direction);
+  });
+
+  // Double tap switches between the whole figure and its original size, at that spot.
+  let lastTap = 0;
+  document.getElementById('figureStage').addEventListener('click', event => {
+    if (event.timeStamp - lastTap > 320) { lastTap = event.timeStamp; return; }
+    lastTap = 0;
+    const stage = document.getElementById('figureStage');
+    const box = stage.getBoundingClientRect();
+    const [x, y] = [(event.clientX - box.left) / box.width, (event.clientY - box.top) / box.height];
+    setFigureZoomMode(galleryZoomMode === 'fit' ? 'actual' : 'fit');
+    if (galleryZoomMode === 'actual') {
+      stage.scrollLeft = x * (stage.scrollWidth - stage.clientWidth);
+      stage.scrollTop = y * (stage.scrollHeight - stage.clientHeight);
+    }
+  });
+
   const backToTopBtn = document.getElementById('backToTop');
 
   window.addEventListener('scroll', () => {
@@ -2834,18 +3769,14 @@
     loadReadingStates();
     loadSyncClocks();
     loadSeenPapers();
+    loadFollows();
 
     const saved = loadSettings();
     if (saved) applySettings(saved);
 
-    const categorySelect = document.getElementById('categoryFilter');
-    for (const cat of CATEGORIES.slice(1)) {
-      const option = document.createElement('option');
-      option.value = cat.code;
-      option.textContent = cat.label;
-      categorySelect.appendChild(option);
-    }
-    syncAdvancedFilterControls();
+    renderFilters();
+    renderSync();
+    markPageSize();
     renderCategoryTabs();
 
     // Always open on the current arXiv announcement day.  `latest.json` is a

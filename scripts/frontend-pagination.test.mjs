@@ -11,7 +11,7 @@ const start = html.indexOf('function paginationItems');
 const end = html.indexOf('/* Saved-paper views */', start);
 const dateStart = html.indexOf('function offsetDate');
 const dateEnd = html.indexOf('function categoryToDataDir', dateStart);
-const searchStart = html.indexOf('function normalizeSearchText');
+const searchStart = html.indexOf('const GREEK = ');
 const searchEnd = html.indexOf('function highlightText', searchStart);
 const captionStart = html.indexOf('function escapeLatexText');
 const captionEnd = html.indexOf('/* Favorites */', captionStart);
@@ -69,9 +69,9 @@ test('figure gallery fits the whole image first and offers optional touch pannin
 });
 
 test('search is tokenized, partial, accent-insensitive, and typo tolerant', () => {
-  const { normalizeSearchText, paperMatchesSearch, paperSearchScore } = new Function(`
+  const { normalizeSearchText, paperMatchesSearch, searchPapers } = new Function(`
     ${searchSource}
-    return { normalizeSearchText, paperMatchesSearch, paperSearchScore };
+    return { normalizeSearchText, paperMatchesSearch, searchPapers };
   `)();
   const paper = {
     absId: '2609.12345',
@@ -103,20 +103,21 @@ test('search is tokenized, partial, accent-insensitive, and typo tolerant', () =
     summary: 'We determine the neutron star radius.',
     categories: ['astro-ph.HE']
   };
-  assert.ok(
-    paperSearchScore(paper, 'neutron') > paperSearchScore(abstractOnly, 'neutron'),
+  assert.deepEqual(
+    searchPapers([abstractOnly, paper], 'neutron').results.map(item => item.absId),
+    [paper.absId, abstractOnly.absId],
     'title matches should rank above abstract-only matches'
   );
 });
 
-test('advanced search help documents supported query syntax', () => {
-  assert.match(html, /id="searchHelpButton"/);
-  assert.match(html, /id="searchHelpPanel"/);
+test('search tips in Settings document supported query syntax', () => {
+  assert.doesNotMatch(html, /searchHelp/);
+  assert.match(html, /<summary>Search tips<\/summary>/);
   assert.match(html, /title:planet/);
   assert.match(html, /author:smith/);
   assert.match(html, /exoplanet OR biosignature/);
   assert.match(html, /function parseAdvancedQuery/);
-  assert.match(html, /searchScore/);
+  assert.match(html, /function searchPapers/);
 });
 
 test('card clicks open an accessible floating paper panel', () => {
@@ -241,10 +242,11 @@ test('browser and server merge saved lists identically', () => {
     ${html.slice(from, html.indexOf('function mergeSavedLists', from))}
     return mergeSyncStates;
   `)();
-  const local = { favorites: ['a', 'b'], readingStates: { x: 'queue', y: 'read' }, favoriteClock: { a: 1, b: 5 }, readingClock: { x: 9 } };
-  const remote = { favorites: ['c'], readingStates: { y: 'queue', z: 'read' }, favoriteClock: { a: 2, b: 3 }, readingClock: { x: 4, y: 7 } };
+  const local = { favorites: ['a', 'b'], readingStates: { x: 'queue', y: 'read' }, favoriteClock: { a: 1, b: 5 }, readingClock: { x: 9 }, follows: { dust: 5, jets: -9 } };
+  const remote = { favorites: ['c'], readingStates: { y: 'queue', z: 'read' }, favoriteClock: { a: 2, b: 3 }, readingClock: { x: 4, y: 7 }, follows: { dust: -5, jets: 8, lensing: 3 } };
   const merged = mergeSyncStates(local, remote);
   assert.deepEqual(merged, mergeUserStates(local, remote));
+  assert.deepEqual(merged.follows, { dust: 5, jets: -9, lensing: 3 });
   assert.deepEqual(merged.favorites, ['b', 'c']);
   assert.deepEqual(merged.readingStates, { x: 'queue', y: 'queue', z: 'read' });
 });
@@ -262,4 +264,138 @@ test('dates beyond the arXiv catchup window are recognised', () => {
   `)(90);
   assert.equal(isBeyond('2026-08-12', '2026-12-23'), true);
   assert.equal(isBeyond('2026-09-24', '2026-12-23'), false);
+});
+
+test('an opened paper fills the screen on computers', () => {
+  assert.match(html, /@media \(min-width: 900px\)[^{]*\{\s*\.paper-quickview-dialog \{ width: 100%; display: grid;/);
+  assert.match(html, /class="quickview-media"/);
+  assert.match(html, /class="quickview-text"/);
+});
+
+test('follows match whole words and full author names only', () => {
+  const from = html.indexOf('function buildFollowMatcher');
+  const build = new Function(`
+    ${searchSource}
+    ${html.slice(from, html.indexOf('function followReasons', from))}
+    return buildFollowMatcher;
+  `)();
+  const paper = { title: 'Black-hole growth in dusty dwarf galaxies', summary: 'Seen with JWST.', authors: ['Ana M. Ruiz', 'J. Wang', 'Roeland van der Berg'] };
+  const hits = text => build(text).matches(paper);
+  for (const text of ['black holes', 'Black Hole', 'jwst', 'dwarf galaxy', 'Ana Ruiz', 'A. Ruiz', 'J. Wang', 'Roeland van der Berg']) assert.equal(hits(text), true, text);
+  for (const text of ['dust', 'hole growth rate', 'Jie Wang', 'Eva Ruiz', 'Wang', 'galax']) assert.equal(hits(text), false, text);
+  assert.equal(build('BH').matches(paper), true);
+  assert.deepEqual(['black hole', 'Ana Ruiz', 'JWST'].map(text => build(text).level(paper)), [2, 2, 1]);
+});
+
+test('text-mode LaTeX is shown as text while formulas are left alone', () => {
+  const from = html.indexOf('function plainLatexText');
+  const plain = new Function(`${html.slice(from, html.indexOf('function revivePaper', from))} return plainLatexText;`)();
+  assert.equal(plain('the \\textit{Hubble Space Telescope} of Mrk\\,279, 5\\% of {\\it Gaia}'), 'the Hubble Space Telescope of Mrk 279, 5% of Gaia');
+  assert.equal(plain('Fig.~3 has ~40 stars at $1\\,\\text{pc}~x$'), 'Fig. 3 has ~40 stars at $1\\,\\text{pc}~x$');
+});
+
+test('a search for one topic or name can be followed, a combined one cannot', () => {
+  const from = html.indexOf('function followableSearch');
+  const followable = new Function('cleanText', `
+    ${searchSource}
+    ${html.slice(from, html.indexOf('function renderFollowBar', from))}
+    return followableSearch;
+  `)(value => String(value || '').replace(/\s+/g, ' ').trim());
+  assert.equal(followable('hot  Jupiter'), 'hot Jupiter');
+  assert.equal(followable('"dark matter"'), 'dark matter');
+  assert.equal(followable('author:"Ana Ruiz"'), 'Ana Ruiz');
+  for (const query of ['', 'dust -review', 'gw OR ns', 'title:dust jets', 'cat:astro-ph.ga']) assert.equal(followable(query), '', query);
+});
+
+test('search understands other spellings, typos and loose wording', () => {
+  const search = new Function(`${searchSource} return searchPapers;`)();
+  const papers = [
+    ['a', 'Star-forming galaxies in protoplanetary disc models', 'Reionisation and supernovae.'],
+    ['b', 'Damped Lyman-$\\alpha$ absorbers', 'The value of $H_0$ is in tension.'],
+    ['c', 'Atmospheres of exoplanets', 'Spectra of hot Jupiters.'],
+    ['d', 'Hot gas is scattered', 'Measured during the survey.']
+  ].map(([absId, title, summary]) => ({ absId, title, summary, authors: [], categories: [] }));
+  const ids = query => search(papers, query).results.map(paper => paper.absId).join('');
+  for (const [query, expected] of Object.entries({
+    starforming: 'a', 'proto-planetary disk': 'a', reionization: 'a', 'SN': 'a', 'lyman alpha': 'b', 'Lyα': 'b', 'hubble constant': 'b',
+    'exo planet': 'c', 'extrasolar planets': 'c', 'spectrum of a hot jupiter': 'c', atmopsheres: 'c', red: '', ring: ''
+  })) assert.equal(ids(query), expected, query);
+  assert.deepEqual(search(papers, 'starforming').corrections, [['starforming', 'star forming']]);
+  assert.deepEqual(search(papers, 'exoplanit').corrections, [['exoplanit', 'exoplanets']]);
+  assert.deepEqual(search(papers, 'hot jupiter flares').close.map(paper => paper.absId), ['c']);
+  assert.equal(search(papers, 'hot -jupiter').results.map(paper => paper.absId).join(''), 'd');
+});
+
+test('telescopes, kind of work and public code are read from the abstract', () => {
+  const from = html.indexOf('const FACILITIES = [');
+  const facts = new Function(html.slice(from, html.indexOf('let searchHighlights', from)) + ' return paperFacts;')();
+  const read = (title, summary) => facts({ title, summary });
+  const names = text => read('', text).facilities.join();
+  assert.equal(names('JWST/NIRSpec and HST spectra with Gaia astrometry.'), 'JWST,Hubble,Gaia');
+  assert.equal(names('Surveys such as Rubin, Euclid, and Roman.'), 'Euclid,Roman,Rubin / LSST');
+  for (const text of ['The Hubble constant at the Planck mass.', 'A Fermi gas and Fermi-Dirac statistics.', 'A Keplerian disc in Roman times.', 'A swift and fast act.', 'The Gelman-Rubin criterion.']) assert.equal(names(text), '', text);
+  assert.equal(read('Discovery of a planet with TESS', 'We report the detection of a planet in TESS photometry.').kind, 'Observation');
+  assert.equal(read('Inflation with a scalar field', 'We derive analytic solutions of the theory.').kind, 'Theory');
+  assert.equal(read('Something', 'A sentence.').kind, '');
+  const open = text => read('', text).open.join();
+  assert.equal(open('The code is publicly available on GitHub.'), 'Public code');
+  assert.equal(open('We release the catalog, which is publicly available.'), 'Public data');
+  assert.equal(open('We present results using publicly available data.'), '');
+  assert.equal(open('The data are not available.'), '');
+});
+
+function loadFilters(selectedCategory, filters) {
+  const source = html.replaceAll('\r\n', '\n');
+  const block = source.slice(source.indexOf('  const FILTER_GROUPS = ['), source.indexOf('  function runSearch(papers) {'));
+  return new Function('selectedCategory', 'filters', 'savedFilters', `
+    const SAVED_TAB_CODES = new Set(['saved']);
+    const CATEGORIES = [{ code: 'all' }, { code: 'astro-ph.GA', short: 'Galaxies' }];
+    const KINDS = [['Theory'], ['Observation']], KIND_LABELS = {}, FACILITIES = [['JWST'], ['Euclid']];
+    const readingStates = new Map([['b', 'queue']]), favorites = new Set(['c']);
+    const isHandled = id => id !== 'a';
+    const paperFacts = p => p.facts, paperFigures = p => p.figures;
+    ${block}
+    return matchesFilters;
+  `)(selectedCategory, selectedCategory === 'saved' ? { kind: ['Review'] } : filters, selectedCategory === 'saved' ? filters : {});
+}
+
+test('filters combine: any value within a group, every group together', () => {
+  const papers = [
+    { absId: 'a', categories: ['astro-ph.GA'], figures: [1], facts: { kind: 'Observation', facilities: ['JWST'], open: [] } },
+    { absId: 'b', categories: ['astro-ph.CO'], figures: [], facts: { kind: 'Observation', facilities: ['Euclid'], open: ['Public code'] } },
+    { absId: 'c', categories: ['astro-ph.GA'], figures: [1], facts: { kind: 'Theory', facilities: [], open: [] } }
+  ];
+  const ids = (view, filters, except) => papers.filter(p => loadFilters(view, filters)(p, except)).map(p => p.absId).join('');
+  assert.equal(ids('all', {}), 'abc');
+  assert.equal(ids('all', { facility: ['JWST', 'Euclid'] }), 'ab');
+  assert.equal(ids('all', { facility: ['JWST', 'Euclid'], open: ['Public code'] }), 'b');
+  assert.equal(ids('all', { state: ['unviewed', 'favorite'] }), 'ac');
+  // Chip counts leave out their own group.
+  assert.equal(ids('all', { kind: ['Theory'], figures: ['with'] }, 'kind'), 'ac');
+  // Reading lists ignore the daily list's filters and the reading status; subjects apply only there.
+  assert.equal(ids('saved', { state: ['unviewed'], subject: ['astro-ph.GA'] }), 'ac');
+  assert.equal(ids('all', { subject: ['astro-ph.GA'] }), 'abc');
+});
+
+test('filters are saved, older saved settings still load, and labels are explained', () => {
+  assert.match(html, /const saved = s\.filters \|\| \{ state: s\.readingFilter/);
+  assert.match(html, /read automatically from titles and abstracts/);
+  assert.match(html, /id="filterBar"/);
+});
+
+test('sync has a clear on and off state and can be turned off', () => {
+  for (const id of ['syncStart', 'syncHaveCode', 'syncJoin', 'syncCopyButton', 'syncNow', 'syncStop']) assert.match(html, new RegExp('id="' + id + '"'));
+  assert.match(html, /localStorage\.removeItem\('arxivSyncCode'\)/);
+  assert.match(html, /if \(code !== syncCode\) return;/);
+});
+
+test('phones get a bottom bar, bottom sheets, a working back gesture and swipes', () => {
+  assert.match(html, /viewport-fit=cover/);
+  assert.match(html, /\.saved-tabs \{ position: fixed; inset: auto 0 0;/);
+  assert.match(html, /\.settings-panel, \.filter-panel \{ position: fixed; inset: auto 0 0;/);
+  assert.match(html, /history\.pushState\(\{ layer: true \}, ''\)/);
+  assert.match(html, /addEventListener\('popstate'/);
+  assert.match(html, /onSwipe\(document\.getElementById\('paperQuickViewBody'\)/);
+  assert.match(html, /onSwipe\(document\.getElementById\('figureStage'\)/);
+  assert.equal((html.match(/data-close-sheet/g) || []).length >= 3, true);
 });

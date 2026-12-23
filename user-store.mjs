@@ -3,6 +3,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 
 const MAX_SAVED_PAPERS = 5000;
+const MAX_FOLLOWS = 300;
 
 function hashSyncCode(syncCode) {
   return createHash('sha256').update(String(syncCode)).digest('hex');
@@ -30,14 +31,24 @@ function validateClock(input) {
     .slice(0, MAX_SAVED_PAPERS * 2));
 }
 
+function validateFollows(input) {
+  const limit = Date.now() + CLOCK_SKEW_MS;
+  return Object.fromEntries(Object.entries(input && typeof input === 'object' ? input : {})
+    .map(([text, time]) => [text.replace(/\s+/g, ' ').trim(), Math.max(-limit, Math.min(Number(time), limit))])
+    .filter(([text, time]) => text.length >= 2 && text.length <= 80 && Number.isFinite(time) && time !== 0)
+    .sort((a, b) => Math.abs(b[1]) - Math.abs(a[1]))
+    .slice(0, MAX_FOLLOWS));
+}
+
 // Keep in step with mergeSyncStates() in index.html.
 export function mergeUserStates(left, right) {
-  const merged = { favorites: [], readingStates: {}, favoriteClock: {}, readingClock: {} };
+  const merged = { favorites: [], readingStates: {}, favoriteClock: {}, readingClock: {}, follows: {} };
   const sides = [left, right].map(state => ({
     favorites: new Set(state?.favorites || []),
     readingStates: state?.readingStates || {},
     favoriteClock: state?.favoriteClock || {},
-    readingClock: state?.readingClock || {}
+    readingClock: state?.readingClock || {},
+    follows: state?.follows || {}
   }));
   const [a, b] = sides;
 
@@ -57,6 +68,13 @@ export function mergeUserStates(left, right) {
       : (ta > tb ? values[0] : values[1]);
     if (state) merged.readingStates[id] = state;
     if (ta || tb) merged.readingClock[id] = Math.max(ta, tb);
+  }
+  // Followed topics: the time each was last changed, negative once removed.
+  for (const side of sides) {
+    for (const [text, time] of Object.entries(side.follows)) {
+      const known = merged.follows[text] || 0;
+      if (Math.abs(time) > Math.abs(known) || (time === -known && time > 0)) merged.follows[text] = time;
+    }
   }
   return merged;
 }
@@ -80,7 +98,8 @@ export function validateUserState(input) {
     favorites,
     readingStates,
     favoriteClock: validateClock(input?.favoriteClock),
-    readingClock: validateClock(input?.readingClock)
+    readingClock: validateClock(input?.readingClock),
+    follows: validateFollows(input?.follows)
   };
 }
 

@@ -305,3 +305,10 @@ test('lists saved before change times existed are still combined', () => {
   assert.deepEqual(merged.favorites.sort(), ['2609.00001', '2609.00002']);
   assert.deepEqual(merged.readingStates, { '2609.00003': 'read' });
 });
+
+test('followed topics sync, and removing one on a device wins over an old copy', () => {
+  const phone = validateUserState({ follows: { 'black hole': 1000, 'Ana Ruiz': 1500, x: 5, bad: 'soon' } });
+  assert.deepEqual(phone.follows, { 'Ana Ruiz': 1500, 'black hole': 1000 });
+  const merged = mergeUserStates(phone, validateUserState({ follows: { 'black hole': -2000, dust: 1200 } }));
+  assert.deepEqual(merged.follows, { 'Ana Ruiz': 1500, 'black hole': -2000, dust: 1200 });
+});
