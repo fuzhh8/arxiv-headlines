@@ -5,7 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#d5d6d2" />
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101213" />
-  <title>arXiv Headlines</title>
+  <title>arXiv Headlines: new astrophysics papers as a wall of figures</title>
+  <meta name="description" content="Every new astrophysics paper on arXiv as a wall of figures. Search, filter by telescope or subject, follow topics and keep a reading list. Updated every weekday." />
+  <link rel="canonical" href="https://fuzhh8.github.io/arxiv-headlines/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="arXiv Headlines" />
+  <meta property="og:title" content="New astrophysics papers as a wall of figures" />
+  <meta property="og:description" content="Every new astrophysics paper on arXiv as a wall of figures. Search, filter by telescope or subject, follow topics and keep a reading list. Updated every weekday." />
+  <meta property="og:url" content="https://fuzhh8.github.io/arxiv-headlines/" />
+  <meta property="og:image" content="https://fuzhh8.github.io/arxiv-headlines/social-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"arXiv Headlines","url":"https://fuzhh8.github.io/arxiv-headlines/","description":"Every new astrophysics paper on arXiv as a wall of figures. Search, filter by telescope or subject, follow topics and keep a reading list. Updated every weekday."}</script>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <!-- Loaded without blocking: the page must not wait where Google Fonts is slow. -->
   <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..800&display=swap" />
@@ -80,6 +90,7 @@
     .sync-code { width: 100%; height: 42px; margin-bottom: 10px; padding: 0 10px; border: 0; border-radius: 6px; background: var(--soft); font: 14px ui-monospace, Consolas, monospace; text-overflow: ellipsis; }
     #syncJoin { margin-top: 14px; }
     .settings-more { border-top: 1px solid var(--line); font-size: 14px; } .settings-more summary { padding: 13px 0; font-weight: 700; cursor: pointer; } .settings-more p { margin-bottom: 8px; } .settings-more ul { margin: 0 0 14px; padding: 0; list-style: none; } .settings-more li { margin-bottom: 7px; } .settings-more code { padding: 1px 5px; background: var(--soft); }
+    .site-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0 22px; padding: 10px var(--gutter) 30px; color: var(--muted); font-size: 14px; } .site-foot a { padding: 12px 0; font-weight: 600; }
     .settings-contact { padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
     .follow-chip.filter-chip { background: var(--paper); color: var(--ink); border: 1px solid var(--line); }
     .field { display: block; margin-bottom: 14px; font-size: 14px; font-weight: 600; }
@@ -251,7 +262,7 @@
       .progress-strip button { order: -1; height: 48px; padding: 0; background: none; color: inherit; font-size: 15px; } .progress-strip button::after { content: ""; position: absolute; inset: 0; }
       .progress-strip-text { font-size: 13px; opacity: .8; } .progress-strip-track { background: none; } .progress-strip-track i { background: currentColor; opacity: .55; }
       .back-to-top { visibility: hidden; }
-      #content { padding: 4px var(--gutter) calc(var(--bar) + 80px); }
+      #content { padding: 4px var(--gutter) 20px; } .site-foot { padding-bottom: calc(var(--bar) + 80px); }
       .section-title { margin: 26px 0 10px; font-size: 23px; } .pagination { justify-content: center; } .pagination-summary { flex-basis: 100%; margin: 0; text-align: center; }
 
       /* Panels rise from the bottom */
@@ -438,7 +449,13 @@
 
 <div class="follow-bar" id="filterBar" hidden></div>
 
-<main id="content"></main>
+<main id="content"><noscript><p class="info">This page needs JavaScript. The same papers are also listed <a href="https://fuzhh8.github.io/arxiv-headlines/days/">by day</a> and <a href="https://fuzhh8.github.io/arxiv-headlines/topics/">by topic</a>.</p></noscript></main>
+
+<footer class="site-foot">
+  <a href="https://fuzhh8.github.io/arxiv-headlines/days/">Papers by day</a>
+  <a href="https://fuzhh8.github.io/arxiv-headlines/topics/">Papers by topic</a>
+  <span>Independent project, not affiliated with arXiv</span>
+</footer>
 
 <button id="backToTop" class="back-to-top" title="Back to top" aria-label="Back to top">↑</button>
 
@@ -1693,6 +1710,7 @@
       .replace(/\\(?:textit|textbf|textrm|textsc|texttt|emph|text|mbox)\s*\{([^{}]*)\}/g, '$1')
       .replace(/\{\\(?:it|bf|rm|em|sc|tt)\s+([^{}]*)\}/g, '$1')
       .replace(/\\[,;:]|\\ |~(?=\S)/g, (match, at, all) => match === '~' && !/[\p{L}.]$/u.test(all.slice(0, at)) ? '~' : ' ')
+      .replace(/(^|[^-])--(?!-)/g, '$1–')
       .replace(/\\([%&_#])/g, '$1')).join('');
   }
 
@@ -3784,6 +3802,18 @@
     // prevented loadPapers() from asking the on-demand service for new papers.
     // A missing current-day cache is fetched and stored by loadPapers().
     document.getElementById('day').value = defaultArxivDate();
+    // A link such as ?day=2026-12-22 opens that day; the address is then cleaned
+    // so that a later reload shows the current day again.
+    const linkedDay = new URLSearchParams(location.search).get('day') || '';
+    const opensLinkedDay = /^\d{4}-\d{2}-\d{2}$/.test(linkedDay) && !Number.isNaN(Date.parse(linkedDay)) &&
+      linkedDay >= EARLIEST_ARXIV_DATE && linkedDay <= defaultArxivDate();
+    if (opensLinkedDay) {
+      if (SAVED_TAB_CODES.has(selectedCategory)) selectedCategory = CATEGORIES[0].code;
+      setDateRange(1, false);
+      renderCategoryTabs();
+      history.replaceState(null, '', location.pathname);
+      document.getElementById('day').value = isWeekend(linkedDay) ? prevFriday(linkedDay) : linkedDay;
+    }
     const rangeStartInput = document.getElementById('rangeStart');
     updateCustomRangeLimit(document.getElementById('day').value);
     if (currentDateRange === 'custom' && !rangeStartInput.value) {

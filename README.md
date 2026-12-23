@@ -41,6 +41,12 @@ it should not be shared publicly. The Render API hashes it before selecting the
 stored record. When R2 is configured, these records are durable; otherwise they
 use only the server's local development storage.
 
+Each deployment also writes plain HTML pages that search engines can read: one
+per announcement day, one per telescope, survey or subject with recent papers,
+and a `sitemap.xml` (`scripts/site-pages.mjs`). `?day=YYYY-MM-DD` opens a day in
+the app. A Google Search Console file (`google*.html`) in this directory is
+published as it is.
+
 Run locally from this directory (Node.js 18 or newer):
 
 ```bash

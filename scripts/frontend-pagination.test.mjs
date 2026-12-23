@@ -1,9 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { mergeUserStates } from '../user-store.mjs';
+import { buildPages, excerpt, readAppCode, renderSitemap } from './site-pages.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const html = readFileSync(join(root, 'index.html'), 'utf8');
@@ -28,7 +30,7 @@ const captionSource = html.slice(captionStart, captionEnd);
 test('inline browser scripts parse as JavaScript', () => {
   const inlineScripts = [...html.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/gi)];
   assert.ok(inlineScripts.length >= 2);
-  for (const [, source] of inlineScripts) new Function(source);
+  for (const [tag, source] of inlineScripts) tag.includes('ld+json') ? JSON.parse(source) : new Function(source);
 });
 
 test('appearance follows the system unless light or dark is chosen', () => {
@@ -398,4 +400,44 @@ test('phones get a bottom bar, bottom sheets, a working back gesture and swipes'
   assert.match(html, /onSwipe\(document\.getElementById\('paperQuickViewBody'\)/);
   assert.match(html, /onSwipe\(document\.getElementById\('figureStage'\)/);
   assert.equal((html.match(/data-close-sheet/g) || []).length >= 3, true);
+});
+
+test('readable pages cover days and topics, escape text and list no replacements', () => {
+  const dataDir = mkdtempSync(join(tmpdir(), 'arxiv-pages-'));
+  const paper = (n, extra = {}) => ({ absId: '2612.0000' + n, title: 'Paper ' + n, summary: 'We observe a galaxy with JWST.', authors: ['A', 'B', 'C', 'D'], categories: ['astro-ph.GA'], ...extra });
+  try {
+    writeFileSync(join(dataDir, '2026-12-21.json'), JSON.stringify({ papersBySection: { new: [1, 2, 3].map(n => paper(n)), cross: [], repl: [paper(9)] } }));
+    writeFileSync(join(dataDir, '2026-12-22.json'), JSON.stringify({ papersBySection: {
+      new: [paper(4, { title: '<b>$z<1$</b> & "more"', thumbnailUrl: 'https://arxiv.org/html/a.png' }), paper(5, { thumbnailUrl: 'https://example.com/a.png' })],
+      cross: [paper(6, { categories: ['gr-qc', 'astro-ph.HE'], summary: 'Nothing.' })], repl: [] } }));
+    writeFileSync(join(dataDir, 'latest.json'), '{}');
+    const pages = new Map(buildPages({ indexHtml: html, dataDir }).map(page => [page.path, page.html]));
+    assert.deepEqual([...pages.keys()], ['days/', 'topics/', 'topics/jwst/', 'topics/galaxies/', 'days/2026-12-22/', 'days/2026-12-21/']);
+    const day = pages.get('days/2026-12-22/');
+    assert.match(day, /3 new astrophysics papers announced on arXiv on Tuesday, 22 December 2026, including work with JWST \(2\)\./);
+    assert.match(day, /&lt;b&gt;\$z&lt;1\$&lt;\/b&gt; &amp; &quot;more&quot;/);
+    assert.match(day, /<link rel="canonical" href="https:\/\/fuzhh8\.github\.io\/arxiv-headlines\/days\/2026-12-22\/">/);
+    assert.match(day, /href="\.\.\/\.\.\/\?day=2026-12-22"/);
+    assert.match(day, /Cross-listed from other fields <small>1/);
+    assert.match(day, /A, B, C and 1 more/);
+    assert.doesNotMatch(day, /example\.com/);
+    assert.doesNotMatch(pages.get('days/2026-12-21/'), /Paper 9/);
+    assert.match(pages.get('topics/jwst/'), /5 new astrophysics papers from the week to 22 December 2026 mention or use JWST/);
+    assert.match(renderSitemap([{ path: '', lastmod: '2026-12-22' }]), /<loc>https:\/\/fuzhh8\.github\.io\/arxiv-headlines\/<\/loc><lastmod>2026-12-22/);
+  } finally {
+    rmSync(dataDir, { recursive: true, force: true });
+  }
+  assert.equal(excerpt('one two $a b c$ three', 12), 'one two…');
+});
+
+test('the home page describes itself and links to the readable pages', () => {
+  assert.match(html, /<meta name="description" content="[^"]{80,170}"/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/fuzhh8\.github\.io\/arxiv-headlines\/"/);
+  for (const path of ['days/', 'topics/']) assert.ok(html.includes('<a href="https://fuzhh8.github.io/arxiv-headlines/' + path + '">Papers by'));
+  assert.match(html, /URLSearchParams\(location\.search\)\.get\('day'\)/);
+});
+
+test('double hyphens become dashes outside formulas', () => {
+  const { plainLatexText } = readAppCode(html);
+  assert.equal(plainLatexText('black hole--white dwarf at $z$--8 and $a--b$'), 'black hole–white dwarf at $z$–8 and $a--b$');
 });
