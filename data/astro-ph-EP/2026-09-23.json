@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 17,
     "total": 17,
-    "found": 14
+    "found": 15
   },
   "counts": {
     "new": 12,
@@ -158,6 +158,11 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2609.25339v1/timerequiredfor5gyr.svg",
+            "caption": "The wall-clock time required for an integration of the Solar System with all eight planets for 5 Gyr as reported by [ 13 , 9 , 30 , 21 , 3 , 33 , 43 , 4 , 24 , 1 ] and [ 20 ] . The bottom right data point shows the result reported in this paper. The four rightmost data points all use a version of either WHFast or WHFast512 . The dashed line shows an exponential function, halving the walltime every 2.5 yrs. The data has been adopted from Sam Hadden, https://shadden.github.io/nbody_history/ . A historical N-body scaling figure for large N N appears in [ 12 ] .",
+            "captionLatex": "The wall-clock time required for an integration of the Solar System with all eight planets for 5 Gyr as reported by [ 13 , 9 , 30 , 21 , 3 , 33 , 43 , 4 , 24 , 1 ] and [ 20 ] . The bottom right data point shows the result reported in this paper. The four rightmost data points all use a version of either WHFast or WHFast512 . The dashed line shows an exponential function, halving the walltime every 2.5 yrs. The data has been adopted from Sam Hadden, https://shadden.github.io/nbody_history/ . A historical N-body scaling figure for large $N$ appears in [ 12 ] ."
+          },
+          {
             "url": "https://arxiv.org/html/2609.25339v1/asm512_kepler.png",
             "caption": "The absolute relative semi-major axis error, the sign of the semi-major axis error, and the number of iterations in the Kepler solver. Here, a test particle is integrated for one timestep of 5 5 days. The current locations of the Solar System planets are shown in each plot. See the text for a description of the lines.",
             "captionLatex": "The absolute relative semi-major axis error, the sign of the semi-major axis error, and the number of iterations in the Kepler solver. Here, a test particle is integrated for one timestep of $5$ days. The current locations of the Solar System planets are shown in each plot. See the text for a description of the lines."
@@ -167,13 +172,30 @@
             "caption": "Same as the first two panels of Fig. 2 , but each particle is integrated for 1000 orbital periods. The top and left of the plots show a biased error growth. The bottom right of the plots show an unbiased error growth in the most important area of parameter space."
           },
           {
+            "url": "https://arxiv.org/html/2609.25339v1/asm512_convergence.svg",
+            "caption": "Relative energy error as a function of the timestep for different integrators in a 100 year simulation of the Solar System with all eight planets."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25339v1/asm512_longterm_paper.svg",
+            "caption": "The relative energy error as a function of time in 80 simulations of the Solar System. The bold green line shows the median. The dotted line shows the expected behaviour for an unbiased integrator that is accurate to machine precision after one timestep. Several simulations go unstable at late times, leading to a large energy error."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25339v1/asm512_Nsystems.svg",
+            "caption": "The speedup of WHFast512 compared to WHFast in simulations with different number of planets. For WHFast512 simulations that use N systems > 1 N_{\\rm systems}>1 , the corresponding WHFast simulation are run sequentially.",
+            "captionLatex": "The speedup of WHFast512 compared to WHFast in simulations with different number of planets. For WHFast512 simulations that use $N_{\\rm systems}>1$ , the corresponding WHFast simulation are run sequentially."
+          },
+          {
             "url": "https://arxiv.org/html/2609.25339v1/figure1_whfast_vs_whfast512.png",
             "caption": "Comparison of the Kepler solvers in WHFast and WHFast512 . We set G = M = a = 1 G=M=a=1 and initialize one massless particle at pericenter. We integrate for 100 orbital periods. We sample log 10 ⁡ ( d ​ t / t orb ) \\log_{10}(dt/t_{\\rm orb}) from − 3.1 -3.1 to − 0.1 -0.1 and log 10 ⁡ ( 1 − e ) \\log_{10}(1-e) from 0 0 to − 8 -8 . The two left columns show the absolute relative energy error at the final time, and the two right columns show its sign.",
             "captionLatex": "Comparison of the Kepler solvers in WHFast and WHFast512 . We set $G=M=a=1$ and initialize one massless particle at pericenter. We integrate for 100 orbital periods. We sample $\\log_{10}(dt/t_{\\rm orb})$ from $-3.1$ to $-0.1$ and $\\log_{10}(1-e)$ from $0$ to $-8$ . The two left columns show the absolute relative energy error at the final time, and the two right columns show its sign."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25339v1/asm512_roundoff_bias_solar.svg",
+            "caption": "Roundoff-bias tests for sets of 32 Solar System integrations with both corrections, compensated summation only, and coefficient correction only. Left: ensemble-mean relative energy error as a function of time, shaded regions show two sigma confidence intervals. Right: final relative energy error for each simulation; small points show individual simulations, black points and error bars show the ensemble means and two sigma confidence intervals."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.25339v1/asm512_kepler.png",
-        "thumbnailAlt": "The absolute relative semi-major axis error, the sign of the semi-major axis error, and the number of iterations in the Kepler solver. Here, a test particle is integrated for one timestep of 5 5 days. The current locations of the Solar System planets are shown in each plot. See the text for a descri",
+        "thumbnailUrl": "https://arxiv.org/html/2609.25339v1/timerequiredfor5gyr.svg",
+        "thumbnailAlt": "The wall-clock time required for an integration of the Solar System with all eight planets for 5 Gyr as reported by [ 13 , 9 , 30 , 21 , 3 , 33 , 43 , 4 , 24 , 1 ] and [ 20 ] . The bottom right data point shows the result reported in this paper. The four rightmost data points all use a version of ei",
         "catchupDate": "2026-09-23"
       },
       {
@@ -246,6 +268,11 @@
             "captionLatex": ": Poincaré sections in the $(h,H)$ plane evaluated at different Hamiltonian levels: $\\mathcal{H}=-0.2$ ( top-row panels ), $\\mathcal{H}=-0.4$ ( middle-row panels ), and $\\mathcal{H}=-1.2$ ( bottom-row panels ). The left-, middle-, and right-column panels correspond to the ‘quadrupole + octupole’, ‘quadrupole + octupole + Brown’, and ‘quadrupole + octupole + Brown + GR’ models, respectively. The gray dashed lines indicate $H=0$ ( $i=90^{\\circ}$ )."
           },
           {
+            "url": "https://arxiv.org/html/2609.25519v1/FREQUENCY.svg",
+            "caption": ": Nominal location of apsidal precession resonances (defined by ⟨ σ ˙ 1 ⟩ = 0 \\langle\\dot{\\sigma}_{1}\\rangle=0 ) in the initial inclination–eccentricity plane under three kernel Hamiltonian models: the ‘quadrupole’ ( left panel ), ‘quadrupole + Brown’ ( middle panel ), and ‘quadrupole + Brown + GR’ ( right panel ) models.",
+            "captionLatex": ": Nominal location of apsidal precession resonances (defined by $\\langle\\dot{\\sigma}_{1}\\rangle=0$ ) in the initial inclination–eccentricity plane under three kernel Hamiltonian models: the ‘quadrupole’ ( left panel ), ‘quadrupole + Brown’ ( middle panel ), and ‘quadrupole + Brown + GR’ ( right panel ) models."
+          },
+          {
             "url": "https://arxiv.org/html/2609.25519v1/Figures/COMPARISONS.png",
             "caption": ": Phase portraits ( left-column panels ) and the corresponding Poincaré sections ( right-column panels ) at three Hamiltonian levels: ℋ = − 0.2 \\mathcal{H}=-0.2 ( top-row panels ), ℋ = − 0.4 \\mathcal{H}=-0.4 ( middle-row panels ), and ℋ = − 1.2 \\mathcal{H}=-1.2 ( bottom-row panels ). The gray-shaded region in the left-column panels highlights the zone of uncertainty, bounded by the contour of log 10 ⁡ ( 1 − e max ) = − 4.5 \\log_{10}(1-e_{\\max})=-4.5 , and trajectories traversing this zone are identified as chaotic. The red dashed lines mark the analytical boundaries of chaos derived from the phase-portrait analysis.",
             "captionLatex": ": Phase portraits ( left-column panels ) and the corresponding Poincaré sections ( right-column panels ) at three Hamiltonian levels: $\\mathcal{H}=-0.2$ ( top-row panels ), $\\mathcal{H}=-0.4$ ( middle-row panels ), and $\\mathcal{H}=-1.2$ ( bottom-row panels ). The gray-shaded region in the left-column panels highlights the zone of uncertainty, bounded by the contour of $\\log_{10}(1-e_{\\max})=-4.5$ , and trajectories traversing this zone are identified as chaotic. The red dashed lines mark the analytical boundaries of chaos derived from the phase-portrait analysis."
@@ -261,22 +288,18 @@
             "captionLatex": ": Numerical maps showing the distribution of flipping orbits ( top panels ), maximum eccentricity attained ( middle panels ), and the chaos indicator FLI ( bottom panels ) in the initial eccentricity–inclination plane. The left and right columns correspond to initial angle configurations of $(g_{0}=0,h_{0}=\\pi)$ and $(g_{0}=0,h_{0}=0)$ , respectively."
           },
           {
+            "url": "https://arxiv.org/html/2609.25519v1/FEC.svg",
+            "caption": ": Direct comparison among the numerical flipping boundary, the critical eccentricity contour ( log 10 ⁡ ( 1 − e max ) = − 5.5 \\log_{10}(1-e_{\\text{max}})=-5.5 ), the FLI chaotic boundary ( log 10 ⁡ FLI = 1.5 \\log_{10}\\mathrm{FLI}=1.5 ), and the analytical chaotic boundary derived from phase portraits. The left and right panels correspond to h 0 = π h_{0}=\\pi and h 0 = 0 h_{0}=0 , respectively (both with g 0 = 0 g_{0}=0 ). In both panels, Hamiltonian level curves are shown as the background, where the three energy levels ℋ = − 0.2 , − 0.4 , \\mathcal{H}=-0.2,-0.4, and − 1.2 -1.2 examined in Figures 1 and 3 are explicitly highlighted by gray solid lines. The threshold values for log 10 ⁡ ( 1 − e max ) = − 5.5 \\log_{10}(1-e_{\\text{max}})=-5.5 and log 10 ⁡ FLI = 1.5 \\log_{10}\\mathrm{FLI}=1.5 are established in Appendices B and C .",
+            "captionLatex": ": Direct comparison among the numerical flipping boundary, the critical eccentricity contour ( $\\log_{10}(1-e_{\\text{max}})=-5.5$ ), the FLI chaotic boundary ( $\\log_{10}\\mathrm{FLI}=1.5$ ), and the analytical chaotic boundary derived from phase portraits. The left and right panels correspond to $h_{0}=\\pi$ and $h_{0}=0$ , respectively (both with $g_{0}=0$ ). In both panels, Hamiltonian level curves are shown as the background, where the three energy levels $\\mathcal{H}=-0.2,-0.4,$ and $-1.2$ examined in Figures 1 and 3 are explicitly highlighted by gray solid lines. The threshold values for $\\log_{10}(1-e_{\\text{max}})=-5.5$ and $\\log_{10}\\mathrm{FLI}=1.5$ are established in Appendices B and C ."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25519v1/elim.svg",
+            "caption": ": Limiting eccentricity e lim e_{\\text{lim}} as a function of initial eccentricity e 0 e_{0} , obtained by solving Equation ( 21 ). The mean value, log 10 ⁡ ( 1 − e lim ) = − 5.5 \\log_{10}(1-e_{\\text{lim}})=-5.5 , is indicated by the horizontal dashed line and is adopted as the criterion for the critical eccentricity reached by flipping orbits in Fig. 6 .",
+            "captionLatex": ": Limiting eccentricity $e_{\\text{lim}}$ as a function of initial eccentricity $e_{0}$ , obtained by solving Equation ( 21 ). The mean value, $\\log_{10}(1-e_{\\text{lim}})=-5.5$ , is indicated by the horizontal dashed line and is adopted as the criterion for the critical eccentricity reached by flipping orbits in Fig. 6 ."
+          },
+          {
             "url": "https://arxiv.org/html/2609.25519v1/Figures/LCE.png",
             "caption": ": Distribution of the maximal Lyapunov exponent (LCE) in the initial eccentricity–inclination plane. The red curves denote the chaotic boundaries derived from the FLI (consistent with those in Fig. 6 ). The excellent agreement between the FLI-based and LCE-based boundaries validates the consistency of the chaos indicators employed in this study."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.25519v1/Figures/FLIVALUE.png",
-            "caption": ": Poincaré surface of section at ℋ = − 1.2 \\mathcal{H}=-1.2 (left panel), time histories of FLI for representative orbits (middle panel), and time histories of e e , H H , σ 1 \\sigma_{1} , and Σ 2 ∗ \\Sigma_{2}^{*} for the chaotic trajectory labeled 5 (right panel). Trajectories labeled 1–3 reside within the regular regime, whereas those labeled 4–6 lie inside the chaotic region. The horizontal black dashed line in the middle panel marks the threshold log 10 ⁡ FLI = 1.5 \\log_{10}\\mathrm{FLI}=1.5 , which is adopted as the criterion for chaotic motion in Fig. 6. In the right panel, the vertical black dashed lines indicate the instants when the trajectory enters the uncertainty zone, during which Σ 2 ∗ \\Sigma_{2}^{*} undergoes significant changes.",
-            "captionLatex": ": Poincaré surface of section at $\\mathcal{H}=-1.2$ (left panel), time histories of FLI for representative orbits (middle panel), and time histories of $e$ , $H$ , $\\sigma_{1}$ , and $\\Sigma_{2}^{*}$ for the chaotic trajectory labeled 5 (right panel). Trajectories labeled 1–3 reside within the regular regime, whereas those labeled 4–6 lie inside the chaotic region. The horizontal black dashed line in the middle panel marks the threshold $\\log_{10}\\mathrm{FLI}=1.5$ , which is adopted as the criterion for chaotic motion in Fig. 6. In the right panel, the vertical black dashed lines indicate the instants when the trajectory enters the uncertainty zone, during which $\\Sigma_{2}^{*}$ undergoes significant changes."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.25519v1/Figures/GR_COMPARISON.png",
-            "caption": ": The chaos indicator FLI in the initial eccentricity–inclination plane for different values of ϵ GR \\epsilon_{\\text{GR}} , with initial angle configurations of ( g 0 = 0 , h 0 = π ) (g_{0}=0,h_{0}=\\pi) .",
-            "captionLatex": ": The chaos indicator FLI in the initial eccentricity–inclination plane for different values of $\\epsilon_{\\text{GR}}$ , with initial angle configurations of $(g_{0}=0,h_{0}=\\pi)$ ."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.25519v1/Figures/DA_SA.png",
-            "caption": ": Comparison between SA (blue) and DA (red) trajectories. The gray-shaded horizontal band in the top panel marks the uncertainty zone. As expected, the SA trajectory closely matches the DA one before entering the uncertainty zone and, afterward, they diverge and then the motion becomes chaotic."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2609.25519v1/Figures/POINCARE.png",
@@ -375,20 +398,33 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2609.25784v1/star.png",
-            "caption": ": Coronagraphic image of Eps Ind A (masked in the lower center with a star schema), obtained with the F1140C filter of JWST/MIRI by Matthews et al. (2026) . Epsilon Indi Ab is detected as a bright point source in upper left of this image. Fields of view of MIRI MRS and NIRSpec IFU presented in this paper are shown as colored footprints."
+            "url": "https://arxiv.org/html/2609.25784v2/corono_with_fovs.svg",
+            "caption": ": Coronagraphic image of Eps Ind A (masked in the lower center with a star schema), obtained with the F1140C filter of JWST/MIRI by Matthews et al. (2026) . Epsilon Indi Ab is detected as a bright point source in the upper left corner of this image. The fields of view of MIRI MRS and NIRSpec IFU presented in this paper are shown as colored footprints."
           },
           {
-            "url": "https://arxiv.org/html/2609.25784v1/cc_map_nirspec.png",
-            "caption": ": Cross-Correlation (CC) maps for Epsilon Indi Ab, with NIRSpec IFU and MIRI MRS sub-channels. We excluded the CC map of MIRI 4C which suffer from poor sensibility. North is up in all images."
+            "url": "https://arxiv.org/html/2609.25784v2/mean_flux_map_NIRSpec_2.svg",
+            "caption": ": Surface brightness maps from the NIRSpec and MIRI cubes, corresponding to the average value across the spectral channels of each cube (the surface brightnesses of the channels were summed and divided by the total number of channels). For NIRSpec, the spectral channels between 3.97 and 4.22 μ \\mu m are masked to exclude the detector gap between the two camera arrays. The dotted white circle indicates the predicted planet location using orbital parameters. North is up in all images.",
+            "captionLatex": ": Surface brightness maps from the NIRSpec and MIRI cubes, corresponding to the average value across the spectral channels of each cube (the surface brightnesses of the channels were summed and divided by the total number of channels). For NIRSpec, the spectral channels between 3.97 and 4.22 $\\mu$ m are masked to exclude the detector gap between the two camera arrays. The dotted white circle indicates the predicted planet location using orbital parameters. North is up in all images."
           },
           {
-            "url": "https://arxiv.org/html/2609.25784v1/cc_map_NH3_MIRI_2C.png",
-            "caption": ": Molecular mapping results for Epsilon Indi Ab — blue for H 2 O, red for CH 4 , purple for NH 3 , and green for CO 2 . North is up in all images."
+            "url": "https://arxiv.org/html/2609.25784v2/cc_map_nirspec.png",
+            "caption": ": CC maps for Epsilon Indi Ab, with NIRSpec IFU and MIRI MRS sub-channels. We excluded the CC maps of MIRI 4A, 4B, and 4C because their sensibility is very low. North is up in all images."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25784v2/cc_map_NH3_fc_mean_MIRI_2C.png",
+            "caption": ": Molecular mapping results for Epsilon Indi Ab. Blue shows H 2 O, purple shows NH 3 , orange shows HCN, red shows CH 4 , pink shows PH 3 , black shows C 2 H 2 , and green shows CO 2 . North is up in all images."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25784v2/power_spectrum.svg",
+            "caption": ": Power spectrum of the spectra selected at the location of Epsilon Indi Ab for MIRI sub-channel 1A and NIRSpec."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25784v2/spectre_pRT_SNR.svg",
+            "caption": ": Comparison between the S/N as a function of wavelength (dark histogram) and the theoretical spectrum of the planet simulated using petitRADTRANS ."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.25784v1/star.png",
-        "thumbnailAlt": ": Coronagraphic image of Eps Ind A (masked in the lower center with a star schema), obtained with the F1140C filter of JWST/MIRI by Matthews et al. (2026) . Epsilon Indi Ab is detected as a bright point source in upper left of this image. Fields of view of MIRI MRS and NIRSpec IFU presented in this ",
+        "thumbnailUrl": "https://arxiv.org/html/2609.25784v2/corono_with_fovs.svg",
+        "thumbnailAlt": ": Coronagraphic image of Eps Ind A (masked in the lower center with a star schema), obtained with the F1140C filter of JWST/MIRI by Matthews et al. (2026) . Epsilon Indi Ab is detected as a bright point source in the upper left corner of this image. The fields of view of MIRI MRS and NIRSpec IFU pre",
         "catchupDate": "2026-09-23"
       },
       {
@@ -411,7 +447,49 @@
         "categories": [
           "astro-ph.EP"
         ],
-        "catchupDate": "2026-09-23"
+        "catchupDate": "2026-09-23",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2609.26432v1/pt_four_panel_1x.svg",
+            "caption": "Equatorial (solid lines) and mid-latitude (dashed lines) pressure-temperature profiles for each of the simulations with the fiducial instellation. Note that the equilibrium and chemical kinetics plots overlap and are thus difficult to distinguish. The largest discernable differences are due to the differences between magnetic and non-magnetic simulations."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26432v1/pt_four_panel_1.5x.svg",
+            "caption": "Equatorial (solid lines) and mid-latitude (dashed lines) pressure-temperature profiles for each of the simulations with the 1.5 × 1.5\\times the fiducial instellation. Larger temperature differences between the simulations are observed here compared to in the fiducial case, up to 225 K between the magnetic and non-magnetic models and up to 170 K between the magnetic models. See the text for further details.",
+            "captionLatex": "Equatorial (solid lines) and mid-latitude (dashed lines) pressure-temperature profiles for each of the simulations with the $1.5\\times$ the fiducial instellation. Larger temperature differences between the simulations are observed here compared to in the fiducial case, up to 225 K between the magnetic and non-magnetic models and up to 170 K between the magnetic models. See the text for further details."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26432v1/horiz_temp_1x.svg",
+            "caption": "The temperature at 1 mbar for each of the simulations with the fiducial instellation. In each panel, the substellar point is located in the centre with the anti-stellar point along the left and right edges."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26432v1/horiz_temp_1.5x.svg",
+            "caption": "The temperature at 1 mbar for each of the simulations with 1.5 × 1.5\\times the fiducial instellation. With the increased instellation, the dayside becomes hotter and more ionised. This results in a suppression of the jet the result of which can be seen in the two rightmost panels where the equatorial nightside is cooler and the dayside no longer exhibits the chevron morphology around the substellar point, located in the center of each panel.",
+            "captionLatex": "The temperature at 1 mbar for each of the simulations with $1.5\\times$ the fiducial instellation. With the increased instellation, the dayside becomes hotter and more ionised. This results in a suppression of the jet the result of which can be seen in the two rightmost panels where the equatorial nightside is cooler and the dayside no longer exhibits the chevron morphology around the substellar point, located in the center of each panel."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26432v1/chem_K_1x.svg",
+            "caption": "The equatorial abundances of K-bearing species for the fiducial HD 209458 b cases. K is mostly atomic, except in the coolest parts of the atmosphere such as the morning terminator. At pressures less than ∼ 1 \\sim 1 mbar, K remains in the atomic form in the chemical kinetics simulations as the chemical timescales exceed the advection timescale within the jet. The plot for the 1.5 × 1.5\\times the fiducial instellation case, as well as similar plots for Na -bearing species and Li -bearing species can be found in Appendix C .",
+            "captionLatex": "The equatorial abundances of K-bearing species for the fiducial HD 209458 b cases. K is mostly atomic, except in the coolest parts of the atmosphere such as the morning terminator. At pressures less than $\\sim 1$ mbar, K remains in the atomic form in the chemical kinetics simulations as the chemical timescales exceed the advection timescale within the jet. The plot for the $1.5\\times$ the fiducial instellation case, as well as similar plots for Na -bearing species and Li -bearing species can be found in Appendix C ."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26432v1/chem_ion_1x.svg",
+            "caption": "The equatorial ion abundances for the simulations with the fiducial HD 209458 b instellation. Note that the lines for K + \\text{K}{\\vphantom{\\text{X}}}^{\\text{+}} and e – \\text{e}{\\vphantom{\\text{X}}}^{\\text{\\hskip 0.90417pt--\\hskip 0.90417pt}} often overlap as K atoms are the primary source for electrons. Partial quenching of the charged species begins between 1 and 10 mbar, and it is especially prevalent on the morning terminator.",
+            "captionLatex": "The equatorial ion abundances for the simulations with the fiducial HD 209458 b instellation. Note that the lines for $\\text{K}{\\vphantom{\\text{X}}}^{\\text{+}}$ and $\\text{e}{\\vphantom{\\text{X}}}^{\\text{\\hskip 0.90417pt--\\hskip 0.90417pt}}$ often overlap as K atoms are the primary source for electrons. Partial quenching of the charged species begins between 1 and 10 mbar, and it is especially prevalent on the morning terminator."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26432v1/chem_ion_1.5x.svg",
+            "caption": "The equatorial ion abundances for the simulations with 1.5 × 1.5\\times the HD 209458 b instellation. Note that the lines for K + \\text{K}{\\vphantom{\\text{X}}}^{\\text{+}} and e – \\text{e}{\\vphantom{\\text{X}}}^{\\text{\\hskip 0.90417pt--\\hskip 0.90417pt}} often overlap as K atoms are the primary source for electrons. Due to the magnetic drag altering the circulation, the magnetic chemical kinetics case shows a more complex departure from the equilibrium distribution compared to what is seen in the fiducial instellation cases.",
+            "captionLatex": "The equatorial ion abundances for the simulations with $1.5\\times$ the HD 209458 b instellation. Note that the lines for $\\text{K}{\\vphantom{\\text{X}}}^{\\text{+}}$ and $\\text{e}{\\vphantom{\\text{X}}}^{\\text{\\hskip 0.90417pt--\\hskip 0.90417pt}}$ often overlap as K atoms are the primary source for electrons. Due to the magnetic drag altering the circulation, the magnetic chemical kinetics case shows a more complex departure from the equilibrium distribution compared to what is seen in the fiducial instellation cases."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26432v1/horiz_xe_1x.svg",
+            "caption": "The electron volume mixing ratios x e x_{\\mathrm{e}} at 0.1 0.1 mbar for each of the simulations with the fiducial HD 209458 b instellation. As K is the primary source of electrons and as the gas is charge-neutral, this also traces the K + \\text{K}{\\vphantom{\\text{X}}}^{\\text{+}} volume mixing ratio. In the chemical equilibrium cases, the cool temperatures result in extremely low x e x_{\\mathrm{e}} ( ≪ 10 − 13 \\ll 10^{-13} ). In the chemical kinetics cases, the long recombination timescale at these pressures allows for dayside electrons to be transported to the nightside.",
+            "captionLatex": "The electron volume mixing ratios $x_{\\mathrm{e}}$ at $0.1$ mbar for each of the simulations with the fiducial HD 209458 b instellation. As K is the primary source of electrons and as the gas is charge-neutral, this also traces the $\\text{K}{\\vphantom{\\text{X}}}^{\\text{+}}$ volume mixing ratio. In the chemical equilibrium cases, the cool temperatures result in extremely low $x_{\\mathrm{e}}$ ( $\\ll 10^{-13}$ ). In the chemical kinetics cases, the long recombination timescale at these pressures allows for dayside electrons to be transported to the nightside."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2609.26432v1/pt_four_panel_1x.svg",
+        "thumbnailAlt": "Equatorial (solid lines) and mid-latitude (dashed lines) pressure-temperature profiles for each of the simulations with the fiducial instellation. Note that the equilibrium and chemical kinetics plots overlap and are thus difficult to distinguish. The largest discernable differences are due to the d"
       },
       {
         "absId": "2609.26433",
@@ -450,23 +528,22 @@
             "caption": "Continuum radial intensity profiles for DSHARP (top) and exoALMA (bottom), showing the left (orange) and right (blue) quarters of the disk)."
           },
           {
-            "url": "https://arxiv.org/html/2609.26433v1/x12.png",
-            "caption": "Continuum-subtracted moment-0 maps from the equilibrated two-zone model after beam convolution. The integrated line flux values are reported in Table ( 4 ) . Apparent asymmetries are because of the molecular emissions coming from some height over the midplane, the line emissions from the far disk side being partially absorbed by the dust in the midplane, disk inclination, object position angle, and the beam convolution. Beam parameters are visualized by an ellipse in the bottom left corners."
+            "url": "https://arxiv.org/html/2609.26433v1/SED_star.svg",
+            "caption": "Fitting the reddening parameter E B − V E_{B-V} to our photometric and UV data collection between 220 nm and 1500 nm, using fixed stellar parameters, see text. The figure title reports the χ 2 \\chi^{2} -value achieved by the best fit model in the title. The model spectrum is reddened and then convolved with the respective filter transmission functions before comparing to the photometric data listed in Table 3 . The smooth black line shows our powerlaw-fit to the UV data between 220 nm and the intersection point with the photospheric spectrum at 285 nm. This graph appears curved in this plot because of the interstellar reddening.",
+            "captionLatex": "Fitting the reddening parameter $E_{B-V}$ to our photometric and UV data collection between 220 nm and 1500 nm, using fixed stellar parameters, see text. The figure title reports the $\\chi^{2}$ -value achieved by the best fit model in the title. The model spectrum is reddened and then convolved with the respective filter transmission functions before comparing to the photometric data listed in Table 3 . The smooth black line shows our powerlaw-fit to the UV data between 220 nm and the intersection point with the photospheric spectrum at 285 nm. This graph appears curved in this plot because of the interstellar reddening."
           },
           {
-            "url": "https://arxiv.org/html/2609.26433v1/x43.png",
-            "caption": "Time-dependent chemical concentrations at three different spatial points in the disk, simulating gas parcels that pass periodically through the shadow casted by an inclined inner disk. Full lines: the model starts in the middle of the shadow with initial chemical concentrations from the time-independent two-zone equilibrated model. Dotted lines: the model starts half a period later in the illuminated disk part, with initial chemical concentrations from the one-zone equilibrated model. The Keplerian orbital periods are P = 610 P\\!=\\!610\\, yr at ( r = 80 r\\!=\\!80\\, au, z = 20 z\\!=\\!20\\, au), P = 179 P\\!=\\!179\\, yr at ( r = 35 r\\!=\\!35\\, au, z = 10 z\\!=\\!10\\, au), and P = 367 P\\!=\\!367\\, yr at ( r = 60 r\\!=\\!60\\, au, z = 3 z\\!=\\!3\\, au). The phases where the gas parcels are in the shadow are underlaid with gray areas.",
-            "captionLatex": "Time-dependent chemical concentrations at three different spatial points in the disk, simulating gas parcels that pass periodically through the shadow casted by an inclined inner disk. Full lines: the model starts in the middle of the shadow with initial chemical concentrations from the time-independent two-zone equilibrated model. Dotted lines: the model starts half a period later in the illuminated disk part, with initial chemical concentrations from the one-zone equilibrated model. The Keplerian orbital periods are $P\\!=\\!610\\,$ yr at ( $r\\!=\\!80\\,$ au, $z\\!=\\!20\\,$ au), $P\\!=\\!179\\,$ yr at ( $r\\!=\\!35\\,$ au, $z\\!=\\!10\\,$ au), and $P\\!=\\!367\\,$ yr at ( $r\\!=\\!60\\,$ au, $z\\!=\\!3\\,$ au). The phases where the gas parcels are in the shadow are underlaid with gray areas."
+            "url": "https://arxiv.org/html/2609.26433v1/x1.svg",
+            "caption": "The heating/cooling relaxation timescale of the gas divided by the orbital period in the one-zone model. The errorbars show the 13 CO emission surface data from Galloway-Sprietsma et al. (2025) ."
           },
           {
-            "url": "https://arxiv.org/html/2609.26433v1/Figs/Fig6.png",
-            "caption": "Observed azimuthal intensity profiles for the Band 7 lines (except N 2 H + ), averaged between radii 45 − 85 45-85 au and normalized to the peak intensity of 12 CO J = 3 − 2 J=3-2 .",
-            "captionLatex": "Observed azimuthal intensity profiles for the Band 7 lines (except N 2 H + ), averaged between radii $45-85$ au and normalized to the peak intensity of 12 CO $J=3-2$ ."
+            "url": "https://arxiv.org/html/2609.26433v1/x2.svg",
+            "caption": "Mass column density structure in the model for the outer disk. The gas and dust column densities are derived directly from the model parameters listed in Table 4 , whereas the ice column densities are a consistent result of the thermo-chemical simulations. The maximum of the dust column density around 70 au is due to the accumulation of large particles by radial drift."
           },
           {
-            "url": "https://arxiv.org/html/2609.26433v1/Figs/ReactionPaths_One.png",
-            "caption": "Reaction pathways creating some of the observable molecules, marked in yellow, in the illuminated disk side (left) and in the disk side in the shadow (right). The point selected for this chemical analysis is at r = 80 r\\!=\\!80\\, au and z = 20 z\\!=\\!20\\, au. The main element carriers are H 2 \\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}} , CO, and N 2 \\text{N}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}} . The density, temperature and irradiation conditions are listed, where n ⟨ H ⟩ n_{\\langle\\rm H\\rangle} is the hydrogen nuclei density, T gas T_{\\rm gas} and T dust T_{\\rm dust} are the gas and dust temperatures, χ UV \\chi_{\\rm UV} the UV field strength in Draine units, and ζ X \\zeta_{\\rm X} and ζ CR \\zeta_{\\rm CR} are the relevant H 2 \\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}} ionization rates due to X-rays and cosmic rays. ζ X \\zeta_{\\rm X} is tiny on the right side. The green dash-dotted arrow represents an almost linear (non-branching) chain of fast ion-neutral reactions forming C 2 ​ H \\text{C}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{H} from CH 3 + \\text{CH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}{\\vphantom{\\text{X}}}^{\\text{+}} via CH 3 + + C → C 2 ​ H + + H 2 \\rm{}\\mathrm{CH}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{3}}}{\\vphantom{\\mathrm{X}}}^{\\mathrm{+}}+C\\to{}{}\\mathrm{C}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}\\mathrm{H}{\\vphantom{\\mathrm{X}}}^{\\mathrm{+}}+{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}} followed by C 2 ​ H + + H 2 → C 2 ​ H 2 + + H \\rm{}{}\\mathrm{C}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}\\mathrm{H}{\\vphantom{\\mathrm{X}}}^{\\mathrm{+}}+{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}\\to{}{}\\mathrm{C}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}{\\vphantom{\\mathrm{X}}}^{\\mathrm{+}}+H followed by C 2 ​ H 2 + + H 2 → C 2 ​ H 3 + + H \\rm{}{}\\mathrm{C}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}\\mathrm{H}{\\vphantom{\\mathrm{X}}}",
-            "captionLatex": "Reaction pathways creating some of the observable molecules, marked in yellow, in the illuminated disk side (left) and in the disk side in the shadow (right). The point selected for this chemical analysis is at $r\\!=\\!80\\,$ au and $z\\!=\\!20\\,$ au. The main element carriers are $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$ , CO, and $\\text{N}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$ . The density, temperature and irradiation conditions are listed, where $n_{\\langle\\rm H\\rangle}$ is the hydrogen nuclei density, $T_{\\rm gas}$ and $T_{\\rm dust}$ are the gas and dust temperatures, $\\chi_{\\rm UV}$ the UV field strength in Draine units, and $\\zeta_{\\rm X}$ and $\\zeta_{\\rm CR}$ are the relevant $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$ ionization rates due to X-rays and cosmic rays. $\\zeta_{\\rm X}$ is tiny on the right side. The green dash-dotted arrow represents an almost linear (non-branching) chain of fast ion-neutral reactions forming $\\text{C}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{H}$ from $\\text{CH}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{3}}}{\\vphantom{\\text{X}}}^{\\text{+}}$ via $\\rm{}\\mathrm{CH}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{3}}}{\\vphantom{\\mathrm{X}}}^{\\mathrm{+}}+C\\to{}{}\\mathrm{C}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}\\mathrm{H}{\\vphantom{\\mathrm{X}}}^{\\mathrm{+}}+{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}$ followed by $\\rm{}{}\\mathrm{C}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}\\mathrm{H}{\\vphantom{\\mathrm{X}}}^{\\mathrm{+}}+{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}\\to{}{}\\mathrm{C}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}{\\vphantom{\\mathrm{X}}}^{\\mathrm{+}}+H$ followed by $\\rm{}{}\\mathrm{C}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}{\\vphantom{\\mathrm{X}}}^{\\mathrm{+}}+{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}\\to{}{}\\mathrm{C}{\\vphanto"
+            "url": "https://arxiv.org/html/2609.26433v1/x4.svg",
+            "caption": "Fitted dust and gas disk structure of HD 143006 as function of distance from the symmetry axis r r and height over the midplane z z . Top left: total hydrogen nuclei particle density n ⟨ H ⟩ n_{\\langle\\rm H\\rangle} . Top right: dust mass density ρ dust \\rho_{\\rm dust} . Bottom left: the gas/dust mass ratio. Bottom right: the mean dust particle radius weighted by mass ⟨ a 3 ⟩ 1 / 3 \\langle a^{3}\\rangle^{1/3} , emphasizing the location of the big grains. The contour lines show the vertical optical extinction A V = 1 A_{V}\\!=\\!1 (black dashed), and the radial optical extinction A V , rad = 1 A_{V,\\rm rad}\\!=\\!1 (white dashed). We note the different scalings of the z z -axes.",
+            "captionLatex": "Fitted dust and gas disk structure of HD 143006 as function of distance from the symmetry axis $r$ and height over the midplane $z$ . Top left: total hydrogen nuclei particle density $n_{\\langle\\rm H\\rangle}$ . Top right: dust mass density $\\rho_{\\rm dust}$ . Bottom left: the gas/dust mass ratio. Bottom right: the mean dust particle radius weighted by mass $\\langle a^{3}\\rangle^{1/3}$ , emphasizing the location of the big grains. The contour lines show the vertical optical extinction $A_{V}\\!=\\!1$ (black dashed), and the radial optical extinction $A_{V,\\rm rad}\\!=\\!1$ (white dashed). We note the different scalings of the $z$ -axes."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2609.26433v1/Figs/Fig1_refedit.png",
@@ -551,12 +628,44 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2609.26577v1/3I_C2_panel.png",
-            "caption": "Figure 1 from the paper"
+            "url": "https://arxiv.org/html/2609.26577v1/3I_orbit.svg",
+            "caption": ": Orbit of 3I/ATLAS showing the 17 UVES/VLT observing epochs. Open and filled circles represent pre- and post-perihelion observations, respectively. Planet positions with filled circles are shown for the date of perihelion. The open diamond marks Earth’s position at the discovery of 3I/ATLAS, while the open circles along Earth’s orbit indicate its position at each observing epoch."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26577v1/3I_pre.svg",
+            "caption": "Figure 2 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26577v1/3I_post.svg",
+            "caption": "Figure 3 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26577v1/3I_prod_rates.svg",
+            "caption": ": The gas production rates of comet 3I/ATLAS as a function of days to perihelion and heliocentric distance. The error bars correspond to 1 σ \\sigma absolute errors.",
+            "captionLatex": ": The gas production rates of comet 3I/ATLAS as a function of days to perihelion and heliocentric distance. The error bars correspond to 1 $\\sigma$ absolute errors."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26577v1/3I_prodrate_powerlaw.svg",
+            "caption": ": The power law fitting the various production rates of comet 3I/ATLAS computed in this work overlaid with production rates reported by JWST ( Belyakov et al., 2026 ; Cordiner et al., 2025 ; Roth et al., 2026b ) , SphereX ( Lisse et al., 2025 ; Lisse et al., 2026a ) , SWIFT Xing et al. (2025) , Combi et al. (2026) , TRAPPIST ( Jehin et al., 2025c ; Jehin et al., 2025b ) , Li et al. (2026) , Tan et al. (2026) , XSHOOTER/VLT ( Rahatgaonkar et al., 2025 ) , KeckII/KCWI IFU ( Hoogendam et al., 2025 ; Hoogendam et al., 2026 ) , JUICE/MAJIS ( Bockelée-Morvan et al., 2026 ) , Medler et al. (2026) , Zhao et al. (2026) , Mura et al. (2026) and Lowell Observatory (David Schleicher - Private communication). Open symbols are for pre-perihelion measurements and filled for post-perihelion. The error bars correspond to 1 σ \\sigma absolute errors.",
+            "captionLatex": ": The power law fitting the various production rates of comet 3I/ATLAS computed in this work overlaid with production rates reported by JWST ( Belyakov et al., 2026 ; Cordiner et al., 2025 ; Roth et al., 2026b ) , SphereX ( Lisse et al., 2025 ; Lisse et al., 2026a ) , SWIFT Xing et al. (2025) , Combi et al. (2026) , TRAPPIST ( Jehin et al., 2025c ; Jehin et al., 2025b ) , Li et al. (2026) , Tan et al. (2026) , XSHOOTER/VLT ( Rahatgaonkar et al., 2025 ) , KeckII/KCWI IFU ( Hoogendam et al., 2025 ; Hoogendam et al., 2026 ) , JUICE/MAJIS ( Bockelée-Morvan et al., 2026 ) , Medler et al. (2026) , Zhao et al. (2026) , Mura et al. (2026) and Lowell Observatory (David Schleicher - Private communication). Open symbols are for pre-perihelion measurements and filled for post-perihelion. The error bars correspond to 1 $\\sigma$ absolute errors."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26577v1/Ni_Fe_powerlaw.svg",
+            "caption": ": The power law fitting for NiI and FeI production rates of comet 3I/ATLAS reported in Hutsemékers et al. (2026a) and Hutsemékers et al. (2026b) . Open symbols are for pre-perihelion measurements and filled for post-perihelion. The error bars correspond to 1 σ \\sigma absolute errors.",
+            "captionLatex": ": The power law fitting for NiI and FeI production rates of comet 3I/ATLAS reported in Hutsemékers et al. (2026a) and Hutsemékers et al. (2026b) . Open symbols are for pre-perihelion measurements and filled for post-perihelion. The error bars correspond to 1 $\\sigma$ absolute errors."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26577v1/3I_prodrate_ratio.svg",
+            "caption": ": The logarithmic production rate ratios of comet 3I/ATLAS (black circle) as a function of days to perihelion and heliocentric distance compared with the rate ratios from other works: Rahatgaonkar et al. (2025) (blue square), Hoogendam et al. (2026) (orange octagon), Kawakita et al. (2026) (red triangle), Zhao et al. (2026) (purple star), Jehin et al. (2025c) (green diamond) and Lowell Observatory (David Schleicher - Private communication; gray diamond). The horizontal dashed lines and the shaded regions in blue and beige represent the mean ratios and range of ratios for comets with typical and depleted carbon composition as defined by A’Hearn et al. (1995) . The error bars correspond to 1 σ \\sigma absolute errors.",
+            "captionLatex": ": The logarithmic production rate ratios of comet 3I/ATLAS (black circle) as a function of days to perihelion and heliocentric distance compared with the rate ratios from other works: Rahatgaonkar et al. (2025) (blue square), Hoogendam et al. (2026) (orange octagon), Kawakita et al. (2026) (red triangle), Zhao et al. (2026) (purple star), Jehin et al. (2025c) (green diamond) and Lowell Observatory (David Schleicher - Private communication; gray diamond). The horizontal dashed lines and the shaded regions in blue and beige represent the mean ratios and range of ratios for comets with typical and depleted carbon composition as defined by A’Hearn et al. (1995) . The error bars correspond to 1 $\\sigma$ absolute errors."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26577v1/Comparison_ratios.svg",
+            "caption": ": Mean logarithmic abundance ratios observed in 3I/ATLAS compared to a sample of strongly depleted comets ( Moulane et al., 2020 ; Schleicher, 2022 ; Schleicher & Bair, 2011 ; Bair & Schleicher, 2025 ) and a large sample of Jupiter Family Comets (JFC), Long period Comets (LPC) and Halley Type Comets (HTC) ( Cochran et al., 2012 ; Aravind, 2023 ; Opitom et al., 2015a ; Opitom et al., 2015b ; Moulane et al., 2023 ; Hmiddouch et al., 2025 ; Moulane et al., 2020 ; Manfroid et al., 2021 ; Schleicher & Bair, 2011 ; Vander Donckt et al., 2026 ; Bair & Schleicher, 2025 ; Langland-Shula & Smith, 2011 ) along with the first interstellar comet 2I/Borisov ( Opitom et al., 2021 ; Bair et al., 2026 ) . The symbols are given in the first upper left panel. See Figure 12 for the comparison of measured production rates."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.26577v1/3I_C2_panel.png",
-        "thumbnailAlt": "Figure 1 from the paper",
+        "thumbnailUrl": "https://arxiv.org/html/2609.26577v1/3I_orbit.svg",
+        "thumbnailAlt": ": Orbit of 3I/ATLAS showing the 17 UVES/VLT observing epochs. Open and filled circles represent pre- and post-perihelion observations, respectively. Planet positions with filled circles are shown for the date of perihelion. The open diamond marks Earth’s position at the discovery of 3I/ATLAS, while ",
         "catchupDate": "2026-09-23"
       },
       {
@@ -575,13 +684,47 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2609.26664v1/Planet_Model.svg",
+            "caption": "Sky motion of a star with a planet at a distance d = 100 d=100 pc. The star is at position α \\alpha =15 h 01 m 08.2 s , δ \\delta =22 d 50 m 01.0 s at epoch 2019.62 and its mass is M ⋆ = 0.08 ​ M ⊙ M_{\\star}=0.08~{\\rm M}_{\\odot} . The proper motion of the star-planet barycenter is ( μ α ​ cos ⁡ δ \\mu_{\\alpha}\\cos\\delta , μ δ \\mu_{\\delta} ) = ( − 43.1 -43.1 , − 65.43 -65.43 ) mas yr -1 . The planet, with a mass of M p = 1 ​ M Jup M_{p}=1~{\\rm M}_{\\rm Jup} , is in a circular (eccentricity, e e = 0) and face-on orbit ( i i = 0) around the host-star with a period ( P P ) of 800 days. The semi-major axis of the planet is a p = [ M ⋆ 3 ​ P 2 / ( M ⋆ + M p ) 2 ] 1 / 3 a_{p}=[M_{\\star}^{3}P^{2}/(M_{\\star}+M_{p})^{2}]^{1/3} = 0.72 au. In panel a) the blue line shows the total motion of the star that results from the parallax effect and the proper motion, which is negative in both directions and indicated by the gray line. Panels b) and c) show R.A. and Decl. offsets as a function of time, after removing the proper motion. The resulting signal has a period of 365.25 days, and corresponds to the effect of parallax. Panel d) shows the star sky motion after removing the contributions from parallax and proper motions. The star describes a circular orbit around the star-planet barycenter (black cross), with a semi-major axis of M p ⋅ a p / d ⋅ M ⋆ M_{p}\\cdot a_{p}/d\\cdot M_{\\star} = 0.86 mas (see Section 2 ). Panels e) and f) show the same R.A. and Decl. offsets as in panel d) but as a function of time. The signals have a period of 800 days. All offsets are relative to the star position at the reference epoch.",
+            "captionLatex": "Sky motion of a star with a planet at a distance $d=100$ pc. The star is at position $\\alpha$ =15 h 01 m 08.2 s , $\\delta$ =22 d 50 m 01.0 s at epoch 2019.62 and its mass is $M_{\\star}=0.08~{\\rm M}_{\\odot}$ . The proper motion of the star-planet barycenter is ( $\\mu_{\\alpha}\\cos\\delta$ , $\\mu_{\\delta}$ ) = ( $-43.1$ , $-65.43$ ) mas yr -1 . The planet, with a mass of $M_{p}=1~{\\rm M}_{\\rm Jup}$ , is in a circular (eccentricity, $e$ = 0) and face-on orbit ( $i$ = 0) around the host-star with a period ( $P$ ) of 800 days. The semi-major axis of the planet is $a_{p}=[M_{\\star}^{3}P^{2}/(M_{\\star}+M_{p})^{2}]^{1/3}$ = 0.72 au. In panel a) the blue line shows the total motion of the star that results from the parallax effect and the proper motion, which is negative in both directions and indicated by the gray line. Panels b) and c) show R.A. and Decl. offsets as a function of time, after removing the proper motion. The resulting signal has a period of 365.25 days, and corresponds to the effect of parallax. Panel d) shows the star sky motion after removing the contributions from parallax and proper motions. The star describes a circular orbit around the star-planet barycenter (black cross), with a semi-major axis of $M_{p}\\cdot a_{p}/d\\cdot M_{\\star}$ = 0.86 mas (see Section 2 ). Panels e) and f) show the same R.A. and Decl. offsets as in panel d) but as a function of time. The signals have a period of 800 days. All offsets are relative to the star position at the reference epoch."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26664v1/planets-book.svg",
+            "caption": "Relation between planet mass and orbital period for values of the astrometric signature as indicated in the legend. The host star has a mass of M ⋆ = 0.08 ​ M ⊙ M_{\\star}=0.08~M_{\\odot} and is at a distance d = 10 d=10 pc. The horizontal lines indicate companions of different masses. The vertical line correspond to a period of 1 yr.",
+            "captionLatex": "Relation between planet mass and orbital period for values of the astrometric signature as indicated in the legend. The host star has a mass of $M_{\\star}=0.08~M_{\\odot}$ and is at a distance $d=10$ pc. The horizontal lines indicate companions of different masses. The vertical line correspond to a period of 1 yr."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26664v1/Sky-Orbit.svg",
+            "caption": "Representation of a Keplerian orbit projected on the plane of the sky. In the case of a visual binary, it is the relative orbit of the secondary around the primary. In the case of a star-planet system, it is the orbit of the star around the star-planet barycenter. The position angle of the ascending node ( Ω \\Omega ) is measured from North (the pink dashed line is drawn to guide the eye) through East. The argument of periastron ( ω \\omega ) is the angle between the ascending node and the periastron (whose direction is indicated by the yellow dashed line) measured in the direction of motion. The true anomaly ( ν \\nu ) is the angle between the instantaneous companion’s location and the direction of the periastron. The x x -axis points to East and the y y -axis points to North. The direction of orbital motion is indicated by the red arrow. The “+” marks the position of the primary star (in the case of a visual binary) or the host star (in the case of a star-planet system).",
+            "captionLatex": "Representation of a Keplerian orbit projected on the plane of the sky. In the case of a visual binary, it is the relative orbit of the secondary around the primary. In the case of a star-planet system, it is the orbit of the star around the star-planet barycenter. The position angle of the ascending node ( $\\Omega$ ) is measured from North (the pink dashed line is drawn to guide the eye) through East. The argument of periastron ( $\\omega$ ) is the angle between the ascending node and the periastron (whose direction is indicated by the yellow dashed line) measured in the direction of motion. The true anomaly ( $\\nu$ ) is the angle between the instantaneous companion’s location and the direction of the periastron. The $x$ -axis points to East and the $y$ -axis points to North. The direction of orbital motion is indicated by the red arrow. The “+” marks the position of the primary star (in the case of a visual binary) or the host star (in the case of a star-planet system)."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26664v1/Figure_3D_orbit.svg",
+            "caption": "Three-dimensional representation of a Keplerian orbit. The magenta and grey squares mark the ascending and descending node, respectively. The dotted line is the line of nodes. The observer is located on the negative z z axis. The angle i i denotes the inclination of the orbit.",
+            "captionLatex": "Three-dimensional representation of a Keplerian orbit. The magenta and grey squares mark the ascending and descending node, respectively. The dotted line is the line of nodes. The observer is located on the negative $z$ axis. The angle $i$ denotes the inclination of the orbit."
+          },
+          {
             "url": "https://arxiv.org/html/2609.26664v1/dibujo-inclination-angle.png",
             "caption": "3D depiction of the mutual inclination angle ( Φ \\Phi ) between two orbital planes. The green orbit is seen edge-on. The arrows mark the direction of the angular momentum vectors, which are perpendicular to the orbital planes. The mutual inclination angle is the angle between these two vectors, measured in the plane that contains them.",
             "captionLatex": "3D depiction of the mutual inclination angle ( $\\Phi$ ) between two orbital planes. The green orbit is seen edge-on. The arrows mark the direction of the angular momentum vectors, which are perpendicular to the orbital planes. The mutual inclination angle is the angle between these two vectors, measured in the plane that contains them."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26664v1/rossete.svg",
+            "caption": "Simulated photocenter motion of a circumbinary planet with mass of 7.9 ​ M Jup 7.9M_{\\rm Jup} and period of 240 days. The binary masses are 0.96 and 0.94 ​ M ⊙ 0.94M_{\\odot} . The binary period is 40 days. Adapted from Sahlmann et al. (2015) .",
+            "captionLatex": "Simulated photocenter motion of a circumbinary planet with mass of $7.9M_{\\rm Jup}$ and period of 240 days. The binary masses are 0.96 and $0.94M_{\\odot}$ . The binary period is 40 days. Adapted from Sahlmann et al. (2015) ."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26664v1/signature_exoplantes.svg",
+            "caption": "Astrometric signature of confirmed exoplanets as a function of orbital period. The red dots correspond to planets discovered with the astrometry technique, and gray dots are planets discovered with any other method."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.26664v1/exoplanets-mstar-vs-mplanet.svg",
+            "caption": "Distributions of planetary mass, mass of the host star and semi-major axis of all confirmed exoplanets listed at exoplanet.eu . The planets are color-coded according to method used for their discovery. The dashed gray line marks the deuterium-burning mass limit of 13 M Jup M_{\\rm Jup} .",
+            "captionLatex": "Distributions of planetary mass, mass of the host star and semi-major axis of all confirmed exoplanets listed at exoplanet.eu . The planets are color-coded according to method used for their discovery. The dashed gray line marks the deuterium-burning mass limit of 13 $M_{\\rm Jup}$ ."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.26664v1/dibujo-inclination-angle.png",
-        "thumbnailAlt": "3D depiction of the mutual inclination angle ( Φ \\Phi ) between two orbital planes. The green orbit is seen edge-on. The arrows mark the direction of the angular momentum vectors, which are perpendicular to the orbital planes. The mutual inclination angle is the angle between these two vectors, meas",
+        "thumbnailUrl": "https://arxiv.org/html/2609.26664v1/Planet_Model.svg",
+        "thumbnailAlt": "Sky motion of a star with a planet at a distance d = 100 d=100 pc. The star is at position α \\alpha =15 h 01 m 08.2 s , δ \\delta =22 d 50 m 01.0 s at epoch 2019.62 and its mass is M ⋆ = 0.08 ​ M ⊙ M_{\\star}=0.08~{\\rm M}_{\\odot} . The proper motion of the star-planet barycenter is ( μ α ​ cos ⁡ δ \\mu",
         "catchupDate": "2026-09-23"
       }
     ],
@@ -605,7 +748,22 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2609.25109v1/fig3b.png",
+            "url": "https://arxiv.org/html/2609.25109v1/fig1a.svg",
+            "caption": "Time histories of the eccentricties ( e 1 e_{1} and e 2 e_{2} ), inclination i 2 i_{2} , and the argument σ 1 = 2 ​ ( Ω 2 − ϖ 1 ) \\sigma_{1}=2(\\Omega_{2}-\\varpi_{1}) under the quadrupole-order model (panels a-c), and pseudo phase portraits at four different stages of the BHB’s orbital decay marked by points from #1 to #4 (panels d-g). The inner BHB consists of equal-mass components m 1 = m 2 = 30 ​ M ⊙ m_{1}=m_{2}=30\\,M_{\\odot} , with initial state at a 1 , 0 = 0.4 ​ au a_{1,0}=0.4\\,\\mathrm{au} and e 1 , 0 = 0.8 e_{1,0}=0.8 . The outer particle starts from a 2 , 0 = 5 ​ au a_{2,0}=5\\,\\mathrm{au} , e 2 , 0 = 0.1 e_{2,0}=0.1 , i 2 , 0 = 80 ∘ i_{2,0}=80^{\\circ} , and σ 1 , 0 = 120 ∘ \\sigma_{1,0}=120^{\\circ} . In panels (d-g), dynamical separatrices are shown in red lines, and the numerical trajectory considered in panels (a-c) is marked in black dots. The blue star in panel (d) stands for the center of quadrupole-order resonance, and the length of red arrow measures the resonant width.",
+            "captionLatex": "Time histories of the eccentricties ( $e_{1}$ and $e_{2}$ ), inclination $i_{2}$ , and the argument $\\sigma_{1}=2(\\Omega_{2}-\\varpi_{1})$ under the quadrupole-order model (panels a-c), and pseudo phase portraits at four different stages of the BHB’s orbital decay marked by points from #1 to #4 (panels d-g). The inner BHB consists of equal-mass components $m_{1}=m_{2}=30\\,M_{\\odot}$ , with initial state at $a_{1,0}=0.4\\,\\mathrm{au}$ and $e_{1,0}=0.8$ . The outer particle starts from $a_{2,0}=5\\,\\mathrm{au}$ , $e_{2,0}=0.1$ , $i_{2,0}=80^{\\circ}$ , and $\\sigma_{1,0}=120^{\\circ}$ . In panels (d-g), dynamical separatrices are shown in red lines, and the numerical trajectory considered in panels (a-c) is marked in black dots. The blue star in panel (d) stands for the center of quadrupole-order resonance, and the length of red arrow measures the resonant width."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25109v1/figNew1.svg",
+            "caption": "The timescale ratio T dyn / T merger T_{\\rm dyn}/T_{\\rm merger} in the ( a 1 , a 2 ) (a_{1},a_{2}) plane. The gray contours mark where the ratio equals 10 − 4 10^{-4} , while the red curves denote the instability boundaries, with different line styles corresponding to various mass parameters and initial eccentricities. The red-shaded region indicates the unstable zone. In the gray-shaded region where the ratio is below 10 − 4 10^{-4} , systems farther from the 10 − 4 10^{-4} contour exhibit a stronger scale separation and thus better satisfy the adiabatic condition.",
+            "captionLatex": "The timescale ratio $T_{\\rm dyn}/T_{\\rm merger}$ in the $(a_{1},a_{2})$ plane. The gray contours mark where the ratio equals $10^{-4}$ , while the red curves denote the instability boundaries, with different line styles corresponding to various mass parameters and initial eccentricities. The red-shaded region indicates the unstable zone. In the gray-shaded region where the ratio is below $10^{-4}$ , systems farther from the $10^{-4}$ contour exhibit a stronger scale separation and thus better satisfy the adiabatic condition."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25109v1/fig2a.svg",
+            "caption": "In panel (a), analytical results derived from the quadrupole-order Hamiltonian framework, including the center and boundaries of quadrupole-order resonance given by Equation ( 9 ), are shown in the spaces of ( e 1 , i 2 ) (e_{1},i_{2}) and ( a 1 , i 2 ) (a_{1},i_{2}) by black solid and dashed lines, respectievly. For convenience of comparision, the numerical trajectory considered in Figure 1 is plotted here by blue curve, with the steady outcome of inclination marked by i 2 , final i_{2,\\rm final} . Panel (b) shows the phase-space area of the libration region 𝒮 lib {\\cal S}_{\\text{lib}} and that of the considered example 𝒮 1 {\\cal S}_{1} as functions of e 1 e_{1} and/or a 1 a_{1} . The grey vertical dashed line denotes the critical moment when 𝒮 1 = 𝒮 lib {\\cal S}_{1}={\\cal S}_{\\text{lib}} . Such a critical line divides the evolution into two distinct phases: resonance capture stage (inside resonance), and resonance escape stage (outside resonance). Panel (c) illustrates the comparision of analytical and numerical relations between i 2 , final i_{2,\\rm final} and i 2 , 0 i_{2,0} . Please refer to Equation ( 11 ) for analytical expression of i 2 , final i_{2,\\rm final} .",
+            "captionLatex": "In panel (a), analytical results derived from the quadrupole-order Hamiltonian framework, including the center and boundaries of quadrupole-order resonance given by Equation ( 9 ), are shown in the spaces of $(e_{1},i_{2})$ and $(a_{1},i_{2})$ by black solid and dashed lines, respectievly. For convenience of comparision, the numerical trajectory considered in Figure 1 is plotted here by blue curve, with the steady outcome of inclination marked by $i_{2,\\rm final}$ . Panel (b) shows the phase-space area of the libration region ${\\cal S}_{\\text{lib}}$ and that of the considered example ${\\cal S}_{1}$ as functions of $e_{1}$ and/or $a_{1}$ . The grey vertical dashed line denotes the critical moment when ${\\cal S}_{1}={\\cal S}_{\\text{lib}}$ . Such a critical line divides the evolution into two distinct phases: resonance capture stage (inside resonance), and resonance escape stage (outside resonance). Panel (c) illustrates the comparision of analytical and numerical relations between $i_{2,\\rm final}$ and $i_{2,0}$ . Please refer to Equation ( 11 ) for analytical expression of $i_{2,\\rm final}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25109v1/fig3a.svg",
             "caption": "Time histories of eccentricities ( e 1 e_{1} and e 2 e_{2} ) and argument of Δ ​ ϖ = ϖ 2 − ϖ 1 \\Delta\\varpi=\\varpi_{2}-\\varpi_{1} under the coplanar octupole-order limit (panels a-b), and pseudo phase portraits at four different stages of the BHB’s orbital decay marked by points from ♢ ​ 1 \\diamondsuit\\,1 to ♢ ​ 4 \\diamondsuit\\,4 (panels c-f). The BHB holds masses m 1 = 20 ​ M ⊙ m_{1}=20\\,M_{\\odot} and m 2 = 40 ​ M ⊙ m_{2}=40\\,M_{\\odot} , with initial state at a 1 , 0 = 0.4 ​ au a_{1,0}=0.4\\,\\mathrm{au} and e 1 , 0 = 0.8 e_{1,0}=0.8 . The outer particle (star) starts from a 2 , 0 = 5 ​ au a_{2,0}=5\\,\\mathrm{au} , e 2 , 0 = 0.1 e_{2,0}=0.1 , and Δ ​ ϖ 0 = 90 ∘ \\Delta\\varpi_{0}=90^{\\circ} . In panels (c-f), the numerical trajectory considered in panels (a-b) is marked by black dots. Dynamical separatrix (red line) divides phase space into libration regime (zone II) and circulation regimes (zones I and III).",
             "captionLatex": "Time histories of eccentricities ( $e_{1}$ and $e_{2}$ ) and argument of $\\Delta\\varpi=\\varpi_{2}-\\varpi_{1}$ under the coplanar octupole-order limit (panels a-b), and pseudo phase portraits at four different stages of the BHB’s orbital decay marked by points from $\\diamondsuit\\,1$ to $\\diamondsuit\\,4$ (panels c-f). The BHB holds masses $m_{1}=20\\,M_{\\odot}$ and $m_{2}=40\\,M_{\\odot}$ , with initial state at $a_{1,0}=0.4\\,\\mathrm{au}$ and $e_{1,0}=0.8$ . The outer particle (star) starts from $a_{2,0}=5\\,\\mathrm{au}$ , $e_{2,0}=0.1$ , and $\\Delta\\varpi_{0}=90^{\\circ}$ . In panels (c-f), the numerical trajectory considered in panels (a-b) is marked by black dots. Dynamical separatrix (red line) divides phase space into libration regime (zone II) and circulation regimes (zones I and III)."
           },
@@ -615,7 +773,12 @@
             "captionLatex": "In panel (a), analytical results derived from the coplanar octupole Hamiltonian given by Equation ( 13 ), including the center and boundaries of apsidal precession resonance, are shown in the space of $(e_{1},e_{2})$ by black solid and dashed lines, respectievly. For convenience of comparision, numerical trajectories starting from different eccentricities are plotted as background. Panel (b) displays the probability of resonance capture $p$ as a function of $e_{2,0}$ . Accordingly, the space with $p=1$ is termed as capture, the space with $p=0$ as non-capture, and the remaining space as possible capture. The boundaries of capture, possible capture and non-capture regimes are marked by the purple (solid and dashed) lines in panel (a)."
           },
           {
-            "url": "https://arxiv.org/html/2609.25109v1/fig6b.png",
+            "url": "https://arxiv.org/html/2609.25109v1/fig5.svg",
+            "caption": "Time histories of the inclination i 2 i_{2} , eccentricities ( e 1 e_{1} and e 2 e_{2} ), and arguments of 2 ​ θ 1 = 2 ​ ( Ω 2 − ϖ 1 ) 2\\theta_{1}=2(\\Omega_{2}-\\varpi_{1}) and θ 2 = ω 2 \\theta_{2}=\\omega_{2} for an outer particle around merging BHB in the spatial octupole-order configuration. The inner BHB has masses m 1 = 20 ​ M ⊙ m_{1}=20\\,M_{\\odot} and m 2 = 40 ​ M ⊙ m_{2}=40\\,M_{\\odot} , with initial state at a 1 , 0 = 0.4 ​ au a_{1,0}=0.4\\,\\mathrm{au} , and e 1 , 0 = 0.8 e_{1,0}=0.8 . The outer particle starts with a 2 , 0 = 5 ​ au a_{2,0}=5\\,\\mathrm{au} , e 2 , 0 = 0.02 e_{2,0}=0.02 , i 2 , 0 = 100 ∘ i_{2,0}=100^{\\circ} , θ 1 , 0 = 90 ∘ \\theta_{1,0}=90^{\\circ} , and θ 2 , 0 = 0 \\theta_{2,0}=0 .",
+            "captionLatex": "Time histories of the inclination $i_{2}$ , eccentricities ( $e_{1}$ and $e_{2}$ ), and arguments of $2\\theta_{1}=2(\\Omega_{2}-\\varpi_{1})$ and $\\theta_{2}=\\omega_{2}$ for an outer particle around merging BHB in the spatial octupole-order configuration. The inner BHB has masses $m_{1}=20\\,M_{\\odot}$ and $m_{2}=40\\,M_{\\odot}$ , with initial state at $a_{1,0}=0.4\\,\\mathrm{au}$ , and $e_{1,0}=0.8$ . The outer particle starts with $a_{2,0}=5\\,\\mathrm{au}$ , $e_{2,0}=0.02$ , $i_{2,0}=100^{\\circ}$ , $\\theta_{1,0}=90^{\\circ}$ , and $\\theta_{2,0}=0$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25109v1/fig6a.svg",
             "caption": "The distribution of (stable) equilibrium points and a numerical trajectory (see panels a-b), and dynamical structures (or representative planes) at four different stages of the BHB’s orbital decay marked by points from △ ​ 1 \\triangle\\,1 to △ ​ 4 \\triangle\\,4 (see panels c-f). The numerical trajectory is the same as that in Figure 6 , and it is marked in black dots in panels (c-f).",
             "captionLatex": "The distribution of (stable) equilibrium points and a numerical trajectory (see panels a-b), and dynamical structures (or representative planes) at four different stages of the BHB’s orbital decay marked by points from $\\triangle\\,1$ to $\\triangle\\,4$ (see panels c-f). The numerical trajectory is the same as that in Figure 6 , and it is marked in black dots in panels (c-f)."
           },
@@ -624,8 +787,8 @@
             "caption": "Poincaré sections corresponding to the four representative stages marked in Figure 7 . The red star marks the position of the system on the Poincaré section. Different colors denote trajectories sampled in different directions across the section."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.25109v1/fig3b.png",
-        "thumbnailAlt": "Time histories of eccentricities ( e 1 e_{1} and e 2 e_{2} ) and argument of Δ ​ ϖ = ϖ 2 − ϖ 1 \\Delta\\varpi=\\varpi_{2}-\\varpi_{1} under the coplanar octupole-order limit (panels a-b), and pseudo phase portraits at four different stages of the BHB’s orbital decay marked by points from ♢ ​ 1 \\diamonds",
+        "thumbnailUrl": "https://arxiv.org/html/2609.25109v1/fig1a.svg",
+        "thumbnailAlt": "Time histories of the eccentricties ( e 1 e_{1} and e 2 e_{2} ), inclination i 2 i_{2} , and the argument σ 1 = 2 ​ ( Ω 2 − ϖ 1 ) \\sigma_{1}=2(\\Omega_{2}-\\varpi_{1}) under the quadrupole-order model (panels a-c), and pseudo phase portraits at four different stages of the BHB’s orbital decay marked b",
         "catchupDate": "2026-09-23"
       },
       {
@@ -686,9 +849,17 @@
             "captionLatex": "Results when fitting the same track as that shown in Figure 3 , but with the charge deposited all at once rather than spread out over time. All panels use the same processing as in Figure 4 ; the bottom panels show the per-pixel $\\chi^{2}$ values corresponding to the count rates and fits in the upper panels. With all excess charge deposited at once, a moving source model does not describe the data and provides a poor fit. The top-right panel shows a negative track extending past the track of the true moving object, while the lower-right panel shows many pixels with very poor $\\chi^{2}$ values throughout the track and beyond (c.f. lower-right panel of Figure 4 )."
           },
           {
-            "url": "https://arxiv.org/html/2609.25632v1/Fit_NIRISS.png",
-            "caption": "Demonstration of the algorithm in this paper on an asteroid track observed by JWST/NIRISS. The top-left panel shows the rate image produced by the JWST pipeline, the top-middle image shows the static count rate we infer with our approach, and the top-right panel shows the count rate we would infer assuming a static scene and without rejecting the asteroid track as jumps. The lower panels show the per-pixel χ 2 \\chi^{2} values for each fit shown at top.",
-            "captionLatex": "Demonstration of the algorithm in this paper on an asteroid track observed by JWST/NIRISS. The top-left panel shows the rate image produced by the JWST pipeline, the top-middle image shows the static count rate we infer with our approach, and the top-right panel shows the count rate we would infer assuming a static scene and without rejecting the asteroid track as jumps. The lower panels show the per-pixel $\\chi^{2}$ values for each fit shown at top."
+            "url": "https://arxiv.org/html/2609.25632v1/snr_speed_lowSNR_knownbg.svg",
+            "caption": "Signal-to-noise ratio of a moving point source as a function of its speed across the detector for a faint source (left) and a bright source (right). The calculation assumes that both the path of the moving object and the static astronomical scene are known. The thicker blue lines use the same readout pattern as Figure 2 ; the thinner orange lines assume the same 32 reads but with each read saved individually. The black lines show the precision achievable from fitting a track only to the integrated counts, i.e., to the difference of the first and last reads. At low speeds, the fit is equivalent to PSF photometry."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25632v1/snr_speed_lowSNR_unknownbg.svg",
+            "caption": "Similar to Figure 6 , but assuming that only the moving object’s path is known; the static astronomical scene must be fit pixel-by-pixel. At low speeds, it becomes impossible to distinguish flux from moving and static sources, while at high speeds, the image is sufficiently smeared out within resultants that read and photon noise from the background increase and SNR falls."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25632v1/precisions.svg",
+            "caption": "Precisions in position and velocity for a moving source with flux of 100 e − - /read in a 32-read, six-resultant ramp, computed using Monte Carlo over noise realizations. From top to bottom, we show the precision on position parallel and perpendicular to the track, the speed, and the direction of motion.",
+            "captionLatex": "Precisions in position and velocity for a moving source with flux of 100 e $-$ /read in a 32-read, six-resultant ramp, computed using Monte Carlo over noise realizations. From top to bottom, we show the precision on position parallel and perpendicular to the track, the speed, and the direction of motion."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2609.25632v1/smeared_ePSF.png",
@@ -789,44 +960,44 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2609.17729v3/HRDs.png",
+            "url": "https://arxiv.org/html/2609.17729v4/HRDs.png",
             "caption": "Color-magnitude diagrams describing entries in RMSTAR. Panel a a shows all sources in Gaia DR3 within 25 pc and with absolute Gaia magnitude M G ≥ 8.1 M_{G}\\geq 8.1 . Grey points represent M dwarfs from Gaia DR3, pink points represent white dwarfs or M dwarfs with white dwarf companions, blue points represent sources that were removed because of poor parallax measurements, and green points represent sources that were removed because they have higher mass stellar companions, as discussed in § \\lx@sectionsign II.3 . Panel b b shows all primary stars in the RMSTAR catalog colored by the source of each stars’ astrometric data, including those from GDR3 (grey), GDR2 (magenta), Hipparcos (green), and RECONS/other literature sources (orange). Panel c c shows all primaries (grey) and wide companions (purple) in the RMSTAR 2026 catalog.",
             "captionLatex": "Color-magnitude diagrams describing entries in RMSTAR. Panel $a$ shows all sources in Gaia DR3 within 25 pc and with absolute Gaia magnitude $M_{G}\\geq 8.1$ . Grey points represent M dwarfs from Gaia DR3, pink points represent white dwarfs or M dwarfs with white dwarf companions, blue points represent sources that were removed because of poor parallax measurements, and green points represent sources that were removed because they have higher mass stellar companions, as discussed in $\\lx@sectionsign$ II.3 . Panel $b$ shows all primary stars in the RMSTAR catalog colored by the source of each stars’ astrometric data, including those from GDR3 (grey), GDR2 (magenta), Hipparcos (green), and RECONS/other literature sources (orange). Panel $c$ shows all primaries (grey) and wide companions (purple) in the RMSTAR 2026 catalog."
           },
           {
-            "url": "https://arxiv.org/html/2609.17729v3/RKS.RMS.HIP.relation.png",
+            "url": "https://arxiv.org/html/2609.17729v4/RKS.RMS.HIP.relation.png",
             "caption": "M G M_{G} vs. M H P M_{H_{P}} for K dwarfs in RKSTAR (orange) and M dwarfs in RMSTAR (dark red). A linear fit, shown in black, is used to convert M H ​ p M_{Hp} to M G M_{G} to define Hipparcos boundaries for K and M dwarfs.",
             "captionLatex": "$M_{G}$ vs. $M_{H_{P}}$ for K dwarfs in RKSTAR (orange) and M dwarfs in RMSTAR (dark red). A linear fit, shown in black, is used to convert $M_{Hp}$ to $M_{G}$ to define Hipparcos boundaries for K and M dwarfs."
           },
           {
-            "url": "https://arxiv.org/html/2609.17729v3/otherprims.png",
+            "url": "https://arxiv.org/html/2609.17729v4/otherprims.png",
             "caption": "Histogram of 72 primary M dwarfs with astrometry from ground based efforts by the RECONS team, the Yale Parallax Catalog, or from other sources in the literature, plotted in equal-volume shells with increasing distance from the Sun. Most of these M dwarf systems are well within 25 pc and likely to remain in RMSTAR after more precise parallaxes are determined in future Gaia data releases."
           },
           {
-            "url": "https://arxiv.org/html/2609.17729v3/completeness.png",
+            "url": "https://arxiv.org/html/2609.17729v4/completeness.png",
             "caption": "A histogram of the numbers of M dwarf primaries, and hence, systems, in RMSTAR through eight equal-volume shells of 8181 pc 3 from 0 to 25 pc. Dark red bars show star systems listed as single in RMSTAR and lighter red bars show multiple star systems in which at least one wide companion is included. Errorbars shown in black represent the square-root of the total number of systems in each volume bin, corresponding to Poisson counting errors. Numbers across the top x-axis indicate the total number of systems (single plus multiple) in each volume bin."
           },
           {
-            "url": "https://arxiv.org/html/2609.17729v3/onetoone.png",
+            "url": "https://arxiv.org/html/2609.17729v4/onetoone.png",
             "caption": "Comparison plots of astrometric parameters for each multiple in RMSTAR. Parallax, proper motion in right ascension, and proper motion in declination, respectively, are plotted for each system, with primary stars’ values on the x-axis and the companions’ values on the y-axis. For stars with more than one companion, a primary star’s parameters are plotted against each companion. Points are colored by the larger error of each pair for each parameter. Solid black one-to-one lines are drawn on each plot. The dashed lines in the residual plots are drawn at ± \\pm 2 mas for parallax (panel a) and ± \\pm 30 mas yr -1 for proper motions (panels b and c); these are thresholds for automatic inclusion of companions to RMSTAR. Companions beyond these cutoffs have been verified as physical using additional information (see § \\lx@sectionsign III.2 for more details).",
             "captionLatex": "Comparison plots of astrometric parameters for each multiple in RMSTAR. Parallax, proper motion in right ascension, and proper motion in declination, respectively, are plotted for each system, with primary stars’ values on the x-axis and the companions’ values on the y-axis. For stars with more than one companion, a primary star’s parameters are plotted against each companion. Points are colored by the larger error of each pair for each parameter. Solid black one-to-one lines are drawn on each plot. The dashed lines in the residual plots are drawn at $\\pm$ 2 mas for parallax (panel a) and $\\pm$ 30 mas yr -1 for proper motions (panels b and c); these are thresholds for automatic inclusion of companions to RMSTAR. Companions beyond these cutoffs have been verified as physical using additional information (see $\\lx@sectionsign$ III.2 for more details)."
           },
           {
-            "url": "https://arxiv.org/html/2609.17729v3/3panel_projseps.png",
+            "url": "https://arxiv.org/html/2609.17729v4/3panel_projseps.png",
             "caption": "Three ways of evaluating the wide companion population of M dwarfs in RMSTAR are shown. Points indicate data for pairs using the absolute magnitudes and separations between the primary and each companion, with separations between A and B shown as pink circles, separations between A and C shown as green squares, and separations between A and a brown dwarf companion shown as blue triangles. (a) Δ \\Delta G G vs. log projected separation (arcseconds) is a purely observational schematic that illustrates the observational biases. For each system, Δ \\Delta G G is calculated between the primary star and each companion. (b) Primary star M G M_{G} vs. log projected separation in astronomical units (au) places the systems into physical context. (c) Histogram of projected separations in log au reveals a peak in the distribution at ∼ \\sim 30 au. The decrease in the number of systems toward smaller separations is due to observational biases, whereas the decrease in the number of systems toward larger separations is astrophysical — few companions are found at large separations.",
             "captionLatex": "Three ways of evaluating the wide companion population of M dwarfs in RMSTAR are shown. Points indicate data for pairs using the absolute magnitudes and separations between the primary and each companion, with separations between A and B shown as pink circles, separations between A and C shown as green squares, and separations between A and a brown dwarf companion shown as blue triangles. (a) $\\Delta$ $G$ vs. log projected separation (arcseconds) is a purely observational schematic that illustrates the observational biases. For each system, $\\Delta$ $G$ is calculated between the primary star and each companion. (b) Primary star $M_{G}$ vs. log projected separation in astronomical units (au) places the systems into physical context. (c) Histogram of projected separations in log au reveals a peak in the distribution at $\\sim$ 30 au. The decrease in the number of systems toward smaller separations is due to observational biases, whereas the decrease in the number of systems toward larger separations is astrophysical — few companions are found at large separations."
           },
           {
-            "url": "https://arxiv.org/html/2609.17729v3/6panel.indicators.png",
+            "url": "https://arxiv.org/html/2609.17729v4/6panel.indicators.png",
             "caption": "Gaia companion indicators for stars in the RMSTAR catalog are shown. In each case, see the text in § ​ IV \\lx@sectionsign\\ref{sec:unresolved} for rationales for the black line cutoffs adopted. (a) shows log RUWE vs. G G magnitude for all RMSTAR primaries, with presumed singles in black and known multiples in red. A horizontal black line is drawn at RUWE = 1.7. (b) shows IPDfmp vs. G G magnitude for all RMSTAR primaries, with presumed singles in black and known multiples in red. A horizontal black line is drawn at IPDfmp = 5. (c) shows log RV error vs. G G magnitude for all RMSTAR and RKSTAR primaries, with presumed singles in black and known multiples in SB9 [ 84 ] in red, shaded by orbital period. A third-degree polynomial fit (Equation 2 ) is shown in black with a ± 0.25 \\pm 0.25 log σ \\sigma RV envelope in yellow around the best fit line. (d) shows log RUWE vs. log separation in arcseconds for RMSTAR systems with companions detected by Gaia or Hipparcos in pink and companions detected by speckle imaging reported by Vrijmoet et al. [107] in green. A horizontal black line is drawn at RUWE = 1.7. (e) shows IPDfmp vs. log separation in arcseconds for RMSTAR systems with companions detected by Gaia or Hipparcos in pink and companions detected by speckle imaging reported by Vrijmoet et al. [107] in green. A horizontal black line is drawn at IPDfmp = 5. (f) shows log RV error vs. G G magnitude for all RMSTAR primaries, with presumed singles in black and known multiples in red. The polynomial fit is the same as in (c).",
             "captionLatex": "Gaia companion indicators for stars in the RMSTAR catalog are shown. In each case, see the text in $\\lx@sectionsign\\ref{sec:unresolved}$ for rationales for the black line cutoffs adopted. (a) shows log RUWE vs. $G$ magnitude for all RMSTAR primaries, with presumed singles in black and known multiples in red. A horizontal black line is drawn at RUWE = 1.7. (b) shows IPDfmp vs. $G$ magnitude for all RMSTAR primaries, with presumed singles in black and known multiples in red. A horizontal black line is drawn at IPDfmp = 5. (c) shows log RV error vs. $G$ magnitude for all RMSTAR and RKSTAR primaries, with presumed singles in black and known multiples in SB9 [ 84 ] in red, shaded by orbital period. A third-degree polynomial fit (Equation 2 ) is shown in black with a $\\pm 0.25$ log $\\sigma$ RV envelope in yellow around the best fit line. (d) shows log RUWE vs. log separation in arcseconds for RMSTAR systems with companions detected by Gaia or Hipparcos in pink and companions detected by speckle imaging reported by Vrijmoet et al. [107] in green. A horizontal black line is drawn at RUWE = 1.7. (e) shows IPDfmp vs. log separation in arcseconds for RMSTAR systems with companions detected by Gaia or Hipparcos in pink and companions detected by speckle imaging reported by Vrijmoet et al. [107] in green. A horizontal black line is drawn at IPDfmp = 5. (f) shows log RV error vs. $G$ magnitude for all RMSTAR primaries, with presumed singles in black and known multiples in red. The polynomial fit is the same as in (c)."
           },
           {
-            "url": "https://arxiv.org/html/2609.17729v3/indicator_pie.png",
+            "url": "https://arxiv.org/html/2609.17729v4/indicator_pie.png",
             "caption": "Pie charts summarizing the (a) 3352 RMSTAR M dwarf primaries and (b) 305 RMSTAR M dwarf companions, colored by the number of GDR3 parameters pointing to hidden multiplicity — RUWE, IPDfmp, RV error, and NSS. 71.8% of RMSTAR primaries have no companion indicator flags, while the remaining 28.2% have one or more indicators. Two stars, RMS 1519-1245 and RMS 0754-2920, have all four. Of the known wide companions, 54.5% have no companion indicator, while the remaining 45.5% have one or more indicators."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.17729v3/HRDs.png",
+        "thumbnailUrl": "https://arxiv.org/html/2609.17729v4/HRDs.png",
         "thumbnailAlt": "Color-magnitude diagrams describing entries in RMSTAR. Panel a a shows all sources in Gaia DR3 within 25 pc and with absolute Gaia magnitude M G ≥ 8.1 M_{G}\\geq 8.1 . Grey points represent M dwarfs from Gaia DR3, pink points represent white dwarfs or M dwarfs with white dwarf companions, blue points",
         "catchupDate": "2026-09-23"
       },
@@ -852,30 +1023,51 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2609.20940v2/FPsln.png",
-            "caption": ": An exact , time-evolving solution (Eq. 17 ) of the energy Fokker-Planck equation (Eq. 16 ). The initial distribution is given by P 0 ​ ( E ) = 2 ​ d ​ f v rms 2 ​ E ​ exp ⁡ ( 2 ​ d ​ f v rms 2 ​ E ) P_{0}(E)=\\frac{2df}{v_{\\rm rms}^{2}}E\\exp\\left(\\frac{2df}{v_{\\rm rms}^{2}}E\\right) , assuming f = 0.4 f=0.4 and d = 3 d=3 .",
-            "captionLatex": ": An exact , time-evolving solution (Eq. 17 ) of the energy Fokker-Planck equation (Eq. 16 ). The initial distribution is given by $P_{0}(E)=\\frac{2df}{v_{\\rm rms}^{2}}E\\exp\\left(\\frac{2df}{v_{\\rm rms}^{2}}E\\right)$ , assuming $f=0.4$ and $d=3$ ."
+            "url": "https://arxiv.org/html/2609.20940v3/diagram.svg",
+            "caption": "Diagram of the regions of a − e a{-}e phase space in which different physics from Eq. 15 is expected to be dominant. The relationship between E E and a a assumes m total = 1 ​ M ⊙ m_{\\rm total}=1~\\rm M_{\\odot} and an RMS total kick strength of 1 km/s. In the region interior to the solid lines, we expect solutions of Eq. 15 to be largely unaffected by extraneous physics.",
+            "captionLatex": "Diagram of the regions of $a{-}e$ phase space in which different physics from Eq. 15 is expected to be dominant. The relationship between $E$ and $a$ assumes $m_{\\rm total}=1~\\rm M_{\\odot}$ and an RMS total kick strength of 1 km/s. In the region interior to the solid lines, we expect solutions of Eq. 15 to be largely unaffected by extraneous physics."
           },
           {
-            "url": "https://arxiv.org/html/2609.20940v2/planet_edists.png",
-            "caption": ": The initial (dashed) and final (solid) eccentricity distributions for each planet-like population, as a function of initial mean log ⁡ a / au \\log a/\\rm au ( = α {=}\\alpha ). The thermal distribution is shown as a dotted line. The initial eccentricities obey a Rayleigh distribution, which is partially preserved at low initial a a by the final distributions. At large a a , however, the eccentricity distributions converge to a thermal one.",
-            "captionLatex": ": The initial (dashed) and final (solid) eccentricity distributions for each planet-like population, as a function of initial mean $\\log a/\\rm au$ ( ${=}\\alpha$ ). The thermal distribution is shown as a dotted line. The initial eccentricities obey a Rayleigh distribution, which is partially preserved at low initial $a$ by the final distributions. At large $a$ , however, the eccentricity distributions converge to a thermal one."
+            "url": "https://arxiv.org/html/2609.20940v3/FPsln.png",
+            "caption": "An exact , time-evolving solution (Eq. 17 ) of the energy Fokker-Planck equation (Eq. 16 ). The initial distribution is given by P 0 ​ ( E ) = 2 ​ d ​ f v rms 2 ​ E ​ exp ⁡ ( 2 ​ d ​ f v rms 2 ​ E ) P_{0}(E)=\\frac{2df}{v_{\\rm rms}^{2}}E\\exp\\left(\\frac{2df}{v_{\\rm rms}^{2}}E\\right) . This particular solution uses d = 3 d=3 , which corresponds to isotropic random kicks, and a mass-loss fraction of f = 0.4 f=0.4 , which is similar to that expected for a solar-mass star (0.3591; Dotter 2016 ).",
+            "captionLatex": "An exact , time-evolving solution (Eq. 17 ) of the energy Fokker-Planck equation (Eq. 16 ). The initial distribution is given by $P_{0}(E)=\\frac{2df}{v_{\\rm rms}^{2}}E\\exp\\left(\\frac{2df}{v_{\\rm rms}^{2}}E\\right)$ . This particular solution uses $d=3$ , which corresponds to isotropic random kicks, and a mass-loss fraction of $f=0.4$ , which is similar to that expected for a solar-mass star (0.3591; Dotter 2016 )."
           },
           {
-            "url": "https://arxiv.org/html/2609.20940v2/binary_edists.png",
-            "caption": ": Renormalized a a -slices of the eccentricity distribution for the m AGB = 1 ​ M ⊙ m_{\\rm AGB}=1\\rm M_{\\odot} , R = 0.8 R=0.8 final binary population (solid), assuming v rms = 1 v_{\\rm rms}=1 km/s. The initial distribution is given by the black dashed line, and the thermal distribution by the black dotted line. Eccentricity thermalization occurs rapidly around a ≈ 10 3 a\\approx 10^{3} au",
-            "captionLatex": ": Renormalized $a$ -slices of the eccentricity distribution for the $m_{\\rm AGB}=1\\rm M_{\\odot}$ , $R=0.8$ final binary population (solid), assuming $v_{\\rm rms}=1$ km/s. The initial distribution is given by the black dashed line, and the thermal distribution by the black dotted line. Eccentricity thermalization occurs rapidly around $a\\approx 10^{3}$ au"
+            "url": "https://arxiv.org/html/2609.20940v3/sec3diag.svg",
+            "caption": "Summary of scenarios investigated by the numerical solutions of § 3 . In § 3.1.1 , many different realizations of a TP-AGB star being orbited at low initial eccentricity ( e 0 e_{0} ) by a single, massless planet are solved for as a distribution. In § 3.1.2 , we solve for the TP-AGB-induced evolution of a distribution of massless (i.e. non-self-interacting) debris particles with varying eccentricity. In § 3.2 , we investigate how a distribution of wide-binary stellar systems responds to randomly-directed TP-AGB kicks.",
+            "captionLatex": "Summary of scenarios investigated by the numerical solutions of § 3 . In § 3.1.1 , many different realizations of a TP-AGB star being orbited at low initial eccentricity ( $e_{0}$ ) by a single, massless planet are solved for as a distribution. In § 3.1.2 , we solve for the TP-AGB-induced evolution of a distribution of massless (i.e. non-self-interacting) debris particles with varying eccentricity. In § 3.2 , we investigate how a distribution of wide-binary stellar systems responds to randomly-directed TP-AGB kicks."
           },
           {
-            "url": "https://arxiv.org/html/2609.20940v2/numtest.png",
-            "caption": ": Comparison of the numerical (dashed) and analytical (solid) solutions to Eq. 16 , which are equivalent to the solution to Eq. 20 given l = 0 l=0 . Excellent agreement is obtained between the two approaches.",
-            "captionLatex": ": Comparison of the numerical (dashed) and analytical (solid) solutions to Eq. 16 , which are equivalent to the solution to Eq. 20 given $l=0$ . Excellent agreement is obtained between the two approaches."
+            "url": "https://arxiv.org/html/2609.20940v3/planet_exdists.svg",
+            "caption": "Top : Pre-TP-AGB (dashed) and post-TP-AGB (solid) distributions of semi-major axes for an initially planet-like population of test particles. The eccentricity distribution was initialized as a Rayleigh distribution with a mean of ⟨ e ⟩ ≈ 0.025 \\left\\langle{e}\\right\\rangle\\approx 0.025 . The mass loss fraction is 0.359, consistent with a solar mass star, and the RMS total kick speed is 1 km/s, comparable to results from previous works El-Badry and Rix (2018) ; Hwang and Zakamska (2025) ; O’Connor (2026) . We find the distribution evolves adiabatically, as expected. Bottom : Same as the top panel, but the initial distribution is now peaked at 10 3 10^{3} au. Here, the distribution spreads diffusively, attaining an a − 2 a^{-2} tail as predicted in the large a a limit.",
+            "captionLatex": "Top : Pre-TP-AGB (dashed) and post-TP-AGB (solid) distributions of semi-major axes for an initially planet-like population of test particles. The eccentricity distribution was initialized as a Rayleigh distribution with a mean of $\\left\\langle{e}\\right\\rangle\\approx 0.025$ . The mass loss fraction is 0.359, consistent with a solar mass star, and the RMS total kick speed is 1 km/s, comparable to results from previous works El-Badry and Rix (2018) ; Hwang and Zakamska (2025) ; O’Connor (2026) . We find the distribution evolves adiabatically, as expected. Bottom : Same as the top panel, but the initial distribution is now peaked at $10^{3}$ au. Here, the distribution spreads diffusively, attaining an $a^{-2}$ tail as predicted in the large $a$ limit."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20940v3/planet_adists.svg",
+            "caption": "TP-AGB-induced change in the mean semi-major axis of planet-like distributions as a function of the initial mean log ⁡ a / au \\log a/\\rm au ( = α {=}\\alpha ). The solid line denotes the value obtained from the numerical solutions of Eq. 15 , while the dotted line indicates the solution obtained by including only mass-loss-induced drift. At low initial a a , drift from mass loss is dominant. At large a a , however, kick-mediated drift and diffusion governs the change in ⟨ a ⟩ \\left\\langle{a}\\right\\rangle .",
+            "captionLatex": "TP-AGB-induced change in the mean semi-major axis of planet-like distributions as a function of the initial mean $\\log a/\\rm au$ ( ${=}\\alpha$ ). The solid line denotes the value obtained from the numerical solutions of Eq. 15 , while the dotted line indicates the solution obtained by including only mass-loss-induced drift. At low initial $a$ , drift from mass loss is dominant. At large $a$ , however, kick-mediated drift and diffusion governs the change in $\\left\\langle{a}\\right\\rangle$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20940v3/planet_edists.png",
+            "caption": "The initial (dashed) and final (solid) eccentricity distributions for each planet-like population, as a function of initial mean log ⁡ a / au \\log a/\\rm au ( = α {=}\\alpha ). The thermal distribution is shown as a dotted line. The initial eccentricities obey a Rayleigh distribution, which is partially preserved at low initial a a by the final distributions. At large a a , however, the eccentricity distributions converge to a thermal one.",
+            "captionLatex": "The initial (dashed) and final (solid) eccentricity distributions for each planet-like population, as a function of initial mean $\\log a/\\rm au$ ( ${=}\\alpha$ ). The thermal distribution is shown as a dotted line. The initial eccentricities obey a Rayleigh distribution, which is partially preserved at low initial $a$ by the final distributions. At large $a$ , however, the eccentricity distributions converge to a thermal one."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20940v3/debris_adists.svg",
+            "caption": "Initial (dashed) and final (solid) semi-major axis distributions for Kuiper-belt-like, detached-disk-like, and inner-Oort-cloud-like populations of test particles around an M ⊙ M_{\\odot} -mass TP-AGB star (assuming v rms = 1 v_{\\rm rms}=1 km/s kick strength). Power-law tail formation is evident in the DDO- and IOC-like populations beyond ∼ 10 3 {\\sim}10^{3} au.",
+            "captionLatex": "Initial (dashed) and final (solid) semi-major axis distributions for Kuiper-belt-like, detached-disk-like, and inner-Oort-cloud-like populations of test particles around an $M_{\\odot}$ -mass TP-AGB star (assuming $v_{\\rm rms}=1$ km/s kick strength). Power-law tail formation is evident in the DDO- and IOC-like populations beyond ${\\sim}10^{3}$ au."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20940v3/debris_edists.svg",
+            "caption": "Initial (dashed) and final (solid) eccentricity distributions for Kuiper-belt-like, detached-disk-like, and inner-Oort-cloud-like test-particle populations. The black dotted line is a thermal distribution. DDO and KBO populations were initialized as Rayleigh distributions, while the IOC population is initially thermal (hence why it does not evolve)."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.20940v2/FPsln.png",
-        "thumbnailAlt": ": An exact , time-evolving solution (Eq. 17 ) of the energy Fokker-Planck equation (Eq. 16 ). The initial distribution is given by P 0 ​ ( E ) = 2 ​ d ​ f v rms 2 ​ E ​ exp ⁡ ( 2 ​ d ​ f v rms 2 ​ E ) P_{0}(E)=\\frac{2df}{v_{\\rm rms}^{2}}E\\exp\\left(\\frac{2df}{v_{\\rm rms}^{2}}E\\right) , assuming f = 0",
+        "thumbnailUrl": "https://arxiv.org/html/2609.20940v3/diagram.svg",
+        "thumbnailAlt": "Diagram of the regions of a − e a{-}e phase space in which different physics from Eq. 15 is expected to be dominant. The relationship between E E and a a assumes m total = 1 ​ M ⊙ m_{\\rm total}=1~\\rm M_{\\odot} and an RMS total kick strength of 1 km/s. In the region interior to the solid lines, we ex",
         "catchupDate": "2026-09-23"
       }
     ]
-  }
+  },
+  "figuresGeneratedAt": "2026-12-22T23:51:06.162Z",
+  "figuresVersion": 2
 }

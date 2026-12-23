@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 21,
     "total": 21,
-    "found": 19
+    "found": 20
   },
   "counts": {
     "new": 8,
@@ -126,9 +126,24 @@
             "caption": "Measured Stokes I array-averaged beam from holographic observations of the MeerKAT antennas at the lower (856 MHz, left) and upper (1712 MHz, right) edges of the L band. The beam is shown on a logarithmic colour scale (normalised intensity) spanning approximately seven orders of magnitude."
           },
           {
+            "url": "https://arxiv.org/html/2611.26713v1/FWHM_antenna_average_1284MHz_4PA_azavg.svg",
+            "caption": "Measured beam pattern for the array average at 1284 MHz showing power (dB) versus angular offset at four beam angles (BA = 0 ​ ° 0\\degr , 45 ​ ° 45\\degr , 90 ​ ° 90\\degr , 135 ​ ° 135\\degr ) and its azimuthal average (solid black). The dashed red line marks the − 3 -3 dB level (FWHM ≈ 1 ​ ° \\approx 1\\degr ). The main lobe and multiple sidelobes extending to ± 4 ​ ° \\pm 4\\degr are clearly visible, and show asymmetry in the detailed beam structure of the holographic measurements.",
+            "captionLatex": "Measured beam pattern for the array average at 1284 MHz showing power (dB) versus angular offset at four beam angles (BA = $0\\degr$ , $45\\degr$ , $90\\degr$ , $135\\degr$ ) and its azimuthal average (solid black). The dashed red line marks the $-3$ dB level (FWHM $\\approx 1\\degr$ ). The main lobe and multiple sidelobes extending to $\\pm 4\\degr$ are clearly visible, and show asymmetry in the detailed beam structure of the holographic measurements."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26713v1/FWHM_array_average_over_L_band.svg",
+            "caption": "Measured FWHM for array average across the L band along vertical (blue) and horizontal (orange) directions. The beam narrows from ∼ 1.65 ​ ° \\sim 1.65\\degr to ∼ 0.85 ​ ° \\sim 0.85\\degr following the expected λ / D \\lambda/D dependence over the bandwidth.t The sharp anomaly near the upper end of the band due to OMT effects.",
+            "captionLatex": "Measured FWHM for array average across the L band along vertical (blue) and horizontal (orange) directions. The beam narrows from $\\sim 1.65\\degr$ to $\\sim 0.85\\degr$ following the expected $\\lambda/D$ dependence over the bandwidth.t The sharp anomaly near the upper end of the band due to OMT effects."
+          },
+          {
             "url": "https://arxiv.org/html/2611.26713v1/Meerkat_array_avg_stokesI_LBand.png",
             "caption": "Measured beam patterns for MeerKAT array average (Stokes I) at 900, 1284, and 1700 MHz, showing characteristic beam narrowing with frequency. Spatial extent is ± 4 ​ ° \\pm 4\\degr with normalised intensity. These holographic measurements form the input data for the Bayesian reconstruction.",
             "captionLatex": "Measured beam patterns for MeerKAT array average (Stokes I) at 900, 1284, and 1700 MHz, showing characteristic beam narrowing with frequency. Spatial extent is $\\pm 4\\degr$ with normalised intensity. These holographic measurements form the input data for the Bayesian reconstruction."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26713v1/Comparison_FWHM_array_avg_1284MHz.svg",
+            "caption": "Comparison of beam pattern models for MeerKAT array average at 1284 MHz and angular offset at BA = 0 ​ ° 0\\degr . Holographic measurements (blue circles) are compared against Gaussian (orange dots), Airy disc (green dash-dots), Jim Beam (red dashes), EM (purple dash-dot-dots), and Eidos (brown line) models. The horizontal line marks the -3 dB FWHM level.",
+            "captionLatex": "Comparison of beam pattern models for MeerKAT array average at 1284 MHz and angular offset at BA = $0\\degr$ . Holographic measurements (blue circles) are compared against Gaussian (orange dots), Airy disc (green dash-dots), Jim Beam (red dashes), EM (purple dash-dot-dots), and Eidos (brown line) models. The horizontal line marks the -3 dB FWHM level."
           },
           {
             "url": "https://arxiv.org/html/2611.26713v1/beam_zoom_shift_mean.png",
@@ -143,21 +158,6 @@
             "url": "https://arxiv.org/html/2611.26713v1/Residual_zoomed_shifted_beam.png",
             "caption": "Example residual maps (data minus model) at two representative frequencies (1284.42 MHz, left; 1607.41 MHz, right), demonstrating the reconstruction accuracy of the model. Top row: Residuals in normalised beam units, with typical amplitudes of ± 0.003 \\pm 0.003 . Bottom row: Residuals normalised by the posterior standard deviation of the model at each pixel.",
             "captionLatex": "Example residual maps (data minus model) at two representative frequencies (1284.42 MHz, left; 1607.41 MHz, right), demonstrating the reconstruction accuracy of the model. Top row: Residuals in normalised beam units, with typical amplitudes of $\\pm 0.003$ . Bottom row: Residuals normalised by the posterior standard deviation of the model at each pixel."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.26713v1/Comparison_beam_models_GAMBIT_Eidos_1107MHz.png",
-            "caption": "Comparison of beam reconstructions at 1107 MHz. From left to right: Holographic Stokes I I array average, smoothed GAMBIT reconstruction, Eidos model, and JimBeam model. All panels share a common logarithmic colour scale spanning seven decades. GAMBIT closely reproduces the sidelobe structure and ring morphology of the measured beam.",
-            "captionLatex": "Comparison of beam reconstructions at 1107 MHz. From left to right: Holographic Stokes $I$ array average, smoothed GAMBIT reconstruction, Eidos model, and JimBeam model. All panels share a common logarithmic colour scale spanning seven decades. GAMBIT closely reproduces the sidelobe structure and ring morphology of the measured beam."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.26713v1/multi_antenna_shift_comparison_128_degrees.png",
-            "caption": "Centre-of-mass analysis of the beam centroid motion for four MeerKAT antennas (m009, m010, m012, m015). Top row: Two-dimensional centroid trajectories in the ( l , m ) (l,\\,m) plane, colour-coded by frequency (900–1600 MHz); the red cross marks the nominal grid centre. Bottom: Horizontal ( l l , left) and vertical ( m m , right) centroid shifts versus frequency.",
-            "captionLatex": "Centre-of-mass analysis of the beam centroid motion for four MeerKAT antennas (m009, m010, m012, m015). Top row: Two-dimensional centroid trajectories in the $(l,\\,m)$ plane, colour-coded by frequency (900–1600 MHz); the red cross marks the nominal grid centre. Bottom: Horizontal ( $l$ , left) and vertical ( $m$ , right) centroid shifts versus frequency."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.26713v1/Zernike_Basis_Coeffs_BeamMean.png",
-            "caption": "Spatial visualisation of the top 30 Zernike modes ( Z n m Z_{n}^{m} ) decomposing the base beam, ranked by coefficient magnitude. Each panel shows the two-dimensional pattern of a Zernike polynomial with its coefficient value indicated by the colour bar. Radially symmetric modes ( m = 0 m=0 ) dominate with coefficients of 0.02 − 0.10 0.02-0.10 , while asymmetric modes ( m = ± 1 m=\\pm 1 coma, m = ± 2 m=\\pm 2 astigmatism) contribute at the 0.003 − 0.010 0.003-0.010 level. The clear hierarchy in coefficient magnitudes reflects the physical dominance of radial beam structure over directional aberrations.",
-            "captionLatex": "Spatial visualisation of the top 30 Zernike modes ( $Z_{n}^{m}$ ) decomposing the base beam, ranked by coefficient magnitude. Each panel shows the two-dimensional pattern of a Zernike polynomial with its coefficient value indicated by the colour bar. Radially symmetric modes ( $m=0$ ) dominate with coefficients of $0.02-0.10$ , while asymmetric modes ( $m=\\pm 1$ coma, $m=\\pm 2$ astigmatism) contribute at the $0.003-0.010$ level. The clear hierarchy in coefficient magnitudes reflects the physical dominance of radial beam structure over directional aberrations."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2611.26713v1/StokesI_lognorm.png",
@@ -381,6 +381,16 @@
             "caption": "Conceptual rendering of the core of Time Domain Telescope array at a central ESO site"
           },
           {
+            "url": "https://arxiv.org/html/2611.27758v1/TDT_UV_z.svg",
+            "caption": "For bright, extragalactic transients, an overview of which rest-frame UV lines, commonly detected in bright transients, are observable within the TDT wavelength range of 350 - 1800 nm, depending on redshift, down to a practical limit of g g =26 mag for a given set of absolute magnitudes for the (bright) event, assuming a flat SED. Marked dashed lines show at which redshift a particular line enters and exits the TDT wavelength coverage, e.g. the C II] 232.6nm line can be observed between in the redshift range 0.50 ≤ z ≤ 6.74 \\leq z\\leq 6.74 . A cosmology with H 0 H_{0} =70 km s -1 Mpc -1 , Ω m \\Omega_{m} = 0.3, Ω Λ \\Omega_{\\Lambda} = 0.7 was used.",
+            "captionLatex": "For bright, extragalactic transients, an overview of which rest-frame UV lines, commonly detected in bright transients, are observable within the TDT wavelength range of 350 - 1800 nm, depending on redshift, down to a practical limit of $g$ =26 mag for a given set of absolute magnitudes for the (bright) event, assuming a flat SED. Marked dashed lines show at which redshift a particular line enters and exits the TDT wavelength coverage, e.g. the C II] 232.6nm line can be observed between in the redshift range 0.50 $\\leq z\\leq 6.74$ . A cosmology with $H_{0}$ =70 km s -1 Mpc -1 , $\\Omega_{m}$ = 0.3, $\\Omega_{\\Lambda}$ = 0.7 was used."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27758v1/SNIa_Simu_5000.svg",
+            "caption": "Simulated, illustrative, Hubble diagram using 5000 SN Ia, equally spread in redshift space, out to a redshift of z ≈ 1.3 z\\approx 1.3 , showing in the bottom plot, the inflection point in cosmic expansion around z ≈ 0.6 z\\approx 0.6 due to the onset of dark energy. A cosmology with H 0 H_{0} =70 km s -1 Mpc -1 , Ω m \\Omega_{m} = 0.3, Ω Λ \\Omega_{\\Lambda} = 0.7 was used.",
+            "captionLatex": "Simulated, illustrative, Hubble diagram using 5000 SN Ia, equally spread in redshift space, out to a redshift of $z\\approx 1.3$ , showing in the bottom plot, the inflection point in cosmic expansion around $z\\approx 0.6$ due to the onset of dark energy. A cosmology with $H_{0}$ =70 km s -1 Mpc -1 , $\\Omega_{m}$ = 0.3, $\\Omega_{\\Lambda}$ = 0.7 was used."
+          },
+          {
             "url": "https://arxiv.org/html/2611.27758v1/Lenslet_Array_Gemini.png",
             "caption": "Illustration of the focal plane coverage with a 7-unit lenslet array coupled to a pseudo-slit at the spectrograph entrance"
           },
@@ -388,6 +398,16 @@
             "url": "https://arxiv.org/html/2611.27758v1/ETC_2.png",
             "caption": "Expected performance of the TDT in an 1800s exposure for a 1, 10 and 100-unit configuration at a spectral resolution ℜ \\Re =5000.",
             "captionLatex": "Expected performance of the TDT in an 1800s exposure for a 1, 10 and 100-unit configuration at a spectral resolution $\\Re$ =5000."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27758v1/TDT-X-Shooter_Comparison.svg",
+            "caption": "Expected limiting magnitudes in the AB system between VLT-X-Shooter, ELT and a TDT-1, TDT-10, and TDT-100 array of 2-m telescopes each, assuming an 10 000 K Blackbody spectrum for ℜ \\Re =5 000, a SNR=5, 1 ′′ seeing for VLT-X-Shooter, and 0 . ′′ .\\!\\!^{\\prime\\prime} 1 fibers for the TDT. X-Shooter magnitudes are taken at peak blaze wavelength performance. The UVB and IR arms for the TDT have been scaled from X-Shooter. The ELT-AO performance uses the ESO-ELT ETC v6.4.0 in the Laser-AO/MultiConjugate AO mode at the B-H reference wavelengths with a 100 mas reference area for the SNR calculation.",
+            "captionLatex": "Expected limiting magnitudes in the AB system between VLT-X-Shooter, ELT and a TDT-1, TDT-10, and TDT-100 array of 2-m telescopes each, assuming an 10 000 K Blackbody spectrum for $\\Re$ =5 000, a SNR=5, 1 ′′ seeing for VLT-X-Shooter, and 0 $.\\!\\!^{\\prime\\prime}$ 1 fibers for the TDT. X-Shooter magnitudes are taken at peak blaze wavelength performance. The UVB and IR arms for the TDT have been scaled from X-Shooter. The ELT-AO performance uses the ESO-ELT ETC v6.4.0 in the Laser-AO/MultiConjugate AO mode at the B-H reference wavelengths with a 100 mas reference area for the SNR calculation."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27758v1/MOFvsNfiber.svg",
+            "caption": "Multi-Object Flexibility of the TDT versus a set of other multi-object spectrographs. (left) MOF as a function of the number of fibers (targets) that can be obtained simultaneously, (right) MOF as a function of ( D / σ ) 2 (D/\\sigma)^{2} , which is proportional to instantaneous sensitivity. In both panels points higher up and towards the right are preferred.",
+            "captionLatex": "Multi-Object Flexibility of the TDT versus a set of other multi-object spectrographs. (left) MOF as a function of the number of fibers (targets) that can be obtained simultaneously, (right) MOF as a function of $(D/\\sigma)^{2}$ , which is proportional to instantaneous sensitivity. In both panels points higher up and towards the right are preferred."
           },
           {
             "url": "https://arxiv.org/html/2611.27758v1/TDT_Gemini_Generated_Image_Spreadout.jpeg",
@@ -421,9 +441,38 @@
             "captionLatex": "Structure of the design matrix $M$ , showing the mapping from the laser noises $p_{12},p_{21}$ (columns) to the science measurements $\\mathit{sci}_{12},\\mathit{sci}_{21}$ (rows). Local measurements of the laser are $-1$ (blue) and delayed measurements are positive and interpolated. The solid horizontal line shows which two noises contribute to a measurement, a local measurement and an interpolated delayed measurement. The vertical dashed line highlights a column where there are two measurements of a particular primary noise at the same time, which is what allows cancellation."
           },
           {
+            "url": "https://arxiv.org/html/2611.27761v1/interpolation_reconstruction_error.svg",
+            "caption": "Frequency spectra of the difference between the 16 Hz filtered data and the same data downsampled to the 4 Hz telemetry rate and interpolated back to 16 Hz for the three interpolation methods. The dotted line at 1 Hz marks the passband edge over which the cosine-sum coefficients were fit. The grey curve is the anti-alias filter response | F ⁡ ( f ) | 2 |F(f)|^{2} .",
+            "captionLatex": "Frequency spectra of the difference between the 16 Hz filtered data and the same data downsampled to the 4 Hz telemetry rate and interpolated back to 16 Hz for the three interpolation methods. The dotted line at 1 Hz marks the passband edge over which the cosine-sum coefficients were fit. The grey curve is the anti-alias filter response $|F(f)|^{2}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27761v1/singular_values_tdiinf.svg",
+            "caption": "The singular values of the 𝑴 ¯ \\bar{\\bm{M}} matrix for the five configurations of Table 2 and two filter stop bands of 1 Hz and 2 Hz. The top panel shows the singular values plotted in reverse order. The lower panel shows the laser noise cancellation for each of these runs where the horizontal line at 1.0 refers to the secondary noise variance after whitening. The circles in both panels are the threshold used to define the null space, σ cut / σ max = 10 − 14 \\sigma_{\\rm cut}/\\sigma_{\\rm max}=10^{-14} .",
+            "captionLatex": "The singular values of the $\\bar{\\bm{M}}$ matrix for the five configurations of Table 2 and two filter stop bands of 1 Hz and 2 Hz. The top panel shows the singular values plotted in reverse order. The lower panel shows the laser noise cancellation for each of these runs where the horizontal line at 1.0 refers to the secondary noise variance after whitening. The circles in both panels are the threshold used to define the null space, $\\sigma_{\\rm cut}/\\sigma_{\\rm max}=10^{-14}$ ."
+          },
+          {
             "url": "https://arxiv.org/html/2611.27761v1/chunk_matrix_diagram.png",
             "caption": "Two chunks of 125 samples of the design matrix showing only 𝑠𝑐𝑖 12 ​ ( t ) , 𝑠𝑐𝑖 21 ​ ( t ) \\mathit{sci}_{12}(t),\\mathit{sci}_{21}(t) against p 12 ​ ( t ) , p 21 ​ ( t ) p_{12}(t),p_{21}(t) where each has its samples interleaved in time. The top panel shows Model 1 (Section 4.2 ) using Lagrange interpolation and an overlap of N trim N_{\\text{trim}} and the second panel shows the same for Model 2 (Section 4.3 ) using the GP . The hatched regions of the boxes show both the padding of the noise columns by d d in both models and also the row trims in Model 1. The insets show a full resolution section of the matrix, where the interleaved structure is visible.",
             "captionLatex": "Two chunks of 125 samples of the design matrix showing only $\\mathit{sci}_{12}(t),\\mathit{sci}_{21}(t)$ against $p_{12}(t),p_{21}(t)$ where each has its samples interleaved in time. The top panel shows Model 1 (Section 4.2 ) using Lagrange interpolation and an overlap of $N_{\\text{trim}}$ and the second panel shows the same for Model 2 (Section 4.3 ) using the GP . The hatched regions of the boxes show both the padding of the noise columns by $d$ in both models and also the row trims in Model 1. The insets show a full resolution section of the matrix, where the interleaved structure is visible."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27761v1/snr_vs_chunksize.svg",
+            "caption": "A fixed 1000 sample segment split into 1, 2, 4 and 8 equal chunks, with all 18 primary noises modelled and the data and noise realisation held fixed. The top panel shows the null space size, out of a total of 24 × 1000 24\\times 1000 measurements. Bottom, the optimal SNR of the injected galactic binary, where the markers are the null space only ρ 0 \\rho_{0} and the lines the reweighted ρ = ( ρ 0 2 + ρ r 2 ) 1 / 2 \\rho=(\\rho_{0}^{2}+\\rho_{r}^{2})^{1/2} . The shading between them is what the column space recovers. The Model 1 configurations are overlapped by N trim N_{\\text{trim}} , the grey dashed line is a Lagrange interpolated run without the overlap. SNR values are for the injection of Table 1 .",
+            "captionLatex": "A fixed 1000 sample segment split into 1, 2, 4 and 8 equal chunks, with all 18 primary noises modelled and the data and noise realisation held fixed. The top panel shows the null space size, out of a total of $24\\times 1000$ measurements. Bottom, the optimal SNR of the injected galactic binary, where the markers are the null space only $\\rho_{0}$ and the lines the reweighted $\\rho=(\\rho_{0}^{2}+\\rho_{r}^{2})^{1/2}$ . The shading between them is what the column space recovers. The Model 1 configurations are overlapped by $N_{\\text{trim}}$ , the grey dashed line is a Lagrange interpolated run without the overlap. SNR values are for the injection of Table 1 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27761v1/pp_all_runs_ks_scale_combined.svg",
+            "caption": "Calibration and posterior size for every parameter estimation run. Rows are the configurations of Table 3 and columns the four models, each with the null-space likelihood and with the column-space term added (‘+col’). The upper half of each cell is the p-p test over the 200 injections, where we show the smallest of the KS p-values for A A , f f and ϕ 0 \\phi_{0} . Cells with ( p < 0.001 p<0.001 ) fail and are red. The lower half is the median over injections of the posterior volume V = det Σ V=\\sqrt{\\det\\Sigma} , divided by the smallest median among the passing cells, so a value of 1 marks the smallest calibrated posteriors.",
+            "captionLatex": "Calibration and posterior size for every parameter estimation run. Rows are the configurations of Table 3 and columns the four models, each with the null-space likelihood and with the column-space term added (‘+col’). The upper half of each cell is the p-p test over the 200 injections, where we show the smallest of the KS p-values for $A$ , $f$ and $\\phi_{0}$ . Cells with ( $p<0.001$ ) fail and are red. The lower half is the median over injections of the posterior volume $V=\\sqrt{\\det\\Sigma}$ , divided by the smallest median among the passing cells, so a value of 1 marks the smallest calibrated posteriors."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27761v1/timing.svg",
+            "caption": "Timings of three of the runs split into the likelihood build and the sampling time for each of the interpolators."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27761v1/cn_cut_sweep.svg",
+            "caption": "Choice of the relative cut on the eigenvalues of C ~ n \\tilde{C}_{n} , for one 500 sample chunk with a 1 ​ Hz 1\\,\\mathrm{Hz} stopband edge. Top, residual laser noise per laser-free channel in units of the secondary noise, median (solid) and maximum (dashed) over channels. Bottom, the SNR of a galactic binary for the full likelihood ρ \\rho (solid) and the null space alone ρ 0 \\rho_{0} (dashed), relative to their values at the 10 − 10 10^{-10} cut (dotted line).",
+            "captionLatex": "Choice of the relative cut on the eigenvalues of $\\tilde{C}_{n}$ , for one 500 sample chunk with a $1\\,\\mathrm{Hz}$ stopband edge. Top, residual laser noise per laser-free channel in units of the secondary noise, median (solid) and maximum (dashed) over channels. Bottom, the SNR of a galactic binary for the full likelihood $\\rho$ (solid) and the null space alone $\\rho_{0}$ (dashed), relative to their values at the $10^{-10}$ cut (dotted line)."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2611.27761v1/design_matrix_comparison_interleaved.png",
@@ -605,48 +654,48 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2611.27848v1/comp_sep_sci.png",
+            "url": "https://arxiv.org/html/2611.27848v3/fig_sec2b.drawio.svg",
+            "caption": "From simulation to posterior. The forward model draws noise, Galactic foreground, SGWB and transients and forms the spectral matrix of each record, or of each chunk of a segmented record: the log auto-spectra and the real and imaginary coherences over the coarse grid. The embedder reads the X ​ Y ​ Z XYZ matrix (or its A ​ E ​ T AET -diagonal or TDI channel A A ), together with the derived and physics channels of Sec. II.2.3 , compresses them with a one-dimensional U-Net and pools K K frequency sub-bands into n tok n_{\\rm tok} data tokens of width d tok d_{\\rm tok} . The Simformer attends over the parameter and data tokens, with a condition flag per token and an attention mask whose cut entries encode the dependence graph of the simulator, and returns the scores or velocities that the sampler integrates over N N solver steps, by diffusion or flow matching. Red arrows mark where knowledge of the simulator enters: the physics channels and the attention mask.",
+            "captionLatex": "From simulation to posterior. The forward model draws noise, Galactic foreground, SGWB and transients and forms the spectral matrix of each record, or of each chunk of a segmented record: the log auto-spectra and the real and imaginary coherences over the coarse grid. The embedder reads the $XYZ$ matrix (or its $AET$ -diagonal or TDI channel $A$ ), together with the derived and physics channels of Sec. II.2.3 , compresses them with a one-dimensional U-Net and pools $K$ frequency sub-bands into $n_{\\rm tok}$ data tokens of width $d_{\\rm tok}$ . The Simformer attends over the parameter and data tokens, with a condition flag per token and an attention mask whose cut entries encode the dependence graph of the simulator, and returns the scores or velocities that the sampler integrates over $N$ solver steps, by diffusion or flow matching. Red arrows mark where knowledge of the simulator enters: the physics channels and the attention mask."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27848v3/comp_sep_sci.png",
             "caption": "Joint posteriors for the three Galactic-foreground and two SGWB parameters, from the DSM / SDE networks: A A channel-only (blue), A ​ E ​ T AET -diagonal (orange), X ​ Y ​ Z XYZ (green); against the exact X ​ Y ​ Z XYZ Wishart reference (black-grey). Black lines mark the injected values; contours are the 68 % 68\\% and 95 % 95\\% highest-density regions; the grey background is the prior. All four posteriors are conditioned on the same data, so the spread between them is information lost by considering a partial spectral-matrix. Inset: the measured X X -channel coarse-grained periodogram (grey points) with the posterior-predictive instrument, Galactic-foreground and SGWB spectra drawn from the X ​ Y ​ Z XYZ ( DSM , SDE ) network, each as its median and intervals; the dashed curve is their sum.",
             "captionLatex": "Joint posteriors for the three Galactic-foreground and two SGWB parameters, from the DSM / SDE networks: $A$ channel-only (blue), $AET$ -diagonal (orange), $XYZ$ (green); against the exact $XYZ$ Wishart reference (black-grey). Black lines mark the injected values; contours are the $68\\%$ and $95\\%$ highest-density regions; the grey background is the prior. All four posteriors are conditioned on the same data, so the spread between them is information lost by considering a partial spectral-matrix. Inset: the measured $X$ -channel coarse-grained periodogram (grey points) with the posterior-predictive instrument, Galactic-foreground and SGWB spectra drawn from the $XYZ$ ( DSM , SDE ) network, each as its median and intervals; the dashed curve is their sum."
           },
           {
-            "url": "https://arxiv.org/html/2611.27848v1/comp_sep_noise.png",
+            "url": "https://arxiv.org/html/2611.27848v3/comp_sep_noise.png",
             "caption": "Per-link instrument amplitudes, split by noise component: the six OMS amplitudes (left) and the six TM amplitudes (right). Colours, reference and injected values as in Fig. 2 . Left: the axes are zoomed onto the reference and X ​ Y ​ Z XYZ posteriors, which have a marginal standard deviation of 0.12 0.12 against a prior of 3.0 3.0 . A A and A ​ E ​ T AET -diag are 20 × ~20\\times wider (i.e. at the prior, the grey background) and are drawn as a filled wash instead of a full contour. Their one OMS direction visible in the marginals is the 3 − 1 3-1 arm sum a 31 + a 13 a_{31}+a_{13} , which is why the wash in the ( a 31 , a 13 ) (a_{31},a_{13}) panel alone has a visible diagonal edge. Right: the TM amplitudes are weakly measured by every data combination, except the arm-symmetric-link degeneracies, which are resolved by A ​ E ​ T AET / X ​ Y ​ Z XYZ .",
             "captionLatex": "Per-link instrument amplitudes, split by noise component: the six OMS amplitudes (left) and the six TM amplitudes (right). Colours, reference and injected values as in Fig. 2 . Left: the axes are zoomed onto the reference and $XYZ$ posteriors, which have a marginal standard deviation of $0.12$ against a prior of $3.0$ . $A$ and $AET$ -diag are $~20\\times$ wider (i.e. at the prior, the grey background) and are drawn as a filled wash instead of a full contour. Their one OMS direction visible in the marginals is the $3-1$ arm sum $a_{31}+a_{13}$ , which is why the wash in the $(a_{31},a_{13})$ panel alone has a visible diagonal edge. Right: the TM amplitudes are weakly measured by every data combination, except the arm-symmetric-link degeneracies, which are resolved by $AET$ / $XYZ$ ."
           },
           {
-            "url": "https://arxiv.org/html/2611.27848v1/comp_sep_checks.png",
+            "url": "https://arxiv.org/html/2611.27848v3/comp_sep_checks.png",
             "caption": "Population-level calibration of the nine network ( A A , A ​ E ​ T AET -diag, X ​ Y ​ Z XYZ each paired with DSM SDE / ODE and FM ) posteriors. Colours distinguish objective and sampler, line styles and markers the channel set. Top: expected coverage of credible regions built around random reference points ( TARP ) against the credibility level α \\alpha . The lower-right inset magnifies the framed band along the diagonal as coverage − α -\\,\\alpha , and the upper-left inset shows the same quantity for HPD regions of a Gaussian fit to each posterior. Bottom: SBC of each of the 17 17 parameters, one marker per parameter and posterior, summarized by the rank divergence; filled markers are the Galactic-foreground and SGWB parameters, open ones the per-link noise amplitudes. For reference, we plot a predefined tolerance as the D u D_{u} of a Gaussian posterior displaced by 0.15 0.15 (solid) of its standard deviation (also 0.3 0.3 and 0.5 0.5 dotted).",
             "captionLatex": "Population-level calibration of the nine network ( $A$ , $AET$ -diag, $XYZ$ each paired with DSM SDE / ODE and FM ) posteriors. Colours distinguish objective and sampler, line styles and markers the channel set. Top: expected coverage of credible regions built around random reference points ( TARP ) against the credibility level $\\alpha$ . The lower-right inset magnifies the framed band along the diagonal as coverage $-\\,\\alpha$ , and the upper-left inset shows the same quantity for HPD regions of a Gaussian fit to each posterior. Bottom: SBC of each of the $17$ parameters, one marker per parameter and posterior, summarized by the rank divergence; filled markers are the Galactic-foreground and SGWB parameters, open ones the per-link noise amplitudes. For reference, we plot a predefined tolerance as the $D_{u}$ of a Gaussian posterior displaced by $0.15$ (solid) of its standard deviation (also $0.3$ and $0.5$ dotted)."
           },
           {
-            "url": "https://arxiv.org/html/2611.27848v1/comp_loc_sbc.png",
-            "caption": "Localised SBC of the three X ​ Y ​ Z XYZ posteriors around the reference observation x obs x_{\\rm obs} : 1024 1024 datasets simulated from parameters drawn under the tilt g g of Sec. II.3 , each ranked among K = 256 K=256 network draws with the weighted rank of Eq. ( 20 ). MCMC reference (Eryn [ 71 ] ) samples the exact likelihood and so shows what an exactly calibrated estimator reads. Left: rank divergence of the 19 19 test quantities of each estimator, namely the 17 17 marginals (filled: Galactic-foreground and SGWB parameters; open: per-link noise amplitudes) and the principal (diamond) and secondary (plus) axes. Right: empirical distribution function of the ranks minus the uniform one, for the principal and secondary axes. These are the two best-constrained directions of the posterior at x obs x_{\\rm obs} . Dash-dotted and dotted curves are defined as in Fig. 4 . With 1024 1024 datasets the range of an exactly calibrated estimator is comparable to these scales, so we draw it in grey: the level that 99 % 99\\% of single readings of D u D_{u} stay below (left), and the 95 % 95\\% simultaneous band [ 105 ] (right).",
-            "captionLatex": "Localised SBC of the three $XYZ$ posteriors around the reference observation $x_{\\rm obs}$ : $1024$ datasets simulated from parameters drawn under the tilt $g$ of Sec. II.3 , each ranked among $K=256$ network draws with the weighted rank of Eq. ( 20 ). MCMC reference (Eryn [ 71 ] ) samples the exact likelihood and so shows what an exactly calibrated estimator reads. Left: rank divergence of the $19$ test quantities of each estimator, namely the $17$ marginals (filled: Galactic-foreground and SGWB parameters; open: per-link noise amplitudes) and the principal (diamond) and secondary (plus) axes. Right: empirical distribution function of the ranks minus the uniform one, for the principal and secondary axes. These are the two best-constrained directions of the posterior at $x_{\\rm obs}$ . Dash-dotted and dotted curves are defined as in Fig. 4 . With $1024$ datasets the range of an exactly calibrated estimator is comparable to these scales, so we draw it in grey: the level that $99\\%$ of single readings of $D_{u}$ stay below (left), and the $95\\%$ simultaneous band [ 105 ] (right)."
+            "url": "https://arxiv.org/html/2611.27848v3/comp_loc_sbc.png",
+            "caption": "Localised SBC of the three X ​ Y ​ Z XYZ posteriors around the reference observation x obs x_{\\rm obs} : 1024 1024 datasets simulated from parameters drawn under the tilt g g of Sec. II.3 , each ranked among K = 256 K=256 network draws with the weighted rank of Eq. ( 20 ). MCMC reference (Eryn [ 70 ] ) samples the exact likelihood and so shows what an exactly calibrated estimator reads. Left: rank divergence of the 19 19 test quantities of each estimator, namely the 17 17 marginals (filled: Galactic-foreground and SGWB parameters; open: per-link noise amplitudes) and the principal (diamond) and secondary (plus) axes. Right: empirical distribution function of the ranks minus the uniform one, for the principal and secondary axes. These are the two best-constrained directions of the posterior at x obs x_{\\rm obs} . Dash-dotted and dotted curves are defined as in Fig. 4 . With 1024 1024 datasets the range of an exactly calibrated estimator is comparable to these scales, so we draw it in grey: the level that 99 % 99\\% of single readings of D u D_{u} stay below (left), and the 95 % 95\\% simultaneous band [ 103 ] (right).",
+            "captionLatex": "Localised SBC of the three $XYZ$ posteriors around the reference observation $x_{\\rm obs}$ : $1024$ datasets simulated from parameters drawn under the tilt $g$ of Sec. II.3 , each ranked among $K=256$ network draws with the weighted rank of Eq. ( 20 ). MCMC reference (Eryn [ 70 ] ) samples the exact likelihood and so shows what an exactly calibrated estimator reads. Left: rank divergence of the $19$ test quantities of each estimator, namely the $17$ marginals (filled: Galactic-foreground and SGWB parameters; open: per-link noise amplitudes) and the principal (diamond) and secondary (plus) axes. Right: empirical distribution function of the ranks minus the uniform one, for the principal and secondary axes. These are the two best-constrained directions of the posterior at $x_{\\rm obs}$ . Dash-dotted and dotted curves are defined as in Fig. 4 . With $1024$ datasets the range of an exactly calibrated estimator is comparable to these scales, so we draw it in grey: the level that $99\\%$ of single readings of $D_{u}$ stay below (left), and the $95\\%$ simultaneous band [ 103 ] (right)."
           },
           {
-            "url": "https://arxiv.org/html/2611.27848v1/glitch_dist.png",
+            "url": "https://arxiv.org/html/2611.27848v3/glitch_dist.png",
             "caption": "Left: joint posteriors of the three Galactic-foreground and two SGWB parameters. The grey contours are the $L1$ likelihood, which carries the glitch in θ \\theta and serves as the reference; red is the $L2$ likelihood, which marginalizes the glitch; the blue line is $L0$ , the central Wishart likelihood on the same data without the glitch, and the pale blue histogram is the same likelihood on the glitched data (the glitch ignored). Purple and amber are the DSM networks trained to marginalize the glitch and to infer it explicitly. Contours are the 68 % 68\\% and 95 % 95\\% highest-density regions, black lines mark the injected values and the grey background is the prior. Inset: the coarse-grained X X -channel periodogram of the data and glitches. Right: the sliced 2-Wasserstein distance ( s ​ W 2 sW_{2} , printed in the column) of each posterior from the exact one ( $L0$ without a glitch, $L1$ with it). Each value is placed on two equivalent scales: the width inflated or rigidly shifted posterior’s equivalent s ​ W 2 sW_{2} distance. The dotted line is the null, s ​ W 2 = 0.03 sW_{2}=0.03 between two independent draws of the same posterior. DSM and FM in purple and green, respectively.",
             "captionLatex": "Left: joint posteriors of the three Galactic-foreground and two SGWB parameters. The grey contours are the $L1$ likelihood, which carries the glitch in $\\theta$ and serves as the reference; red is the $L2$ likelihood, which marginalizes the glitch; the blue line is $L0$ , the central Wishart likelihood on the same data without the glitch, and the pale blue histogram is the same likelihood on the glitched data (the glitch ignored). Purple and amber are the DSM networks trained to marginalize the glitch and to infer it explicitly. Contours are the $68\\%$ and $95\\%$ highest-density regions, black lines mark the injected values and the grey background is the prior. Inset: the coarse-grained $X$ -channel periodogram of the data and glitches. Right: the sliced 2-Wasserstein distance ( $sW_{2}$ , printed in the column) of each posterior from the exact one ( $L0$ without a glitch, $L1$ with it). Each value is placed on two equivalent scales: the width inflated or rigidly shifted posterior’s equivalent $sW_{2}$ distance. The dotted line is the null, $sW_{2}=0.03$ between two independent draws of the same posterior. DSM and FM in purple and green, respectively."
           },
           {
-            "url": "https://arxiv.org/html/2611.27848v1/MBHB_sci.png",
+            "url": "https://arxiv.org/html/2611.27848v3/MBHB_sci.png",
             "caption": "Joint posteriors of the Galactic-foreground and SGWB parameters with an MBHB in the data: the noise realization and parameters of Fig. 6 , with an MBHB at SNR 200 200 in place of the glitch. The six networks differ in objective, DSM (solid) or FM (dashed), and in what their embedder reads (Sec. II.2.3 ): the spectral matrix alone (orange), with the derived channels added (red; band coordinates and the invariants of Eq. ( 17 )), or with the physics channels added as well (blue; the template contractions of Eq. ( 18 )). No exact reference due to computational cost on an MBHB template for $L1$ ; the pale blue histogram is the central Wishart likelihood on the same data, blind to the MBHB , whose log 10 ⁡ A gal ≃ − 42.6 \\log_{10}A_{\\rm gal}\\simeq-42.6 lies outside the plotted range. Contours, truth, prior and inset as in Fig. 6 .",
             "captionLatex": "Joint posteriors of the Galactic-foreground and SGWB parameters with an MBHB in the data: the noise realization and parameters of Fig. 6 , with an MBHB at SNR $200$ in place of the glitch. The six networks differ in objective, DSM (solid) or FM (dashed), and in what their embedder reads (Sec. II.2.3 ): the spectral matrix alone (orange), with the derived channels added (red; band coordinates and the invariants of Eq. ( 17 )), or with the physics channels added as well (blue; the template contractions of Eq. ( 18 )). No exact reference due to computational cost on an MBHB template for $L1$ ; the pale blue histogram is the central Wishart likelihood on the same data, blind to the MBHB , whose $\\log_{10}A_{\\rm gal}\\simeq-42.6$ lies outside the plotted range. Contours, truth, prior and inset as in Fig. 6 ."
           },
           {
-            "url": "https://arxiv.org/html/2611.27848v1/MBHB_es.png",
+            "url": "https://arxiv.org/html/2611.27848v3/MBHB_es.png",
             "caption": "Energy score of the six MBHB networks against the injected parameters, by MBHB signal-to-noise ratio (“none”: the trials without an MBHB ). Colours and line styles as in Fig. 7 . For each test simulation, the energy score distance proxy from the truth is computed in the Mahalanobis metric of the mean posterior covariance of the six networks on that simulation. It is shown relative to ES 0 {\\rm ES}_{0} , the score of an exact Gaussian posterior with that covariance, and the ideal in expectation over datasets is 1 1 . Points are means over the simulations in each bin, and bars are 95 % 95\\% bootstrap intervals. The right ordinate translates the score into the displacement, in every direction and in units of the posterior standard deviation, that raises an exact Gaussian posterior from ES 0 {\\rm ES}_{0} to that level.",
             "captionLatex": "Energy score of the six MBHB networks against the injected parameters, by MBHB signal-to-noise ratio (“none”: the trials without an MBHB ). Colours and line styles as in Fig. 7 . For each test simulation, the energy score distance proxy from the truth is computed in the Mahalanobis metric of the mean posterior covariance of the six networks on that simulation. It is shown relative to ${\\rm ES}_{0}$ , the score of an exact Gaussian posterior with that covariance, and the ideal in expectation over datasets is $1$ . Points are means over the simulations in each bin, and bars are $95\\%$ bootstrap intervals. The right ordinate translates the score into the displacement, in every direction and in units of the posterior standard deviation, that raises an exact Gaussian posterior from ${\\rm ES}_{0}$ to that level."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.27848v1/transient_calib.png",
-            "caption": "Population and localized network calibration, glitch (left) and MBHB (right). Top: expected coverage of TARP / HPD regions, as in Fig. 4 . Bottom: localized SBC of the same networks, as in Fig. 5 , with K = 512 K=512 draws per dataset, around the glitched observation of Fig. 6 (left) and the MBHB observation of Fig. 7 (right). The principal and secondary axes are here the two best-constrained directions of the three Galactic-foreground parameters, since the best-constrained directions overall are single noise knots. Colors distinguish the treatment of the glitch and the embedder, line styles the objective, and each SBC column is the network of the matching color.",
-            "captionLatex": "Population and localized network calibration, glitch (left) and MBHB (right). Top: expected coverage of TARP / HPD regions, as in Fig. 4 . Bottom: localized SBC of the same networks, as in Fig. 5 , with $K=512$ draws per dataset, around the glitched observation of Fig. 6 (left) and the MBHB observation of Fig. 7 (right). The principal and secondary axes are here the two best-constrained directions of the three Galactic-foreground parameters, since the best-constrained directions overall are single noise knots. Colors distinguish the treatment of the glitch and the embedder, line styles the objective, and each SBC column is the network of the matching color."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.27848v1/comp_sep_sci.png",
-        "thumbnailAlt": "Joint posteriors for the three Galactic-foreground and two SGWB parameters, from the DSM / SDE networks: A A channel-only (blue), A ​ E ​ T AET -diagonal (orange), X ​ Y ​ Z XYZ (green); against the exact X ​ Y ​ Z XYZ Wishart reference (black-grey). Black lines mark the injected values; contours ar",
+        "thumbnailUrl": "https://arxiv.org/html/2611.27848v3/fig_sec2b.drawio.svg",
+        "thumbnailAlt": "From simulation to posterior. The forward model draws noise, Galactic foreground, SGWB and transients and forms the spectral matrix of each record, or of each chunk of a segmented record: the log auto-spectra and the real and imaginary coherences over the coarse grid. The embedder reads the X ​ Y ​ ",
         "catchupDate": "2026-11-23"
       }
     ],
@@ -684,6 +733,22 @@
             "url": "https://arxiv.org/html/2604.23216v2/DRACuLA_PARTREC_alignment.png",
             "caption": "DRACuLA in front of the proton beam line with the collimator reducing the beam cross-section to 20 × \\times 20 mm. The alignment laser is visible along the beam axis and was used to position the cryostat windows with respect to the beam.",
             "captionLatex": "DRACuLA in front of the proton beam line with the collimator reducing the beam cross-section to 20 $\\times$ 20 mm. The alignment laser is visible along the beam axis and was used to position the cryostat windows with respect to the beam."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.23216v2/temperature_comparison.svg",
+            "caption": "Temperature evolution of the 120 mK stage over a 4-hour window before beam operation (Beam OFF) and during irradiation (Beam ON). Temperature overshoots above 120 mK are induced by fluctuations in beam flux."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.23216v2/cooling_power.svg",
+            "caption": "Cooling power at the 120 mK stage over a 4-hour window before (Beam OFF) and during irradiation (Beam ON). The three regimes correspond to nominal operation (blue), single turbo-molecular pump operation ( - - ), and active beam time ( .. ). Fluctuations during Beam ON are driven by beam flux variations."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.23216v2/temperature_comparison_1K.svg",
+            "caption": "Temperature of the 1 K stage before (Beam OFF) and during (Beam ON) irradiation. The available cooling power was sufficient to maintain 1 K before beam operation but not during irradiation due to the combined effects of beam heating and reduced pumping capacity."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.23216v2/DFT_comparison_1K.svg",
+            "caption": "Discrete Fourier Transform of the 1 K stage temperature before and during irradiation. A peak near 34 mHz, corresponding to the natural oscillation frequency of the dilution system, appears during Beam ON and is absent during Beam OFF, where it is suppressed by the PID controller."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2604.23216v2/DRACuLA_anatomy.png",
@@ -718,6 +783,14 @@
             "caption": ": The method used to smooth over the dip in the power-spectral density at 60 mHz. We draw a straight line between the two peaks either side of this point, and smoothly transition between the estimated power-spectral density and the straight line using a Hann window. This ensures that there are no immediate jumps in the power-spectral density to cause spectral leakage. This is applied to both the estimated and modeled power-spectral density used in later analysis."
           },
           {
+            "url": "https://arxiv.org/html/2605.13738v3/figure_3_bank_size.svg",
+            "caption": ": Template bank sizes assuming different power-spectral densities. Inclusion of unresolvable Galactic binary foreground in the model increases bank size by a factor between 2.1 and 2.6. Using the estimated rather than modeled power-spectral density increases bank size by a factor between 1.0 and 1.9."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.13738v3/figure_4_opt_snr_match_signal_10.svg",
+            "caption": ": Optimal signal-to-noise ratio (SNR) build-up and signal-to-noise ratio of premerger-truncated signals matched filtered against the full signal for Signal 10. We see that the premerger-truncated signals’ signal-to-noise ratios are a product of the optimal signal-to-noise and the match between the full and truncated signals. Equivalent plots for all signals are included in the data release."
+          },
+          {
             "url": "https://arxiv.org/html/2605.13738v3/figure_5_signal_10_removed.png",
             "caption": ": Signal 10 results, showing results with and without the secondary peaks, for the removed results, the signal is removed from the data two hours before merger. Each circle and cross correspond to a different data end time as the search is performed with the data end time stepping forward in hourly steps. We also see peaks in the data before merger, these are the post-signal peaks for Signal 9, which is 21 days before Signal 10. Equivalent plots for all signals are included in the data release."
           },
@@ -732,14 +805,6 @@
           {
             "url": "https://arxiv.org/html/2605.13738v3/figure_8_signal_0_timeline.png",
             "caption": ": Timeline of results for Signal Zero, demonstrating the inclusion of gaps in the data in the days before merger. Timeline plots for all signals are included in the data release."
-          },
-          {
-            "url": "https://arxiv.org/html/2605.13738v3/figure_9a_focused_region_no_removal.png",
-            "caption": "(a) No removal of signals"
-          },
-          {
-            "url": "https://arxiv.org/html/2605.13738v3/figure_9b_focused_region_2hr_removal.png",
-            "caption": "(b) Signals are removed 2 hours before merger"
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2605.13738v3/figure_1_psds_with_sources.png",
@@ -866,13 +931,14 @@
             "caption": "UMAP visualization of the training (top) and test (bottom) sets. Left column shows the DP1 data, and the right column shows the DP2 data. Point sources (orange) and extended sources (blue) form distinct clusters, with overlap at the boundaries corresponding to faint, ambiguous sources."
           },
           {
-            "url": "https://arxiv.org/html/2610.20746v2/fig_dp1_agreement_heatmap_ECDFS.png",
-            "caption": "Pairwise agreement fraction between the six classifiers on the full ECDFS catalog, DP1: 97,383 objects (top panel) and DP2: 489,503 objects (bottom panel). Diagonal entries are unity by construction; off-diagonal entries are color-coded by the fraction of catalog objects on which the two classifiers assign the same label. The all-six-agree fraction is annotated in the title."
+            "url": "https://arxiv.org/html/2610.20746v2/fig14_dp1_feature_ablation_ECDFS.svg",
+            "caption": "Feature ablation results showing macro F1-scores for all classifiers under four feature set configurations. Removing the u u -band produces the largest degradation, especially for KNN and ANN.",
+            "captionLatex": "Feature ablation results showing macro F1-scores for all classifiers under four feature set configurations. Removing the $u$ -band produces the largest degradation, especially for KNN and ANN."
           },
           {
-            "url": "https://arxiv.org/html/2610.20746v2/fig16_probability_maps_all_fields.png",
-            "caption": "Point-source classification probability maps for the best method in the ( u − g ) (u\\!-\\!g) vs. ( g − y ) (g\\!-\\!y) color-color space for the different fields. All methods show consistent classification patterns, with high-confidence regions for both point sources and extended sources.",
-            "captionLatex": "Point-source classification probability maps for the best method in the $(u\\!-\\!g)$ vs. $(g\\!-\\!y)$ color-color space for the different fields. All methods show consistent classification patterns, with high-confidence regions for both point sources and extended sources."
+            "url": "https://arxiv.org/html/2610.20746v2/fig8_cross_release_ecdfs.svg",
+            "caption": "Per-method test macro- F 1 F_{1} in ECDFS for DP1 and DP2, using the identical pipeline on the same field. The DP1 → \\rightarrow DP2 decrease and its interpretation are discussed in Section 7.2 .",
+            "captionLatex": "Per-method test macro- $F_{1}$ in ECDFS for DP1 and DP2, using the identical pipeline on the same field. The DP1 $\\rightarrow$ DP2 decrease and its interpretation are discussed in Section 7.2 ."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.20746v2/fig1_field_characteristics_ECDFS_DP1.png",
@@ -1011,12 +1077,20 @@
             "caption": "Interaction of system components of the SGS ."
           },
           {
-            "url": "https://arxiv.org/html/2611.16480v2/Figures/SGS_processing_june_small.png",
-            "caption": "PPO processing states of the SGS in June 2025 as seen in the global Grafana dashboard."
+            "url": "https://arxiv.org/html/2611.16480v2/Processing_pipeline_SGS.svg",
+            "caption": "Illustration of the OTF processing in the SGS ."
           },
           {
-            "url": "https://arxiv.org/html/2611.16480v2/MER_Profiling.png",
-            "caption": "Resource usage of the MER initialise task during the DR1 EWS processing. Each point corresponds to one execution of the task on a single tile, coloured by the SDC on which it was run. The columns show the resource usage: the peak memory (max resident memory), the mean number of used CPU cores, and the total run time (from left to right), as a function of the number of sources in the tile (top row) and the number of Gaia sources (bottom row)."
+            "url": "https://arxiv.org/html/2611.16480v2/DR1_North_Coverage_pdf.svg",
+            "caption": "Input northern coverage of DR1 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.16480v2/DR1_South_Coverage_pdf.svg",
+            "caption": "Input southern coverage of DR1 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.16480v2/DR1_Processing_Timeline.svg",
+            "caption": "EWS and EDF-N main processing timelines."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2611.16480v2/SGS_organigram.png",
@@ -1148,27 +1222,30 @@
             "captionLatex": "Same as in Fig. 2 , but showing examples of NISP-P PSF models ( top panels ) and image stamps ( bottom panels ) for stacked frames of the EWS (Observation ID 2955). The number of sources used in the reconstruction of the PSF profile is 810, 863, and 614 while the image stamps are a median of 151, 136, and 116 point-like sources for $Y_{\\scriptscriptstyle\\rm E}$ , $J_{\\scriptscriptstyle\\rm E}$ , and $H_{\\scriptscriptstyle\\rm E}$ passbands, respectively. The yellow dotted lines indicate the size of stacked PSF models shown the in top panels (61/6 $\\times$ 61/6 detector pixels) compared with those derived by the PSF calibration pipeline from single exposures (141/6 $\\times$ 141/6 detector pixels). The magenta solid lines encircle pixels for which the PSF models have slightly negative values ( $>$ $-$ 0.0015)."
           },
           {
-            "url": "https://arxiv.org/html/2611.16494v2/spread_model_F001_6185_global_colorbar.png",
+            "url": "https://arxiv.org/html/2611.16494v2/H_q1version.svg",
+            "caption": "Comparison of PSF-fitting and aperture photometry for Q1 and DR1 versions of code and PSF models (using H E H_{\\scriptscriptstyle\\rm E} band data from Observation ID 2955). Top left panel : results from Q1 release. Top right panel : same model as in the left panel, but with updated code. Bottom panels : updated code with extended PSF models derived from SCF data (Observation IDs 2174 and 519 processed in January and April 2025, respectively).",
+            "captionLatex": "Comparison of PSF-fitting and aperture photometry for Q1 and DR1 versions of code and PSF models (using $H_{\\scriptscriptstyle\\rm E}$ band data from Observation ID 2955). Top left panel : results from Q1 release. Top right panel : same model as in the left panel, but with updated code. Bottom panels : updated code with extended PSF models derived from SCF data (Observation IDs 2174 and 519 processed in January and April 2025, respectively)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.16494v2/Y_stack_q1.svg",
+            "caption": "Same as in Fig. 6 , but comparing the Q1 ( left panels ) and DR1 ( right panels ) versions of code and PSF models based on the stacked catalogues obtained for the three NISP-P bands."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.16494v2/Y_EncircledEnergy.svg",
+            "caption": "Encircled energy curves for a sample of point-like sources (from Detector ID 11 and stacked frames, Observation ID 2955), derived from multi-aperture photometry using diameters of 0.6 ​ ″ , 0.9 ​ ″ , 1.5 ​ ″ , 2.25 ​ ″ , and 3 ​ ″ . The coloured lines represent individual sources, while the black ones indicate the median curves."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.16494v2/spread_model_F001_6185_NIR_Y_global.svg",
             "caption": "Signal-to-noise ratio SNR_WIN as a function of the morphological classifier SPREAD_MODEL , both derived by the SourceExtractor code. The panels show sources extracted from the 16 detectors of single-dither exposures (Observation ID 6185). The solid red line indicates the median calculated for sources with SPREAD_MODEL < < 0.002.",
             "captionLatex": "Signal-to-noise ratio SNR_WIN as a function of the morphological classifier SPREAD_MODEL , both derived by the SourceExtractor code. The panels show sources extracted from the 16 detectors of single-dither exposures (Observation ID 6185). The solid red line indicates the median calculated for sources with SPREAD_MODEL $<$ 0.002."
           },
           {
-            "url": "https://arxiv.org/html/2611.16494v2/ips_kernel.png",
-            "caption": "Figure B.1: IPS ( left ) and IPC ( right ) kernels adopted when executing the NIR scientific pipeline in MDB mode. The values on the left panel indicate the sub-pixel response function (mean = 1) while those on the right represent the fraction of the signal that reaches the central and adjacent pixels (sum = 1)."
+            "url": "https://arxiv.org/html/2611.16494v2/flux_radius_vs_mag_aper_NIR_Y.svg",
+            "caption": "Half-light diameter as a function of fixed-aperture photometry for single-dither exposures (Observation ID 6185). The panels show the median and the running mean for the 16 detectors (sampling width of 1 mag) calculated for points within the two dashed grey lines."
           },
           {
-            "url": "https://arxiv.org/html/2611.16494v2/histogram_mag_psf_vs_mag_aper_flux_radius_F001_6185_NIR_Y.png",
-            "caption": "Figure C.1: Comparison between PSF-fitting and aperture photometry for the three NISP-P passbands (Observation ID 6185). Left column: Distribution of the half-light diameter, indicating the ranges (between the dashed lines) of point-like sources used by PSFEx for PSF modelling. Right column: Difference between MAG_PSF and MAG_APER , for point-like sources only, colour-coded according to the half-light diameter. The mean difference and the slope of the linear regression (black line) for magnitudes between 17 and 21 are also shown."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.16494v2/psf_models_F001_6185_NIR_Y.png",
-            "caption": "Figure D.1: Two-dimensional representations of NISP-P extended PSF models derived from SCF data (Observation ID 6185) for each of the 16 NISP detectors. The different panels are for the Y E Y_{\\scriptscriptstyle\\rm E} ( left ), J E J_{\\scriptscriptstyle\\rm E} ( middle ), and H E H_{\\scriptscriptstyle\\rm E} ( right ) passbands. These are cut-outs (51/6 × \\times 51/6 detector pixels) of the same models shown in Fig. 2 ( top panels ) for Detector ID 11 but also showing the other detectors.",
-            "captionLatex": "Figure D.1: Two-dimensional representations of NISP-P extended PSF models derived from SCF data (Observation ID 6185) for each of the 16 NISP detectors. The different panels are for the $Y_{\\scriptscriptstyle\\rm E}$ ( left ), $J_{\\scriptscriptstyle\\rm E}$ ( middle ), and $H_{\\scriptscriptstyle\\rm E}$ ( right ) passbands. These are cut-outs (51/6 $\\times$ 51/6 detector pixels) of the same models shown in Fig. 2 ( top panels ) for Detector ID 11 but also showing the other detectors."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.16494v2/IPSV_DeltaMagAPER_NIR_Y_selfcal_F-001_255_R1_MAG_APER_2_mag17_24_obsmin10.png",
-            "caption": "Figure D.2: Magnitude shift as a function of x x and y y sub-pixel positions. The panels show the results for MAG_APER ( left ) and MAG_PSF ( right ) photometry for sources observed in at least ten different dither exposures of the SCF (Observation ID 10614). For each source in each dither, Δ \\Delta Y E Y_{\\scriptscriptstyle\\rm E} represents the difference in magnitude with respect to the median value calculated for the same source.",
-            "captionLatex": "Figure D.2: Magnitude shift as a function of $x$ and $y$ sub-pixel positions. The panels show the results for MAG_APER ( left ) and MAG_PSF ( right ) photometry for sources observed in at least ten different dither exposures of the SCF (Observation ID 10614). For each source in each dither, $\\Delta$ $Y_{\\scriptscriptstyle\\rm E}$ represents the difference in magnitude with respect to the median value calculated for the same source."
+            "url": "https://arxiv.org/html/2611.16494v2/psf_encircled_energy_difference_NIR_Y.svg",
+            "caption": "Comparison between extended PSF models derived using data from Observation IDs 2174 and 519 processed in January and April 2025, respectively. Left panels : differences in encircled energy (pp = percentage points) as a function of the distance to the peak of the PSF profile. Right panels : Differences in MAG_PSF photometry derived from PSF profile fitting."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2611.16494v2/psf_model_DET11_F001_6185_NIR_Y.png",
@@ -1262,6 +1339,18 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2606.30438v2/carma_relationship_map.svg",
+            "caption": "Diagram of the heritage of this work’s version of CARMA, along with selected other versions of CARMA"
+          },
+          {
+            "url": "https://arxiv.org/html/2606.30438v2/panel_figure.svg",
+            "caption": "A selection of the data products that can be generated using CARMApy . Example code to generate all of these type of plots are available in the CARMApy tutorials at carmapy.readthedocs.io Top Left: A cloud particle size distribution across the pressure and particle size grid generated by a 1D CARMApy run. Top Right: The heterogeneous nucleation rate for the same 1D run. CARMApy is also able to output the homogeneous nucleation rate, the condensational growth rate, and evaporation rate. Bottom Left: A thermal emission spectrum generated by a 1D CARMApy run post processed with PICASO . Bottom Right: The depleted gas abundance profiles generated by a CARMApy run."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.30438v2/panel_figure_2d.svg",
+            "caption": "A selection of the data products that can be generated using 2D- CARMApy . Example code to generate all of these type of plots are available in the CARMApy tutorials at carmapy.readthedocs.io Top Left: The 2D cloud particle distribution profile generated by a 2D CARMApy run. The plot is centered on the substellar point and the pink dashed lines are the morning and evening terminators. Top Right: The TiO 2 gas abundance profile from a 2D CARMApy run showing the disequilibrium gas depletion caused by cloud formation. The plot is centered on the substellar point and the pink dashed lines are the morning and evening terminators. Bottom Left: NIR transmission spectra calculated at the morning (blue) and evening (red) terminators as derived from a 2D CARMApy run. Bottom Right: NIR thermal emission phase curve as derived from as 2D CARMApy run, as well as the same run with the clouds ignored."
+          },
+          {
             "url": "https://arxiv.org/html/2606.30438v2/compare_numden_row.png",
             "caption": "Comparison of the total condensate number density for a sample 2-species 2000 K brown dwarf run, averaged over 1000 samples. The output from CARMApy on the left is benchmarked against the ExoCARMA code without our edits on the middle panel. The residual is presented on the panel on the right. Note that the horizontal stripes are located at the cloud base and are substantially lower in magnitude than the temporal variability of the runs"
           },
@@ -1270,8 +1359,8 @@
             "caption": "The relative difference in the brightness temperature emission spectra between ExoCARMA 1.0 and CARMApy for a sample 2-species 2000 K brown dwarf run, with number densities averaged over 1000 samples."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2606.30438v2/compare_numden_row.png",
-        "thumbnailAlt": "Comparison of the total condensate number density for a sample 2-species 2000 K brown dwarf run, averaged over 1000 samples. The output from CARMApy on the left is benchmarked against the ExoCARMA code without our edits on the middle panel. The residual is presented on the panel on the right. Note t",
+        "thumbnailUrl": "https://arxiv.org/html/2606.30438v2/carma_relationship_map.svg",
+        "thumbnailAlt": "Diagram of the heritage of this work’s version of CARMA, along with selected other versions of CARMA",
         "catchupDate": "2026-11-23"
       },
       {
@@ -1349,8 +1438,39 @@
           "astro-ph.IM",
           "eess.SP"
         ],
-        "catchupDate": "2026-11-23"
+        "catchupDate": "2026-11-23",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.11242v2/fig_arch.svg",
+            "caption": "Structure of the reference-driven IMM (RD-IMM)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.11242v2/fig_map.svg",
+            "caption": "Mapping from the NIS of the reference filter to the coast-to-maneuver probability."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.11242v2/fig_scenario.svg",
+            "caption": "Space-based optical tracking scenario of a geostationary target."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.11242v2/fig_failure.svg",
+            "caption": "Cumulative fraction of runs that have declared a maneuver (50 Monte Carlo runs, 500 in the maneuver-free case)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.11242v2/fig_mech.svg",
+            "caption": "Surprisal of the reference filter and of the coast sub-filter of the internal-NIS drive (median of 50 Monte Carlo runs)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.11242v2/fig_rmse.svg",
+            "caption": "Position error for the 1 m / s 1\\text{\\,}\\mathrm{m}\\mathrm{/}\\mathrm{s} impulses (median of 50 Monte Carlo runs).",
+            "captionLatex": "Position error for the $1\\text{\\,}\\mathrm{m}\\mathrm{/}\\mathrm{s}$ impulses (median of 50 Monte Carlo runs)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.11242v2/fig_arch.svg",
+        "thumbnailAlt": "Structure of the reference-driven IMM (RD-IMM)."
       }
     ]
-  }
+  },
+  "figuresGeneratedAt": "2026-12-22T23:33:09.013Z",
+  "figuresVersion": 2
 }

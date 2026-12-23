@@ -4,16 +4,17 @@
   "source": "arxiv-catchup",
   "category": "astro-ph.IM",
   "date": "2026-10-20",
-  "generatedAt": "2026-10-20T05:52:35.257Z",
+  "generatedAt": "2026-12-23T00:05:06.077Z",
   "figuresStatus": "complete",
+  "figuresVersion": 2,
   "figureCounts": {
-    "processed": 39,
-    "total": 39,
-    "found": 35
+    "processed": 38,
+    "total": 38,
+    "found": 37
   },
   "counts": {
-    "new": 13,
-    "cross": 10,
+    "new": 14,
+    "cross": 9,
     "repl": 19
   },
   "papersBySection": {
@@ -33,16 +34,40 @@
         "categories": [
           "astro-ph.IM"
         ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.24003v1/Fig01_measured_records.svg",
+            "caption": "Fig. 1: One measured test record per telescope with injected burst loss at requested fraction 0.3. Left: IceCube IC86 string (eight adjacent DOMs; 90th-percentile record by pulse count). Right: KM3NeT DOM 808477017 of event KM3-230213A (median test DOM). (a, d) One realisation: pulses (filled circles), unavailable intervals (grey), removed pulses (open circles). (b, e) Per-window coherence G ( w ) G^{(w)} : complete-record reference (filled circles) and degraded-record estimates by zero-fill (triangles), pairwise-complete correlation (squares) and tuned TAMCE (stars), mean ± 1 \\pm 1 s.d. over 20 loss realisations. (c, f) TAMCE support Q ( w ) Q^{(w)} (stars) and direct pair support S ( w ) S^{(w)} (open circles).",
+            "captionLatex": "Fig. 1: One measured test record per telescope with injected burst loss at requested fraction 0.3. Left: IceCube IC86 string (eight adjacent DOMs; 90th-percentile record by pulse count). Right: KM3NeT DOM 808477017 of event KM3-230213A (median test DOM). (a, d) One realisation: pulses (filled circles), unavailable intervals (grey), removed pulses (open circles). (b, e) Per-window coherence $G^{(w)}$ : complete-record reference (filled circles) and degraded-record estimates by zero-fill (triangles), pairwise-complete correlation (squares) and tuned TAMCE (stars), mean $\\pm 1$ s.d. over 20 loss realisations. (c, f) TAMCE support $Q^{(w)}$ (stars) and direct pair support $S^{(w)}$ (open circles)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24003v1/Fig02_retention_measured.svg",
+            "caption": "Fig. 2: Usable retention U U at α = 0.10 \\alpha=0.10 on measured test data. Stars: rule T; squares: rule A; up- and down-triangles: zero-fill and hold-last with live fraction; circles: tuned Kalman with its confidence; diamonds: offline interpolation (non-causal). Bars: 95% cluster bootstrap. × \\times : nothing accepted, so selective risk is undefined. Each panel has its own scale; the two right panels are the DAQ-mask replay (post hoc).",
+            "captionLatex": "Fig. 2: Usable retention $U$ at $\\alpha=0.10$ on measured test data. Stars: rule T; squares: rule A; up- and down-triangles: zero-fill and hold-last with live fraction; circles: tuned Kalman with its confidence; diamonds: offline interpolation (non-causal). Bars: 95% cluster bootstrap. $\\times$ : nothing accepted, so selective risk is undefined. Each panel has its own scale; the two right panels are the DAQ-mask replay (post hoc)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24003v1/Fig03_risk_coverage_measured.svg",
+            "caption": "Fig. 3: Test risk–coverage on measured data, evaluated after the thresholds were fixed: selective risk ( | e | > 0.05 |e|>0.05 ) against coverage, with summaries ranked by each rule’s score. Markers as in Fig. 2 ; bars: 95% cluster bootstrap; large open markers: operating points set by the dev-calibrated thresholds; dotted: α = 0.10 \\alpha=0.10 . On KM3NeT, T and Kalman have no operating point because no threshold met α \\alpha on the dev records.",
+            "captionLatex": "Fig. 3: Test risk–coverage on measured data, evaluated after the thresholds were fixed: selective risk ( $|e|>0.05$ ) against coverage, with summaries ranked by each rule’s score. Markers as in Fig. 2 ; bars: 95% cluster bootstrap; large open markers: operating points set by the dev-calibrated thresholds; dotted: $\\alpha=0.10$ . On KM3NeT, T and Kalman have no operating point because no threshold met $\\alpha$ on the dev records."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24003v1/Fig04_error_severity_icecube.svg",
+            "caption": "Fig. 4: Mean absolute error of G G against G ref G_{\\text{ref}} versus requested loss fraction, for the four injected mechanisms. The value at zero loss is each estimator’s intrinsic bias. Markers: stars TAMCE, squares pairwise complete, up-triangles zero-fill, down-triangles hold-last, circles Kalman, diamonds offline interpolation; bars: 95% cluster bootstrap (IceCube events, KM3NeT DUs). Points are offset horizontally for legibility.",
+            "captionLatex": "Fig. 4: Mean absolute error of $G$ against $G_{\\text{ref}}$ versus requested loss fraction, for the four injected mechanisms. The value at zero loss is each estimator’s intrinsic bias. Markers: stars TAMCE, squares pairwise complete, up-triangles zero-fill, down-triangles hold-last, circles Kalman, diamonds offline interpolation; bars: 95% cluster bootstrap (IceCube events, KM3NeT DUs). Points are offset horizontally for legibility."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.24003v1/Fig01_measured_records.svg",
+        "thumbnailAlt": "Fig. 1: One measured test record per telescope with injected burst loss at requested fraction 0.3. Left: IceCube IC86 string (eight adjacent DOMs; 90th-percentile record by pulse count). Right: KM3NeT DOM 808477017 of event KM3-230213A (median test DOM). (a, d) One realisation: pulses (filled circle",
         "catchupDate": "2026-10-20"
       },
       {
         "absId": "2610.24015",
         "title": "Analysis of Binary O-type Star Systems Using Recurrent Neural Networks",
-        "summary": "This work presents an initial analysis of the estimation of effective temperature and surface gravity for simulated O-type binary systems using a recurrent neural network. The proposed system uses 34 equivalent-width measurements from the optical region of a stellar spectrum. Two methods were applied to observed IACOB spectra before normalization: the addition of a blackbody continuum and the addition of a second observed spectrum. The first method produces only small differences in the normalized line profiles and in the estimated physical parameters over 3700-7000~Å. In the second method, the secondary spectrum is added with contributions of 5, 10, 20, 30, 50, and 75 per cent, as defined relative to the original primary spectrum. The general comparison includes 192 simulated systems and 1152 modified spectra. For most of these spectra, the estimated effective temperature and surface gravity decrease as the contribution of the secondary component increases. Individual examples using HD14947, HD190429, HD48099, and HD206267 show that this behavior is not the same for every combination: some estimated effective temperatures fall below the estimates for both isolated spectra, and some surface gravity estimates increase. Comparisons with previously published values also depend on the physical parameter and reference considered. The results show that the proposed system is sensitive to the addition of a secondary spectrum, but do not establish a unique contribution for the secondary component of an observed binary.",
+        "summary": "We examine how adding a secondary contribution to the observed spectrum of an O-type star affects the effective temperature and surface gravity estimated by a recurrent neural network. The network uses equivalent widths measured for 34 optical lines. We modify observed IACOB spectra before normalization in two ways: by adding a blackbody continuum or by adding a second observed spectrum. Across the archived blackbody cases from 15,000 to 25,000~K, the largest within-star spreads in the estimates are 20~K and 0.001~dex. Relative to the original spectra, the largest absolute differences are 4,235~K and 0.333~dex. In the second method, we multiply the secondary spectrum by one of six factors corresponding to 5, 10, 20, 30, 50, and 75 per cent of its original flux before adding it to the primary spectrum. The population analysis covers 192 ordered pairs and 1,152 simulated binary spectra. Effective temperature and surface gravity estimates generally decrease as the secondary contribution increases. The individual comparisons involving HD14947, HD190429, HD48099, and HD206267 show exceptions: some effective temperature estimates fall below those of both isolated spectra, and some surface gravity estimates increase. Comparisons with previously published values depend on the physical parameter and reference used. The network is sensitive to the addition of a secondary spectrum, but these comparisons do not establish a unique secondary contribution for an observed binary.",
         "published": "2026-10-20T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.24015",
-        "htmlUrl": "https://arxiv.org/html/2610.24015v1",
+        "htmlUrl": "https://arxiv.org/html/2610.24015v2",
         "authors": [
           "Miguel Flores R.",
           "Luis J. Corral",
@@ -56,39 +81,41 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.24015v1/figures/iacob_hd14957_fits.png",
+            "url": "https://arxiv.org/html/2610.24015v2/figures/iacob_hd14957_fits_final.png",
             "caption": "(a) Stored and normalized IACOB flux for HD14947."
           },
           {
-            "url": "https://arxiv.org/html/2610.24015v1/figures/blackbody.png",
+            "url": "https://arxiv.org/html/2610.24015v2/figures/blackbody_25000K_uncropped.png",
             "caption": "(b) Blackbody continuum at 25,000 K."
           },
           {
-            "url": "https://arxiv.org/html/2610.24015v1/figures/bin_results1.png",
-            "caption": "(a) Effective temperature."
+            "url": "https://arxiv.org/html/2610.24015v2/figures/figure2_20000K_print.png",
+            "caption": "RNN estimates of effective temperature (top) and surface gravity (bottom) for the original observed spectra and after adding a 20,000 K blackbody continuum, compared with IACOB reference values. The RNN error bars are ± \\pm 4% of the estimated effective temperature and ± \\pm 3% of the estimated log ⁡ g \\log g , following the notebook convention. The IACOB bars show the catalog uncertainties. Markers are offset horizontally, and star identifiers are staggered.",
+            "captionLatex": "RNN estimates of effective temperature (top) and surface gravity (bottom) for the original observed spectra and after adding a 20,000 K blackbody continuum, compared with IACOB reference values. The RNN error bars are $\\pm$ 4% of the estimated effective temperature and $\\pm$ 3% of the estimated $\\log g$ , following the notebook convention. The IACOB bars show the catalog uncertainties. Markers are offset horizontally, and star identifiers are staggered."
           },
           {
-            "url": "https://arxiv.org/html/2610.24015v1/figures/bin_results_logg.png",
-            "caption": "(b) Surface gravity."
+            "url": "https://arxiv.org/html/2610.24015v2/figures/figure3_teff_hollow.png",
+            "caption": "(a) Estimated Effective Temperature."
           },
           {
-            "url": "https://arxiv.org/html/2610.24015v1/figures/binarias_estimacion_teff.png",
-            "caption": "(a) Effective temperature."
+            "url": "https://arxiv.org/html/2610.24015v2/figures/figure3_logg_hollow.png",
+            "caption": "(b) Estimated Surface Gravity."
           },
           {
-            "url": "https://arxiv.org/html/2610.24015v1/figures/binarias_estimacion_logg.png",
-            "caption": "(b) Surface gravity."
+            "url": "https://arxiv.org/html/2610.24015v2/figures/population_estimate_differences.png",
+            "caption": "Differences between RNN estimates for simulated binary spectra and isolated primary spectra, grouped by catalog effective-temperature contrast Δ ​ T cat \\Delta T_{\\rm cat} . Panels (a) and (b) show the median differences in estimated effective temperature and surface gravity at each secondary contribution; shading spans the 25th–75th percentiles across pairs. Panels (c) and (d) show the empirical cumulative distributions of Δ ​ T eff \\Delta T_{\\rm eff} at 5 and 75 per cent. At a given Δ ​ T eff \\Delta T_{\\rm eff} , the ordinate is the percentage of pairs with an equal or smaller difference. Dashed gray lines mark zero difference.",
+            "captionLatex": "Differences between RNN estimates for simulated binary spectra and isolated primary spectra, grouped by catalog effective-temperature contrast $\\Delta T_{\\rm cat}$ . Panels (a) and (b) show the median differences in estimated effective temperature and surface gravity at each secondary contribution; shading spans the 25th–75th percentiles across pairs. Panels (c) and (d) show the empirical cumulative distributions of $\\Delta T_{\\rm eff}$ at 5 and 75 per cent. At a given $\\Delta T_{\\rm eff}$ , the ordinate is the percentage of pairs with an equal or smaller difference. Dashed gray lines mark zero difference."
           },
           {
-            "url": "https://arxiv.org/html/2610.24015v1/figures/binarias_estimacion_teff_diff.png",
-            "caption": "(a) Difference in estimated effective temperature."
+            "url": "https://arxiv.org/html/2610.24015v2/figures/population_estimate_distributions.png",
+            "caption": "Distributions of the differences in estimated effective temperature (a–c) and surface gravity (d–f) at the six tested secondary contributions, shown at equal horizontal intervals. The columns show all 192 pairs and the groups with catalog effective-temperature contrasts at or below and above 1,500 K. Dots mark medians, thick intervals span the 25th–75th percentiles, and thin intervals span the 10th–90th percentiles across pairs. The vertical scale is common within each row. Dashed lines mark zero difference."
           },
           {
-            "url": "https://arxiv.org/html/2610.24015v1/figures/binarias_estimacion_logg_diff.png",
-            "caption": "(b) Difference in estimated surface gravity."
+            "url": "https://arxiv.org/html/2610.24015v2/figures/HD14947_HD30614_comparison_final.png",
+            "caption": "Estimated effective temperature and surface gravity for combinations of HD14947 and HD30614, with each star considered in turn as the primary. Panels (a,c) compare the estimates for the isolated observed spectra with the IACOB reference values ( Holgado et al., 2018 ) . Panels (b,d) show the estimates after adding 5, 10, 20, 30, 50, and 75 per cent of the secondary spectrum. The primary spectrum is included at its full original flux in both orders of addition."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.24015v1/figures/iacob_hd14957_fits.png",
+        "thumbnailUrl": "https://arxiv.org/html/2610.24015v2/figures/iacob_hd14957_fits_final.png",
         "thumbnailAlt": "(a) Stored and normalized IACOB flux for HD14947.",
         "catchupDate": "2026-10-20"
       },
@@ -225,6 +252,10 @@
             "caption": "Zenith atmospheric transmission from the am code [ 37 ] using MERRA-2 weather profiles [ 22 ] . Top panel: ALMA from 0 to 1000 GHz for its annual median water vapor content (1.0 mm); the dotted line marks 230 GHz, the reference frequency for frequency phase transfer (Section II.3 ). Bottom panel: zoom-ins of the 345, 460, and 690 GHz bands, comparing ALMA with a stratospheric balloon at a 38 km float altitude above Wanaka, averaged over March to May (MAM). The Kiruna transmission, averaged over June to August (JJA), differs only in narrow line cores (Section II.1 ). The shaded regions indicate the bandpasses assumed in our simulations (16 GHz at 345 GHz, 32 GHz at 460 and 690 GHz). Within them the balloon transmission is essentially unity, while the median ALMA transmission is 0.85, 0.24, and 0.31, respectively. The 460 GHz band contains the 448 GHz water line, and the ALMA transmission at the band center is 0.47."
           },
           {
+            "url": "https://arxiv.org/html/2610.24396v1/fig_trajectory_globe_north.svg",
+            "caption": "Recorded balloon trajectories used in this paper: Kiruna (left, 3.6 d, orange; the M87 ∗ single-baseline trajectory, from the 2024 TRANSAT flight, with data provided by CNES and the CSA) and Wanaka (right, 39 d, blue; the SuperBIT flight, A. S. Gill et al. 23 ). Stars mark launches, dots flight days, and the small filled arrowhead in each trajectory color marks the drift direction. Filled triangles are the 460 GHz stations and open triangles the other ngEHT 345 GHz stations. The two-balloon campaigns of both sources assume the same Wanaka trajectory with the launches staggered by 16 d (Section III.2 )."
+          },
+          {
             "url": "https://arxiv.org/html/2610.24396v1/fig_models_gallery.png",
             "caption": "Input intensity models used in this work, taken from Appendix F of D. W. Pesce et al. [39] . Left panels: Input models for M87 ∗ simulations at 460 and 690 GHz. Note that we assume that the intensity distribution does not vary with frequency for these bands. Right panels: Input intensity maps for Sgr A ∗ at 460 and 690 GHz. The input intensity distributions are the same for both bands, but both models include frequency-dependent scattering. All panels use a square-root color scale over a 100 μ ​ as \\,\\mu\\mathrm{as} field. Total input model fluxes are 0.600 Jy for M87 ∗ and 2.5 Jy for Sgr A ∗ . These input models are used to generate the forecasting simulations described in Section III .",
             "captionLatex": "Input intensity models used in this work, taken from Appendix F of D. W. Pesce et al. [39] . Left panels: Input models for M87 ∗ simulations at 460 and 690 GHz. Note that we assume that the intensity distribution does not vary with frequency for these bands. Right panels: Input intensity maps for Sgr A ∗ at 460 and 690 GHz. The input intensity distributions are the same for both bands, but both models include frequency-dependent scattering. All panels use a square-root color scale over a 100 $\\,\\mu\\mathrm{as}$ field. Total input model fluxes are 0.600 Jy for M87 ∗ and 2.5 Jy for Sgr A ∗ . These input models are used to generate the forecasting simulations described in Section III ."
@@ -235,9 +266,24 @@
             "captionLatex": "$(u,v)$ coverage of the ten-day two-balloon campaigns, from left: M87 ∗ at 345 and 460 GHz, then Sgr A ∗ at 345 and 460 GHz, each with two staggered Wanaka launches, on the ngEHT array at 345 GHz and on ALMA, APEX, JCMT, and GLTS at 460 GHz. Gray points are ground–ground baselines, blue and orange points the baselines to the first and second balloon. Faint points are every scheduled scan; solid points pass the detection rule of Section III.1 on 300 s phase-transferred scans. Dashed circle: polarimetric transition (15 and 12 $\\mathrm{G}\\lambda$ ; D. C. M. Palumbo et al. 38 ); dotted circle: Stokes-I transition scale (about 20 $\\mathrm{G}\\lambda$ ; M. D. Johnson et al. 29 )."
           },
           {
+            "url": "https://arxiv.org/html/2610.24396v1/fig_sb_feasibility.svg",
+            "caption": "Thermal noise level on the ALMA–submm-BVEX baseline against the time–bandwidth product in April weather, for M87 ∗ (top) and Sgr A ∗ (bottom) at 230, 345, 460, and 690 GHz. The purple line is the thermal noise for the fiducial 2.5 m submm-BVEX dish and the green line for a 6 m dish; the green band is the visibility amplitude divided by 3 over the 16th–84th percentile of the track amplitude, so a dish line below the band meets the 3 ​ σ 3\\sigma criterion for those integrations. Gold stars are the simulated 2.5 m noise at 3 and 20 s at the recorded bandwidth of each band, with bars spanning the 16–84% range of the weather draws. Table 3 lists the Sgr A ∗ 460 GHz integration time requirements from this analysis.",
+            "captionLatex": "Thermal noise level on the ALMA–submm-BVEX baseline against the time–bandwidth product in April weather, for M87 ∗ (top) and Sgr A ∗ (bottom) at 230, 345, 460, and 690 GHz. The purple line is the thermal noise for the fiducial 2.5 m submm-BVEX dish and the green line for a 6 m dish; the green band is the visibility amplitude divided by 3 over the 16th–84th percentile of the track amplitude, so a dish line below the band meets the $3\\sigma$ criterion for those integrations. Gold stars are the simulated 2.5 m noise at 3 and 20 s at the recorded bandwidth of each band, with bars spanning the 16–84% range of the weather draws. Table 3 lists the Sgr A ∗ 460 GHz integration time requirements from this analysis."
+          },
+          {
             "url": "https://arxiv.org/html/2610.24396v1/fig_fpt_radplot.png",
             "caption": "Visibility amplitude versus baseline length for the full arrays, assuming that frequency phase transfer can be used to obtain 300 s scans from 5 s (ground–balloon) or 10 s (ground–ground) fringe solutions on a 230 GHz reference, over a ten-day campaign, for M87 ∗ (top) and Sgr A ∗ (bottom), each with two staggered Wanaka launches, at 345, 460, and 690 GHz. Dark points pass the 3 σ \\sigma detection rule of Section III.1 on balloon baselines (blue) and ground–ground baselines (black). Gray points fail one or both of the detection rule conditions. Solid and dashed black curves are the v v - and u u -axis cuts through the model. Each panel gives the percentage of the scheduled scans that are detected and the percentage detected on balloon baselines. Dashed and dotted vertical lines indicate the polarimetric transition [ 38 ] and the Stokes-I transition scale [ 29 ] , respectively.",
             "captionLatex": "Visibility amplitude versus baseline length for the full arrays, assuming that frequency phase transfer can be used to obtain 300 s scans from 5 s (ground–balloon) or 10 s (ground–ground) fringe solutions on a 230 GHz reference, over a ten-day campaign, for M87 ∗ (top) and Sgr A ∗ (bottom), each with two staggered Wanaka launches, at 345, 460, and 690 GHz. Dark points pass the 3 $\\sigma$ detection rule of Section III.1 on balloon baselines (blue) and ground–ground baselines (black). Gray points fail one or both of the detection rule conditions. Solid and dashed black curves are the $v$ - and $u$ -axis cuts through the model. Each panel gives the percentage of the scheduled scans that are detected and the percentage detected on balloon baselines. Dashed and dotted vertical lines indicate the polarimetric transition [ 38 ] and the Stokes-I transition scale [ 29 ] , respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24396v1/fig_fisher_forecast.svg",
+            "caption": "Fisher forecast for M87 ∗ (left) and Sgr A ∗ (right): σ ⁡ ( d 1 ) \\sigma(d_{1}) (top) and σ ⁡ ( w 1 ) \\sigma(w_{1}) (bottom, dashed line at the true w 1 w_{1} ) at 345 GHz (blue) and 460 GHz (orange) for the ground array alone, with one balloon, and with two balloons, with F 0 F_{0} fixed and per-scan gains (10% amplitude, flat phase) marginalized at the truth of Table 4 . The balloons are one Wanaka flight and two staggered Wanaka launches for both sources. Hollow markers show the Sgr A ∗ 460 GHz ground array, whose Fisher matrix is ill-conditioned (Section IV.2 ).",
+            "captionLatex": "Fisher forecast for M87 ∗ (left) and Sgr A ∗ (right): $\\sigma(d_{1})$ (top) and $\\sigma(w_{1})$ (bottom, dashed line at the true $w_{1}$ ) at 345 GHz (blue) and 460 GHz (orange) for the ground array alone, with one balloon, and with two balloons, with $F_{0}$ fixed and per-scan gains (10% amplitude, flat phase) marginalized at the truth of Table 4 . The balloons are one Wanaka flight and two staggered Wanaka launches for both sources. Hollow markers show the Sgr A ∗ 460 GHz ground array, whose Fisher matrix is ill-conditioned (Section IV.2 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24396v1/fig_pol_treq_merged.svg",
+            "caption": "Integration time required to reach the linear-polarization (LP) thresholds of D. C. M. Palumbo et al. [38] , 2 mJy for M87 ∗ (circles) and 10 mJy for Sgr A ∗ (triangles), versus baseline length at 460 GHz (orange) and 690 GHz (dark red). Each point uses only the calibratable ALMA–submm-BVEX scans beyond the polarimetric transition, from the 3.6 days of the recorded Kiruna flight for M87 ∗ and from both balloons of the ten-day two-balloon Wanaka campaign for Sgr A ∗ . Markers sit at the median baseline length of those scans, and whiskers span their 16–84% range. Dashed vertical lines are the polarimetric transitions at 15 (M87 ∗ ) and 12 G ​ λ \\mathrm{G}\\lambda (Sgr A ∗ ); the horizontal lines are the 5 s OCXO coherence time assumed for ground–balloon baselines and the assumed length of a phase-transferred scan (300 s).",
+            "captionLatex": "Integration time required to reach the linear-polarization (LP) thresholds of D. C. M. Palumbo et al. [38] , 2 mJy for M87 ∗ (circles) and 10 mJy for Sgr A ∗ (triangles), versus baseline length at 460 GHz (orange) and 690 GHz (dark red). Each point uses only the calibratable ALMA–submm-BVEX scans beyond the polarimetric transition, from the 3.6 days of the recorded Kiruna flight for M87 ∗ and from both balloons of the ten-day two-balloon Wanaka campaign for Sgr A ∗ . Markers sit at the median baseline length of those scans, and whiskers span their 16–84% range. Dashed vertical lines are the polarimetric transitions at 15 (M87 ∗ ) and 12 $\\mathrm{G}\\lambda$ (Sgr A ∗ ); the horizontal lines are the 5 s OCXO coherence time assumed for ground–balloon baselines and the assumed length of a phase-transferred scan (300 s)."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.24396v1/fig_atm_transmission.png",
@@ -322,6 +368,11 @@
             "caption": ": Comparison between a conventional optical grating spectrograph (left) and arrayed waveguide grating (right), reprinted with permission from [ [ 7 ] ]."
           },
           {
+            "url": "https://arxiv.org/html/2610.24699v1/sim_figure.svg",
+            "caption": ": Simulation domain for the fiber-to-chip transition, shown in the propagation–transverse plane for shape optimization. From left to right, the domain consists of a 25 ​ μ ​ m 25~\\mu\\mathrm{m} section of SMF-28e+ fiber, a 100 ​ μ ​ m 100~\\mu\\mathrm{m} inverse-design region, and a 25 ​ μ ​ m 25~\\mu\\mathrm{m} section of uniform output waveguide. The ModeSource (green) excites the forward-propagating fundamental fiber mode, while the ModeMonitor (orange) measures the forward-propagating fundamental waveguide mode at the output. For topology optimization, the inverse-design region is instead represented by a rectangular pixel grid.",
+            "captionLatex": ": Simulation domain for the fiber-to-chip transition, shown in the propagation–transverse plane for shape optimization. From left to right, the domain consists of a $25~\\mu\\mathrm{m}$ section of SMF-28e+ fiber, a $100~\\mu\\mathrm{m}$ inverse-design region, and a $25~\\mu\\mathrm{m}$ section of uniform output waveguide. The ModeSource (green) excites the forward-propagating fundamental fiber mode, while the ModeMonitor (orange) measures the forward-propagating fundamental waveguide mode at the output. For topology optimization, the inverse-design region is instead represented by a rectangular pixel grid."
+          },
+          {
             "url": "https://arxiv.org/html/2610.24699v1/figures/taper_broadband_short_step1.png",
             "caption": "(a) Initial"
           },
@@ -344,10 +395,6 @@
           {
             "url": "https://arxiv.org/html/2610.24699v1/figures/pixel_test_step1.png",
             "caption": "(a) Initial"
-          },
-          {
-            "url": "https://arxiv.org/html/2610.24699v1/figures/pixel_test_step2.png",
-            "caption": "(b) Intermediate"
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.24699v1/AWG_similarity_conventional-eps-converted-to.png",
@@ -496,7 +543,7 @@
         "published": "2026-10-20T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.25117",
-        "htmlUrl": "https://arxiv.org/html/2610.25117v1",
+        "htmlUrl": "https://arxiv.org/html/2610.25117v3",
         "authors": [
           "Itamar Giron",
           "Menahem Krief",
@@ -508,46 +555,110 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.25117v1/shestakov_figure1_compton_mfp.png",
-            "caption": "(a) Compton mean free path"
+            "url": "https://arxiv.org/html/2610.25117v3/compton_scattering_schematic.svg",
+            "caption": "Schematic of Compton scattering. An incident photon with energy ℰ \\mathcal{E} and direction Ω → \\vec{\\Omega} scatters off a free electron moving with velocity u → e \\vec{u}_{e} , producing a scattered photon with energy ℰ ′ \\mathcal{E}^{\\prime} and direction Ω → ′ \\vec{\\Omega}^{\\prime} . The scattering angle θ \\theta is the angle between the incident and scattered photon directions.",
+            "captionLatex": "Schematic of Compton scattering. An incident photon with energy $\\mathcal{E}$ and direction $\\vec{\\Omega}$ scatters off a free electron moving with velocity $\\vec{u}_{e}$ , producing a scattered photon with energy $\\mathcal{E}^{\\prime}$ and direction $\\vec{\\Omega}^{\\prime}$ . The scattering angle $\\theta$ is the angle between the incident and scattered photon directions."
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v1/shestakov_figure2_transport_mfp.png",
-            "caption": "(b) Transport mean free path"
+            "url": "https://arxiv.org/html/2610.25117v3/kernel_energy_profile.svg",
+            "caption": "Energy profile of the Compton scattering kernel 𝒦 \\mathcal{K} at k B ​ T = 10 k_{\\rm B}T=10 keV and fixed scattering angle ξ = 0 \\xi=0 for three incident photon energies.",
+            "captionLatex": "Energy profile of the Compton scattering kernel $\\mathcal{K}$ at $k_{\\rm B}T=10$ keV and fixed scattering angle $\\xi=0$ for three incident photon energies."
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v1/sigma_matrix_T1keV.png",
-            "caption": "(a) k B ​ T = 1 ​ keV k_{\\rm B}T=1~\\mathrm{keV}",
-            "captionLatex": "(a) $k_{\\rm B}T=1~\\mathrm{keV}$"
+            "url": "https://arxiv.org/html/2610.25117v3/kernel_angle_profile.svg",
+            "caption": "Angular profile of the Compton scattering kernel 𝒦 \\mathcal{K} at k B ​ T = 10 k_{\\rm B}T=10 keV and fixed ℰ = 10 \\mathcal{E}=10 keV for four outgoing-to-incoming energy ratios.",
+            "captionLatex": "Angular profile of the Compton scattering kernel $\\mathcal{K}$ at $k_{\\rm B}T=10$ keV and fixed $\\mathcal{E}=10$ keV for four outgoing-to-incoming energy ratios."
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v1/sigma_matrix_T10keV.png",
-            "caption": "(b) k B ​ T = 10 ​ keV k_{\\rm B}T=10~\\mathrm{keV}",
-            "captionLatex": "(b) $k_{\\rm B}T=10~\\mathrm{keV}$"
+            "url": "https://arxiv.org/html/2610.25117v3/kernel_energy_profile_deriv.svg",
+            "caption": "Energy profile of the temperature derivative ∂ 𝒦 / ∂ T \\partial\\mathcal{K}/\\partial T of the Compton kernel at k B ​ T = 10 k_{\\rm B}T=10 keV and fixed scattering angle ξ = 0 \\xi=0 for three incident photon energies.",
+            "captionLatex": "Energy profile of the temperature derivative $\\partial\\mathcal{K}/\\partial T$ of the Compton kernel at $k_{\\rm B}T=10$ keV and fixed scattering angle $\\xi=0$ for three incident photon energies."
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v1/sigma_matrix_T50keV.png",
-            "caption": "(c) k B ​ T = 50 ​ keV k_{\\rm B}T=50~\\mathrm{keV}",
-            "captionLatex": "(c) $k_{\\rm B}T=50~\\mathrm{keV}$"
+            "url": "https://arxiv.org/html/2610.25117v3/kernel_angle_profile_deriv.svg",
+            "caption": "Angular profile of the temperature derivative ∂ 𝒦 / ∂ T \\partial\\mathcal{K}/\\partial T of the Compton kernel at k B ​ T = 10 k_{\\rm B}T=10 keV and fixed ℰ = 10 \\mathcal{E}=10 keV for four outgoing-to-incoming energy ratios.",
+            "captionLatex": "Angular profile of the temperature derivative $\\partial\\mathcal{K}/\\partial T$ of the Compton kernel at $k_{\\rm B}T=10$ keV and fixed $\\mathcal{E}=10$ keV for four outgoing-to-incoming energy ratios."
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v1/sigma_matrix_T100keV.png",
-            "caption": "(d) k B ​ T = 100 ​ keV k_{\\rm B}T=100~\\mathrm{keV}",
-            "captionLatex": "(d) $k_{\\rm B}T=100~\\mathrm{keV}$"
+            "url": "https://arxiv.org/html/2610.25117v3/series_terms_vs_tau_alpha.svg",
+            "caption": "Number of series terms required as a function of τ ​ α max \\tau\\alpha_{\\max} at a relative tolerance ϵ rel = 10 − 8 \\epsilon_{\\rm rel}=10^{-8} for the power series ( A8 ) (blue) and the asymptotic series ( B12 ) (red). Each line style corresponds to a different representative configuration. The vertical dashed line marks the dispatch threshold τ ​ α max = 0.035 \\tau\\alpha_{\\max}=0.035 .",
+            "captionLatex": "Number of series terms required as a function of $\\tau\\alpha_{\\max}$ at a relative tolerance $\\epsilon_{\\rm rel}=10^{-8}$ for the power series ( A8 ) (blue) and the asymptotic series ( B12 ) (red). Each line style corresponds to a different representative configuration. The vertical dashed line marks the dispatch threshold $\\tau\\alpha_{\\max}=0.035$ ."
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v1/dsigma_dT_matrix_T1keV.png",
-            "caption": "(a) k B ​ T = 1 ​ keV k_{\\rm B}T=1~\\mathrm{keV}",
-            "captionLatex": "(a) $k_{\\rm B}T=1~\\mathrm{keV}$"
+            "url": "https://arxiv.org/html/2610.25117v3/case_02.svg",
+            "caption": "(a) ℰ ′ / ℰ = 0.95 \\mathcal{E}^{\\prime}/\\mathcal{E}=0.95 , k B ​ T = 0.01 k_{\\rm B}T=0.01 keV",
+            "captionLatex": "(a) $\\mathcal{E}^{\\prime}/\\mathcal{E}=0.95$ , $k_{\\rm B}T=0.01$ keV"
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v1/dsigma_dT_matrix_T10keV.png",
-            "caption": "(b) k B ​ T = 10 ​ keV k_{\\rm B}T=10~\\mathrm{keV}",
-            "captionLatex": "(b) $k_{\\rm B}T=10~\\mathrm{keV}$"
+            "url": "https://arxiv.org/html/2610.25117v3/case_03.svg",
+            "caption": "(b) ℰ ′ / ℰ = 1.05 \\mathcal{E}^{\\prime}/\\mathcal{E}=1.05 , k B ​ T = 1.0 k_{\\rm B}T=1.0 keV",
+            "captionLatex": "(b) $\\mathcal{E}^{\\prime}/\\mathcal{E}=1.05$ , $k_{\\rm B}T=1.0$ keV"
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.25117v1/shestakov_figure1_compton_mfp.png",
-        "thumbnailAlt": "(a) Compton mean free path",
+        "thumbnailUrl": "https://arxiv.org/html/2610.25117v3/compton_scattering_schematic.svg",
+        "thumbnailAlt": "Schematic of Compton scattering. An incident photon with energy ℰ \\mathcal{E} and direction Ω → \\vec{\\Omega} scatters off a free electron moving with velocity u → e \\vec{u}_{e} , producing a scattered photon with energy ℰ ′ \\mathcal{E}^{\\prime} and direction Ω → ′ \\vec{\\Omega}^{\\prime} . The scatter",
+        "catchupDate": "2026-10-20"
+      },
+      {
+        "absId": "2610.25174",
+        "title": "Multigroup Implicit Monte Carlo Radiation Hydrodynamics on Moving Voronoi Meshes with STORM and RICH",
+        "summary": "We present and validate an Implicit Monte Carlo (IMC) radiation-transport solver in the open-source, mesh-agnostic storm library, coupled to the moving-mesh hydrodynamics code rich in three-dimensional Voronoi tessellations. The solver is multigroup, or continuous in frequency, throughout; it transforms photon packets exactly between the comoving and laboratory frames, books every exchange with the material as a laboratory four-momentum so that the IMC path conserves energy to roundoff, formulates the Fleck factor in the fluid's proper time, and accelerates optically thick cells with multigroup Discrete Diffusion Monte Carlo (DDMC) behind an emissivity-preserving interface. We tested the solver on a broad suite of benchmark problems, and it performed well on all of them. The solver is built on the MPI-parallel Monte Carlo framework of storm, which scales to 13,440 cores.",
+        "published": "2026-10-20T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2610.25174",
+        "htmlUrl": "https://arxiv.org/html/2610.25174v1",
+        "authors": [
+          "Maor Mizrachi",
+          "Barak Raveh",
+          "Elad Steinberg"
+        ],
+        "categories": [
+          "astro-ph.IM"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.25174v1/hohlraum_results.svg",
+            "caption": "Material temperature in the cylindrical hohlraum at t = 10 t=10 ns from the 2,450,000 2{,}450{,}000 -cell storm IMC run on 512 512 MPI ranks. The blue solid curve shows the arithmetic mean over cells with | r − 0.05 ​ cm | < 0.03 |r-0.05\\,\\mathrm{cm}|<0.03 cm in 200 200 uniform axial bins. The orange dashed curve is the digitized DIMC result of E. Steinberg & S. I. Heizler [91] , Figure 5(e), at r = 0.05 r=0.05 cm and t = 10 t=10 ns. Shaded bands mark the absorbing-material regions: left wall, capsule, and right end-cap. The left boundary is driven by a 1 1 keV blackbody source.",
+            "captionLatex": "Material temperature in the cylindrical hohlraum at $t=10$ ns from the $2{,}450{,}000$ -cell storm IMC run on $512$ MPI ranks. The blue solid curve shows the arithmetic mean over cells with $|r-0.05\\,\\mathrm{cm}| E. Steinberg & S. I. Heizler [91] , Figure 5(e), at $r=0.05$ cm and $t=10$ ns. Shaded bands mark the absorbing-material regions: left wall, capsule, and right end-cap. The left boundary is driven by a $1$ keV blackbody source."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.25174v1/mach2_lagrangian_comparison.svg",
+            "caption": "Mach 2 radiative shock at t ≃ 5 t\\simeq 5 ns, plotted against the distance x s − x x_{s}-x behind the shock position x s x_{s} (upstream at negative distance): material temperature, radiation temperature, density, and x x -velocity. The velocity is that of the upstream-rest frame of the run, with its sign reversed to match the reversed axis. The black curves show the Lowrie–Edwards semi-analytic solution [ 51 ] ; orange dashed and blue solid curves show storm IMC on Eulerian and Quasi Lagrangian meshes, respectively. Both runs start with 1024 1024 cells and use 25 25 new photon packets per cell per step, with comb population control at a floor of N min = 100 N_{\\min}=100 packets per cell and a budget factor ϕ comb = 10 \\phi_{\\mathrm{comb}}=10 (Eq. 51 ). Boundary refinement increases the Quasi Lagrangian mesh to 1228 1228 cells at the final time. The inset in panel (a) resolves the Zel’dovich spike: the Quasi Lagrangian run reaches 0.2649 0.2649 keV and the Eulerian run 0.2611 0.2611 keV, compared with the analytic peak of 0.2688 0.2688 keV. Relative to the 0.2530 0.2530 keV downstream plateau, these correspond to 75 % 75\\% and 51 % 51\\% of the analytic spike amplitude.",
+            "captionLatex": "Mach 2 radiative shock at $t\\simeq 5$ ns, plotted against the distance $x_{s}-x$ behind the shock position $x_{s}$ (upstream at negative distance): material temperature, radiation temperature, density, and $x$ -velocity. The velocity is that of the upstream-rest frame of the run, with its sign reversed to match the reversed axis. The black curves show the Lowrie–Edwards semi-analytic solution [ 51 ] ; orange dashed and blue solid curves show storm IMC on Eulerian and Quasi Lagrangian meshes, respectively. Both runs start with $1024$ cells and use $25$ new photon packets per cell per step, with comb population control at a floor of $N_{\\min}=100$ packets per cell and a budget factor $\\phi_{\\mathrm{comb}}=10$ (Eq. 51 ). Boundary refinement increases the Quasi Lagrangian mesh to $1228$ cells at the final time. The inset in panel (a) resolves the Zel’dovich spike: the Quasi Lagrangian run reaches $0.2649$ keV and the Eulerian run $0.2611$ keV, compared with the analytic peak of $0.2688$ keV. Relative to the $0.2530$ keV downstream plateau, these correspond to $75\\%$ and $51\\%$ of the analytic spike amplitude."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.25174v1/mach45_comparison.svg",
+            "caption": "Mach 45 radiative shock at t = 0.80 t=0.80 µs, compared with the Lowrie–Edwards semi-analytic solution [ 51 ] for this benchmark’s opacity law, as used by E. Steinberg & S. I. Heizler [91] in their Figure 9(b). Material temperature, radiation temperature, density, and x x -velocity all lie on the analytic curve across the full radiation precursor, which extends roughly 250 250 cm ahead of the embedded shock, and through the strongly radiation-dominated post-shock plateau. The self-similar solution is translation-invariant in x x , and the storm profile (solid) is plotted shifted by the best-fit offset A = + 0.06 A=+0.06 cm onto the unshifted analytic solution (dashed), less than half a cell ( Δ ​ x = 0.125 \\Delta x=0.125 cm), i.e. within the resolution with which the captured shock can be located.",
+            "captionLatex": "Mach 45 radiative shock at $t=0.80$ µs, compared with the Lowrie–Edwards semi-analytic solution [ 51 ] for this benchmark’s opacity law, as used by E. Steinberg & S. I. Heizler [91] in their Figure 9(b). Material temperature, radiation temperature, density, and $x$ -velocity all lie on the analytic curve across the full radiation precursor, which extends roughly $250$ cm ahead of the embedded shock, and through the strongly radiation-dominated post-shock plateau. The self-similar solution is translation-invariant in $x$ , and the storm profile (solid) is plotted shifted by the best-fit offset $A=+0.06$ cm onto the unshifted analytic solution (dashed), less than half a cell ( $\\Delta x=0.125$ cm), i.e. within the resolution with which the captured shock can be located."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.25174v1/rmtv_comparison.svg",
+            "caption": "RMTV radiative shock at t end t_{\\mathrm{end}} , Lagrangian mesh, the headline configuration of this benchmark: (a) density, (b) temperature, and (c) radial velocity profiles at n = 96 n=96 (blue) against the cell-averaged analytic reference (black). Convergence with resolution and the Eulerian-mesh comparison, which is systematically worse at every resolution, are summarized in Table 3 and discussed in Section VII.5 .",
+            "captionLatex": "RMTV radiative shock at $t_{\\mathrm{end}}$ , Lagrangian mesh, the headline configuration of this benchmark: (a) density, (b) temperature, and (c) radial velocity profiles at $n=96$ (blue) against the cell-averaged analytic reference (black). Convergence with resolution and the Eulerian-mesh comparison, which is systematically worse at every resolution, are summarized in Table 3 and discussed in Section VII.5 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.25174v1/densmore2012_imc_ddmc_comparison.svg",
+            "caption": "Material temperature at t = 1 t=1 ns for the Densmore heterogeneous step-opacity problem with standard IMC (solid) and with DDMC acceleration (dashed), compared with the digitized Monte Carlo reference curve from Figure 4 of J. D. Densmore et al. [14] (squares). The opacity jumps by two orders of magnitude at x = 2 x=2 cm, producing the secondary heating bump just past the interface; the RMS temperature differences from the reference over the full profile are 0.032 0.032 keV for both runs.",
+            "captionLatex": "Material temperature at $t=1$ ns for the Densmore heterogeneous step-opacity problem with standard IMC (solid) and with DDMC acceleration (dashed), compared with the digitized Monte Carlo reference curve from Figure 4 of J. D. Densmore et al. [14] (squares). The opacity jumps by two orders of magnitude at $x=2$ cm, producing the secondary heating bump just past the interface; the RMS temperature differences from the reference over the full profile are $0.032$ keV for both runs."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.25174v1/olson_profiles.png",
+            "caption": "Diagonal profiles for the Olson two-dimensional problem at c ​ t = 2 ct=2 , 2.5 2.5 , and 3 3 cm, plotted against r = x 2 + y 2 r=\\sqrt{x^{2}+y^{2}} . Left: material temperature as log 10 ⁡ ( T / keV ) 4 \\log_{10}(T/\\mathrm{keV})^{4} , with the storm continuous-frequency IMC result (solid), the published P N P_{N} markers of G. L. Olson [71] (open circles), and the published IMC curves of E. Steinberg & S. I. Heizler [92] (dashed). Right: scaled radiation energy density log 10 ⁡ [ E rad / ( a R ​ T 1 ​ k ​ e ​ V 4 ) ] \\log_{10}[E_{\\mathrm{rad}}/(a_{R}T_{\\mathrm{1keV}}^{4})] , where E rad E_{\\mathrm{rad}} is radiation energy density and T 1 ​ k ​ e ​ V = ( 1 ​ keV ) / k B T_{\\mathrm{1keV}}=(1~\\mathrm{keV})/k_{B} is the fixed reference temperature. The discontinuity at r = 0.5 ≈ 0.707 r=\\sqrt{0.5}\\approx 0.707 cm is where the diagonal enters the first aluminum block; the solver captures the jump without smearing it across cells because the material interfaces coincide with mesh faces.",
+            "captionLatex": "Diagonal profiles for the Olson two-dimensional problem at $ct=2$ , $2.5$ , and $3$ cm, plotted against $r=\\sqrt{x^{2}+y^{2}}$ . Left: material temperature as $\\log_{10}(T/\\mathrm{keV})^{4}$ , with the storm continuous-frequency IMC result (solid), the published $P_{N}$ markers of G. L. Olson [71] (open circles), and the published IMC curves of E. Steinberg & S. I. Heizler [92] (dashed). Right: scaled radiation energy density $\\log_{10}[E_{\\mathrm{rad}}/(a_{R}T_{\\mathrm{1keV}}^{4})]$ , where $E_{\\mathrm{rad}}$ is radiation energy density and $T_{\\mathrm{1keV}}=(1~\\mathrm{keV})/k_{B}$ is the fixed reference temperature. The discontinuity at $r=\\sqrt{0.5}\\approx 0.707$ cm is where the diagonal enters the first aluminum block; the solver captures the jump without smearing it across cells because the material interfaces coincide with mesh faces."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.25174v1/olson_radiation_map.png",
+            "caption": "Scaled radiation energy density over the full domain at c ​ t = 3 ct=3 cm on the 380 × 380 380\\times 380 mesh. White outlines mark the three aluminum blocks. The field spans six decades: radiation streams outward from the source at the origin, is strongly attenuated inside the blocks, and reaches the region beyond them mainly through the foam channels between and around them, producing the shadowed structure behind each block.",
+            "captionLatex": "Scaled radiation energy density over the full domain at $ct=3$ cm on the $380\\times 380$ mesh. White outlines mark the three aluminum blocks. The field spans six decades: radiation streams outward from the source at the origin, is strongly attenuated inside the blocks, and reaches the region beyond them mainly through the foam channels between and around them, producing the shadowed structure behind each block."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.25174v1/crooked_pipe_probes.svg",
+            "caption": "Crooked pipe: material temperature at the five reference probes of E. Steinberg & S. I. Heizler [91] , Fig. 8(a), against the N. A. Gentile [20] reference solution (pale). P1 sits just inside the inlet, P2 at the end of the first straight segment, P3 in the elbow bypass above the plug, P4 behind the plug and P5 near the exit; positions are given along the pipe axis x x . The storm curves are ring averages over the transparent cells within 0.1 0.1 cm of each probe. Deviations below ∼ 0.01 \\sim 0.01 keV are at the level of the digitization uncertainty of the reference curves.",
+            "captionLatex": "Crooked pipe: material temperature at the five reference probes of E. Steinberg & S. I. Heizler [91] , Fig. 8(a), against the N. A. Gentile [20] reference solution (pale). P1 sits just inside the inlet, P2 at the end of the first straight segment, P3 in the elbow bypass above the plug, P4 behind the plug and P5 near the exit; positions are given along the pipe axis $x$ . The storm curves are ring averages over the transparent cells within $0.1$ cm of each probe. Deviations below $\\sim 0.01$ keV are at the level of the digitization uncertainty of the reference curves."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.25174v1/hohlraum_results.svg",
+        "thumbnailAlt": "Material temperature in the cylindrical hohlraum at t = 10 t=10 ns from the 2,450,000 2{,}450{,}000 -cell storm IMC run on 512 512 MPI ranks. The blue solid curve shows the arithmetic mean over cells with | r − 0.05 ​ cm | < 0.03 |r-0.05\\,\\mathrm{cm}|<0.03 cm in 200 200 uniform axial bins. The orang",
         "catchupDate": "2026-10-20"
       },
       {
@@ -706,14 +817,33 @@
             "captionLatex": "Self-organizing maps (SOMs) trained using the Roman-like deep-field (top row) and wide-field (bottom row) photometry. The deep SOM has 64×64 cells ( $c$ ) and the wide SOM has 32×32 cells ( $\\hat{c}$ ). The SOM cells are colored by the mean spectroscopic redshift (spec- $z$ ; leftmost column), the normalized standard deviation of spec- $z$ (second column), the number of spec- $z$ galaxies (third column), and the number of deep-field (top-right) or wide-field (bottom-right) galaxies. For each row, the white cells in the leftmost panel (or similarly in the middle two panels) are what we refer to as “no-spec cells”, i.e., SOM cells with no spec- $z$ galaxies assigned to them. These no-spec deep- and wide-SOM cells contain 26.6% and 7.2% of the deep- and wide-field galaxies, respectively."
           },
           {
+            "url": "https://arxiv.org/html/2610.24066v1/z_distributions.svg",
+            "caption": "Redshift distributions of the COSMOS-matched spec- z z (blue) and full Cardinal wide-field photometric sample (yellow). Green and red lines represent redshift distributions of the deep-field galaxies in no-spec deep-SOM cells and wide-field galaxies in no-spec wide-SOM cells, respectively. Relative to the full photometric sample, spectroscopic selection skews the spec- z z reference sample toward low-redshift galaxies, whereas galaxies in no-spec SOM cells preferentially lie at higher redshifts.",
+            "captionLatex": "Redshift distributions of the COSMOS-matched spec- $z$ (blue) and full Cardinal wide-field photometric sample (yellow). Green and red lines represent redshift distributions of the deep-field galaxies in no-spec deep-SOM cells and wide-field galaxies in no-spec wide-SOM cells, respectively. Relative to the full photometric sample, spectroscopic selection skews the spec- $z$ reference sample toward low-redshift galaxies, whereas galaxies in no-spec SOM cells preferentially lie at higher redshifts."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24066v1/FlexZBoost_all_deep.svg",
+            "caption": "FlexZBoost estimated vs. true redshifts of Cardinal deep-field galaxies. Point estimates are the medians of the predicted individual galaxy redshift distributions, and colors indicate galaxy counts on a logarithmic scale. The concentration of galaxies along the diagonal indicates precise redshift estimates for most of the sample."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24066v1/bin_overlap_allpairs_errorbars.svg",
+            "caption": "n ⁡ ( z ) n(z) overlaps between all pairs of tomographic bins for three binning methods, quantified by cosine similarity (Eq. 2 ). Blue circles correspond to the baseline DES-SOMPZ binning based on spec- z z quantiles. Yellow squares and green triangles use the combined spec- z z and FlexZBoost photo- z z sample, with bin edges defined by quantiles and Jenks natural breaks, respectively. Incorporating FlexZBoost photo- z z ’s reduces overlap for most bin pairs relative to DES-SOMPZ, with Jenks natural breaks generally providing a further reduction. Error bars are estimated from n ⁡ ( z ) n(z) realizations.",
+            "captionLatex": "$n(z)$ overlaps between all pairs of tomographic bins for three binning methods, quantified by cosine similarity (Eq. 2 ). Blue circles correspond to the baseline DES-SOMPZ binning based on spec- $z$ quantiles. Yellow squares and green triangles use the combined spec- $z$ and FlexZBoost photo- $z$ sample, with bin edges defined by quantiles and Jenks natural breaks, respectively. Incorporating FlexZBoost photo- $z$ ’s reduces overlap for most bin pairs relative to DES-SOMPZ, with Jenks natural breaks generally providing a further reduction. Error bars are estimated from $n(z)$ realizations."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.24066v1/UMAP-flow_deep_empty_cells.svg",
+            "caption": "UMAP-flow- z z estimated vs. true redshifts of Cardinal deep-field galaxies in no-spec deep-SOM cells. Point estimates are the medians of the predicted individual galaxy redshift distributions, and colors indicate galaxy counts on a logarithmic scale. The estimates follow the true redshifts with a low outlier fraction. This motivates their use to augment the redshift-calibration sample, where outliers can bias the estimated ensemble n ⁡ ( z ) n(z) distributions.",
+            "captionLatex": "UMAP-flow- $z$ estimated vs. true redshifts of Cardinal deep-field galaxies in no-spec deep-SOM cells. Point estimates are the medians of the predicted individual galaxy redshift distributions, and colors indicate galaxy counts on a logarithmic scale. The estimates follow the true redshifts with a low outlier fraction. This motivates their use to augment the redshift-calibration sample, where outliers can bias the estimated ensemble $n(z)$ distributions."
+          },
+          {
             "url": "https://arxiv.org/html/2610.24066v1/SOM_augmented.png",
             "caption": "Deep SOM with cells colored by mean redshift of the calibration sample before (left) and after (middle) augmentation, compared with the true redshifts (right). Left: COSMOS-matched spec- z z ; same as the top-left panel of Fig. 2 . Middle: Reference redshifts after augmentation with UMAP-flow- z z estimates for galaxies in no-spec deep-SOM cells (white cells in the left panel). Right: Mean true redshift of the Cardinal deep galaxies in each cell. The augmentation supplies redshift information for no-spec cells while preserving mean-redshift trends across the SOM and capturing the structure of the true mean-redshift map.",
             "captionLatex": "Deep SOM with cells colored by mean redshift of the calibration sample before (left) and after (middle) augmentation, compared with the true redshifts (right). Left: COSMOS-matched spec- $z$ ; same as the top-left panel of Fig. 2 . Middle: Reference redshifts after augmentation with UMAP-flow- $z$ estimates for galaxies in no-spec deep-SOM cells (white cells in the left panel). Right: Mean true redshift of the Cardinal deep galaxies in each cell. The augmentation supplies redshift information for no-spec cells while preserving mean-redshift trends across the SOM and capturing the structure of the true mean-redshift map."
           },
           {
-            "url": "https://arxiv.org/html/2610.24066v1/UMAP_manifold_z_3x4views.png",
-            "caption": "Three-dimensional UMAP embedding used by the UMAP-flow- z z estimator, constructed from seven deep-field colors: u − g , g − r , r − i , i − z , z − y , y − J , J − H u-g,\\,g-r,\\,r-i,\\,i-z,\\,z-y,\\,y-J,\\,J-H . From top to bottom, the three rows correspond to samples in the left, middle, and right panels of Fig. 7 , shown here in the UMAP space from four viewing directions. Each column uses the same viewing direction for all three rows, with successive columns rotated by 90 ∘ 90^{\\circ} about the vertical UMAP axis. The arrows above each column indicate the projected directions of the three UMAP axes. Numerical axis values are omitted because UMAP coordinates have no physical meaning. Each point represents a Cardinal deep-field galaxy at its UMAP coordinates. Top row: The COSMOS-matched spec- z z sample used for normalizing flow training, colored by high-confidence redshifts. Middle row: Approximately 10% of the augmented redshift-reference sample used for n ⁡ ( z ) n(z) estimation in Section 4.2 . The 94,683 plotted galaxies are colored by their reference redshifts: high-confidence spec- z z for 2,811 galaxies and UMAP-flow- z z estimates for 91,872 galaxies in no-spec deep-SOM cells. Bottom row: A 10% subsample of the full deep-field photometric sample, colored by true redshifts. This subsample includes every galaxy shown in the middle row. The spec- z z galaxies trace a thin manifold with redshift varying smoothly and monotonically across it. The sampling is non-uniform and becomes sparser toward high redshift but shows no apparent gaps. Near the manifold edge, the photometric sample shown in the bottom row extends slightly beyond the region covered by spec- z z , in a direction approximately orthogonal to the redshift variation.",
-            "captionLatex": "Three-dimensional UMAP embedding used by the UMAP-flow- $z$ estimator, constructed from seven deep-field colors: $u-g,\\,g-r,\\,r-i,\\,i-z,\\,z-y,\\,y-J,\\,J-H$ . From top to bottom, the three rows correspond to samples in the left, middle, and right panels of Fig. 7 , shown here in the UMAP space from four viewing directions. Each column uses the same viewing direction for all three rows, with successive columns rotated by $90^{\\circ}$ about the vertical UMAP axis. The arrows above each column indicate the projected directions of the three UMAP axes. Numerical axis values are omitted because UMAP coordinates have no physical meaning. Each point represents a Cardinal deep-field galaxy at its UMAP coordinates. Top row: The COSMOS-matched spec- $z$ sample used for normalizing flow training, colored by high-confidence redshifts. Middle row: Approximately 10% of the augmented redshift-reference sample used for $n(z)$ estimation in Section 4.2 . The 94,683 plotted galaxies are colored by their reference redshifts: high-confidence spec- $z$ for 2,811 galaxies and UMAP-flow- $z$ estimates for 91,872 galaxies in no-spec deep-SOM cells. Bottom row: A 10% subsample of the full deep-field photometric sample, colored by true redshifts. This subsample includes every galaxy shown in the middle row. The spec- $z$ galaxies trace a thin manifold with redshift varying smoothly and monotonically across it. The sampling is non-uniform and becomes sparser toward high redshift but shows no apparent gaps. Near the manifold edge, the photometric sample shown in the bottom row extends slightly beyond the region covered by spec- $z$ , in a direction approximately orthogonal to the redshift variation."
+            "url": "https://arxiv.org/html/2610.24066v1/nz_panel_2x2_real.svg",
+            "caption": "SOMPZ redshift characterization of the Cardinal wide catalog. Colors distinguish the nine tomographic bins; solid lines show the SOMPZ estimates, and semi-transparent histograms show the true redshift distributions of the corresponding galaxies assigned to each bin. Uncertainty bands around the lines indicate the standard deviation across 100 n ⁡ ( z ) n(z) realizations including sample variance and shot noise for the adopted 19.24 ​ deg 2 19.24\\,\\mathrm{deg}^{2} deep-field area. Top-left vs. top-right: Replacing the representative spectroscopic reference sample with the COSMOS-matched spec- z z sample for DES-SOMPZ produces more overlapping tomographic bins and larger discrepancies between the estimated and true n ⁡ ( z ) n(z) distributions, particularly at high redshift. Top-right vs. bottom-left: Using the same COSMOS-matched spec- z z sample, Roman-SOMPZ’s improved tomographic bin construction method (Section 4.1 ) recovers galaxies in previously unassigned wide-SOM cells and reduces overlaps between bins. However, missing redshift information in no-spec deep-SOM cells still biases the inferred n ⁡ ( z ) n(z) distributions toward lower redshift in the highest- z z bins (bin 7-9). Bottom-left vs. bottom-right: The full Roman-SOMPZ framework retains the improved tomographic binning and augments the redshift-calibration sample with UMAP-flow- z z estimates for galaxies in no-spec deep-SOM cells (Section 4.2 ). This brings the estimated n ⁡ ( z ) n(z) distributions into closer agreement with the truth, particularly in the highest-redshift bins, although residual biases remain.",
+            "captionLatex": "SOMPZ redshift characterization of the Cardinal wide catalog. Colors distinguish the nine tomographic bins; solid lines show the SOMPZ estimates, and semi-transparent histograms show the true redshift distributions of the corresponding galaxies assigned to each bin. Uncertainty bands around the lines indicate the standard deviation across 100 $n(z)$ realizations including sample variance and shot noise for the adopted $19.24\\,\\mathrm{deg}^{2}$ deep-field area. Top-left vs. top-right: Replacing the representative spectroscopic reference sample with the COSMOS-matched spec- $z$ sample for DES-SOMPZ produces more overlapping tomographic bins and larger discrepancies between the estimated and true $n(z)$ distributions, particularly at high redshift. Top-right vs. bottom-left: Using the same COSMOS-matched spec- $z$ sample, Roman-SOMPZ’s improved tomographic bin construction method (Section 4.1 ) recovers galaxies in previously unassigned wide-SOM cells and reduces overlaps between bins. However, missing redshift information in no-spec deep-SOM cells still biases the inferred $n(z)$ distributions toward lower redshift in the highest- $z$ bins (bin 7-9). Bottom-left vs. bottom-right: The full Roman-SOMPZ framework retains the improved tomographic binning and augments the redshift-calibration sample with UMAP-flow- $z$ estimates for galaxies in no-spec deep-SOM cells (Section 4.2 ). This brings the estimated $n(z)$ distributions into closer agreement with the truth, particularly in the highest-redshift bins, although residual biases remain."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.24066v1/footprint.png",
@@ -764,6 +894,10 @@
             "captionLatex": "Doppler-whitened signal-to-noise ratio at the SIMONe VHF meteor radar receivers in Amherst, Siena, Pomfret, Clinton, and Beverly. Range–Doppler matched filtering used eight coherently integrated 10 ms codes (80 ms), giving a Doppler resolution of 12.5 Hz, with echo powers averaged over the five transmit codes and two receive channels. The plotted SNR is based on the strongest-bin power over $-50$ to $+50$ kHz Doppler range. The faint dashed white curves indicate the object’s bistatic range predicted by the estimated meteoroid trajectory, with annotations indicating the altitude of the meteoroid. Cyan outlines mark the regions where meteor head echoes were detected."
           },
           {
+            "url": "https://arxiv.org/html/2610.24566v1/head_echo_rcs_estimate_range_path.svg",
+            "caption": "Beverly effective bistatic head-echo RCS estimated with range, Doppler, angle-of-departure, and polarization matching."
+          },
+          {
             "url": "https://arxiv.org/html/2610.24566v1/reports/figures/head_echo_microdoppler.png",
             "caption": "Head-echo Doppler spectra at Beverly, Massachusetts; Clinton, Massachusetts; and Pomfret, Vermont. The Doppler offset Δ ​ f d \\Delta f_{d} is relative to the Gaussian-fitted head-echo Doppler; the dashed horizontal lines mark zero offset. Matched filtering used one 10 ms code per coherent integration, with two spectra averaged incoherently and 16-fold Doppler zero padding. The displayed SNR uses the median spectral power at each station as the background estimate.",
             "captionLatex": "Head-echo Doppler spectra at Beverly, Massachusetts; Clinton, Massachusetts; and Pomfret, Vermont. The Doppler offset $\\Delta f_{d}$ is relative to the Gaussian-fitted head-echo Doppler; the dashed horizontal lines mark zero offset. Matched filtering used one 10 ms code per coherent integration, with two spectra averaged incoherently and 16-fold Doppler zero padding. The displayed SNR uses the median spectral power at each station as the background estimate."
@@ -781,11 +915,6 @@
           {
             "url": "https://arxiv.org/html/2610.24566v1/reports/figures/weather_radar_dark_flight/CCB_fig3_2.png",
             "caption": "Meteorite landing strewn field calculated with the Jörmungandr2 dark-flight model from weather-radar signatures of falling meteorites. Stars mark the centroids of calculated landing sites and are labeled by modeled meteorite mass; hatched polygons show the radar-signature footprints translated to their calculated landing sites. Solid isopleths show the calculated number density for the radar-observed meteorites and are not mass-weighted, so the more numerous western meteorites are also lower mass. Dashed isopleths show the extended calculation for hypothetical meteorites from 0.1 g to 10 kg. Winds were generally from the northeast and displaced falling meteorites toward the southwest. Fine protrusions in the contours arise from the polygonal radar-signature footprints and should not be interpreted as resolved structure in the meteorite distribution."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.24566v1/orbit_xy_bolide.png",
-            "caption": "Bolide orbit distribution in the J2000 heliocentric ecliptic x x – y y plane. The solid dark curve shows the nominal bolide orbit, with a leader anchored at aphelion. The gray cloud shows 2000 Monte Carlo orbit samples from the current v0.3.1 manuscript orbital-element distribution in Table 2 . The pale blue-gray curves show a representative subset of 57 recovered-meteorite orbits with complete orbital elements in the Meteorite Orbits compilation [ 39 ] . Thin colored curves show planetary orbits, with circles marking planetary positions at the event epoch.",
-            "captionLatex": "Bolide orbit distribution in the J2000 heliocentric ecliptic $x$ – $y$ plane. The solid dark curve shows the nominal bolide orbit, with a leader anchored at aphelion. The gray cloud shows 2000 Monte Carlo orbit samples from the current v0.3.1 manuscript orbital-element distribution in Table 2 . The pale blue-gray curves show a representative subset of 57 recovered-meteorite orbits with complete orbital elements in the Meteorite Orbits compilation [ 39 ] . Thin colored curves show planetary orbits, with circles marking planetary positions at the event epoch."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.24566v1/goes19_figure1_panels.png",
@@ -794,12 +923,12 @@
       },
       {
         "absId": "2610.24882",
-        "title": "Single-Transit Parameter Estimation with Calibrated Uncertainties",
-        "summary": "The growing volume of photometric data from current and upcoming exoplanet surveys demands automated analysis pipelines to detect and characterize exoplanet transit signals. Among these, single-transit events present a challenge, since only one event is observed, and standard transit-fitting techniques for periodic signals do not directly apply because they rely on phase-folding. Beyond detection, characterizing these events is equally critical for follow-up, yet existing approaches are either sensitive to stellar variability and require prior detrending, or depend on stellar priors and per-target fitting. This work presents a convolutional neural network that predicts transit depth, duration, and mid-transit time, together with calibrated uncertainties, directly from a single transit signal. Our network is trained on synthetic light curves and evaluated against a trapezoidal least-squares baseline. On 120 confirmed exoplanets, both methods achieve comparable median errors, but the baseline fails to locate the transit in 10% of cases, producing unreliable estimates that would propagate into follow-up prioritization. In contrast, our network fails in only 1% of cases, yields lower mean absolute errors, and does not require detrending or stellar priors. Detrending would distort or remove the transit along with high stellar variability, precisely where the baseline fails and our network succeeds. Finally, we identify 169 new transit candidates in TESS Sectors 27-60 and apply our approach to obtain their physical parameters, creating a catalog that includes single-transit, multi-transit and multi-planet systems. This approach offers a scalable path toward automated characterization of single transit events, a population that will grow with upcoming surveys.",
+        "title": "A Convolutional Neural Network for Single-Transit Parameter Estimation with Uncertainties",
+        "summary": "The growing volume of photometric data from current and upcoming exoplanet surveys demands automated pipelines to detect and characterize exoplanet transit signals. Among these, single-transit events present a challenge, since only one event is observed, and standard transit-fitting techniques for periodic signals do not directly apply because most of them rely on phase-folding. Beyond detection, characterizing these events is equally critical for follow-up. However, existing approaches are either sensitive to stellar variability and require prior detrending, or depend on per-target fitting. This work presents a convolutional neural network that predicts transit depth, duration, and mid-transit time, together with their uncertainties, directly from the transit light curve. The network is trained on synthetic data, which are also used to calibrate its uncertainties. We then compare it with six baseline fitting methods, some of which model stellar variability. On 120 confirmed exoplanets, our network achieves median errors comparable to the baselines, and fails to locate the transit in only 1% of cases. This failure rate is similar to that of the methods that model stellar variability, and lower than that of the others. Unlike the baseline methods, our network provides uncertainties. It is also much faster than all baseline methods, usually by orders of magnitude. Finally, we identify 169 new transit candidates in TESS Sectors 27-60 and apply our approach to obtain their observational transit parameters, creating a catalog of single-transit and multi-transit candidates, including stars with more than one candidate. This approach offers a scalable path toward characterizing single transits automatically.",
         "published": "2026-10-20T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.24882",
-        "htmlUrl": "https://arxiv.org/html/2610.24882v1",
+        "htmlUrl": null,
         "authors": [
           "Helem Salinas",
           "Rafael Brahm",
@@ -812,6 +941,7 @@
           "astro-ph.EP",
           "astro-ph.IM"
         ],
+        "catchupDate": "2026-10-20",
         "figures": [
           {
             "url": "https://arxiv.org/html/2610.24882v1/figures_nn_ls/comparison_snr_stellar_combined.png",
@@ -849,8 +979,7 @@
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.24882v1/figures_nn_ls/comparison_snr_stellar_combined.png",
-        "thumbnailAlt": "Epoch failure rate on the simulated data as a function of white-noise SNR (left) and stellar variability amplitude σ ⋆ \\sigma_{\\star} (right) for the CNN and the Trapezoidal-LS baseline.",
-        "catchupDate": "2026-10-20"
+        "thumbnailAlt": "Epoch failure rate on the simulated data as a function of white-noise SNR (left) and stellar variability amplitude σ ⋆ \\sigma_{\\star} (right) for the CNN and the Trapezoidal-LS baseline."
       },
       {
         "absId": "2610.25027",
@@ -871,38 +1000,35 @@
           "astro-ph.IM",
           "astro-ph.SR"
         ],
-        "catchupDate": "2026-10-20"
-      },
-      {
-        "absId": "2610.25174",
-        "title": "Multigroup Implicit Monte Carlo Radiation Hydrodynamics on Moving Voronoi Meshes with STORM and RICH",
-        "summary": "We present and validate an Implicit Monte Carlo (IMC) radiation-transport solver in the open-source, mesh-agnostic storm library, coupled to the moving-mesh hydrodynamics code rich in three-dimensional Voronoi tessellations. The solver is multigroup, or continuous in frequency, throughout; it transforms photon packets exactly between the comoving and laboratory frames, books every exchange with the material as a laboratory four-momentum so that the IMC path conserves energy to roundoff, formulates the Fleck factor in the fluid's proper time, and accelerates optically thick cells with multigroup Discrete Diffusion Monte Carlo (DDMC) behind an emissivity-preserving interface. We tested the solver on a broad suite of benchmark problems, and it performed well on all of them. The solver is built on the MPI-parallel Monte Carlo framework of storm, which scales to 13,440 cores.",
-        "published": "2026-10-20T00:00:00.000Z",
-        "updated": null,
-        "link": "https://arxiv.org/abs/2610.25174",
-        "htmlUrl": "https://arxiv.org/html/2610.25174v1",
-        "authors": [
-          "Maor Mizrachi",
-          "Barak Raveh",
-          "Elad Steinberg"
-        ],
-        "categories": [
-          "astro-ph.IM"
-        ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.25174v1/olson_profiles.png",
-            "caption": "Diagonal profiles for the Olson two-dimensional problem at c ​ t = 2 ct=2 , 2.5 2.5 , and 3 3 cm, plotted against r = x 2 + y 2 r=\\sqrt{x^{2}+y^{2}} . Left: material temperature as log 10 ⁡ ( T / keV ) 4 \\log_{10}(T/\\mathrm{keV})^{4} , with the storm continuous-frequency IMC result (solid), the published P N P_{N} markers of G. L. Olson [71] (open circles), and the published IMC curves of E. Steinberg & S. I. Heizler [92] (dashed). Right: scaled radiation energy density log 10 ⁡ [ E rad / ( a R ​ T 1 ​ k ​ e ​ V 4 ) ] \\log_{10}[E_{\\mathrm{rad}}/(a_{R}T_{\\mathrm{1keV}}^{4})] , where E rad E_{\\mathrm{rad}} is radiation energy density and T 1 ​ k ​ e ​ V = ( 1 ​ keV ) / k B T_{\\mathrm{1keV}}=(1~\\mathrm{keV})/k_{B} is the fixed reference temperature. The discontinuity at r = 0.5 ≈ 0.707 r=\\sqrt{0.5}\\approx 0.707 cm is where the diagonal enters the first aluminum block; the solver captures the jump without smearing it across cells because the material interfaces coincide with mesh faces.",
-            "captionLatex": "Diagonal profiles for the Olson two-dimensional problem at $ct=2$ , $2.5$ , and $3$ cm, plotted against $r=\\sqrt{x^{2}+y^{2}}$ . Left: material temperature as $\\log_{10}(T/\\mathrm{keV})^{4}$ , with the storm continuous-frequency IMC result (solid), the published $P_{N}$ markers of G. L. Olson [71] (open circles), and the published IMC curves of E. Steinberg & S. I. Heizler [92] (dashed). Right: scaled radiation energy density $\\log_{10}[E_{\\mathrm{rad}}/(a_{R}T_{\\mathrm{1keV}}^{4})]$ , where $E_{\\mathrm{rad}}$ is radiation energy density and $T_{\\mathrm{1keV}}=(1~\\mathrm{keV})/k_{B}$ is the fixed reference temperature. The discontinuity at $r=\\sqrt{0.5}\\approx 0.707$ cm is where the diagonal enters the first aluminum block; the solver captures the jump without smearing it across cells because the material interfaces coincide with mesh faces."
+            "url": "https://arxiv.org/html/2610.25027v1/fig_qe_spectrum_imx249_imx273.svg",
+            "caption": "Quantum-efficiency curves of the Sony IMX249 and IMX273 sensors compared with a representative meteor spectrum. The shaded regions indicate the principal spectral regions containing the Fe I-15, Mg I-2, and Na I-1 features used in the analysis. These features fall within the high-sensitivity range of both detectors."
           },
           {
-            "url": "https://arxiv.org/html/2610.25174v1/olson_radiation_map.png",
-            "caption": "Scaled radiation energy density over the full domain at c ​ t = 3 ct=3 cm on the 380 × 380 380\\times 380 mesh. White outlines mark the three aluminum blocks. The field spans six decades: radiation streams outward from the source at the origin, is strongly attenuated inside the blocks, and reaches the region beyond them mainly through the foam channels between and around them, producing the shadowed structure behind each block.",
-            "captionLatex": "Scaled radiation energy density over the full domain at $ct=3$ cm on the $380\\times 380$ mesh. White outlines mark the three aluminum blocks. The field spans six decades: radiation streams outward from the source at the origin, is strongly attenuated inside the blocks, and reaches the region beyond them mainly through the foam channels between and around them, producing the shadowed structure behind each block."
+            "url": "https://arxiv.org/html/2610.25027v1/atmospheric_correction.svg",
+            "caption": "Dependence of the atmospheric correction function 1 / T ⁡ ( λ ) 1/T(\\lambda) on the assumed meteor geometry. (a) Correction curves calculated for meteor altitudes between 20 and 200 km at a fixed apparent elevation of 20 ∘ 20^{\\circ} . Above approximately 40 km, the curves converge rapidly and the differences become small, as illustrated by the inset. (b) Correction curves calculated for a fixed meteor altitude of 70 km and apparent elevations between 10 ∘ 10^{\\circ} and 80 ∘ 80^{\\circ} . In contrast to source altitude, changes in apparent elevation produce clearly distinguishable correction curves throughout the investigated range. This is advantageous for the present analysis because the apparent elevation can be determined astrometrically from the spectral frame, independently of a complete three-dimensional trajectory solution.",
+            "captionLatex": "Dependence of the atmospheric correction function $1/T(\\lambda)$ on the assumed meteor geometry. (a) Correction curves calculated for meteor altitudes between 20 and 200 km at a fixed apparent elevation of $20^{\\circ}$ . Above approximately 40 km, the curves converge rapidly and the differences become small, as illustrated by the inset. (b) Correction curves calculated for a fixed meteor altitude of 70 km and apparent elevations between $10^{\\circ}$ and $80^{\\circ}$ . In contrast to source altitude, changes in apparent elevation produce clearly distinguishable correction curves throughout the investigated range. This is advantageous for the present analysis because the apparent elevation can be determined astrometrically from the spectral frame, independently of a complete three-dimensional trajectory solution."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.25027v1/all_spectra.svg",
+            "caption": "Corrected meteor spectra. Vertical dashed lines mark selected spectral features from Table 3 , while the shaded areas indicate the principal spectral regions containing the Fe I-15, Mg I-2, and Na I-1 features."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.25027v1/spectral_fit.svg",
+            "caption": "Example of the three-component spectral model fitted to an observed meteor spectrum. Panel (a) shows the Fe and Mg components and their combined model in the 490–560 nm region, while panel (b) presents the Na component in the region of the Na I-1 doublet. The observed spectra are shown together with the corresponding modelled emission. Shaded areas indicate the principal spectral regions containing the Fe I-15, Mg I-2, and Na I-1 features and do not represent the integration limits. Vertical dashed lines mark the selected Fe I-15 and Na I-1 transitions. The lower panels show the residuals, defined as observed minus model intensity."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.25027v1/temperature_sensitivity.svg",
+            "caption": "Sensitivity of the normalized Fe I-15, Mg I-2, and Na I-1 contributions to the adopted excitation temperature for a representative meteor spectrum."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.25027v1/ternary.svg",
+            "caption": "Ternary diagram of the normalized Fe, Mg, and Na integrated emission components. Open black circles denote the Skytinel spectra. Coloured translucent markers show the distributions of spectral classes in the representative meteor catalogue of Vojáček et al. (2015) ; the Fe-rich class introduced by Matlovič et al. (2019) is shown separately. The coloured regions represent the distributions of the reference meteors and are not intended as formal classification boundaries."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.25174v1/olson_profiles.png",
-        "thumbnailAlt": "Diagonal profiles for the Olson two-dimensional problem at c ​ t = 2 ct=2 , 2.5 2.5 , and 3 3 cm, plotted against r = x 2 + y 2 r=\\sqrt{x^{2}+y^{2}} . Left: material temperature as log 10 ⁡ ( T / keV ) 4 \\log_{10}(T/\\mathrm{keV})^{4} , with the storm continuous-frequency IMC result (solid), the publ",
+        "thumbnailUrl": "https://arxiv.org/html/2610.25027v1/fig_qe_spectrum_imx249_imx273.svg",
+        "thumbnailAlt": "Quantum-efficiency curves of the Sony IMX249 and IMX273 sensors compared with a representative meteor spectrum. The shaded regions indicate the principal spectral regions containing the Fe I-15, Mg I-2, and Na I-1 features used in the analysis. These features fall within the high-sensitivity range o",
         "catchupDate": "2026-10-20"
       },
       {
@@ -1069,6 +1195,11 @@
             "captionLatex": "Figure shows Stellarium generated image (with equatorial grids) at the time of totality overlaid on top of one of our image. We found the celestial north by aligning the stars $\\zeta$ Piscium ( a double star ) and 88 Piscium in the field. The y-axis here is in instrument frame, that is, the frame of our captured images and thus the celestial north is at an angle of 168 ∘ from the instrument frame’s x-axis. The protractor was overlaid with the https://onlineprotractortool.org/ to measure the angle."
           },
           {
+            "url": "https://arxiv.org/html/2610.26231v1/histogram_normalized_exposures_horizontal_no_ldic_5x2.svg",
+            "caption": "Normalised pixel intensity distributions across exposure times and the HDR reconstruction. The histograms display the number of pixels (logarithmic vertical axis) against the pixel intensity normalised to the maximum value within each respective channel (linear horizontal axis). Data are shown for the three linear polarization filter orientations: 0 ∘ 0^{\\circ} (vermillion, solid), + 60 ∘ +60^{\\circ} (bluish green, dashed), and − 60 ∘ -60^{\\circ} (blue, dotted). The first nine panels (left to right, top to bottom) show the distributions for individual stacked exposures, increasing from 1/800 s to 1/3 s. The coloured labels in these panels give the number of raw frames stacked to produce the image for each polarization state. The final panel shows the exposure-normalised HDR image.",
+            "captionLatex": "Normalised pixel intensity distributions across exposure times and the HDR reconstruction. The histograms display the number of pixels (logarithmic vertical axis) against the pixel intensity normalised to the maximum value within each respective channel (linear horizontal axis). Data are shown for the three linear polarization filter orientations: $0^{\\circ}$ (vermillion, solid), $+60^{\\circ}$ (bluish green, dashed), and $-60^{\\circ}$ (blue, dotted). The first nine panels (left to right, top to bottom) show the distributions for individual stacked exposures, increasing from 1/800 s to 1/3 s. The coloured labels in these panels give the number of raw frames stacked to produce the image for each polarization state. The final panel shows the exposure-normalised HDR image."
+          },
+          {
             "url": "https://arxiv.org/html/2610.26231v1/figures/expnorm_hdr_solar_frame.png",
             "caption": "The upper panel shows the HDR image constructed using the exposure-normalisation technique, while the lower panel presents the same image after enhancement using the MGN technique. The intensities synthesized from the Stokes parameters at 0 ∘ 0^{\\circ} , + 60 ∘ +60^{\\circ} , and − 60 ∘ -60^{\\circ} with respect to the solar north are mapped to R, G, and B, respectively. The arrow marked N denotes the direction of solar north relative to the image coordinate system. The colour wheel indicates the correspondence between colour and polarization state, where the polarization angle is measured from the solar north. The coloured rim along the lunar limb is not coronal. It is due to the motion of the Moon relative to the Sun between the first and the last polarizer orientation.",
             "captionLatex": "The upper panel shows the HDR image constructed using the exposure-normalisation technique, while the lower panel presents the same image after enhancement using the MGN technique. The intensities synthesized from the Stokes parameters at $0^{\\circ}$ , $+60^{\\circ}$ , and $-60^{\\circ}$ with respect to the solar north are mapped to R, G, and B, respectively. The arrow marked N denotes the direction of solar north relative to the image coordinate system. The colour wheel indicates the correspondence between colour and polarization state, where the polarization angle is measured from the solar north. The coloured rim along the lunar limb is not coronal. It is due to the motion of the Moon relative to the Sun between the first and the last polarizer orientation."
@@ -1089,7 +1220,7 @@
         "published": "2026-10-20T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.26581",
-        "htmlUrl": "https://arxiv.org/html/2610.26581v1",
+        "htmlUrl": "https://arxiv.org/html/2610.26581v2",
         "authors": [
           "Shamil Biktimirov",
           "Fatima Alnaqbi",
@@ -1101,43 +1232,43 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.26581v1/reference_frames.png",
+            "url": "https://arxiv.org/html/2610.26581v2/reference_frames.png",
             "caption": ": Reference frames"
           },
           {
-            "url": "https://arxiv.org/html/2610.26581v1/Justitia_shape,_frames,_and_gravity_field.png",
+            "url": "https://arxiv.org/html/2610.26581v2/Justitia_shape,_frames,_and_gravity_field.png",
             "caption": ": Asteroid Justitia a) Polyhedron Shape Model, b) Gravity acceleration on Brillouin sphere, Mid μ \\mu case",
             "captionLatex": ": Asteroid Justitia a) Polyhedron Shape Model, b) Gravity acceleration on Brillouin sphere, Mid $\\mu$ case"
           },
           {
-            "url": "https://arxiv.org/html/2610.26581v1/lander_structure.png",
+            "url": "https://arxiv.org/html/2610.26581v2/lander_structure.png",
             "caption": ": Probe geometry and body-fixed reference frame ℱ ℬ \\mathcal{F^{B}} with the sensors and payload cameras field-of-view cones",
             "captionLatex": ": Probe geometry and body-fixed reference frame $\\mathcal{F^{B}}$ with the sensors and payload cameras field-of-view cones"
           },
           {
-            "url": "https://arxiv.org/html/2610.26581v1/mission_ConOps.png",
+            "url": "https://arxiv.org/html/2610.26581v2/mission_ConOps.png",
             "caption": ": EMA Probe Mission ConOps"
           },
           {
-            "url": "https://arxiv.org/html/2610.26581v1/descent_trajectories,_updated_Justitia_cases.png",
+            "url": "https://arxiv.org/html/2610.26581v2/descent_trajectories,_updated_Justitia_cases.png",
             "caption": ": Probe and main spacecraft trajectories after separation at the deployment-orbit apoapsis for the Low-, Mid-, and High- μ \\mu cases. The trajectories correspond to descent times between 1 and 3 h, obtained by varying the apoapsis radius while keeping the periapsis radius fixed",
             "captionLatex": ": Probe and main spacecraft trajectories after separation at the deployment-orbit apoapsis for the Low-, Mid-, and High- $\\mu$ cases. The trajectories correspond to descent times between 1 and 3 h, obtained by varying the apoapsis radius while keeping the periapsis radius fixed"
           },
           {
-            "url": "https://arxiv.org/html/2610.26581v1/orbit_size_selection.png",
+            "url": "https://arxiv.org/html/2610.26581v2/orbit_size_selection.png",
             "caption": ": Metrics of the time-constrained descent trajectories shown in Fig. 5 : apoapsis radius, touchdown velocity, and post-touchdown LOS presence duration as functions of descent time for the Low-, Mid-, and High- μ \\mu cases",
             "captionLatex": ": Metrics of the time-constrained descent trajectories shown in Fig. 5 : apoapsis radius, touchdown velocity, and post-touchdown LOS presence duration as functions of descent time for the Low-, Mid-, and High- $\\mu$ cases"
           },
           {
-            "url": "https://arxiv.org/html/2610.26581v1/mission_design_geometry.png",
+            "url": "https://arxiv.org/html/2610.26581v2/mission_design_geometry.png",
             "caption": ": Terminator plane angle selection geometry"
           },
           {
-            "url": "https://arxiv.org/html/2610.26581v1/orbit_selection_3.png",
+            "url": "https://arxiv.org/html/2610.26581v2/orbit_selection_3.png",
             "caption": ": Camera boresight deviation geometry for asteroid observation under a spherical-asteroid approximation. The blue FOV cone represents the critical visibility condition, in which its boundary is tangent to the asteroid surface, whereas the gray cone represents an arbitrary current camera pointing. Both cone axes are shown in the plane containing the probe and the asteroid center."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.26581v1/reference_frames.png",
+        "thumbnailUrl": "https://arxiv.org/html/2610.26581v2/reference_frames.png",
         "thumbnailAlt": ": Reference frames",
         "catchupDate": "2026-10-20"
       }
@@ -1213,12 +1344,26 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2505.02928v5/RAIL_overview.svg",
+            "caption": "Overview of structure of the RAIL codebase. The core module provides building blocks for RAIL with dependencies on several existing DESC software packages, i.e., ceci , qp , and tables_io , as well as basic utilities and tools shared across all RAIL modules. The main functionality of RAIL has a tripartite structure enabling experiments to optimize photo- z z data products, namely, creation, estimation, and evaluation (bold blocks). Along with these modules, we also introduce the core functionality and examples in the main body of the paper (orange blocks). Utilities, tools, and the major dependencies of RAIL (green blocks) are introduced in the Appendices.",
+            "captionLatex": "Overview of structure of the RAIL codebase. The core module provides building blocks for RAIL with dependencies on several existing DESC software packages, i.e., ceci , qp , and tables_io , as well as basic utilities and tools shared across all RAIL modules. The main functionality of RAIL has a tripartite structure enabling experiments to optimize photo- $z$ data products, namely, creation, estimation, and evaluation (bold blocks). Along with these modules, we also introduce the core functionality and examples in the main body of the paper (orange blocks). Utilities, tools, and the major dependencies of RAIL (green blocks) are introduced in the Appendices."
+          },
+          {
             "url": "https://arxiv.org/html/2505.02928v5/demo_degrade.png",
             "caption": "The color-redshift scatter of CosmoDC2 galaxies before (blue) and after (red) applying a series of degraders, which are described in Section 6.1 . We can see that the population shown in red has a different distribution in color-redshift space compared to the population shown in blue."
+          },
+          {
+            "url": "https://arxiv.org/html/2505.02928v5/demo_pdf.svg",
+            "caption": "The probability density function of the redshift of a single galaxy from CosmoDC2, as estimated by three methods. The vertical line shows the true redshift."
+          },
+          {
+            "url": "https://arxiv.org/html/2505.02928v5/demo_pit.svg",
+            "caption": "The Probability Transform Integral (PIT) metric evaluated for the FlexZBoost method as part of the Golden Spike, as compared with the ideal case (shown as the dashed lines). The metric shows that the estimator gives a relatively unbiased estimation of the redshifts and their uncertainties. Here Q data Q_{\\rm data} denotes the quantile of the photo- z z , while Q theory Q_{\\rm theory} is the quantile of the true redshift. Δ ​ Q = Q data − Q theory \\Delta Q=Q_{\\rm data}-Q_{\\rm theory} . The spikes at 0 and 1 are due to outliers in the photo- z z estimates.",
+            "captionLatex": "The Probability Transform Integral (PIT) metric evaluated for the FlexZBoost method as part of the Golden Spike, as compared with the ideal case (shown as the dashed lines). The metric shows that the estimator gives a relatively unbiased estimation of the redshifts and their uncertainties. Here $Q_{\\rm data}$ denotes the quantile of the photo- $z$ , while $Q_{\\rm theory}$ is the quantile of the true redshift. $\\Delta Q=Q_{\\rm data}-Q_{\\rm theory}$ . The spikes at 0 and 1 are due to outliers in the photo- $z$ estimates."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2505.02928v5/demo_degrade.png",
-        "thumbnailAlt": "The color-redshift scatter of CosmoDC2 galaxies before (blue) and after (red) applying a series of degraders, which are described in Section 6.1 . We can see that the population shown in red has a different distribution in color-redshift space compared to the population shown in blue.",
+        "thumbnailUrl": "https://arxiv.org/html/2505.02928v5/RAIL_overview.svg",
+        "thumbnailAlt": "Overview of structure of the RAIL codebase. The core module provides building blocks for RAIL with dependencies on several existing DESC software packages, i.e., ceci , qp , and tables_io , as well as basic utilities and tools shared across all RAIL modules. The main functionality of RAIL has a trip",
         "catchupDate": "2026-10-20"
       },
       {
@@ -1307,6 +1452,11 @@
             "captionLatex": ": KBO simulation. (a) Differential state-transition signatures from forward PSG reflected-light spectra projected through Rubin/LSST total system throughput curves. (b1)–(b3) Simulated states in complementary LSST colour–colour spaces; the visible-slope plane gives the clearest separation, while redder spaces show increasing compression and degeneracy. (c) State distinguishability in the full LSST colour vector via Mahalanobis distance ( $D\\equiv{\\rm SNR}_{\\rm coma}$ , Eq. 1 ), with $\\sigma_{m}=0.01$ mag per band. The dashed line marks the distance corresponding to a one-sided $5\\sigma$ Gaussian tail probability for $p=5$ colours, $D\\approx 6.2$ ."
           },
           {
+            "url": "https://arxiv.org/html/2606.00574v2/vre.svg",
+            "caption": ": VRE-like test-feature simulation, built from PSG model atmosphere spectra and then converted into Rubin/LSST broadband colours (see Section 2.2 for the full pipeline). (a) The black curve is the difference between the PSG model spectrum with and without the injected VRE-like spectral feature, at native PSG resolution R = 1000 R=1000 before any broadband integration for a representative 0.1 bar, 95.5% H 2 /He, methane-poor, haze-free model with a small illustrative injected-feature amplitude ( f VRE = 0.02 f_{\\rm VRE}=0.02 ). The coloured curves are the LSST u , g , r , i , z , y u,g,r,i,z,y filter throughputs. (b) VRE colour-coherence margin M VRE M_{\\rm VRE} versus fractional VRE-like coverage f VRE f_{\\rm VRE} (Section 2.2 ). For the illustrative threshold τ = 0.3 \\tau=0.3 , the median score crosses the threshold at f crit ≈ 0.13 f_{\\rm crit}\\approx 0.13 . (c) Idealised forecast of how the combined significance N ​ D 0 \\sqrt{N}\\,D_{0} (built from SNR VRE \\mathrm{SNR}_{\\rm VRE} , Eq. 2 ) would grow with the number N N of independent objects or epochs combined. Blue band is 16–84 percentile range across the simulated grid. Pale vertical bands are illustrative small-stack and survey-stack regimes.",
+            "captionLatex": ": VRE-like test-feature simulation, built from PSG model atmosphere spectra and then converted into Rubin/LSST broadband colours (see Section 2.2 for the full pipeline). (a) The black curve is the difference between the PSG model spectrum with and without the injected VRE-like spectral feature, at native PSG resolution $R=1000$ before any broadband integration for a representative 0.1 bar, 95.5% H 2 /He, methane-poor, haze-free model with a small illustrative injected-feature amplitude ( $f_{\\rm VRE}=0.02$ ). The coloured curves are the LSST $u,g,r,i,z,y$ filter throughputs. (b) VRE colour-coherence margin $M_{\\rm VRE}$ versus fractional VRE-like coverage $f_{\\rm VRE}$ (Section 2.2 ). For the illustrative threshold $\\tau=0.3$ , the median score crosses the threshold at $f_{\\rm crit}\\approx 0.13$ . (c) Idealised forecast of how the combined significance $\\sqrt{N}\\,D_{0}$ (built from $\\mathrm{SNR}_{\\rm VRE}$ , Eq. 2 ) would grow with the number $N$ of independent objects or epochs combined. Blue band is 16–84 percentile range across the simulated grid. Pale vertical bands are illustrative small-stack and survey-stack regimes."
+          },
+          {
             "url": "https://arxiv.org/html/2606.00574v2/lightcurves.png",
             "caption": ": Simulated multiband light-curve populations in the C chroma C_{\\rm chroma} – C cross C_{\\rm cross} diagnostic plane. For visual comparison, both diagnostic coordinates are robustly rescaled to [0,1] using the 2nd and 98th percentiles of the simulated sample. Left : noise-dominated, natural, and coherent variability classes coloured by true (injected) class ( N ≈ 167 N\\approx 167 each, 500 total). Ellipses show population covariance, open circles mark centroid-nearest examples. Right : normalised Rubin/LSST g g , r r , i i light curves for those examples.",
             "captionLatex": ": Simulated multiband light-curve populations in the $C_{\\rm chroma}$ – $C_{\\rm cross}$ diagnostic plane. For visual comparison, both diagnostic coordinates are robustly rescaled to [0,1] using the 2nd and 98th percentiles of the simulated sample. Left : noise-dominated, natural, and coherent variability classes coloured by true (injected) class ( $N\\approx 167$ each, 500 total). Ellipses show population covariance, open circles mark centroid-nearest examples. Right : normalised Rubin/LSST $g$ , $r$ , $i$ light curves for those examples."
@@ -1337,16 +1487,33 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2607.19236v3/naptime_architecture_symbols.svg",
+            "caption": "Symbolic architecture of NAPTIME. Context photometry 𝒞 \\mathcal{C} and host photo- z z are encoded into per-observation features 𝐡 i \\mathbf{h}_{i} , projected to a regular temporal representation 𝐫 ⁡ ( g ) \\mathbf{r}(g) , and processed into backbone features 𝐅 ⁡ ( g ) \\mathbf{F}(g) . Filter identities enter the point encoder and decoder through learned band embeddings. A global latent path produces 𝐳 \\mathbf{z} , host metadata are encoded as 𝐦 \\mathbf{m} , and the model jointly produces a predictive flux distribution and a family-level class posterior under the training objective shown at bottom. The variables and operations shown here are defined in Section IV .",
+            "captionLatex": "Symbolic architecture of NAPTIME. Context photometry $\\mathcal{C}$ and host photo- $z$ are encoded into per-observation features $\\mathbf{h}_{i}$ , projected to a regular temporal representation $\\mathbf{r}(g)$ , and processed into backbone features $\\mathbf{F}(g)$ . Filter identities enter the point encoder and decoder through learned band embeddings. A global latent path produces $\\mathbf{z}$ , host metadata are encoded as $\\mathbf{m}$ , and the model jointly produces a predictive flux distribution and a family-level class posterior under the training objective shown at bottom. The variables and operations shown here are defined in Section IV ."
+          },
+          {
             "url": "https://arxiv.org/html/2607.19236v3/elasticc2_family_confusion_matrix.png",
             "caption": "Row-normalized confusion matrix for the metadata-aware family-level ELAsTiCC2 model. The dominant remaining confusions occur within the transient families as opposed to between TDEs and the bulk of the alert taxonomy."
           },
           {
+            "url": "https://arxiv.org/html/2607.19236v3/elasticc2_family_prefix_compare.svg",
+            "caption": "Sequential prefix-sweep performance on the family-level ELAsTiCC2 benchmark. The metadata-aware model consistently outperforms the photometry-only comparison model, with the largest gains at the earliest context fractions."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.19236v3/elasticc2_family_tde_threshold_compare.svg",
+            "caption": "TDE one-vs-rest precision and recall as functions of TDE score threshold on the family-level ELAsTiCC2 benchmark. Vertical markers indicate the three operating thresholds used in Figure 5 : approximately 80% precision, 95% precision, and 95% recall."
+          },
+          {
             "url": "https://arxiv.org/html/2607.19236v3/elasticc2_family_tde_confusion_thresholds.png",
             "caption": "Thresholded TDE-versus-non-TDE confusion matrices for the metadata-aware family-level ELAsTiCC2 model at three comparison operating points: approximately 80% precision, 95% precision, and 95% recall. Each panel is row-normalized and annotated with raw counts. Displayed fractions are rounded to two decimal places."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.19236v3/permutation_importance.svg",
+            "caption": "Permutation-importance analysis for the metadata-aware ELAsTiCC2 family classifier. The top panel shows individual metadata fields and the lower panel shows grouped metadata families. Bars report the drop in TDE average precision and macro F1 under permutation. Larger bars indicate stronger model reliance on that metadata field or group."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2607.19236v3/elasticc2_family_confusion_matrix.png",
-        "thumbnailAlt": "Row-normalized confusion matrix for the metadata-aware family-level ELAsTiCC2 model. The dominant remaining confusions occur within the transient families as opposed to between TDEs and the bulk of the alert taxonomy.",
+        "thumbnailUrl": "https://arxiv.org/html/2607.19236v3/naptime_architecture_symbols.svg",
+        "thumbnailAlt": "Symbolic architecture of NAPTIME. Context photometry 𝒞 \\mathcal{C} and host photo- z z are encoded into per-observation features 𝐡 i \\mathbf{h}_{i} , projected to a regular temporal representation 𝐫 ⁡ ( g ) \\mathbf{r}(g) , and processed into backbone features 𝐅 ⁡ ( g ) \\mathbf{F}(g) . Filter ide",
         "catchupDate": "2026-10-20"
       },
       {
@@ -1368,13 +1535,23 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2607.20639v2/work_preserving_scale.svg",
+            "caption": "Work-preserving scaling results for the uniform-emission benchmark on a log-log scale. Wall-clock time (average of the last three cycle step times) is shown as a function of the number of MPI ranks for the OFI (RDMA) and point-to-point (P2P) backends. Dashed lines show the ideal A / P A/P scaling anchored at 2240 ranks. The total number of cell crossings is held fixed by scaling the time step as Δ t ∝ P − 4 / 3 \\Delta t\\propto P^{-4/3} while keeping 5000 cells per rank.",
+            "captionLatex": "Work-preserving scaling results for the uniform-emission benchmark on a log-log scale. Wall-clock time (average of the last three cycle step times) is shown as a function of the number of MPI ranks for the OFI (RDMA) and point-to-point (P2P) backends. Dashed lines show the ideal $A/P$ scaling anchored at 2240 ranks. The total number of cell crossings is held fixed by scaling the time step as $\\Delta t\\propto P^{-4/3}$ while keeping 5000 cells per rank."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.20639v2/weak_scale.svg",
+            "caption": "Weak-scaling results for the uniform-emission benchmark. Wall-clock time (average of the last three cycle step times) is shown as a function of the number of MPI ranks, with per-core workload held approximately constant ( N base / P = 5000 N_{\\mathrm{base}}/P=5000 cells per core, Δ t ∝ P − 1 / 3 \\Delta t\\propto P^{-1/3} ). The dashed line shows the ideal weak-scaling reference (constant time).",
+            "captionLatex": "Weak-scaling results for the uniform-emission benchmark. Wall-clock time (average of the last three cycle step times) is shown as a function of the number of MPI ranks, with per-core workload held approximately constant ( $N_{\\mathrm{base}}/P=5000$ cells per core, $\\Delta t\\propto P^{-1/3}$ ). The dashed line shows the ideal weak-scaling reference (constant time)."
+          },
+          {
             "url": "https://arxiv.org/html/2607.20639v2/hohlraum_type.png",
             "caption": "Cylindrical Hohlraum benchmark used as a realistic IMC timing case. Top left: material-type field showing the absorbing wall regions and vacuum channel. Top right: characteristic Voronoi-cell size, with refinement near material-vacuum interfaces. Bottom left: three-dimensional view of the unstructured Voronoi tessellation, showing only the absorbing material regions. Bottom right: representative temperature slices—material temperature (bottom half) and radiation temperature (top half)—illustrating how radiation from the driven x = 0 x=0 boundary heats the capsule and wall regions.",
             "captionLatex": "Cylindrical Hohlraum benchmark used as a realistic IMC timing case. Top left: material-type field showing the absorbing wall regions and vacuum channel. Top right: characteristic Voronoi-cell size, with refinement near material-vacuum interfaces. Bottom left: three-dimensional view of the unstructured Voronoi tessellation, showing only the absorbing material regions. Bottom right: representative temperature slices—material temperature (bottom half) and radiation temperature (top half)—illustrating how radiation from the driven $x=0$ boundary heats the capsule and wall regions."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2607.20639v2/hohlraum_type.png",
-        "thumbnailAlt": "Cylindrical Hohlraum benchmark used as a realistic IMC timing case. Top left: material-type field showing the absorbing wall regions and vacuum channel. Top right: characteristic Voronoi-cell size, with refinement near material-vacuum interfaces. Bottom left: three-dimensional view of the unstructur",
+        "thumbnailUrl": "https://arxiv.org/html/2607.20639v2/work_preserving_scale.svg",
+        "thumbnailAlt": "Work-preserving scaling results for the uniform-emission benchmark on a log-log scale. Wall-clock time (average of the last three cycle step times) is shown as a function of the number of MPI ranks for the OFI (RDMA) and point-to-point (P2P) backends. Dashed lines show the ideal A / P A/P scaling an",
         "catchupDate": "2026-10-20"
       },
       {
@@ -1416,11 +1593,11 @@
       {
         "absId": "2609.32948",
         "title": "Error Propagation from Integral Moments and Spectral Derivatives of Stokes Profiles to Magnetic Observables",
-        "summary": "We aim to derive convenient analytic estimations of magnetic inference errors, which can be used to inform and facilitate the creation of the science-traceability matrix of a polarimetric instrument. In order to do this, we study the general problem of the propagation of Poissonian noise in polarized light signals to derived data products of the Stokes profiles, namely integral moments of arbitrary orders and spectral derivatives of the intensity. In particular, we derive the errors on the longitudinal and transversal projections of the magnetic field inferred from the weak-field approximation (WFA) of the Zeeman effect. The propagated errors on magnetic inference are traced back to the signal- to-noise ratio (SNR) of the observations. The results can be used to quantify the contributions of different environmental and instrumental conditions (spectral line width, spectral resolution, line spread function, stray light) to the overall error on the inferred quantities. Our tests indicate that the integral-moment method of inference is comparable to the local derivative in a predictable way.",
+        "summary": "We aim to derive convenient analytic estimations of magnetic inference errors, which can be used to inform and facilitate the creation of the science-traceability matrix of a polarimetric instrument. In order to do this, we study the general problem of the propagation of Poissonian noise in polarized light signals to derived data products of the Stokes profiles, namely integral moments of arbitrary orders and spectral derivatives of the intensity. In particular, we derive the errors on the longitudinal and transversal projections of the magnetic field inferred from the weak-field approximation (WFA) of the Zeeman effect. The propagated errors on magnetic inference are traced back to the signal-to-noise ratio (SNR) of the observations. The results can be used to quantify the contributions of different environmental and instrumental conditions (spectral line width, spectral resolution, line spread function, stray light) to the overall error on the inferred quantities. Our tests indicate that the integral-moment method of inference is comparable to the local derivative in a predictable way.",
         "published": "2026-10-20T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2609.32948",
-        "htmlUrl": "https://arxiv.org/html/2609.32948v2",
+        "htmlUrl": "https://arxiv.org/html/2609.32948v3",
         "authors": [
           "Roberto Casini"
         ],
@@ -1430,38 +1607,38 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2609.32948v2/v2s_moment.png",
-            "caption": "Numerical verification of the validity “in the mean” of the moment relation Eq. ( 15 ) in the presence of Poissonian noise (left). Each red point corresponds to the variance over 1000 random realizations of the noise. The horizontal black line marks the mean of the distribution of this variance over 100 repetitions of the test. For the non-noised Stokes profiles, we assumed an intensity with a Gaussian shape (right) over a 10% background continuum, and a weak magnetic field of 100 G to compute Stokes V V . The spectral sampling adopted for this test (13 points across the full spectral range) corresponds to a resolving power R ≈ 20000 R\\approx 20000 . A fictitious “integration time” was assumed in order to accumulated approximately 30K detector counts, as shown in the bottom panel.",
-            "captionLatex": "Numerical verification of the validity “in the mean” of the moment relation Eq. ( 15 ) in the presence of Poissonian noise (left). Each red point corresponds to the variance over 1000 random realizations of the noise. The horizontal black line marks the mean of the distribution of this variance over 100 repetitions of the test. For the non-noised Stokes profiles, we assumed an intensity with a Gaussian shape (right) over a 10% background continuum, and a weak magnetic field of 100 G to compute Stokes $V$ . The spectral sampling adopted for this test (13 points across the full spectral range) corresponds to a resolving power $R\\approx 20000$ . A fictitious “integration time” was assumed in order to accumulated approximately 30K detector counts, as shown in the bottom panel."
+            "url": "https://arxiv.org/html/2609.32948v3/v2s_moment.png",
+            "caption": "Left: numerical verification of the validity “in the mean” of the moment relation ( 15 ) in the presence of Poissonian noise. Each red point corresponds to the variance over 1000 random realizations of the noise. The horizontal black line marks the mean of the distribution of this variance over 100 repetitions of the test. For the non-noised Stokes profiles, we considered an emission line with a Gaussian shape, with a peak amplitude of 30000 counts, including a 10% background continuum relative to the peak, and a FWHM of 0.05 nm (right), and a weak magnetic field of 100 G to compute Stokes V V . The spectral sampling adopted for this test (13 points across the full spectral range) corresponds to a resolving power R ≈ 20000 R\\approx 20000 , and the FWHM of the profile includes the instrument spectral PSF. A fictitious integration time was assumed in order to accumulate approximately 30000 photon counts, as shown in the right panel.",
+            "captionLatex": "Left: numerical verification of the validity “in the mean” of the moment relation ( 15 ) in the presence of Poissonian noise. Each red point corresponds to the variance over 1000 random realizations of the noise. The horizontal black line marks the mean of the distribution of this variance over 100 repetitions of the test. For the non-noised Stokes profiles, we considered an emission line with a Gaussian shape, with a peak amplitude of 30000 counts, including a 10% background continuum relative to the peak, and a FWHM of 0.05 nm (right), and a weak magnetic field of 100 G to compute Stokes $V$ . The spectral sampling adopted for this test (13 points across the full spectral range) corresponds to a resolving power $R\\approx 20000$ , and the FWHM of the profile includes the instrument spectral PSF. A fictitious integration time was assumed in order to accumulate approximately 30000 photon counts, as shown in the right panel."
           },
           {
-            "url": "https://arxiv.org/html/2609.32948v2/test_resol.png",
-            "caption": "The relative error σ ⁡ ( β ) / β \\sigma(\\beta)/\\beta derived from Eq. ( 19 ) as a function of R R , for a fixed integration time (identical to that of Fig. 1 ), and 3 different values of the magnetic field. This plot captures the range where the transition to the condition R ​ β ​ λ 0 ≫ 1 R\\,\\beta\\lambda_{0}\\gg 1 occurs. We note how, in such a limit of magnetic line formation, the relative error is predominantly only a function of the magnetic strength itself.",
-            "captionLatex": "The relative error $\\sigma(\\beta)/\\beta$ derived from Eq. ( 19 ) as a function of $R$ , for a fixed integration time (identical to that of Fig. 1 ), and 3 different values of the magnetic field. This plot captures the range where the transition to the condition $R\\,\\beta\\lambda_{0}\\gg 1$ occurs. We note how, in such a limit of magnetic line formation, the relative error is predominantly only a function of the magnetic strength itself."
+            "url": "https://arxiv.org/html/2609.32948v3/sgmB_moment_R20000.png",
+            "caption": "Numerical verification of the validity of the estimator ( 19 ) of the magnetic inference variance, using the same Stokes I I and V V profiles and testing conditions of Fig. 1 (left), and for a resolving power of 100000 (right), assuming that the integration time has been increased so as to keep the photon count per spectral bin the same as in the lower resolution case. Each star symbol represents the standard deviation of the magnetic inference using Eq. ( 13 ) over 1000 random realizations of the noise. The orange dots represent the standard deviation estimator from Eq. ( 19 ). Both error distributions yield approximately the same means (82.9 G for the lower resolution case and 42.8 G in the higher resolution case) over 100 repetitions of the test.",
+            "captionLatex": "Numerical verification of the validity of the estimator ( 19 ) of the magnetic inference variance, using the same Stokes $I$ and $V$ profiles and testing conditions of Fig. 1 (left), and for a resolving power of 100000 (right), assuming that the integration time has been increased so as to keep the photon count per spectral bin the same as in the lower resolution case. Each star symbol represents the standard deviation of the magnetic inference using Eq. ( 13 ) over 1000 random realizations of the noise. The orange dots represent the standard deviation estimator from Eq. ( 19 ). Both error distributions yield approximately the same means (82.9 G for the lower resolution case and 42.8 G in the higher resolution case) over 100 repetitions of the test."
           },
           {
-            "url": "https://arxiv.org/html/2609.32948v2/sgmB_moment_R20000.png",
-            "caption": "Numerical verification of the validity of the estimator Eq. ( 19 ) of the magnetic inference variance, using the same Stokes I I and V V profiles and testing conditions of Fig. 1 (left), and for a resolving power of 100000 (right), assuming that the signal is integrated about 5 × \\times longer than in the lower resolution case, to compensate for the dilution of the photon flux over the detector array. Each star symbol represents the standard deviation of the magnetic inference using Eq. ( 13 ) over 1000 random realizations of the noise. The orange dots represent the standard deviation estimator from Eq. ( 19 ). Both error distributions yield approximately the same means (86.4 G for the lower resolution case and 16.8 G in the higher resolution case) over 100 repetitions of the test.",
-            "captionLatex": "Numerical verification of the validity of the estimator Eq. ( 19 ) of the magnetic inference variance, using the same Stokes $I$ and $V$ profiles and testing conditions of Fig. 1 (left), and for a resolving power of 100000 (right), assuming that the signal is integrated about 5 $\\times$ longer than in the lower resolution case, to compensate for the dilution of the photon flux over the detector array. Each star symbol represents the standard deviation of the magnetic inference using Eq. ( 13 ) over 1000 random realizations of the noise. The orange dots represent the standard deviation estimator from Eq. ( 19 ). Both error distributions yield approximately the same means (86.4 G for the lower resolution case and 16.8 G in the higher resolution case) over 100 repetitions of the test."
+            "url": "https://arxiv.org/html/2609.32948v3/fixed_count.png",
+            "caption": "The relative error σ ⁡ ( β ) / β \\sigma(\\beta)/\\beta derived from Eq. ( 19 ) as a function of R R . Left: assuming a fixed photon count per spectral bin, as in the case of Fig. 2 , for three different values of the magnetic field. On the B = 100 B=100 G curve, it is possible to match the noise values corresponding to the two cases shown in Fig. 2 at R ≈ 20000 R\\approx 20000 and R ≈ 100000 R\\approx 100000 . In the range of R R values shown here, the absolute errors are practically the same for the three values of the magnetic strength, so the relative errors are shown in order to distinguish the three cases. Right: assuming a fixed integration time for B = 100 B=100 G, and two different assumptions for the background/signal ratio. In the first case (red dots), for all values of R R the background is set to the same 1/10 ratio of the peak flux at line center as measured at the detector ; in the second case (orange dots) the background is still set to a constant ratio of the peak flux, but this time corresponding to the unbroadened line at the source , so that the background level is independent of R R by construction. For this second case, the background ratio is set to 8.1%, so as to correspond to a 10% ratio at the detector for R ≈ 20000 R\\approx 20000 . This is the point where the two curves cross, and the realized line profile at the detector in both cases matches the one shown in the right panel of Fig. 1 .",
+            "captionLatex": "The relative error $\\sigma(\\beta)/\\beta$ derived from Eq. ( 19 ) as a function of $R$ . Left: assuming a fixed photon count per spectral bin, as in the case of Fig. 2 , for three different values of the magnetic field. On the $B=100$ G curve, it is possible to match the noise values corresponding to the two cases shown in Fig. 2 at $R\\approx 20000$ and $R\\approx 100000$ . In the range of $R$ values shown here, the absolute errors are practically the same for the three values of the magnetic strength, so the relative errors are shown in order to distinguish the three cases. Right: assuming a fixed integration time for $B=100$ G, and two different assumptions for the background/signal ratio. In the first case (red dots), for all values of $R$ the background is set to the same 1/10 ratio of the peak flux at line center as measured at the detector ; in the second case (orange dots) the background is still set to a constant ratio of the peak flux, but this time corresponding to the unbroadened line at the source , so that the background level is independent of $R$ by construction. For this second case, the background ratio is set to 8.1%, so as to correspond to a 10% ratio at the detector for $R\\approx 20000$ . This is the point where the two curves cross, and the realized line profile at the detector in both cases matches the one shown in the right panel of Fig. 1 ."
           },
           {
-            "url": "https://arxiv.org/html/2609.32948v2/Q_150K.png",
-            "caption": "Numerical verification of the validity of the estimator Eq. ( 25 ) of the magnetic inference variance for a transverse magnetic field of 1000 G. Left: using the same testing conditions, Stokes I I profile, and spectral resolution as in the bottom panel of Fig. 3 (i.e., using R ≈ 100000 R\\approx 100000 and SNR ∼ 390 \\rm SNR\\sim 390 ). Right: same as above, but increasing the SNR of the observations to 1000.",
-            "captionLatex": "Numerical verification of the validity of the estimator Eq. ( 25 ) of the magnetic inference variance for a transverse magnetic field of 1000 G. Left: using the same testing conditions, Stokes $I$ profile, and spectral resolution as in the bottom panel of Fig. 3 (i.e., using $R\\approx 100000$ and $\\rm SNR\\sim 390$ ). Right: same as above, but increasing the SNR of the observations to 1000."
+            "url": "https://arxiv.org/html/2609.32948v3/Q_SNR5E3.png",
+            "caption": "Numerical verification of the validity of the estimator ( 28 ) of the magnetic inference variance for a transverse magnetic field of 1000 G. The testing conditions are similar to those of Fig. 1 , with a background/signal ratio at line center of 10% as measured at the detector and a spectral resolving power R ≈ 20000 R\\approx 20000 , assuming an ideal ( I , Q ) (I,Q) spectro-polarimeter. The two panels show the statistical distributions of the absolute error on the inferred magnetic strength for two different integration times and corresponding SNR values at line center: SNR ≈ 5000 \\rm SNR\\approx 5000 (left) and SNR ≈ 10000 \\rm SNR\\approx 10000 (right). For these values of the transverse field and SNR values, we can see the effect of the residual bias of the approximation ( 30 ): for the case of SNR ≈ 5000 \\mathrm{SNR}\\approx 5000 , the estimator gives an error of 118 G compared to 121 G from the Monte Carlo realizations, while for SNR ≈ 10000 \\mathrm{SNR}\\approx 10000 the estimation gives 59.0 G compared to the Monte Carlo value of 59.4 G.",
+            "captionLatex": "Numerical verification of the validity of the estimator ( 28 ) of the magnetic inference variance for a transverse magnetic field of 1000 G. The testing conditions are similar to those of Fig. 1 , with a background/signal ratio at line center of 10% as measured at the detector and a spectral resolving power $R\\approx 20000$ , assuming an ideal $(I,Q)$ spectro-polarimeter. The two panels show the statistical distributions of the absolute error on the inferred magnetic strength for two different integration times and corresponding SNR values at line center: $\\rm SNR\\approx 5000$ (left) and $\\rm SNR\\approx 10000$ (right). For these values of the transverse field and SNR values, we can see the effect of the residual bias of the approximation ( 30 ): for the case of $\\mathrm{SNR}\\approx 5000$ , the estimator gives an error of 118 G compared to 121 G from the Monte Carlo realizations, while for $\\mathrm{SNR}\\approx 10000$ the estimation gives 59.0 G compared to the Monte Carlo value of 59.4 G."
           },
           {
-            "url": "https://arxiv.org/html/2609.32948v2/sgmTB_F_NEW.png",
-            "caption": "Plot of the error σ ⁡ ( Θ B ) \\sigma(\\Theta_{B}) of Eq. ( 49 ) as a function of wavelength across a spectral line (dot symbols), for a 1000 G field inclined by Θ B = 60 ∘ \\Theta_{B}=60^{\\circ} . For this model, we assumed a spectral resolving power R ≈ 120000 R\\approx 120000 and SNR of 10000 (blue dots), 1000 (red dots), 500 (orange dots), and 200 (green dots) at line center. For the SNR ∼ 10000 \\rm SNR\\sim 10000 case, the star symbols represent the true standard deviation of Θ B \\Theta_{B} derived through Eq. ( 28 ), computed over 1000 random realizations of the Poissonian noise of the signals used for the calculation of β \\beta and γ \\gamma via Eqs. ( 38 ) and ( 39 ). For simplicity, we assumed g ¯ = G ¯ = 1 \\bar{g}=\\bar{G}=1 . We note the almost perfect overlap of the true and estimated errors as a function of wavelength in the high SNR regime. The vertical dashed lines identifies the spectral range in the wings of the line where the error estimation is minimum.",
-            "captionLatex": "Plot of the error $\\sigma(\\Theta_{B})$ of Eq. ( 49 ) as a function of wavelength across a spectral line (dot symbols), for a 1000 G field inclined by $\\Theta_{B}=60^{\\circ}$ . For this model, we assumed a spectral resolving power $R\\approx 120000$ and SNR of 10000 (blue dots), 1000 (red dots), 500 (orange dots), and 200 (green dots) at line center. For the $\\rm SNR\\sim 10000$ case, the star symbols represent the true standard deviation of $\\Theta_{B}$ derived through Eq. ( 28 ), computed over 1000 random realizations of the Poissonian noise of the signals used for the calculation of $\\beta$ and $\\gamma$ via Eqs. ( 38 ) and ( 39 ). For simplicity, we assumed $\\bar{g}=\\bar{G}=1$ . We note the almost perfect overlap of the true and estimated errors as a function of wavelength in the high SNR regime. The vertical dashed lines identifies the spectral range in the wings of the line where the error estimation is minimum."
+            "url": "https://arxiv.org/html/2609.32948v3/sgmTB_NEW.png",
+            "caption": "Left: plots of the error σ ⁡ ( Θ B ) \\sigma(\\Theta_{B}) of Eq. ( 48 ) as a function of wavelength across a spectral line (dot symbols), for a 1000 G field inclined by Θ B = 60 ∘ \\Theta_{B}=60^{\\circ} from the LOS. For this example, we assumed a spectral resolving power R ≈ 120000 R\\approx 120000 and approximate SNR values of 10000 (blue dots), 5000 (red dots), 2000 (orange dots), and 1000 (green dots) at line center. Like in the previous examples, a background of 10% relative to the peak signal is assumed also in this model. For the case of SNR ≈ 10000 \\rm SNR\\approx 10000 , the star symbols represent the Monte Carlo standard deviation of Θ B \\Theta_{B} from computing Eq. ( 31 ) over 1000 random realizations of the Poissonian noise of the signals used for the calculation of the wavelength dependent values of β \\beta and γ \\gamma via Eqs. ( 40 ) and ( 41 ). For simplicity, we assumed g ¯ = G ¯ = 1 \\bar{g}=\\bar{G}=1 , and the ideal case of an optimally efficient full-Stokes polarimeter with r Q = r V = 3 r_{Q}=r_{V}=\\sqrt{3} . We note the almost perfect overlap of the statistical and estimated errors as a function of wavelength in the high SNR regime well into the line wings. The vertical dashed lines identify the spectral range in the wings of the line where the error estimation is minimum, encompassing in this example 9 spectral points. Right: plots of the estimated errors on the field projections B LOS B_{\\rm LOS} (blue) and B POS B_{\\rm POS} (red) as a function of the SNR, after averaging over the 9 spectral points contained by the spectral window in the left panel. The crosses correspond to the actual errors computed from the Monte Carlo realizations.",
+            "captionLatex": "Left: plots of the error $\\sigma(\\Theta_{B})$ of Eq. ( 48 ) as a function of wavelength across a spectral line (dot symbols), for a 1000 G field inclined by $\\Theta_{B}=60^{\\circ}$ from the LOS. For this example, we assumed a spectral resolving power $R\\approx 120000$ and approximate SNR values of 10000 (blue dots), 5000 (red dots), 2000 (orange dots), and 1000 (green dots) at line center. Like in the previous examples, a background of 10% relative to the peak signal is assumed also in this model. For the case of $\\rm SNR\\approx 10000$ , the star symbols represent the Monte Carlo standard deviation of $\\Theta_{B}$ from computing Eq. ( 31 ) over 1000 random realizations of the Poissonian noise of the signals used for the calculation of the wavelength dependent values of $\\beta$ and $\\gamma$ via Eqs. ( 40 ) and ( 41 ). For simplicity, we assumed $\\bar{g}=\\bar{G}=1$ , and the ideal case of an optimally efficient full-Stokes polarimeter with $r_{Q}=r_{V}=\\sqrt{3}$ . We note the almost perfect overlap of the statistical and estimated errors as a function of wavelength in the high SNR regime well into the line wings. The vertical dashed lines identify the spectral range in the wings of the line where the error estimation is minimum, encompassing in this example 9 spectral points. Right: plots of the estimated errors on the field projections $B_{\\rm LOS}$ (blue) and $B_{\\rm POS}$ (red) as a function of the SNR, after averaging over the 9 spectral points contained by the spectral window in the left panel. The crosses correspond to the actual errors computed from the Monte Carlo realizations."
           },
           {
-            "url": "https://arxiv.org/html/2609.32948v2/prof_R85K.png",
-            "caption": "Performance comparison of the algebraic estimators of Eqs. ( 41 ), and ( 56 ) against the statistical realization of the inference error on the longitudinal magnetic strength via Eq. ( 38 ) for a field of 100 G along the LOS. The top-left panel shows the line profile adopted for this analysis, simulating a condition of dense spectral sampling ( R ≈ 85000 R\\approx 85000 ), along with the bandpass used for the application of Eq. ( 56 ), encompassing 7 spectral points; the central point inside the blue square identifies the wavelength for the application of the “single-point” estimator of Eq. ( 41 ). The top-right panel shows the estimated error via the integral-moment approach, similar to the plots shown in Fig. 3 . The two bottom panels show the distribution of the magnetic-inference error and their algebraic estimators, in the case of the single-point inversion (bottom-left) and using all 7 points in the bandpass (bottom-right). (See detailed description in the text for the meaning of the three different symbols and a discussion of the results.)",
-            "captionLatex": "Performance comparison of the algebraic estimators of Eqs. ( 41 ), and ( 56 ) against the statistical realization of the inference error on the longitudinal magnetic strength via Eq. ( 38 ) for a field of 100 G along the LOS. The top-left panel shows the line profile adopted for this analysis, simulating a condition of dense spectral sampling ( $R\\approx 85000$ ), along with the bandpass used for the application of Eq. ( 56 ), encompassing 7 spectral points; the central point inside the blue square identifies the wavelength for the application of the “single-point” estimator of Eq. ( 41 ). The top-right panel shows the estimated error via the integral-moment approach, similar to the plots shown in Fig. 3 . The two bottom panels show the distribution of the magnetic-inference error and their algebraic estimators, in the case of the single-point inversion (bottom-left) and using all 7 points in the bandpass (bottom-right). (See detailed description in the text for the meaning of the three different symbols and a discussion of the results.)"
+            "url": "https://arxiv.org/html/2609.32948v3/prof_R100K.png",
+            "caption": "Performance comparison of the algebraic estimators of Eqs. ( 43 ), ( 54 ), and ( 55 ) against the statistical realization of the inference error on the longitudinal magnetic strength via Eq. ( 40 ) for a field of 100 G along the LOS. The top-left panel shows the line profile adopted for this analysis, simulating a condition of dense spectral sampling ( R ≈ 100000 R\\approx 100000 ), along with the bandpass used for the application of Eq. ( 55 ), encompassing 7 spectral points; the central point inside the blue square identifies the wavelength for the application of the “single-point” estimator of Eq. ( 43 ). The top-right panel shows the estimated error via the integral-moment approach, similar to the plots shown in Fig. 2 . The two bottom panels show the distribution of the magnetic-inference error and their algebraic estimators, in the case of the single-point inversion (bottom-left) and using all 7 points in the bandpass (bottom-right). (See detailed description in the text for the meaning of the three different symbols and a discussion of the results.)",
+            "captionLatex": "Performance comparison of the algebraic estimators of Eqs. ( 43 ), ( 54 ), and ( 55 ) against the statistical realization of the inference error on the longitudinal magnetic strength via Eq. ( 40 ) for a field of 100 G along the LOS. The top-left panel shows the line profile adopted for this analysis, simulating a condition of dense spectral sampling ( $R\\approx 100000$ ), along with the bandpass used for the application of Eq. ( 55 ), encompassing 7 spectral points; the central point inside the blue square identifies the wavelength for the application of the “single-point” estimator of Eq. ( 43 ). The top-right panel shows the estimated error via the integral-moment approach, similar to the plots shown in Fig. 2 . The two bottom panels show the distribution of the magnetic-inference error and their algebraic estimators, in the case of the single-point inversion (bottom-left) and using all 7 points in the bandpass (bottom-right). (See detailed description in the text for the meaning of the three different symbols and a discussion of the results.)"
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.32948v2/v2s_moment.png",
-        "thumbnailAlt": "Numerical verification of the validity “in the mean” of the moment relation Eq. ( 15 ) in the presence of Poissonian noise (left). Each red point corresponds to the variance over 1000 random realizations of the noise. The horizontal black line marks the mean of the distribution of this variance over",
+        "thumbnailUrl": "https://arxiv.org/html/2609.32948v3/v2s_moment.png",
+        "thumbnailAlt": "Left: numerical verification of the validity “in the mean” of the moment relation ( 15 ) in the presence of Poissonian noise. Each red point corresponds to the variance over 1000 random realizations of the noise. The horizontal black line marks the mean of the distribution of this variance over 100 ",
         "catchupDate": "2026-10-20"
       },
       {
@@ -1582,6 +1759,34 @@
           {
             "url": "https://arxiv.org/html/2402.11936v2/stepsampler_pdf_txt_gz.png",
             "caption": "Top panel: Jump Distance (blue) and reference Mahalanobis distance (black) at each nested sampling iteration for the run with M=8 steps. Most blue points are to the right of the black curve, i.e., JD¿r. Bottom panel: The histogram of the ratio (relative jump distance, JD/r). The majority lies mostly above 1."
+          },
+          {
+            "url": "https://arxiv.org/html/2402.11936v2/asymgaussH-4d-cube-slice-K400-seed42summary-stepsampler.svg",
+            "caption": "Gaussian test likelihood run diagnostics. The inset shows evidence estimates (y-axis) for a sequence of nested sampling runs with different number of steps (x-axis). The RJD distribution for each is shown in the main panel. The distribution is bell-shaped in logarithmic units, but has a low-end tail, which is more pronounced when the number of steps is smallest (blue). The fraction of RJD¿1 is given in the legend with the number of steps. The geometric mean of RJDs for each run is shown near the respective histogram with the same color with downward-pointing triangles. Here, the means are all above 1 and the fractions above 50 per cent."
+          },
+          {
+            "url": "https://arxiv.org/html/2402.11936v2/asymgaussH_variants_d.svg",
+            "caption": "The bottom histogram is the same as fig. 2 for the d=4 Gaussian. This also includes M=2 steps. The offset additional histograms (and corresponding insets) show the d=16 and d=100 case."
+          },
+          {
+            "url": "https://arxiv.org/html/2402.11936v2/box-5d-cube-slice-K400-seed42summary-stepsampler.svg",
+            "caption": "Same as fig. 2 , but for a 5d box."
+          },
+          {
+            "url": "https://arxiv.org/html/2402.11936v2/rosenbrock-2d-cube-slice-K400-seed42summary-stepsampler.svg",
+            "caption": "Results from the banana-like Rosenbrock likelihood in 2d. Same as fig. 2 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2402.11936v2/rosenbrock-20d-cube-slice-K400summary-stepsampler.svg",
+            "caption": "Same as fig. 5 , but for the Rosenbrock likelihood in 20d. The RJD distribution (main panel) is bell-shaped in logarithmic units and shifts to the right with increased number of steps. The evidence estimate (inset) increases with the number steps until M=640."
+          },
+          {
+            "url": "https://arxiv.org/html/2402.11936v2/ordertest.svg",
+            "caption": "Insertion order distribution for Rosenbrock runs in fig. 6 . In all cases, the deviation from a uniform distribution is insignificant (p¿0.01)."
+          },
+          {
+            "url": "https://arxiv.org/html/2402.11936v2/stepsampler_pdf_txt_gz0.svg",
+            "caption": "Same as fig. 1 , but for the Eggbox likelihood analysed with M=8 steps. The reference distance (black curve) is low in the first 500 iterations, and most jump distances (blue dots) are larger. In the middle, the reference distance is near 1, and the jump distances are either near 1 or above 10. The bottom panel shows the resulting bi-modal RJD distribution."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2402.11936v2/stepsampler_pdf_txt_gz.png",
@@ -1613,8 +1818,35 @@
             "captionLatex": "Apodized version of the mask applied to the full-sky simulations. The observed patch is centered at Galactic coordinates $(l,b)=(316^{\\circ},-56^{\\circ})$"
           },
           {
-            "url": "https://arxiv.org/html/2603.12364v3/Fig13.png",
-            "caption": "Training (blue) and validation (orange) loss curves for the UNet (top row) and L3 (bottom row) architectures, trained on GP (left), d11s6 (centre) and RP (right). The dashed vertical line indicates the best validation checkpoint, which is the model used throughout this work. The two losses separate at late times for all networks except UN-d11s6, most markedly for those trained on RP. The UNet trainings show transient spikes."
+            "url": "https://arxiv.org/html/2603.12364v3/Fig2.svg",
+            "caption": "Average and 68% probability interval of the C ℓ B ​ B C_{\\ell}^{BB} computed for GP, d11s6 and RP using 1000 realizations. This figure shows the spectral variability at the level of the two-point correlation function.",
+            "captionLatex": "Average and 68% probability interval of the $C_{\\ell}^{BB}$ computed for GP, d11s6 and RP using 1000 realizations. This figure shows the spectral variability at the level of the two-point correlation function."
+          },
+          {
+            "url": "https://arxiv.org/html/2603.12364v3/Fig3.svg",
+            "caption": "Average and 68% probability interval of the C ℓ B ​ B C_{\\ell}^{BB} computed for the modifications of GP using 1000 realizations. This figure shows the spectral variability at the level of the two-point correlation function.",
+            "captionLatex": "Average and 68% probability interval of the $C_{\\ell}^{BB}$ computed for the modifications of GP using 1000 realizations. This figure shows the spectral variability at the level of the two-point correlation function."
+          },
+          {
+            "url": "https://arxiv.org/html/2603.12364v3/Fig4a.svg",
+            "caption": "Pixel-level distributions of the statistical metrics computed for the polarization amplitude P = Q 2 + U 2 P=\\sqrt{Q^{2}+U^{2}} of the foreground models used for the training. The vertical colored dotted lines indicate the mean value over all pixels in the analyzed block, which are reported in Table 2 ; the black dotted line in the lower-right panel marks the maximum entropy ln ⁡ ( 100 ) ≈ 4.6 \\ln(100)\\approx 4.6 allowed by our binning. The upper panel corresponds to GP, d11s6 and RP, while the lower panel to the modifications of GP.",
+            "captionLatex": "Pixel-level distributions of the statistical metrics computed for the polarization amplitude $P=\\sqrt{Q^{2}+U^{2}}$ of the foreground models used for the training. The vertical colored dotted lines indicate the mean value over all pixels in the analyzed block, which are reported in Table 2 ; the black dotted line in the lower-right panel marks the maximum entropy $\\ln(100)\\approx 4.6$ allowed by our binning. The upper panel corresponds to GP, d11s6 and RP, while the lower panel to the modifications of GP."
+          },
+          {
+            "url": "https://arxiv.org/html/2603.12364v3/Fig5a.svg",
+            "caption": "Median and 66% Probability Interval (PI) of the ratio defined in Eq. 12 . Left panels correspond to E-modes, while right panels correspond to B-modes. A logarithmic scale is used for the B-modes. We compare the CNN-based method with the traditional methods described in Sections III.1 and III.2 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2603.12364v3/Fig6a.svg",
+            "caption": "Median and 66% Probability Interval (PI) of the ratio defined in Eq. 12 . Left panels correspond to CMB E-modes, right panels to CMB B-modes. We compare two CNNs tested on a third foreground model."
+          },
+          {
+            "url": "https://arxiv.org/html/2603.12364v3/Fig7a.svg",
+            "caption": "Median and 66% Probability Interval (PI) of the ratio defined in Eq. 12 . Left panels correspond to E-modes, right panels to B-modes. We compare the four CNNs with two fixed models that were not used during training."
+          },
+          {
+            "url": "https://arxiv.org/html/2603.12364v3/Fig8.svg",
+            "caption": "Median and 66% Probability Interval (PI) of the ratio defined in Eq. 12 . Left panels correspond to E-modes, right panels to B-modes. We compare the modifications of GP and RP, tested on d11s6."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2603.12364v3/Fig1.png",
@@ -1628,7 +1860,7 @@
         "published": "2026-10-20T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2606.13728",
-        "htmlUrl": "https://arxiv.org/html/2606.13728v2",
+        "htmlUrl": "https://arxiv.org/html/2606.13728v4",
         "authors": [
           "Shubham Kejriwal"
         ],
@@ -1637,6 +1869,50 @@
           "astro-ph.HE",
           "astro-ph.IM"
         ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2606.13728v4/true_residuals_SCvsFC_PRD_example1.svg",
+            "caption": ": 1D marginal posterior residuals ( Δ ​ φ i ​ j truth = φ i ​ j truth − φ ^ i ​ j \\Delta{\\varphi}^{\\rm truth}_{ij}=\\varphi_{ij}^{\\rm truth}-\\hat{\\varphi}_{ij} ) constructed from the 99.7 percentile evolving parameter samples for the zero-noise vacuum-GR injection (Example I, Sec. III.2 ). From top to bottom, the panels show the residuals for the semi-latus rectum ( Δ ​ p i \\Delta p_{i} ), eccentricity ( Δ ​ e i \\Delta e_{i} ), azimuthal phase ( Δ ​ Φ φ , i \\Delta\\Phi_{\\varphi,i} ), and radial phase ( Δ ​ Φ r , i \\Delta\\Phi_{r,i} ), respectively. In each panel, the first five violin plots display the distributions inferred within blocks i = 0 , … , 4 i=0,\\dots,4 of the loosely-coherent analysis. The rightmost violin plot (FC) corresponds to the residual from the standard fully-coherent analysis. The true injected parameter values lie exactly at zero (horizontal dashed lines).",
+            "captionLatex": ": 1D marginal posterior residuals ( $\\Delta{\\varphi}^{\\rm truth}_{ij}=\\varphi_{ij}^{\\rm truth}-\\hat{\\varphi}_{ij}$ ) constructed from the 99.7 percentile evolving parameter samples for the zero-noise vacuum-GR injection (Example I, Sec. III.2 ). From top to bottom, the panels show the residuals for the semi-latus rectum ( $\\Delta p_{i}$ ), eccentricity ( $\\Delta e_{i}$ ), azimuthal phase ( $\\Delta\\Phi_{\\varphi,i}$ ), and radial phase ( $\\Delta\\Phi_{r,i}$ ), respectively. In each panel, the first five violin plots display the distributions inferred within blocks $i=0,\\dots,4$ of the loosely-coherent analysis. The rightmost violin plot (FC) corresponds to the residual from the standard fully-coherent analysis. The true injected parameter values lie exactly at zero (horizontal dashed lines)."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.13728v4/trajectory_deviations_PRD_example3.svg",
+            "caption": ": Absolute difference | φ j vac − φ j acc | |\\varphi_{j}^{\\rm vac}-\\varphi_{j}^{\\rm acc}| between the j j th evolving parameter’s trajectory in the environment-rich IMRI injection and the signal’s vacuum-GR restriction. The accretion model is adapted from Ref. [ 40 ] . From top to bottom, we plot the differences in p p , e e , Φ ϕ \\Phi_{\\phi} , and Φ r \\Phi_{r} , respectively, along the full T = 0.5 T=0.5 year inspiral. Note the unique evolution in the orbital eccentricity case (second panel) due to the supersonic to subsonic transition of the secondary within the observation window (see corresponding text and Ref. [ 40 ] more details).",
+            "captionLatex": ": Absolute difference $|\\varphi_{j}^{\\rm vac}-\\varphi_{j}^{\\rm acc}|$ between the $j$ th evolving parameter’s trajectory in the environment-rich IMRI injection and the signal’s vacuum-GR restriction. The accretion model is adapted from Ref. [ 40 ] . From top to bottom, we plot the differences in $p$ , $e$ , $\\Phi_{\\phi}$ , and $\\Phi_{r}$ , respectively, along the full $T=0.5$ year inspiral. Note the unique evolution in the orbital eccentricity case (second panel) due to the supersonic to subsonic transition of the secondary within the observation window (see corresponding text and Ref. [ 40 ] more details)."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.13728v4/true_residuals_SCvsFC_PRD_example3.svg",
+            "caption": ": 1D marginal posterior residuals ( Δ ​ φ i ​ j truth = φ i ​ j truth − φ ^ i ​ j \\Delta{\\varphi}^{\\rm truth}_{ij}=\\varphi_{ij}^{\\rm truth}-\\hat{\\varphi}_{ij} ) constructed from the 99.7 percentile evolving parameter samples for the environment-rich IMRI injection (Example III, Sec. III.4 ). From top to bottom, the panels show the residuals for the semi-latus rectum ( Δ ​ p i \\Delta p_{i} ), eccentricity ( Δ ​ e i \\Delta e_{i} ), azimuthal phase ( Δ ​ Φ φ , i \\Delta\\Phi_{\\varphi,i} ), and radial phase ( Δ ​ Φ r , i \\Delta\\Phi_{r,i} ), respectively. In each panel, the first five violin plots display the distributions inferred within blocks i = 0 , … , 4 i=0,\\dots,4 of the loosely-coherent analysis. The rightmost violin plot (FC) corresponds to the residual from the standard fully-coherent analysis. The true injected parameter values lie exactly at zero (horizontal dashed lines).",
+            "captionLatex": ": 1D marginal posterior residuals ( $\\Delta{\\varphi}^{\\rm truth}_{ij}=\\varphi_{ij}^{\\rm truth}-\\hat{\\varphi}_{ij}$ ) constructed from the 99.7 percentile evolving parameter samples for the environment-rich IMRI injection (Example III, Sec. III.4 ). From top to bottom, the panels show the residuals for the semi-latus rectum ( $\\Delta p_{i}$ ), eccentricity ( $\\Delta e_{i}$ ), azimuthal phase ( $\\Delta\\Phi_{\\varphi,i}$ ), and radial phase ( $\\Delta\\Phi_{r,i}$ ), respectively. In each panel, the first five violin plots display the distributions inferred within blocks $i=0,\\dots,4$ of the loosely-coherent analysis. The rightmost violin plot (FC) corresponds to the residual from the standard fully-coherent analysis. The true injected parameter values lie exactly at zero (horizontal dashed lines)."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.13728v4/decorr_LWA.svg",
+            "caption": ": Evaluating the decorrelation time τ decorr \\tau_{\\rm decorr} from the autocorrelation function R ⁡ ( τ ) R(\\tau) and a given threshold ϵ = 10 − 3 \\epsilon=10^{-3} for (i) the long-wavelength approximation (LWA) PSD (top panel), and (ii) the A-channel PSD of 1st-generation time-delay interferometry (TDI) (bottom panel).",
+            "captionLatex": ": Evaluating the decorrelation time $\\tau_{\\rm decorr}$ from the autocorrelation function $R(\\tau)$ and a given threshold $\\epsilon=10^{-3}$ for (i) the long-wavelength approximation (LWA) PSD (top panel), and (ii) the A-channel PSD of 1st-generation time-delay interferometry (TDI) (bottom panel)."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.13728v4/posterior_corner_SCvsFC_t0_Full_PRD_example1.svg",
+            "caption": ": Full 7D triangle plot comparing the marginalized posterior distributions of the fully-coherent (FC, orange) and loosely-coherent (LC, blue) analyses for the zero-noise vacuum-GR injection (Example I, Sec. III.2 ). The LC posterior samples for the evolving parameters have been projected back to the initial time t = 0 t=0 to align with the FC parameter space (see Sec. II.5 ). The exact injected parameter values are indicated by the solid black lines.",
+            "captionLatex": ": Full 7D triangle plot comparing the marginalized posterior distributions of the fully-coherent (FC, orange) and loosely-coherent (LC, blue) analyses for the zero-noise vacuum-GR injection (Example I, Sec. III.2 ). The LC posterior samples for the evolving parameters have been projected back to the initial time $t=0$ to align with the FC parameter space (see Sec. II.5 ). The exact injected parameter values are indicated by the solid black lines."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.13728v4/posterior_corner_SCvsFC_t0_Full_PRD_example2.svg",
+            "caption": ": Full 7D triangle plot comparing the marginalized posterior distributions of the fully-coherent (FC, orange) and loosely-coherent (LC, blue) analyses for the Gaussian-noise vacuum-GR injection (Example II, Sec. III.3 ). The LC posterior samples for the evolving parameters have been projected back to the initial time t = 0 t=0 to align with the FC parameter space (see Sec. II.5 ). The exact injected parameter values are indicated by the solid black lines.",
+            "captionLatex": ": Full 7D triangle plot comparing the marginalized posterior distributions of the fully-coherent (FC, orange) and loosely-coherent (LC, blue) analyses for the Gaussian-noise vacuum-GR injection (Example II, Sec. III.3 ). The LC posterior samples for the evolving parameters have been projected back to the initial time $t=0$ to align with the FC parameter space (see Sec. II.5 ). The exact injected parameter values are indicated by the solid black lines."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.13728v4/posterior_corner_SCvsFC_t0_Full_PRD_example3.svg",
+            "caption": ": Full 6D triangle plot comparing the marginalized posterior distributions of the fully-coherent (FC, orange) and loosely-coherent (LC, blue) analyses for the environment-rich IMRI injection (Example III, Sec. III.4 ). The LC posterior samples for the evolving parameters have been projected back to the initial time t = 0 t=0 to align with the FC parameter space (see Sec. II.5 ). The exact injected parameter values are indicated by the solid black lines.",
+            "captionLatex": ": Full 6D triangle plot comparing the marginalized posterior distributions of the fully-coherent (FC, orange) and loosely-coherent (LC, blue) analyses for the environment-rich IMRI injection (Example III, Sec. III.4 ). The LC posterior samples for the evolving parameters have been projected back to the initial time $t=0$ to align with the FC parameter space (see Sec. II.5 ). The exact injected parameter values are indicated by the solid black lines."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.13728v4/posterior_corner_SCvsFC_t0_Full_PRD_example3_Nblocks3.svg",
+            "caption": ": Full 6D triangle plot comparing the marginalized posterior distributions of the fully-coherent (FC, orange) and loosely-coherent (LC, blue) analyses for the environment-rich IMRI injection with N blocks = 3 N_{\\rm blocks}=3 (Sec. III.4.1 ). The LC posterior samples for the evolving parameters have been projected back to the initial time t = 0 t=0 to align with the FC parameter space (see Sec. II.5 ). The exact injected parameter values are indicated by the solid black lines. Note that the LC posteriors are tighter than in the N blocks = 5 N_{\\rm blocks}=5 case (Fig. 7 ).",
+            "captionLatex": ": Full 6D triangle plot comparing the marginalized posterior distributions of the fully-coherent (FC, orange) and loosely-coherent (LC, blue) analyses for the environment-rich IMRI injection with $N_{\\rm blocks}=3$ (Sec. III.4.1 ). The LC posterior samples for the evolving parameters have been projected back to the initial time $t=0$ to align with the FC parameter space (see Sec. II.5 ). The exact injected parameter values are indicated by the solid black lines. Note that the LC posteriors are tighter than in the $N_{\\rm blocks}=5$ case (Fig. 7 )."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2606.13728v4/true_residuals_SCvsFC_PRD_example1.svg",
+        "thumbnailAlt": ": 1D marginal posterior residuals ( Δ ​ φ i ​ j truth = φ i ​ j truth − φ ^ i ​ j \\Delta{\\varphi}^{\\rm truth}_{ij}=\\varphi_{ij}^{\\rm truth}-\\hat{\\varphi}_{ij} ) constructed from the 99.7 percentile evolving parameter samples for the zero-noise vacuum-GR injection (Example I, Sec. III.2 ). From top t",
         "catchupDate": "2026-10-20"
       },
       {
@@ -1841,6 +2117,10 @@
             "captionLatex": "Top: Snapshot from a hot spot movie, with resolution 256x256 (as in the entire library), where $\\Delta PA$ is calculated from the primary to the secondary counterclockwise. The setup parameters are visible in the title. Bottom: Curve of $\\Delta PA$ measurement with respect to time for a full period for three models with the same azimuthal displacement $\\theta_{z}$ . The gray vertical line denotes the snapshot’s time in the top panel."
           },
           {
+            "url": "https://arxiv.org/html/2608.18208v2/fig2.svg",
+            "caption": "The MLP architecture used across all experiments is displayed. Normalized input features propagate through two blocks; Each fully connected block consists of a fully connected layer consisting of 256 neurons, followed by batch normalization of intermediate features and a Rectified Linear Unit (ReLU) non-linear activation. Skip connections connect the input and output of fully connected blocks, adding the layer input to the block’s output."
+          },
+          {
             "url": "https://arxiv.org/html/2608.18208v2/fig3.png",
             "caption": "Experiment I SMBH spin predicted vs. actual values. Left: Prediction ( α ^ ∗ \\hat{\\alpha}_{*} ) vs ground truth ( α ∗ , GT \\alpha_{*,\\text{GT}} ). Right: Prediction error Δ ​ α ∗ = α ^ ∗ − α ∗ , GT \\Delta\\alpha_{*}=\\hat{\\alpha}_{*}-\\alpha_{*,\\text{GT}} , as in all following Figures; μ = − 0.01 \\mu=-0.01 and σ = 0.04 \\sigma=0.04 represent mean and standard deviation.",
             "captionLatex": "Experiment I SMBH spin predicted vs. actual values. Left: Prediction ( $\\hat{\\alpha}_{*}$ ) vs ground truth ( $\\alpha_{*,\\text{GT}}$ ). Right: Prediction error $\\Delta\\alpha_{*}=\\hat{\\alpha}_{*}-\\alpha_{*,\\text{GT}}$ , as in all following Figures; $\\mu=-0.01$ and $\\sigma=0.04$ represent mean and standard deviation."
@@ -1849,6 +2129,11 @@
             "url": "https://arxiv.org/html/2608.18208v2/fig4a.png",
             "caption": "Experiment II predictions vs. ground truth. Top plots similar to Figure 3 for α ∗ \\alpha_{*} and i i . Bottom joint distribution plot for possible trends.",
             "captionLatex": "Experiment II predictions vs. ground truth. Top plots similar to Figure 3 for $\\alpha_{*}$ and $i$ . Bottom joint distribution plot for possible trends."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.18208v2/fig5.svg",
+            "caption": "Experiment III & V: error standard deviation σ \\sigma as a function of orbital coverage fraction for parameters α ∗ \\alpha_{*} , i i , and θ z \\theta_{z} (Exp V) case. Dashed lines represent the noiseless control, while solid ones represent the noisy setting.",
+            "captionLatex": "Experiment III & V: error standard deviation $\\sigma$ as a function of orbital coverage fraction for parameters $\\alpha_{*}$ , $i$ , and $\\theta_{z}$ (Exp V) case. Dashed lines represent the noiseless control, while solid ones represent the noisy setting."
           },
           {
             "url": "https://arxiv.org/html/2608.18208v2/fig6.png",
@@ -1863,10 +2148,6 @@
             "url": "https://arxiv.org/html/2608.18208v2/fig8a.png",
             "caption": "Experiment II predictions vs. ground truth using errors during training. Top: black hole spin parameter α ∗ \\alpha_{*} (MAE = 0.049 =0.049 , R 2 = 0.988 R^{2}=0.988 ). Middle: inclination i i (MAE = 2.12 ∘ =2.12^{\\circ} , R 2 = 0.972 R^{2}=0.972 ). Bottom: joint distribution of the errors.",
             "captionLatex": "Experiment II predictions vs. ground truth using errors during training. Top: black hole spin parameter $\\alpha_{*}$ (MAE $=0.049$ , $R^{2}=0.988$ ). Middle: inclination $i$ (MAE $=2.12^{\\circ}$ , $R^{2}=0.972$ ). Bottom: joint distribution of the errors."
-          },
-          {
-            "url": "https://arxiv.org/html/2608.18208v2/fig9.png",
-            "caption": "Experiment IV predictions vs. ground truth. Triangle plot, similar to Figure 6 , but using noise in training."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2608.18208v2/fig1.png",
@@ -1951,12 +2232,45 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2609.05629v2/Full_CCD_Sky_Line_Spatial_Tilt_GRI.png",
-            "caption": "Spatial variation, or tilt, of representative strong sky emission lines in each channel. The heatmap indicates the intensity of each sky line. The solid magenta line shows the location of the science trace, while the dashed magenta lines indicate the location of the side traces. The white circles indicate the peak of the fitted Gaussian at each spatial position. The local spatial tilt at the location of the science trace is linear, but the fitted sky-line centroid varies non-linearly across the entire detector, with large jumps between image slices."
+            "url": "https://arxiv.org/html/2609.05629v2/tutorial_figure_01_full_channel_spectra_UGRI.svg",
+            "caption": "Normalized spectra in the U, G, R, and I channels of an example RV standard star observed with the 0.5 ′′ 0.5^{\\prime\\prime} slit. Regions with strong telluric absorption features, due to water vapor and oxygen, are shaded in gray. Prominent stellar absorption lines are labeled with blue markers.",
+            "captionLatex": "Normalized spectra in the U, G, R, and I channels of an example RV standard star observed with the $0.5^{\\prime\\prime}$ slit. Regions with strong telluric absorption features, due to water vapor and oxygen, are shaded in gray. Prominent stellar absorption lines are labeled with blue markers."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.05629v2/tutorial_figure_sky_emission_spectra_UGRI.svg",
+            "caption": "Example sky spectra in the U, G, R, and I channels, extracted from an NGPS observation of the standard star in Figure 1 . Telluric emission features become stronger at redder wavelengths. Sky lines used as anchors for flexure measurements are indicated with red markers. Not all emission lines are marked, because several lines in the Hanuschik [17] catalog are filtered out by strength and separation cuts."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.05629v2/tutorial_figure_02_telluric_model_overlays.svg",
+            "caption": "Examples of measurements of local flexure corrections in the R and I channels based on telluric absorption features, focusing on the O 2 B-band (left) and A-band (right), respectively. The best-fit stellar + telluric multiplicative model, plotted in red, is compared against the observed spectrum, plotted in black. The measured flexure is 39.9 ± 1.7 39.9\\pm 1.7 km s -1 around the O 2 B-band and − 76.8 ± 1.0 -76.8\\pm 1.0 km s -1 around the O 2 A-band, revealing that the best-fit flexure correction varies strongly from channel to channel.",
+            "captionLatex": "Examples of measurements of local flexure corrections in the R and I channels based on telluric absorption features, focusing on the O 2 B-band (left) and A-band (right), respectively. The best-fit stellar + telluric multiplicative model, plotted in red, is compared against the observed spectrum, plotted in black. The measured flexure is $39.9\\pm 1.7$ km s -1 around the O 2 B-band and $-76.8\\pm 1.0$ km s -1 around the O 2 A-band, revealing that the best-fit flexure correction varies strongly from channel to channel."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.05629v2/tutorial_figure_03_g_emission_line_fit.svg",
+            "caption": "Example of flexure measurement using the [O I] 5577 Å sky emission line in the G channel. We show a Gaussian fit to the observed line profile (black) in red. Based on the centroid shift relative to the Hanuschik [17] catalog, the measured flexure is 3.4 ± 0.6 3.4\\pm 0.6 km s -1 .",
+            "captionLatex": "Example of flexure measurement using the [O I] 5577 Å sky emission line in the G channel. We show a Gaussian fit to the observed line profile (black) in red. Based on the centroid shift relative to the Hanuschik [17] catalog, the measured flexure is $3.4\\pm 0.6$ km s -1 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.05629v2/tutorial_figure_04_flexure_curves.svg",
+            "caption": "Example flexure correction curves derived using telluric absorption (left column) and emission (right column) features in the R and I channels. Blue points represent the local flexure measurements, black lines show the interpolated flexure curves, and orange crosses show where the flexure curve is evaluated to derive local flexure corrections for stellar RV measurements. In the R channel, the curve derived from telluric absorption features is more stable than the one derived from strong, isolated sky emission lines. In the I channel, where telluric features are strongest, the curves evaluate to similar values in the overlapping wavelength range."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.05629v2/tutorial_figure_05_rv_chunk_chi2_examples.svg",
+            "caption": "Comparison of observed spectrum and shifted BOSZ stellar template for an example RV standard star, focusing on the RV signal from the H α \\alpha absorption line in the R channel and the Ca II triplet in the I channel. After combining the RV signal from several spectral “chunks” (10 in the R channel and 5 in the I channel) and correcting for flexure and barycentric motion, the final measured RV is − 58.0 ± 4.2 -58.0\\pm 4.2 km s -1 in the R channel and − 59.0 ± 1.6 -59.0\\pm 1.6 km s -1 in the I channel.",
+            "captionLatex": "Comparison of observed spectrum and shifted BOSZ stellar template for an example RV standard star, focusing on the RV signal from the H $\\alpha$ absorption line in the R channel and the Ca II triplet in the I channel. After combining the RV signal from several spectral “chunks” (10 in the R channel and 5 in the I channel) and correcting for flexure and barycentric motion, the final measured RV is $-58.0\\pm 4.2$ km s -1 in the R channel and $-59.0\\pm 1.6$ km s -1 in the I channel."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.05629v2/tutorial_figure_06_batch_validation.svg",
+            "caption": "Comparison of flexure-corrected RVs measured with our pipeline to catalog RVs for all Gaia-ESO RV standards observed during our NGPS campaign. Each column shows measurements in a given NGPS channel, while each row corresponds to a specific combination of observing night and slit width. We find that the median absolute RV residual ranges from ≈ 0.5 \\approx 0.5 to ≈ 3.5 \\approx 3.5 km s -1 , with 88% of all 153 measurements within 5 km s -1 of the catalog values. The I channel generally gives the best accuracy and precision, but we find no clear improvement with decreasing slit width.",
+            "captionLatex": "Comparison of flexure-corrected RVs measured with our pipeline to catalog RVs for all Gaia-ESO RV standards observed during our NGPS campaign. Each column shows measurements in a given NGPS channel, while each row corresponds to a specific combination of observing night and slit width. We find that the median absolute RV residual ranges from $\\approx 0.5$ to $\\approx 3.5$ km s -1 , with 88% of all 153 measurements within 5 km s -1 of the catalog values. The I channel generally gives the best accuracy and precision, but we find no clear improvement with decreasing slit width."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.05629v2/tutorial_figure_batch_no_flexure.svg",
+            "caption": "Same as Figure 7 , but without any flexure corrections. The derived RVs show large systematic shifts relative to the Gaia-ESO catalog values, especially in the R and I channels, demonstrating the necessity of flexure measurements for obtaining accurate RVs."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.05629v2/Full_CCD_Sky_Line_Spatial_Tilt_GRI.png",
-        "thumbnailAlt": "Spatial variation, or tilt, of representative strong sky emission lines in each channel. The heatmap indicates the intensity of each sky line. The solid magenta line shows the location of the science trace, while the dashed magenta lines indicate the location of the side traces. The white circles in",
+        "thumbnailUrl": "https://arxiv.org/html/2609.05629v2/tutorial_figure_01_full_channel_spectra_UGRI.svg",
+        "thumbnailAlt": "Normalized spectra in the U, G, R, and I channels of an example RV standard star observed with the 0.5 ′′ 0.5^{\\prime\\prime} slit. Regions with strong telluric absorption features, due to water vapor and oxygen, are shaded in gray. Prominent stellar absorption lines are labeled with blue markers.",
         "catchupDate": "2026-10-20"
       },
       {
@@ -1966,7 +2280,7 @@
         "published": "2026-10-20T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2609.39583",
-        "htmlUrl": "https://arxiv.org/html/2609.39583v2",
+        "htmlUrl": "https://arxiv.org/html/2609.39583v3",
         "authors": [
           "Gianluca Inguglia",
           "Huw Haigh",
@@ -1980,13 +2294,41 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2609.39583v2/mtot_snr_smooth-2.png",
+            "url": "https://arxiv.org/html/2609.39583v3/madgrav_flow_2d_wide.svg",
+            "caption": ": Detection flow of MADGRAV . The shaded band is the frozen per-detector front end (whitening, 1 s Q-tile, autoencoder score σ \\sigma , glitch arm g g ); orange boxes are the network-level stages, from the σ net \\sigma_{\\rm net} trigger through the likelihood-ratio ranking of Eq. ( 4 ) and the gated specialist networks to the false-alarm rate; grey boxes are non-learned stages. Solid arrows follow a zero-lag candidate; dashed arrows indicate the time-slid background.",
+            "captionLatex": ": Detection flow of MADGRAV . The shaded band is the frozen per-detector front end (whitening, 1 s Q-tile, autoencoder score $\\sigma$ , glitch arm $g$ ); orange boxes are the network-level stages, from the $\\sigma_{\\rm net}$ trigger through the likelihood-ratio ranking of Eq. ( 4 ) and the gated specialist networks to the false-alarm rate; grey boxes are non-learned stages. Solid arrows follow a zero-lag candidate; dashed arrows indicate the time-slid background."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.39583v3/mtot_snr_smooth-2.png",
             "caption": ": Injection recovery over the source-frame total mass—network SNR plane, one panel per run. Colour is the recovery probability at FAR < 1 ​ yr − 1 \\mathrm{FAR}<1\\,{\\rm yr}^{-1} ; white curves are the 50 % 50\\% (solid) and 90 % 90\\% (dashed) contours. Grey circles are GWTC confident H1–L1 coincident events, blue squares cWB and orange stars MADGRAV detections. The grid used contains 16 16 logarithmic mass bins and 13 13 SNR levels ( ρ net = 5 \\rho_{\\rm net}=5 – 80 80 ) with ≥ 40 \\geq 40 injections per cell.",
             "captionLatex": ": Injection recovery over the source-frame total mass—network SNR plane, one panel per run. Colour is the recovery probability at $\\mathrm{FAR} MADGRAV detections. The grid used contains $16$ logarithmic mass bins and $13$ SNR levels ( $\\rho_{\\rm net}=5$ – $80$ ) with $\\geq 40$ injections per cell."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.39583v3/mtot_vs_snr_o3o4_hl.svg",
+            "caption": "(a)"
+          },
+          {
+            "url": "https://arxiv.org/html/2609.39583v3/far_final_o3o4_adopt.svg",
+            "caption": "(b)"
+          },
+          {
+            "url": "https://arxiv.org/html/2609.39583v3/vt_vs_mass_frames_x1cnnfullveto_m20.svg",
+            "caption": ": Left: volume-averaged efficiency of the search at the detection criterion (calibrated FAR < 1 ​ yr − 1 \\mathrm{FAR}<1\\,{\\rm yr}^{-1} ) versus detector-frame total mass, per observing run. Right: the corresponding comoving sensitive volume–time ⟨ V ​ T ⟩ \\langle VT\\rangle versus source-frame total mass (see text): per-injection horizons at physical network SNR 5 5 under the run-median release spectra, comoving V max = ∫ d ​ V c / ( 1 + z ) V_{\\max}=\\int{\\rm d}V_{c}/(1+z) (flat Λ \\Lambda CDM, H 0 = 67.9 H_{0}=67.9 , Ω m = 0.3065 \\Omega_{m}=0.3065 ), and the source-frame rebin implied by each injection redshift. Both panels average over a population uniform in comoving volume with ( 1 + z ) − 1 (1+z)^{-1} rate dilation. Points whose injection support falls below N inj eff = 300 N^{\\rm eff}_{\\rm inj}=300 Farr [2019] after the source-frame rebin are not shown (330–400 M ⊙ M_{\\odot} in every run: the bank detector-frame ceiling of 400 ​ M ⊙ 400\\,M_{\\odot} starves that source-frame bin at the horizons, z ∼ 0.3 z\\sim 0.3 –0.5); the 260–330 M ⊙ M_{\\odot} points are lower bounds for the same reason.",
+            "captionLatex": ": Left: volume-averaged efficiency of the search at the detection criterion (calibrated $\\mathrm{FAR} Farr [2019] after the source-frame rebin are not shown (330–400 $M_{\\odot}$ in every run: the bank detector-frame ceiling of $400\\,M_{\\odot}$ starves that source-frame bin at the horizons, $z\\sim 0.3$ –0.5); the 260–330 $M_{\\odot}$ points are lower bounds for the same reason."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.39583v3/vt_fourepoch_ratio_x1cnnfullveto_m20.svg",
+            "caption": ": Ratio of MADGRAV comoving ⟨ V ​ T ⟩ \\langle VT\\rangle to the LVK pipelines’ at matched FAR < 1 ​ yr − 1 \\mathrm{FAR}<1\\,{\\rm yr}^{-1} , per run, versus source-frame total mass. Both sides are injection-set integrals on the same population and exposure: the numerator from the campaign of Sec. 3 , the denominator from the GWTC-3 and GWTC-5.0 sensitivity-injection releases Collaborations [2021] , Collaborations [2026] reweighted to it Essick and others [2025] . Points with fewer than N inj eff = 300 N^{\\rm eff}_{\\rm inj}=300 reweighted injections are dropped, which sets both limits: the releases lose support above 230 ​ M ⊙ 230\\,M_{\\odot} , and below 20 ​ M ⊙ 20\\,M_{\\odot} the source-frame rebin migrates volume down-mass on the MADGRAV side alone.",
+            "captionLatex": ": Ratio of MADGRAV comoving $\\langle VT\\rangle$ to the LVK pipelines’ at matched $\\mathrm{FAR} 3 , the denominator from the GWTC-3 and GWTC-5.0 sensitivity-injection releases Collaborations [2021] , Collaborations [2026] reweighted to it Essick and others [2025] . Points with fewer than $N^{\\rm eff}_{\\rm inj}=300$ reweighted injections are dropped, which sets both limits: the releases lose support above $230\\,M_{\\odot}$ , and below $20\\,M_{\\odot}$ the source-frame rebin migrates volume down-mass on the MADGRAV side alone."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.39583v3/bottleneck_recovery.svg",
+            "caption": ": Trigger-level injection recovery versus network SNR per detector-frame mass stratum at the production operating point. Black: frozen model; colours: bottleneck widths k k .",
+            "captionLatex": ": Trigger-level injection recovery versus network SNR per detector-frame mass stratum at the production operating point. Black: frozen model; colours: bottleneck widths $k$ ."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.39583v2/mtot_snr_smooth-2.png",
-        "thumbnailAlt": ": Injection recovery over the source-frame total mass—network SNR plane, one panel per run. Colour is the recovery probability at FAR < 1 ​ yr − 1 \\mathrm{FAR}<1\\,{\\rm yr}^{-1} ; white curves are the 50 % 50\\% (solid) and 90 % 90\\% (dashed) contours. Grey circles are GWTC confident H1–L1 coincident ",
+        "thumbnailUrl": "https://arxiv.org/html/2609.39583v3/madgrav_flow_2d_wide.svg",
+        "thumbnailAlt": ": Detection flow of MADGRAV . The shaded band is the frozen per-detector front end (whitening, 1 s Q-tile, autoencoder score σ \\sigma , glitch arm g g ); orange boxes are the network-level stages, from the σ net \\sigma_{\\rm net} trigger through the likelihood-ratio ranking of Eq. ( 4 ) and the gated",
         "catchupDate": "2026-10-20"
       },
       {
@@ -2014,6 +2356,35 @@
           {
             "url": "https://arxiv.org/html/2610.21168v2/Fig0.png",
             "caption": "Schematic view of the DAMPE instrument ( Chang and others, 2017 ) , showing the four subdetectors from top to bottom. The coordinate axes of the payload are indicated at upper left."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.21168v2/Fig1a.svg",
+            "caption": "Long-term stabilities of four subdetectors, from top to bottom, PSD: the average PMT gain, STK: the average electronic noise, BGO: the total energy measurement of Helium MIPs, and NUD: the average pedestal noise."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.21168v2/Fig2.svg",
+            "caption": "The all-electron spectrum (multiplied by E 3 E^{3} ) measured by DAMPE ( Ambrosi and others, 2017 ) . The red dashed line represents the best fit of DAMPE data with a smoothly broken power-law model in the range from 55 GeV to 2.63 TeV. Also shown are the direct measurements from the space-borne experiments AMS-02 ( Aguilar and others, 2014 ) , Fermi-LAT ( Abdollahi and others, 2017 ) and CALET ( Adriani and others, 2018 ) , and the indirect measurement by the H.E.S.S. Collaboration ( Aharonian and others, 2008 ; Aharonian and others, 2009 ) , whose grey band represents its systematic errors apart from an approximately 15% energy-scale uncertainty. The error bars of the DAMPE, AMS-02 and Fermi-LAT points include both statistical and systematic uncertainties added in quadrature.",
+            "captionLatex": "The all-electron spectrum (multiplied by $E^{3}$ ) measured by DAMPE ( Ambrosi and others, 2017 ) . The red dashed line represents the best fit of DAMPE data with a smoothly broken power-law model in the range from 55 GeV to 2.63 TeV. Also shown are the direct measurements from the space-borne experiments AMS-02 ( Aguilar and others, 2014 ) , Fermi-LAT ( Abdollahi and others, 2017 ) and CALET ( Adriani and others, 2018 ) , and the indirect measurement by the H.E.S.S. Collaboration ( Aharonian and others, 2008 ; Aharonian and others, 2009 ) , whose grey band represents its systematic errors apart from an approximately 15% energy-scale uncertainty. The error bars of the DAMPE, AMS-02 and Fermi-LAT points include both statistical and systematic uncertainties added in quadrature."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.21168v2/Fig3a.svg",
+            "caption": "Cosmic-ray proton spectrum (left, Figure adapted from An and others (2019) ) and helium spectrum (right, Figure adapted from Alemanno and others (2021a) ) measured by DAMPE. Other measurements are from ATIC-2 ( Panov and others, 2009 ) , PAMELA ( Adriani and others, 2011 ) , AMS-02 ( Aguilar and others, 2015b ; Aguilar and others, 2015a ) , CREAM ( Yoon and others, 2017 ) and NUCLEON ( Atkin and others, 2018 )"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.21168v2/Fig4.svg",
+            "caption": "Spectra of protons, helium, carbon, oxygen and iron nuclei measured by DAMPE (Figure adapted from Alemanno and others (2026d) ). Other measurements are from AMS-02 ( Aguilar and others, 2021b ; Aguilar and others, 2021a ) , CALET ( Adriani and others, 2022c ; Adriani and others, 2023a ; Adriani and others, 2020 ; Adriani and others, 2021 ) and ISS-CREAM ( Choi and others, 2022 ) ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.21168v2/Fig5a.svg",
+            "caption": "The CR nickel spectrum as a function of kinetic energy per nucleon measured by DAMPE ( Alemanno and others, 2026b ) , compared with the measurements from CRISIS ( Young et al., 1981 ) , HEAO-3-C2 ( Engelmann et al., 1990 ) , NUCLEON ( Atkin and others, 2019 ) , CALET ( Adriani and others, 2022b ) and the earlier balloon-borne experiments ( Minagawa, 1981 ) (left), and the nickel to iron flux ratios fit with a constant function (right) (Figures from Alemanno and others (2026b) )."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.21168v2/Fig6a.svg",
+            "caption": "The B/C (left) and B/O (right) ratios measured by DAMPE (Figures from Alemanno and others (2022b) ). Other measurements are from HEAO-C2 ( Engelmann et al., 1990 ) , CRN-SpaceLab2 ( Swordy and others, 1990 ) , ATIC-2 ( Panov and others, 2007 ) , CREAM-I ( Ahn and others, 2008 ) , TRACER ( Obermeier et al., 2011 ) , PAMELA ( Adriani and others, 2014 ) , NUCLEON ( Grebenyuk and others, 2019 ) and AMS-02 ( Aguilar and others, 2021b ) ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.21168v2/Fig7a.svg",
+            "caption": "CR boron spectrum measured by DAMPE (left) and its spectral index change (right) (Figures from Alemanno and others (2025) ). Other measurements are from HEAO-C2 ( Engelmann et al., 1990 ) , CRN-SpaceLab2 ( Swordy and others, 1990 ) , TRACER ( Obermeier et al., 2011 ) , PAMELA ( Adriani and others, 2014 ) , AMS-02 ( Aguilar and others, 2023 ) and CALET ( Adriani and others, 2022a ) ."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.21168v2/Fig0.png",

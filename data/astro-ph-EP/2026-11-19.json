@@ -4,16 +4,17 @@
   "source": "arxiv-catchup",
   "category": "astro-ph.EP",
   "date": "2026-11-19",
-  "generatedAt": "2026-11-19T08:36:44.462Z",
+  "generatedAt": "2026-12-23T00:10:57.950Z",
   "figuresStatus": "complete",
+  "figuresVersion": 2,
   "figureCounts": {
-    "processed": 17,
-    "total": 17,
-    "found": 16
+    "processed": 18,
+    "total": 18,
+    "found": 18
   },
   "counts": {
     "new": 8,
-    "cross": 2,
+    "cross": 3,
     "repl": 8
   },
   "papersBySection": {
@@ -77,7 +78,7 @@
         "published": "2026-11-19T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2611.23818",
-        "htmlUrl": "https://arxiv.org/html/2611.23818v1",
+        "htmlUrl": "https://arxiv.org/html/2611.23818v2",
         "authors": [
           "Tasneem Basra Khan",
           "Liton Majumdar",
@@ -93,43 +94,43 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2611.23818v1/Figures/NexoNN_arch.png",
+            "url": "https://arxiv.org/html/2611.23818v2/Figures/NexoNN_arch.png",
             "caption": "Overview of the NEXOTRANS framework [ 12 ] , showing the forward-modeling component (green box), existing retrieval methods (purple box), and the NEXONN framework introduced in this work (gray box). The forward model generates transmission spectra by solving the radiative-transfer equation for specified atmospheric properties, including chemical composition, pressure–temperature structure, and cloud prescriptions. The existing retrieval module includes Bayesian sampling methods such as PyMultiNest and UltraNest , together with the machine-learning-based Stacking Regressor, which combines Random Forest, Gradient Boosting, and K-Nearest Neighbors. NEXONN extends this framework using TcNF to perform probabilistic posterior estimation of atmospheric parameters."
           },
           {
-            "url": "https://arxiv.org/html/2611.23818v1/Figures/NexoNN_train.png",
+            "url": "https://arxiv.org/html/2611.23818v2/Figures/NexoNN_train.png",
             "caption": "Schematic representation of the NEXONN training framework. Synthetic spectra, 𝐱 \\mathbf{x} , are generated using NEXOTRANS [ 12 ] , with PandExo -based noise realizations incorporated during training to represent wavelength-dependent observational uncertainties. The resulting spectra are processed by the transformer, which provides the conditioning representation for the NF. The flow learns the invertible transformation between the atmospheric parameter space and the latent distribution. Training is performed by minimizing the NF negative log-likelihood given in Equation 4 .",
             "captionLatex": "Schematic representation of the NEXONN training framework. Synthetic spectra, $\\mathbf{x}$ , are generated using NEXOTRANS [ 12 ] , with PandExo -based noise realizations incorporated during training to represent wavelength-dependent observational uncertainties. The resulting spectra are processed by the transformer, which provides the conditioning representation for the NF. The flow learns the invertible transformation between the atmospheric parameter space and the latent distribution. Training is performed by minimizing the NF negative log-likelihood given in Equation 4 ."
           },
           {
-            "url": "https://arxiv.org/html/2611.23818v1/Figures/random_spectrum.png",
-            "caption": "Comparison of the transmission spectra corresponding to the PyMultiNest (purple) and NEXONN (orange) retrievals for the simulated JWST MIRI/LRS experiment. The simulated observations were generated using the NEXOTRANS forward model with PandExo -based noise. Both retrievals are performed on the same simulated dataset with known input atmospheric parameters."
+            "url": "https://arxiv.org/html/2611.23818v2/Figures/random_spectrum.png",
+            "caption": "Comparison of the transmission spectra corresponding to the PyMultiNest (purple) and NEXONN (orange) retrievals for the simulated JWST MIRI/LRS experiment. The simulated observations were generated using the NEXOTRANS forward model with PandExo -based noise. The retrieval model assumes free chemistry, an isothermal pressure–temperature (P–T) profile, and a patchy-gray cloud and haze prescription. Both retrievals are performed on the same simulated dataset with known input atmospheric parameters."
           },
           {
-            "url": "https://arxiv.org/html/2611.23818v1/Figures/cornerplot_random_miri.png",
+            "url": "https://arxiv.org/html/2611.23818v2/Figures/cornerplot_random_miri.png",
             "caption": "Comparison of the posterior distributions retrieved with PyMultiNest (green) and NEXONN (purple) for the simulated spectrum generated using the NEXOTRANS forward model with PandExo -based noise. The black markers indicate the true values of the atmospheric parameters used to generate the simulated spectrum."
           },
           {
-            "url": "https://arxiv.org/html/2611.23818v1/Figures/miri_spectrum.png",
-            "caption": "Comparison of the retrieved JWST MIRI/LRS transmission spectra of WASP-39 b using PyMultiNest (orange) and NEXONN (purple). The observations are based on the Powell et al. [46] reduction performed with the Eureka! pipeline. The retrieval model assumes Free Chemistry, an isothermal pressure–temperature (P–T) profile, haze, and patchy-gray clouds. The 28 observed spectral points are shown in black. The lower panel shows the residuals relative to the observed transit depths."
+            "url": "https://arxiv.org/html/2611.23818v2/Figures/miri_spectrum.png",
+            "caption": "Comparison of the retrieved JWST MIRI/LRS transmission spectra of WASP-39 b using PyMultiNest (orange) and NEXONN (purple). The observations are based on the Powell et al. [46] reduction performed with the Eureka! pipeline. The retrieval model assumes free chemistry, an isothermal pressure–temperature (P–T) profile, haze, and patchy-gray clouds. The 28 observed spectral points are shown in black. The lower panel shows the residuals relative to the observed transit depths."
           },
           {
-            "url": "https://arxiv.org/html/2611.23818v1/Figures/CORNER.png",
+            "url": "https://arxiv.org/html/2611.23818v2/Figures/CORNER.png",
             "caption": "The figure shows the corner plots comparing the posterior distributions retrieved using PyMultiNest (blue), NEXONN with PandExo noise (purple) for JWST MIRI (5 - 12 μ \\mu m) observed spectrum of WASP-39 b, reduced using Eureka! pipeline [ 46 ] .",
             "captionLatex": "The figure shows the corner plots comparing the posterior distributions retrieved using PyMultiNest (blue), NEXONN with PandExo noise (purple) for JWST MIRI (5 - 12 $\\mu$ m) observed spectrum of WASP-39 b, reduced using Eureka! pipeline [ 46 ] ."
           },
           {
-            "url": "https://arxiv.org/html/2611.23818v1/Figures/hybrid_spectrum.png",
-            "caption": "Comparison of the retrieved transmission spectra of WASP-39 b over the full JWST wavelength range of 0.6 0.6 – 12 ​ μ ​ m 12\\,\\mu\\mathrm{m} using PyMultiNest (yellow) and NEXONN (purple). The NEXONN model was trained using PandExo -based noise realizations. The retrieval adopts the Hybrid Equilibrium Chemistry model together with a uniform cloud and aerosol prescription.",
-            "captionLatex": "Comparison of the retrieved transmission spectra of WASP-39 b over the full JWST wavelength range of $0.6$ – $12\\,\\mu\\mathrm{m}$ using PyMultiNest (yellow) and NEXONN (purple). The NEXONN model was trained using PandExo -based noise realizations. The retrieval adopts the Hybrid Equilibrium Chemistry model together with a uniform cloud and aerosol prescription."
+            "url": "https://arxiv.org/html/2611.23818v2/Figures/hybrid_spectrum.png",
+            "caption": "Comparison of the retrieved transmission spectra of WASP-39 b over the full JWST wavelength range of 0.6 0.6 – 12 ​ μ 12\\,\\mu m using PyMultiNest (yellow) and NEXONN (purple). The NEXONN model was trained using PandExo -based noise realizations. The retrieval adopts the hybrid equilibrium chemistry model together with a uniform cloud and aerosol prescription.",
+            "captionLatex": "Comparison of the retrieved transmission spectra of WASP-39 b over the full JWST wavelength range of $0.6$ – $12\\,\\mu$ m using PyMultiNest (yellow) and NEXONN (purple). The NEXONN model was trained using PandExo -based noise realizations. The retrieval adopts the hybrid equilibrium chemistry model together with a uniform cloud and aerosol prescription."
           },
           {
-            "url": "https://arxiv.org/html/2611.23818v1/Figures/corner_hybrid.png",
+            "url": "https://arxiv.org/html/2611.23818v2/Figures/corner_hybrid.png",
             "caption": "Comparison of the posterior distributions obtained with PyMultiNest (blue) and NEXONN (purple) for the full JWST transmission spectrum of WASP-39 b spanning 0.6 0.6 – 12 ​ μ ​ m 12\\,\\mu\\mathrm{m} .",
             "captionLatex": "Comparison of the posterior distributions obtained with PyMultiNest (blue) and NEXONN (purple) for the full JWST transmission spectrum of WASP-39 b spanning $0.6$ – $12\\,\\mu\\mathrm{m}$ ."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.23818v1/Figures/NexoNN_arch.png",
+        "thumbnailUrl": "https://arxiv.org/html/2611.23818v2/Figures/NexoNN_arch.png",
         "thumbnailAlt": "Overview of the NEXOTRANS framework [ 12 ] , showing the forward-modeling component (green box), existing retrieval methods (purple box), and the NEXONN framework introduced in this work (gray box). The forward model generates transmission spectra by solving the radiative-transfer equation for speci",
         "catchupDate": "2026-11-19"
       },
@@ -162,43 +163,48 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2611.24397v1/Combiner_2T.svg",
+            "caption": "Complex matrix diagrams for the three different four-input combiner modes at a wavelength of 3.75 3.75 μ \\mu m. Top: Single-Bracewell mode. Mid: Symmetric dual-Bracewell mode. Bottom: Asymmetric dual-Bracewell mode. Each arrow represents the transmission of light from an input to the shown output, with its direction indicating the relative phase orientation of the beams at the outputs of the beam combiner, and its length indicating the relative intensity. The relative phase of π / 2 \\pi/2 between the photometric outputs 0 and 1, as well as between outputs 6 and 7, results from phase offsets applied to the input beams before the beam combiner, which compensate the π / 2 \\pi/2 phase shift imposed by the directional couplers on the cross-coupled light, and does not affect the measured intensities. The vector sum of all arrows at a given output determines the resulting interference of the transmitted light. For the stellar light, this interference is constructive at the bright outputs and destructive at the nulled (dark) outputs. Overlapping arrows are displayed side by side for clarity (see Sect. 2.1 for details).",
+            "captionLatex": "Complex matrix diagrams for the three different four-input combiner modes at a wavelength of $3.75$ $\\mu$ m. Top: Single-Bracewell mode. Mid: Symmetric dual-Bracewell mode. Bottom: Asymmetric dual-Bracewell mode. Each arrow represents the transmission of light from an input to the shown output, with its direction indicating the relative phase orientation of the beams at the outputs of the beam combiner, and its length indicating the relative intensity. The relative phase of $\\pi/2$ between the photometric outputs 0 and 1, as well as between outputs 6 and 7, results from phase offsets applied to the input beams before the beam combiner, which compensate the $\\pi/2$ phase shift imposed by the directional couplers on the cross-coupled light, and does not affect the measured intensities. The vector sum of all arrows at a given output determines the resulting interference of the transmitted light. For the stellar light, this interference is constructive at the bright outputs and destructive at the nulled (dark) outputs. Overlapping arrows are displayed side by side for clarity (see Sect. 2.1 for details)."
+          },
+          {
             "url": "https://arxiv.org/html/2611.24397v1/Transmission_single.png",
             "caption": "Schematic representation of the transmission maps for the bright and dark outputs with the star located in the central pixel for the AT small configuration, whose six static baselines range from 11 to 34 m. Top: Single-Bracewell mode. Mid: Symmetric dual-Bracewell mode. Bottom: Asymmetric dual-Bracewell mode. All panels are computed monochromatically at a wavelength of 3.75 ​ μ 3.75\\ \\mu m. The values account for the transmission of the individual outputs and are expressed in units of Étendue ( sr ⋅ m 2 \\mathrm{sr\\cdot m^{2}} ), where sr \\mathrm{sr} denotes steradians and m 2 \\mathrm{m^{2}} denotes square metres, and can thus be interpreted as the effective collecting capability associated with each individual pixel. The overall decline in Étendue away from the map centre reflects the diffraction-limited FOV of the individual AT apertures, which modulates the fringe pattern produced by the multi-aperture interference.",
             "captionLatex": "Schematic representation of the transmission maps for the bright and dark outputs with the star located in the central pixel for the AT small configuration, whose six static baselines range from 11 to 34 m. Top: Single-Bracewell mode. Mid: Symmetric dual-Bracewell mode. Bottom: Asymmetric dual-Bracewell mode. All panels are computed monochromatically at a wavelength of $3.75\\ \\mu$ m. The values account for the transmission of the individual outputs and are expressed in units of Étendue ( $\\mathrm{sr\\cdot m^{2}}$ ), where $\\mathrm{sr}$ denotes steradians and $\\mathrm{m^{2}}$ denotes square metres, and can thus be interpreted as the effective collecting capability associated with each individual pixel. The overall decline in Étendue away from the map centre reflects the diffraction-limited FOV of the individual AT apertures, which modulates the fringe pattern produced by the multi-aperture interference."
           },
           {
-            "url": "https://arxiv.org/html/2611.24397v1/result_product.png",
+            "url": "https://arxiv.org/html/2611.24397v1/reference.svg",
             "caption": "Top: Null depth N sym N_{\\mathrm{sym}} and photon flux rate P sym P_{\\mathrm{sym}} for τ \\tau Ceti with HEZD and the reference parameter values from Table 1 as a function of the hour angle. The temporal modulations of both quantities track each other closely because the null depth is derived by scaling the differential photon flux rate with the stellar flux measured in the photometric outputs. Bottom: Photon flux density P P for τ \\tau Ceti with HEZD shown for seven snapshots at equal time intervals. The snapshot corresponding to the meridian transit is marked by an outlining box (see Sect. 3.1 for details).",
             "captionLatex": "Top: Null depth $N_{\\mathrm{sym}}$ and photon flux rate $P_{\\mathrm{sym}}$ for $\\tau$ Ceti with HEZD and the reference parameter values from Table 1 as a function of the hour angle. The temporal modulations of both quantities track each other closely because the null depth is derived by scaling the differential photon flux rate with the stellar flux measured in the photometric outputs. Bottom: Photon flux density $P$ for $\\tau$ Ceti with HEZD shown for seven snapshots at equal time intervals. The snapshot corresponding to the meridian transit is marked by an outlining box (see Sect. 3.1 for details)."
           },
           {
-            "url": "https://arxiv.org/html/2611.24397v1/configuration_maps.png",
+            "url": "https://arxiv.org/html/2611.24397v1/combiners.svg",
+            "caption": "Null depth and photon flux rate of the HEZD around τ \\tau Ceti for the different combiner modes single-Bracewell, asymmetric dual-Bracewell ( ± \\pm ), and symmetric dual-Bracewell as a function of the hour angle. Consider Eq. 4 , Eq. 5 , Eq. 6 and Eq. 7 for the definitions of their corresponding null depths (see Sect. 2.1 and Sect. 3.2.1 for details).",
+            "captionLatex": "Null depth and photon flux rate of the HEZD around $\\tau$ Ceti for the different combiner modes single-Bracewell, asymmetric dual-Bracewell ( $\\pm$ ), and symmetric dual-Bracewell as a function of the hour angle. Consider Eq. 4 , Eq. 5 , Eq. 6 and Eq. 7 for the definitions of their corresponding null depths (see Sect. 2.1 and Sect. 3.2.1 for details)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.24397v1/wavelengths.svg",
+            "caption": "Null depth N sym N_{\\mathrm{sym}} and photon flux rate P sym P_{\\mathrm{sym}} of the HEZD around τ \\tau Ceti for different observing wavelengths (see Sect. 3.2.2 for details).",
+            "captionLatex": "Null depth $N_{\\mathrm{sym}}$ and photon flux rate $P_{\\mathrm{sym}}$ of the HEZD around $\\tau$ Ceti for different observing wavelengths (see Sect. 3.2.2 for details)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.24397v1/configuration.svg",
             "caption": "Top: Null depth N sym N_{\\mathrm{sym}} and photon flux rate P sym P_{\\mathrm{sym}} of the HEZD around τ \\tau Ceti for three different telescope configurations (small, medium, large) as a function of the hour angle. Mid: Corresponding photon flux density P P for the meridian transit. Bottom: Close-up showing the photon flux density that arises purely from stellar leakage (see Sect. 3.2.3 for details).",
             "captionLatex": "Top: Null depth $N_{\\mathrm{sym}}$ and photon flux rate $P_{\\mathrm{sym}}$ of the HEZD around $\\tau$ Ceti for three different telescope configurations (small, medium, large) as a function of the hour angle. Mid: Corresponding photon flux density $P$ for the meridian transit. Bottom: Close-up showing the photon flux density that arises purely from stellar leakage (see Sect. 3.2.3 for details)."
           },
           {
-            "url": "https://arxiv.org/html/2611.24397v1/order_maps.png",
+            "url": "https://arxiv.org/html/2611.24397v1/order.svg",
             "caption": "Top: Null depth N sym N_{\\mathrm{sym}} and photon flux rate P sym P_{\\mathrm{sym}} of the HEZD around τ \\tau Ceti for three different orders of the input telescopes ((0, 1, 2, 3), (0, 2, 3, 1), and (0, 3, 1, 2)) as a function of the hour angle. Bottom: Corresponding photon flux density P P for the meridian transit (see Sect. 3.2.4 for details).",
             "captionLatex": "Top: Null depth $N_{\\mathrm{sym}}$ and photon flux rate $P_{\\mathrm{sym}}$ of the HEZD around $\\tau$ Ceti for three different orders of the input telescopes ((0, 1, 2, 3), (0, 2, 3, 1), and (0, 3, 1, 2)) as a function of the hour angle. Bottom: Corresponding photon flux density $P$ for the meridian transit (see Sect. 3.2.4 for details)."
           },
           {
-            "url": "https://arxiv.org/html/2611.24397v1/ringwidth_maps.png",
-            "caption": "Top: Null depth N sym N_{\\mathrm{sym}} and photon flux rate P sym P_{\\mathrm{sym}} of the HEZD around τ \\tau Ceti for different ring widths as a function of the hour angle. Bottom: Corresponding photon flux density P P for the meridian transit (see Sect. 3.3.2 for details).",
-            "captionLatex": "Top: Null depth $N_{\\mathrm{sym}}$ and photon flux rate $P_{\\mathrm{sym}}$ of the HEZD around $\\tau$ Ceti for different ring widths as a function of the hour angle. Bottom: Corresponding photon flux density $P$ for the meridian transit (see Sect. 3.3.2 for details)."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.24397v1/inclination_maps.png",
-            "caption": "Top: Null depth N sym N_{\\mathrm{sym}} and photon flux rate P sym P_{\\mathrm{sym}} of the HEZD around τ \\tau Ceti for different ring inclinations as a function of the hour angle. Bottom: Corresponding photon flux density P P for three selected inclinations ( 0 ∘ , 45 ∘ , 90 ∘ 0^{\\circ},45^{\\circ},90^{\\circ} ) for the meridian transit (see Sect. 3.3.3 for details).",
-            "captionLatex": "Top: Null depth $N_{\\mathrm{sym}}$ and photon flux rate $P_{\\mathrm{sym}}$ of the HEZD around $\\tau$ Ceti for different ring inclinations as a function of the hour angle. Bottom: Corresponding photon flux density $P$ for three selected inclinations ( $0^{\\circ},45^{\\circ},90^{\\circ}$ ) for the meridian transit (see Sect. 3.3.3 for details)."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.24397v1/positionincmeridian.png",
-            "caption": "Null depth N sym N_{\\mathrm{sym}} of the HEZD around τ \\tau Ceti at the meridian transit for different ring inclinations and position angles. Note that inclination and position angle are partially degenerate, so different combinations of the two parameters can produce similar null-depth signatures (see Sect. 3.3.3 for details).",
-            "captionLatex": "Null depth $N_{\\mathrm{sym}}$ of the HEZD around $\\tau$ Ceti at the meridian transit for different ring inclinations and position angles. Note that inclination and position angle are partially degenerate, so different combinations of the two parameters can produce similar null-depth signatures (see Sect. 3.3.3 for details)."
+            "url": "https://arxiv.org/html/2611.24397v1/positions.svg",
+            "caption": "Null depth N sym N_{\\mathrm{sym}} and photon flux rate P sym P_{\\mathrm{sym}} of the HEZD around τ \\tau Ceti for different inner and outer radii of the ring as a function of the hour angle (see Sect. 3.3.1 for details).",
+            "captionLatex": "Null depth $N_{\\mathrm{sym}}$ and photon flux rate $P_{\\mathrm{sym}}$ of the HEZD around $\\tau$ Ceti for different inner and outer radii of the ring as a function of the hour angle (see Sect. 3.3.1 for details)."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.24397v1/Transmission_single.png",
-        "thumbnailAlt": "Schematic representation of the transmission maps for the bright and dark outputs with the star located in the central pixel for the AT small configuration, whose six static baselines range from 11 to 34 m. Top: Single-Bracewell mode. Mid: Symmetric dual-Bracewell mode. Bottom: Asymmetric dual-Brace",
+        "thumbnailUrl": "https://arxiv.org/html/2611.24397v1/Combiner_2T.svg",
+        "thumbnailAlt": "Complex matrix diagrams for the three different four-input combiner modes at a wavelength of 3.75 3.75 μ \\mu m. Top: Single-Bracewell mode. Mid: Symmetric dual-Bracewell mode. Bottom: Asymmetric dual-Bracewell mode. Each arrow represents the transmission of light from an input to the shown output, w",
         "catchupDate": "2026-11-19"
       },
       {
@@ -221,6 +227,20 @@
             "url": "https://arxiv.org/html/2611.24416v1/geometry.png",
             "caption": "The geometry of a biplanetary system and the introduction of several quantities required by the derivation: the position vectors r A r_{\\rm{A}} and r B r_{\\rm{B}} of planets A A and B B , respectively, the angle v B − v A + ϖ v_{B}-v_{A}+\\varpi between the two position vectors, the mutual planet-planet distance r r , the sidereal time θ \\theta , and the planetocentric longitude φ \\varphi of planet B B , measured from planet A A ’s zero meridian.",
             "captionLatex": "The geometry of a biplanetary system and the introduction of several quantities required by the derivation: the position vectors $r_{\\rm{A}}$ and $r_{\\rm{B}}$ of planets $A$ and $B$ , respectively, the angle $v_{B}-v_{A}+\\varpi$ between the two position vectors, the mutual planet-planet distance $r$ , the sidereal time $\\theta$ , and the planetocentric longitude $\\varphi$ of planet $B$ , measured from planet $A$ ’s zero meridian."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.24416v1/potentials.svg",
+            "caption": "Three examples of planet-planet (or moon-moon) tidal potential sensed at coordinates ( r ′ , ϑ ′ , φ ′ ) = ( R surf , π 2 , 0 ) (r^{\\prime},\\vartheta^{\\prime},\\varphi^{\\prime})=(R_{\\rm{surf}},\\frac{\\pi}{2},0) of “planet A A ”. Thick black line indicates the potential obtained with the numerical code. Different shades of the thinner lines correspond to different choices of the upper limit on index n n in the implementation of the analytical formula. Left: Titan acting on Rhea, Middle: Europa acting on Io, Right: TRAPPIST-1f acting on TRAPPIST-1g.",
+            "captionLatex": "Three examples of planet-planet (or moon-moon) tidal potential sensed at coordinates $(r^{\\prime},\\vartheta^{\\prime},\\varphi^{\\prime})=(R_{\\rm{surf}},\\frac{\\pi}{2},0)$ of “planet $A$ ”. Thick black line indicates the potential obtained with the numerical code. Different shades of the thinner lines correspond to different choices of the upper limit on index $n$ in the implementation of the analytical formula. Left: Titan acting on Rhea, Middle: Europa acting on Io, Right: TRAPPIST-1f acting on TRAPPIST-1g."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.24416v1/torques.svg",
+            "caption": "Illustration of the individual components of the tidal torque acting on Rhea due to tidal loading by Saturn and Titan. Black line marks the numerical solution, pink line is the analytical solution calculated according to Section III , with n max = 20 n_{\\rm{max}}=20 .",
+            "captionLatex": "Illustration of the individual components of the tidal torque acting on Rhea due to tidal loading by Saturn and Titan. Black line marks the numerical solution, pink line is the analytical solution calculated according to Section III , with $n_{\\rm{max}}=20$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.24416v1/semimajors.svg",
+            "caption": "Illustration of Rhea’s semi-major axis evolution. Left: the effect of Titan-induced deformation. Right: the effect of Saturn-induced deformation. As in Figure 3 , the numerical solution is plotted in black and the analytical solution in pink."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2611.24416v1/geometry.png",
@@ -230,11 +250,11 @@
       {
         "absId": "2611.24615",
         "title": "Thermodynamics of gas giants accreting via shocks: the role of molecular hydrogen dissociation",
-        "summary": "Within the core-accretion framework, gas giants acquire most of their mass through accretion shocks during runaway gas accretion. The shock thermodynamics---governed by radiative cooling, accretion history, and equation of state (EoS)---sets the post-shock gas entropy and initial thermal state, strongly influencing both observables and subsequent evolution. We aim to build a coupled evolutionary model predicting the initial thermodynamic conditions, intrinsic luminosities, and upper limits on magnetic field strengths of gas giants across diverse accretion histories. We couple radiation hydrodynamics and $\\mathrm{H_2}$ dissociation to long-term planetary interior evolution by training a physics-informed neural network (PINN) predictor on 1000 first-principles simulations resolving the shock physics. This PINN provides post-shock outer boundary conditions for MESA to evolve the planetary envelope beyond runaway accretion. The PINN predicts higher post-shock temperatures than the canonical cold-start model, with the discrepancy widening with planetary mass, while post-shock entropy jumps sharply when $\\mathrm{H_2}$ dissociates at $\\sim 2000$ K. Gas giants evolved with PINN-derived boundary conditions achieve intrinsic luminosities 4--10 times higher than cold-start models. Under optimistic assumptions, the maximum magnetic field strength at $2 R_{\\mathrm{J}}$ reaches a few gauss for a $0.3 M_{\\mathrm{J}}$ planet, $\\sim 100$ G for $1 M_{\\mathrm{J}}$, and $\\sim 500$ G for $3 M_{\\mathrm{J}}$. Incorporating detailed radiation hydrodynamics and realistic thermodynamics into accretion shock models yields higher initial entropies, brighter intrinsic luminosities, and stronger magnetic fields, providing improved constraints on the masses and accretion rates of directly imaged exoplanets.",
+        "summary": "Within the core-accretion framework, gas giants acquire the bulk of their mass through accretion shocks during runaway gas accretion. The shock thermodynamics---governed by radiative cooling efficiency, accretion history, and equation of state (EoS)---sets the post-shock entropy and initial thermal state, strongly influencing both observables and subsequent evolution. We construct a coupled evolutionary model predicting the initial thermodynamic states, intrinsic luminosities, and upper limits on the magnetic field strengths of gas giants across diverse accretion histories. We couple radiation hydrodynamics and $\\mathrm{H_2}$ dissociation to long-term interior evolution by training a fast physics-informed neural network (PINN) surrogate model on 1000 first-principles simulations resolving the shock physics. This surrogate model supplies post-shock outer boundary conditions for MESA to evolve the planetary envelope beyond runaway accretion. It yields higher post-shock temperatures than the canonical cold-start model, with the discrepancy widening with planetary mass, while the post-shock entropy jumps sharply when $\\mathrm{H_2}$ dissociates at $\\sim 2000$ K. Gas giants evolved with these boundary conditions attain intrinsic luminosities 4--10 times higher than cold-start models. Under optimistic assumptions, the maximum magnetic field strength at $2\\,\\mathrm{R_J}$ reaches a few gauss for a $0.3\\,\\mathrm{M_J}$ planet, $\\sim 100$ G for $1\\,\\mathrm{M_J}$, and $\\sim 500$ G for $3\\,\\mathrm{M_J}$. Incorporating detailed radiation hydrodynamics and realistic thermodynamics into accretion shock models yields higher initial entropies, brighter intrinsic luminosities, and stronger magnetic fields, providing improved constraints on the masses and accretion rates of directly imaged exoplanets.",
         "published": "2026-11-19T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2611.24615",
-        "htmlUrl": "https://arxiv.org/html/2611.24615v1",
+        "htmlUrl": "https://arxiv.org/html/2611.24615v3",
         "authors": [
           "Bingjie Zha",
           "Zhuo Chen"
@@ -244,32 +264,47 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2611.24615v1/schematic.png",
+            "url": "https://arxiv.org/html/2611.24615v3/schematic.png",
             "caption": ": Schematic diagram of the hydrodynamic processes in our model. Gas infalls at free-fall velocity from the outer boundary of the computational domain (defined in Sect. 2.1.3 ) and forms an accretion shock at the top of the planetary atmosphere, after which the shocked gas cools and settles onto deeper layers. Here, L int L_{\\mathrm{int}} and L acc L_{\\mathrm{acc}} denote the internal luminosity from the planetary interior and the accretion luminosity, respectively.",
             "captionLatex": ": Schematic diagram of the hydrodynamic processes in our model. Gas infalls at free-fall velocity from the outer boundary of the computational domain (defined in Sect. 2.1.3 ) and forms an accretion shock at the top of the planetary atmosphere, after which the shocked gas cools and settles onto deeper layers. Here, $L_{\\mathrm{int}}$ and $L_{\\mathrm{acc}}$ denote the internal luminosity from the planetary interior and the accretion luminosity, respectively."
           },
           {
-            "url": "https://arxiv.org/html/2611.24615v1/contourf_4.png",
-            "caption": ": PINN-predicted post-shock atomic hydrogen mass fraction χ H , ps \\chi_{\\mathrm{H,ps}} (top row) and specific entropy S ps S_{\\mathrm{ps}} (bottom row) across the ( M p , R in ) (M_{\\mathrm{p}},R_{\\mathrm{in}}) parameter space for M ˙ = { 0.003 , 0.005 , 0.01 } ​ M ⊕ ​ yr − 1 \\dot{M}=\\{0.003,0.005,0.01\\}\\,M_{\\oplus}\\,\\mathrm{yr}^{-1} (left to right) at fixed L int / L acc = 0.1 L_{\\mathrm{int}}/L_{\\mathrm{acc}}=0.1 . Top panels show contours of χ H , ps = { 2 , 10 , 98 } % \\chi_{\\mathrm{H,ps}}=\\{2,10,98\\}\\% (black) alongside the analytical dissociation threshold from Eq. ( 17 ) (white dashed). Bottom panels show contours of S ps = { 12 , 16 , 19 } ​ k B ​ m H − 1 S_{\\mathrm{ps}}=\\{12,16,19\\}\\,k_{\\mathrm{B}}\\,m_{\\mathrm{H}}^{-1} . Overlaid circles indicate the global shock efficiency η phys \\eta^{\\mathrm{phys}} (Eq. 23 ) measured in Guangqi simulations: red ( 78 % 78\\% – 83 % 83\\% ), purple ( 83 % 83\\% – 88 % 88\\% ), orange ( 88 % 88\\% – 93 % 93\\% ), green ( 93 % 93\\% – 98 % 98\\% ), and blue ( 98 % 98\\% – 100 % 100\\% ).",
-            "captionLatex": ": PINN-predicted post-shock atomic hydrogen mass fraction $\\chi_{\\mathrm{H,ps}}$ (top row) and specific entropy $S_{\\mathrm{ps}}$ (bottom row) across the $(M_{\\mathrm{p}},R_{\\mathrm{in}})$ parameter space for $\\dot{M}=\\{0.003,0.005,0.01\\}\\,M_{\\oplus}\\,\\mathrm{yr}^{-1}$ (left to right) at fixed $L_{\\mathrm{int}}/L_{\\mathrm{acc}}=0.1$ . Top panels show contours of $\\chi_{\\mathrm{H,ps}}=\\{2,10,98\\}\\%$ (black) alongside the analytical dissociation threshold from Eq. ( 17 ) (white dashed). Bottom panels show contours of $S_{\\mathrm{ps}}=\\{12,16,19\\}\\,k_{\\mathrm{B}}\\,m_{\\mathrm{H}}^{-1}$ . Overlaid circles indicate the global shock efficiency $\\eta^{\\mathrm{phys}}$ (Eq. 23 ) measured in Guangqi simulations: red ( $78\\%$ – $83\\%$ ), purple ( $83\\%$ – $88\\%$ ), orange ( $88\\%$ – $93\\%$ ), green ( $93\\%$ – $98\\%$ ), and blue ( $98\\%$ – $100\\%$ )."
+            "url": "https://arxiv.org/html/2611.24615v3/5_1.0_2.0_635542.svg",
+            "caption": ": Representative steady-state accretion shock solution from Guangqi for a gas giant with M p = 1 ​ M J M_{\\mathrm{p}}=1\\,\\mathrm{M_{J}} , R in = 2 ​ R J R_{\\mathrm{in}}=2\\,\\mathrm{R_{J}} , M ˙ = 0.005 ​ M ⊕ ​ yr − 1 \\dot{M}=0.005\\,\\mathrm{\\mathrm{M_{\\oplus}}\\,yr^{-1}} , and L int / L acc = 0.1 L_{\\mathrm{int}}/L_{\\mathrm{acc}}=0.1 . Panels show radial profiles of (a) gas velocity, (b) density, (c) pressure, (d) Planck mean opacity (blue) and Rosseland mean opacity (red), (e) radiation temperature (blue) and gas temperature (red), (f) reduced radiation flux, (g) luminosity, (h) specific entropy, and (i) H 2 \\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}} mass fraction. Open circles mark the post-shock state.",
+            "captionLatex": ": Representative steady-state accretion shock solution from Guangqi for a gas giant with $M_{\\mathrm{p}}=1\\,\\mathrm{M_{J}}$ , $R_{\\mathrm{in}}=2\\,\\mathrm{R_{J}}$ , $\\dot{M}=0.005\\,\\mathrm{\\mathrm{M_{\\oplus}}\\,yr^{-1}}$ , and $L_{\\mathrm{int}}/L_{\\mathrm{acc}}=0.1$ . Panels show radial profiles of (a) gas velocity, (b) density, (c) pressure, (d) Planck mean opacity (blue) and Rosseland mean opacity (red), (e) radiation temperature (blue) and gas temperature (red), (f) reduced radiation flux, (g) luminosity, (h) specific entropy, and (i) $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$ mass fraction. Open circles mark the post-shock state."
           },
           {
-            "url": "https://arxiv.org/html/2611.24615v1/evolution_0.3mj.png",
-            "caption": ": Interior structural evolution of the M p = 0.3 ​ M J M_{\\mathrm{p}}=0.3\\,M_{\\rm J} model. Columns from left to right show radial profiles of density, temperature, specific entropy, and molecular hydrogen mass fraction ( χ H 2 \\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}} ) over time. Top and bottom rows correspond to the “photospheric” and “realistic EoS” outer boundary conditions (Sect. 3.1 ), respectively. Vertical grey dashed lines mark the end of runaway accretion ( t acc t_{\\mathrm{acc}} ). White solid contours in the density and entropy panels indicate P = 1 P=1\\, Mbar, denoting the approximate threshold for hydrogen metallization. Grey dashed contours in the temperature panels mark T = { 5000 , 10000 } T=\\{5000,10000\\}\\, K, white dashed contours in the entropy panels trace s = 10 ​ k B ​ m H − 1 s=10\\,k_{\\mathrm{B}}\\,m_{\\mathrm{H}}^{-1} , and purple solid and dashed contours in the χ H 2 \\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}} panels denote χ H 2 = { 0.9 , 0.5 } \\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}}=\\{0.9,0.5\\} , respectively.",
-            "captionLatex": ": Interior structural evolution of the $M_{\\mathrm{p}}=0.3\\,M_{\\rm J}$ model. Columns from left to right show radial profiles of density, temperature, specific entropy, and molecular hydrogen mass fraction ( $\\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}}$ ) over time. Top and bottom rows correspond to the “photospheric” and “realistic EoS” outer boundary conditions (Sect. 3.1 ), respectively. Vertical grey dashed lines mark the end of runaway accretion ( $t_{\\mathrm{acc}}$ ). White solid contours in the density and entropy panels indicate $P=1\\,$ Mbar, denoting the approximate threshold for hydrogen metallization. Grey dashed contours in the temperature panels mark $T=\\{5000,10000\\}\\,$ K, white dashed contours in the entropy panels trace $s=10\\,k_{\\mathrm{B}}\\,m_{\\mathrm{H}}^{-1}$ , and purple solid and dashed contours in the $\\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}}$ panels denote $\\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}}=\\{0.9,0.5\\}$ , respectively."
+            "url": "https://arxiv.org/html/2611.24615v3/fig_simul_2.svg",
+            "caption": ": Post-shock specific entropy s ps s_{\\mathrm{ps}} as a function of initial planetary radius R in R_{\\mathrm{in}} across varying accretion rates M ˙ \\dot{M} (colors). Columns from left to right correspond to M p = { 0.3 , 1 , 3 } ​ M J M_{\\mathrm{p}}=\\{0.3,1,3\\}\\,\\mathrm{M_{J}} , and rows correspond to L int / L acc = { 0.1 , 0.3 } L_{\\mathrm{int}}/L_{\\mathrm{acc}}=\\{0.1,0.3\\} . Filled squares denote simulations in which the post-shock atomic hydrogen mass fraction exceeds χ H , ps > 2 % \\chi_{\\mathrm{H,ps}}>2\\% .",
+            "captionLatex": ": Post-shock specific entropy $s_{\\mathrm{ps}}$ as a function of initial planetary radius $R_{\\mathrm{in}}$ across varying accretion rates $\\dot{M}$ (colors). Columns from left to right correspond to $M_{\\mathrm{p}}=\\{0.3,1,3\\}\\,\\mathrm{M_{J}}$ , and rows correspond to $L_{\\mathrm{int}}/L_{\\mathrm{acc}}=\\{0.1,0.3\\}$ . Filled squares denote simulations in which the post-shock atomic hydrogen mass fraction exceeds $\\chi_{\\mathrm{H,ps}}>2\\%$ ."
           },
           {
-            "url": "https://arxiv.org/html/2611.24615v1/evolution_1mj.png",
-            "caption": ": Same layout as Fig. 8 , but for the M p = 1.0 ​ M J M_{\\mathrm{p}}=1.0\\,M_{\\rm J} model. White dotted contours in the χ H 2 \\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}} panels indicate χ H 2 = 0.1 \\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}}=0.1 .",
-            "captionLatex": ": Same layout as Fig. 8 , but for the $M_{\\mathrm{p}}=1.0\\,M_{\\rm J}$ model. White dotted contours in the $\\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}}$ panels indicate $\\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}}=0.1$ ."
+            "url": "https://arxiv.org/html/2611.24615v3/opacity_4.svg",
+            "caption": ": Effect of dust opacity on post-shock specific entropy for a M p = 0.3 ​ M J M_{\\mathrm{p}}=0.3\\,\\mathrm{M_{J}} gas giant at M ˙ = 0.001 ​ M ⊕ ​ yr − 1 \\dot{M}=0.001\\,\\mathrm{M_{\\oplus}\\,yr^{-1}} (left) and M ˙ = 0.01 ​ M ⊕ ​ yr − 1 \\dot{M}=0.01\\,\\mathrm{M_{\\oplus}\\,yr^{-1}} (right). Solid lines adopt the fiducial dust opacity of Semenov et al. (2003) , whereas dashed lines adopt half that opacity with all other parameters fixed. The two curves overlap completely in the right panel.",
+            "captionLatex": ": Effect of dust opacity on post-shock specific entropy for a $M_{\\mathrm{p}}=0.3\\,\\mathrm{M_{J}}$ gas giant at $\\dot{M}=0.001\\,\\mathrm{M_{\\oplus}\\,yr^{-1}}$ (left) and $\\dot{M}=0.01\\,\\mathrm{M_{\\oplus}\\,yr^{-1}}$ (right). Solid lines adopt the fiducial dust opacity of Semenov et al. (2003) , whereas dashed lines adopt half that opacity with all other parameters fixed. The two curves overlap completely in the right panel."
           },
           {
-            "url": "https://arxiv.org/html/2611.24615v1/evolution_3mj.png",
-            "caption": ": Same layout as Fig. 9 , but for the M p = 3.0 ​ M J M_{\\mathrm{p}}=3.0\\,M_{\\rm J} model.",
-            "captionLatex": ": Same layout as Fig. 9 , but for the $M_{\\mathrm{p}}=3.0\\,M_{\\rm J}$ model."
+            "url": "https://arxiv.org/html/2611.24615v3/pinn_3.svg",
+            "caption": ": Architecture of the physics-informed neural network (PINN). Alongside the primary inputs, the physics-guided feature M p / R in M_{\\mathrm{p}}/R_{\\mathrm{in}} (orange) is supplied to the input layer. Within the dense hidden layers, the post-shock density ρ ps \\rho_{\\mathrm{ps}} (green) is incorporated as a supervised latent variable. A customized physics-informed loss function ℒ \\mathcal{L} (red) replaces the standard MSE objective. Depending on the EoS formulation in ℒ \\mathcal{L} , the output layer returns [ s ps , T ps , P ps ] [s_{\\mathrm{ps}},T_{\\mathrm{ps}},P_{\\mathrm{ps}}] .",
+            "captionLatex": ": Architecture of the physics-informed neural network (PINN). Alongside the primary inputs, the physics-guided feature $M_{\\mathrm{p}}/R_{\\mathrm{in}}$ (orange) is supplied to the input layer. Within the dense hidden layers, the post-shock density $\\rho_{\\mathrm{ps}}$ (green) is incorporated as a supervised latent variable. A customized physics-informed loss function $\\mathcal{L}$ (red) replaces the standard MSE objective. Depending on the EoS formulation in $\\mathcal{L}$ , the output layer returns $[s_{\\mathrm{ps}},T_{\\mathrm{ps}},P_{\\mathrm{ps}}]$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.24615v3/trend_reproduction6.svg",
+            "caption": ": Comparison between post-shock specific entropy s ps s_{\\mathrm{ps}} predicted by the PINN (curves) and measured directly from Guangqi simulations (filled circles) for a M p = 1.0 ​ M J M_{\\mathrm{p}}=1.0\\,\\mathrm{M_{J}} planet. Curves span M ˙ = { 0.001 , 0.004 , 0.007 , 0.01 } ​ M ⊕ ​ yr − 1 \\dot{M}=\\{0.001,0.004,0.007,0.01\\}\\,\\mathrm{M_{\\oplus}}\\,\\mathrm{yr}^{-1} (colors) for L int / L acc = 0.1 L_{\\mathrm{int}}/L_{\\mathrm{acc}}=0.1 (solid) and 0.3 0.3 (dashed). Simulation points correspond to L int / L acc = 0.1 L_{\\mathrm{int}}/L_{\\mathrm{acc}}=0.1 and M ˙ = { 0.001 , 0.01 } ​ M ⊕ ​ yr − 1 \\dot{M}=\\{0.001,0.01\\}\\,\\mathrm{M_{\\oplus}}\\,\\mathrm{yr}^{-1} . The upper x-axis marks the critical accretion rate for H 2 \\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}} dissociation from Eq. ( 18 ).",
+            "captionLatex": ": Comparison between post-shock specific entropy $s_{\\mathrm{ps}}$ predicted by the PINN (curves) and measured directly from Guangqi simulations (filled circles) for a $M_{\\mathrm{p}}=1.0\\,\\mathrm{M_{J}}$ planet. Curves span $\\dot{M}=\\{0.001,0.004,0.007,0.01\\}\\,\\mathrm{M_{\\oplus}}\\,\\mathrm{yr}^{-1}$ (colors) for $L_{\\mathrm{int}}/L_{\\mathrm{acc}}=0.1$ (solid) and $0.3$ (dashed). Simulation points correspond to $L_{\\mathrm{int}}/L_{\\mathrm{acc}}=0.1$ and $\\dot{M}=\\{0.001,0.01\\}\\,\\mathrm{M_{\\oplus}}\\,\\mathrm{yr}^{-1}$ . The upper x-axis marks the critical accretion rate for $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$ dissociation from Eq. ( 18 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.24615v3/contourf_4.png",
+            "caption": ": PINN-predicted post-shock atomic hydrogen mass fraction χ H , ps \\chi_{\\mathrm{H,ps}} (top row) and specific entropy s ps s_{\\mathrm{ps}} (bottom row) across the ( M p , R in ) (M_{\\mathrm{p}},R_{\\mathrm{in}}) parameter space for M ˙ = { 0.003 , 0.005 , 0.01 } ​ M ⊕ ​ yr − 1 \\dot{M}=\\{0.003,0.005,0.01\\}\\,\\mathrm{M_{\\oplus}}\\,\\mathrm{yr}^{-1} (left to right) at fixed L int / L acc = 0.1 L_{\\mathrm{int}}/L_{\\mathrm{acc}}=0.1 . Top panels show contours of χ H , ps = { 2 , 10 , 98 } % \\chi_{\\mathrm{H,ps}}=\\{2,10,98\\}\\% (black) alongside the analytical dissociation threshold from Eq. ( 18 ) (white dashed). Bottom panels show contours of s ps = { 12 , 16 , 19 } ​ k B ​ m H − 1 s_{\\mathrm{ps}}=\\{12,16,19\\}\\,k_{\\mathrm{B}}\\,m_{\\mathrm{H}}^{-1} . Overlaid circles indicate the global shock efficiency η phys \\eta^{\\mathrm{phys}} (Eq. 24 ) measured in Guangqi simulations: red ( 78 % 78\\% – 83 % 83\\% ), purple ( 83 % 83\\% – 88 % 88\\% ), orange ( 88 % 88\\% – 93 % 93\\% ), green ( 93 % 93\\% – 98 % 98\\% ), and blue ( 98 % 98\\% – 100 % 100\\% ).",
+            "captionLatex": ": PINN-predicted post-shock atomic hydrogen mass fraction $\\chi_{\\mathrm{H,ps}}$ (top row) and specific entropy $s_{\\mathrm{ps}}$ (bottom row) across the $(M_{\\mathrm{p}},R_{\\mathrm{in}})$ parameter space for $\\dot{M}=\\{0.003,0.005,0.01\\}\\,\\mathrm{M_{\\oplus}}\\,\\mathrm{yr}^{-1}$ (left to right) at fixed $L_{\\mathrm{int}}/L_{\\mathrm{acc}}=0.1$ . Top panels show contours of $\\chi_{\\mathrm{H,ps}}=\\{2,10,98\\}\\%$ (black) alongside the analytical dissociation threshold from Eq. ( 18 ) (white dashed). Bottom panels show contours of $s_{\\mathrm{ps}}=\\{12,16,19\\}\\,k_{\\mathrm{B}}\\,m_{\\mathrm{H}}^{-1}$ . Overlaid circles indicate the global shock efficiency $\\eta^{\\mathrm{phys}}$ (Eq. 24 ) measured in Guangqi simulations: red ( $78\\%$ – $83\\%$ ), purple ( $83\\%$ – $88\\%$ ), orange ( $88\\%$ – $93\\%$ ), green ( $93\\%$ – $98\\%$ ), and blue ( $98\\%$ – $100\\%$ )."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.24615v3/evolution_0.3mj.png",
+            "caption": ": Interior structural evolution of the M final = 0.3 ​ M J M_{\\rm final}=0.3\\,\\mathrm{M_{J}} model. Columns from left to right show radial profiles of density, temperature, specific entropy, and molecular hydrogen mass fraction ( χ H 2 \\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}} ) over time. Top and bottom rows correspond to the “photospheric” and “realistic EoS” outer boundary conditions (Sect. 3.1 ), respectively. Vertical grey dashed lines mark the end of runaway accretion ( t acc t_{\\mathrm{acc}} ). White solid contours in the density and entropy panels indicate P = 1 P=1\\, Mbar, denoting the approximate threshold for hydrogen metallization. White dotted and dashed contours in the temperature panels mark T = { 5000 , 10000 } T=\\{5000,10000\\}\\, K, respectively. White dashed contours in the entropy panels trace s = 10 ​ k B ​ m H − 1 s=10\\,k_{\\mathrm{B}}\\,m_{\\mathrm{H}}^{-1} . Purple solid and dashed contours in the χ H 2 \\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}} panels denote χ H 2 = { 0.9 , 0.5 } \\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}}=\\{0.9,0.5\\} , respectively.",
+            "captionLatex": ": Interior structural evolution of the $M_{\\rm final}=0.3\\,\\mathrm{M_{J}}$ model. Columns from left to right show radial profiles of density, temperature, specific entropy, and molecular hydrogen mass fraction ( $\\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}}$ ) over time. Top and bottom rows correspond to the “photospheric” and “realistic EoS” outer boundary conditions (Sect. 3.1 ), respectively. Vertical grey dashed lines mark the end of runaway accretion ( $t_{\\mathrm{acc}}$ ). White solid contours in the density and entropy panels indicate $P=1\\,$ Mbar, denoting the approximate threshold for hydrogen metallization. White dotted and dashed contours in the temperature panels mark $T=\\{5000,10000\\}\\,$ K, respectively. White dashed contours in the entropy panels trace $s=10\\,k_{\\mathrm{B}}\\,m_{\\mathrm{H}}^{-1}$ . Purple solid and dashed contours in the $\\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}}$ panels denote $\\chi_{{}\\mathrm{H}{\\vphantom{\\mathrm{X}}}_{\\smash[t]{\\mathrm{2}}}}=\\{0.9,0.5\\}$ , respectively."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.24615v1/schematic.png",
+        "thumbnailUrl": "https://arxiv.org/html/2611.24615v3/schematic.png",
         "thumbnailAlt": ": Schematic diagram of the hydrodynamic processes in our model. Gas infalls at free-fall velocity from the outer boundary of the computational domain (defined in Sect. 2.1.3 ) and forms an accretion shock at the top of the planetary atmosphere, after which the shocked gas cools and settles onto deep",
         "catchupDate": "2026-11-19"
       },
@@ -442,6 +477,7 @@
         ],
         "categories": [
           "astro-ph.IM",
+          "astro-ph.CO",
           "astro-ph.EP"
         ],
         "figures": [
@@ -480,6 +516,66 @@
         ],
         "thumbnailUrl": "https://arxiv.org/html/2611.23393v1/Figure_1.png",
         "thumbnailAlt": "(a) Autocorrelation function plot for a 1-degree polynomial detrending.",
+        "catchupDate": "2026-11-19"
+      },
+      {
+        "absId": "2611.23607",
+        "title": "Averting `Gravity': Launch Control and the Limits of Collision Avoidance in Low Earth Orbit Operations",
+        "summary": "As large satellite constellations fill low Earth orbit, the risk of a runaway collision cascade has become a central concern of space operations. Debris population models treat collision avoidance as a fixed input, although the capacity to screen potential collisions and plan maneuvers degrades as debris accumulates. Using a stylized multi-layer queueing network model, we show that collision avoidance capabilities that saturate as the in-custody fragment count increases, can make the orbital shell bistable, with a low-debris and a high-debris equilibrium, and hysteretic. This has two major operational consequences. First, leaving the high-debris equilibrium requires a large cut in launch rates. Second, in the low-debris equilibrium, fragment counts respond with a delay as the launch rate rises past a tipping point. Removing bistability is desirable, and we show that fragment count-indexed admission control can achieve this. The least restrictive such policy lengthens the lag, whereas an exponential tilt of this policy makes the fragment count track its equilibrium with a bounded lag. Furthermore, admitting more launches can reduce the rate of completed missions, and under a unimodality condition a threshold rule on the debris fragment count maximizes this rate at equilibrium.",
+        "published": "2026-11-19T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2611.23607",
+        "htmlUrl": "https://arxiv.org/html/2611.23607v2",
+        "authors": [
+          "Aditya S. Gopalan",
+          "Harsha Honnappa"
+        ],
+        "categories": [
+          "math.DS",
+          "astro-ph.EP",
+          "eess.SY",
+          "math.PR"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.23607v2/tracked_objects.svg",
+            "caption": "(a)"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.23607v2/leo_altitude_inclination.png",
+            "caption": "(b)"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.23607v2/leo_starlink_polar_2019.png",
+            "caption": "(c) 2019"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.23607v2/leo_starlink_polar.png",
+            "caption": "(d) 2026"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.23607v2/two_bistabilities.svg",
+            "caption": "(a) Equilibrium fragment counts as a function of launch rate, with increasing collision avoidance capability Q sat Q_{\\mathrm{sat}} .",
+            "captionLatex": "(a) Equilibrium fragment counts as a function of launch rate, with increasing collision avoidance capability $Q_{\\mathrm{sat}}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.23607v2/two_bistabilities_intact.svg",
+            "caption": "(b) Equilibrium intact counts as a function of launch rate, with increasing collision avoidance capability Q sat Q_{\\mathrm{sat}} .",
+            "captionLatex": "(b) Equilibrium intact counts as a function of launch rate, with increasing collision avoidance capability $Q_{\\mathrm{sat}}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.23607v2/alpha0_thresholds.svg",
+            "caption": ": Launch-rate thresholds against the baseline failure probability α 0 \\alpha_{0} , with Q sat = 10 Q_{\\mathrm{sat}}=10 and the other parameters as in Figure 2 . The shaded band is the bistable window ( λ − , λ + ) (\\lambda_{-},\\lambda_{+}) , which closes at α 0 ≈ 0.21 \\alpha_{0}\\approx 0.21 .",
+            "captionLatex": ": Launch-rate thresholds against the baseline failure probability $\\alpha_{0}$ , with $Q_{\\mathrm{sat}}=10$ and the other parameters as in Figure 2 . The shaded band is the bistable window $(\\lambda_{-},\\lambda_{+})$ , which closes at $\\alpha_{0}\\approx 0.21$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.23607v2/slow_passage_time.svg",
+            "caption": ": Slow passage through the upper fold in the two-fold regime. Here, the system crosses the fold at time t + t_{+} , and escapes to the high-debris branch at time t esc t_{\\mathrm{esc}} . (a) The fragment count against t − t + t-t_{+} . (b) The time delay t esc − t + t_{\\mathrm{esc}}-t_{+} against the ramp rate, compared with the leading-order delay Ω 0 ( β λ β 2 ) − 1 / 3 ε − 1 / 3 \\Omega_{0}(\\beta_{\\lambda}\\beta_{2})^{-1/3}\\varepsilon^{-1/3} implied by Theorem 3.3 .",
+            "captionLatex": ": Slow passage through the upper fold in the two-fold regime. Here, the system crosses the fold at time $t_{+}$ , and escapes to the high-debris branch at time $t_{\\mathrm{esc}}$ . (a) The fragment count against $t-t_{+}$ . (b) The time delay $t_{\\mathrm{esc}}-t_{+}$ against the ramp rate, compared with the leading-order delay $\\Omega_{0}(\\beta_{\\lambda}\\beta_{2})^{-1/3}\\varepsilon^{-1/3}$ implied by Theorem 3.3 ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.23607v2/tracked_objects.svg",
+        "thumbnailAlt": "(a)",
         "catchupDate": "2026-11-19"
       },
       {
@@ -558,6 +654,30 @@
         "categories": [
           "astro-ph.EP"
         ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2609.06682v2/fig01_rv_posteriors.svg",
+            "caption": "RV constraints on the eccentricity of π \\pi Mensae d. Panel (a) compares the reference posterior, two independently sampled one-prior sensitivity fits, and the exact prior-ratio reweighting of the reference samples to the truncated Beta eccentricity prior. Panel (b) shows the 68% and 95% contours in ( e d , K d ) (e_{d},K_{d}) for the two RV distributions from which the dynamical initial conditions were drawn.",
+            "captionLatex": "RV constraints on the eccentricity of $\\pi$ Mensae d. Panel (a) compares the reference posterior, two independently sampled one-prior sensitivity fits, and the exact prior-ratio reweighting of the reference samples to the truncated Beta eccentricity prior. Panel (b) shows the 68% and 95% contours in $(e_{d},K_{d})$ for the two RV distributions from which the dynamical initial conditions were drawn."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.06682v2/fig02_survival_geometry.svg",
+            "caption": "Outcomes of the posterior-based b+d integrations. Panel (a) shows the physical-survival fraction in the 20 kyr screen as a function of initial b–d mutual inclination, in 15 ∘ 15^{\\circ} bins. Panel (b) shows the one-Myr outcomes of the randomly selected 20 kyr survivors in 30 ∘ 30^{\\circ} bins. Error bars in panels (a) and (b) are 68% Wilson intervals, and lines guide the eye. Panel (c) shows the initial eccentricity and true mass of d for the 200 extended systems. One-Myr survivors are highlighted, while failures are shown in gray; circles denote the uniform- e d e_{d} input and squares denote the Beta- e d e_{d} input.",
+            "captionLatex": "Outcomes of the posterior-based b+d integrations. Panel (a) shows the physical-survival fraction in the 20 kyr screen as a function of initial b–d mutual inclination, in $15^{\\circ}$ bins. Panel (b) shows the one-Myr outcomes of the randomly selected 20 kyr survivors in $30^{\\circ}$ bins. Error bars in panels (a) and (b) are 68% Wilson intervals, and lines guide the eye. Panel (c) shows the initial eccentricity and true mass of d for the 200 extended systems. One-Myr survivors are highlighted, while failures are shown in gray; circles denote the uniform- $e_{d}$ input and squares denote the Beta- $e_{d}$ input."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.06682v2/fig03_low_e_route.svg",
+            "caption": "Secular excitation in the low-initial-eccentricity experiment. Panel (a) gives the maximum e d e_{d} reached by each one-Myr survivor; vertical bars span the 16th–84th percentiles and horizontal bars mark medians. The shaded band denotes 0.3 ≤ e d ≤ 0.5 0.3\\leq e_{d}\\leq 0.5 . Panel (b) compares the fraction of survivors that ever enter this interval with the median fraction of sampled integration time spent there. Error bars on the blue fractions are 68% Wilson intervals. Time fractions are estimated from outputs recorded every 100 yr, and their medians are computed over the one-Myr survivors in each initial-eccentricity group.",
+            "captionLatex": "Secular excitation in the low-initial-eccentricity experiment. Panel (a) gives the maximum $e_{d}$ reached by each one-Myr survivor; vertical bars span the 16th–84th percentiles and horizontal bars mark medians. The shaded band denotes $0.3\\leq e_{d}\\leq 0.5$ . Panel (b) compares the fraction of survivors that ever enter this interval with the median fraction of sampled integration time spent there. Error bars on the blue fractions are 68% Wilson intervals. Time fractions are estimated from outputs recorded every 100 yr, and their medians are computed over the one-Myr survivors in each initial-eccentricity group."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.06682v2/fig04_long_term_dynamics.svg",
+            "caption": "Pericenter evolution and long-term outcomes. Panel (a) follows a near-polar b+d control with e b = 0.2 e_{b}=0.2 : secular excitation drives d into the star after 54.5 kyr. The dotted horizontal line marks the stellar surface. Panel (b) gives q d , min / R ⋆ q_{d,\\min}/R_{\\star} versus e d , max e_{d,\\max} for the nine 50 Myr survivors and the five representatives that reach 100 Myr. The shaded bands identify passages within 2.5 and 5 stellar radii; Table 6 lists the five 100 Myr cases.",
+            "captionLatex": "Pericenter evolution and long-term outcomes. Panel (a) follows a near-polar b+d control with $e_{b}=0.2$ : secular excitation drives d into the star after 54.5 kyr. The dotted horizontal line marks the stellar surface. Panel (b) gives $q_{d,\\min}/R_{\\star}$ versus $e_{d,\\max}$ for the nine 50 Myr survivors and the five representatives that reach 100 Myr. The shaded bands identify passages within 2.5 and 5 stellar radii; Table 6 lists the five 100 Myr cases."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2609.06682v2/fig01_rv_posteriors.svg",
+        "thumbnailAlt": "RV constraints on the eccentricity of π \\pi Mensae d. Panel (a) compares the reference posterior, two independently sampled one-prior sensitivity fits, and the exact prior-ratio reweighting of the reference samples to the truncated Beta eccentricity prior. Panel (b) shows the 68% and 95% contours in",
         "catchupDate": "2026-11-19"
       },
       {
@@ -738,6 +858,10 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2610.32815v2/rest_frame.svg",
+            "caption": "Time-averaged spectra for each night in the telluric rest frame, with the H 2 O telluric absorption line at approximately 10835.1 Å and the OH telluric emission doublets shown in black and purple, respectively. For clarity, the averaged spectra are displayed after being normalised by their median value."
+          },
+          {
             "url": "https://arxiv.org/html/2610.32815v2/RM.png",
             "caption": "Top : Phase-folded HARPS-N RV time-series for night 1 (blue squares) and night 2 (yellow diamonds). The contribution from stellar activity has been removed. The thick black line shows the RML component of the best-fit model. Bottom : Same but with the contribution from the RML effect removed. The thick black line shows the GP component of the best-fit model."
           },
@@ -747,34 +871,32 @@
             "captionLatex": "2D maps of transmission spectra in the planet rest frame in the region of the He I triplet, as a function of wavelength and planetary orbital phase. The contact points $t_{1}$ , $t_{2}$ , $t_{3}$ and $t_{4}$ are marked with horizontal dashed blue lines. The regions affected by OH contamination are masked (white vertical bands). Some residuals are left at the position of the stellar Si I line ( $\\sim$ 10830 Å, highlighted in pink). This is due to the depth of the line, which can cause difficulties in spectral extraction ( Krishnamurthy et al. 2023 , e.g.) . Dotted black and red lines mark the position of the He I lines in the stellar and planet rest frame, respectively. Lines with black squares mark the position of the strong H 2 O telluric line at $\\sim$ 10835 Å. Vertical orange lines indicate the spectral region where the EWs of the individual transmission spectra in Fig. 5 have been computed. Orange horizontal line marks the orbital phase used as a threshold to compute the master-out for Night 1 e Night 4, respectively."
           },
           {
+            "url": "https://arxiv.org/html/2610.32815v2/sp_tra_After_GP_insets.svg",
+            "caption": "Nightly averaged between contact points t 2 t_{2} and t 3 t_{3} , GP-corrected transmission spectra (from top to bottom: Night 1, Night 2, Night 3, Night 4) with their corresponding absorption depths ( c c [%]). Vertical dotted lines indicate the He I rest-frame positions. Wavelength intervals indicating ± \\pm 3 σ Gauss \\sigma_{\\text{Gauss}} from the line peak are enclosed by vertical orange lines. Grey shaded areas denote regions masked due to telluric OH doublets.",
+            "captionLatex": "Nightly averaged between contact points $t_{2}$ and $t_{3}$ , GP-corrected transmission spectra (from top to bottom: Night 1, Night 2, Night 3, Night 4) with their corresponding absorption depths ( $c$ [%]). Vertical dotted lines indicate the He I rest-frame positions. Wavelength intervals indicating $\\pm$ 3 $\\sigma_{\\text{Gauss}}$ from the line peak are enclosed by vertical orange lines. Grey shaded areas denote regions masked due to telluric OH doublets."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.32815v2/EW_special.svg",
+            "caption": "Top : EWs of the excess absorption, over the 10830.0–10833.2 Å range in the planetary rest frame. Vertical black lines mark the transit contact points ( t 1 t_{1} – t 4 t_{4} ). Blue and green vertical lines indicate the phase thresholds used to define the master out-of-transit spectra for Night 1 and Night 4, respectively. Bottom : Weighted average EWs computed across three in-transit phase intervals (Ranges 1–3), delineated by vertical purple lines in the top panel.",
+            "captionLatex": "Top : EWs of the excess absorption, over the 10830.0–10833.2 Å range in the planetary rest frame. Vertical black lines mark the transit contact points ( $t_{1}$ – $t_{4}$ ). Blue and green vertical lines indicate the phase thresholds used to define the master out-of-transit spectra for Night 1 and Night 4, respectively. Bottom : Weighted average EWs computed across three in-transit phase intervals (Ranges 1–3), delineated by vertical purple lines in the top panel."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.32815v2/logrhk.svg",
+            "caption": "log ⁡ R HK ′ \\log R^{\\prime}_{\\mathrm{HK}} activity index as a function orbital phase.",
+            "captionLatex": "$\\log R^{\\prime}_{\\mathrm{HK}}$ activity index as a function orbital phase."
+          },
+          {
             "url": "https://arxiv.org/html/2610.32815v2/halpha_ewp_parvati_cen.png",
             "caption": "Left : 2D maps of the H α \\alpha transmission spectra binned in phase and in wavelength, aligned in the planetary rest frame. Right : Time-series of the EWs derived from the transmission spectra using the PARVATI routine, integrated over the 6561.4 – 6564.2 Å, spectral range. A negative EW indicates an emission signal. Since we are measuring the EW of transmission spectra, where lines are typically expected in absorption, a decrease in flux below the continuum yields a positive EW, while an increase above the continuum yields a negative EW. Night 3 and Night 4 were excluded from this specific analysis due to the insufficient number of in-transit spectra.",
             "captionLatex": "Left : 2D maps of the H $\\alpha$ transmission spectra binned in phase and in wavelength, aligned in the planetary rest frame. Right : Time-series of the EWs derived from the transmission spectra using the PARVATI routine, integrated over the 6561.4 – 6564.2 Å, spectral range. A negative EW indicates an emission signal. Since we are measuring the EW of transmission spectra, where lines are typically expected in absorption, a decrease in flux below the continuum yields a positive EW, while an increase above the continuum yields a negative EW. Night 3 and Night 4 were excluded from this specific analysis due to the insufficient number of in-transit spectra."
           },
           {
-            "url": "https://arxiv.org/html/2610.32815v2/planet_phase_tracks.png",
-            "caption": "Position of the V1298 Tau’s planets during each observed night. The closest planet is planet c, which transited 2 days before Night 1."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.32815v2/emission_line.png",
-            "caption": "Raw spectra at the beginning ( left ) and at the end ( right ) of Night 4 around the helium triplet. Both images were taken with the same nodding position. In the first frame, the strong telluric OH doublet (10834.241 Å and 10834.338 Å, vacuum wavelengths) is clearly visible, while in the second frame, a second emission line appears. The vertical red line indicates the position of this emission feature, allowing comparison between the two frames. This line is airglow from metastable helium at 1.083 μ \\mu m.",
-            "captionLatex": "Raw spectra at the beginning ( left ) and at the end ( right ) of Night 4 around the helium triplet. Both images were taken with the same nodding position. In the first frame, the strong telluric OH doublet (10834.241 Å and 10834.338 Å, vacuum wavelengths) is clearly visible, while in the second frame, a second emission line appears. The vertical red line indicates the position of this emission feature, allowing comparison between the two frames. This line is airglow from metastable helium at 1.083 $\\mu$ m."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.32815v2/NOT_lightcurve.png",
-            "caption": "Top : Light curve of the V1298 Tau b transit, which we observed with AFOSC@NOT, compared with the best prism+gemc fits. Bottom : Representation of the stellar disc, starspot-complex position, and transit chord for the dataset containing a starspot anomaly."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.32815v2/ts_Na.png",
-            "caption": "Transmission spectra of V1298 Tau b centred around the Na I doublet in the planetary rest frame for night 1 ( top ) and night 2 ( bottom ). The small, semi-transparent points in the background represent the full-resolution observational data, whereas the distinct circles with their corresponding error bars indicate the data binned 20 times. The solid black line is the MCMC Gaussian fit performed by SLOPpy , while the vertical dashed gray lines indicates the rest frame transition wavelengths of the Na I D lines."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.32815v2/adams_field_squeezed_neww.png",
-            "caption": "Schematic section of a planetary magnetosphere with the x-axis pointing towards an incoming stellar wind streamer and the z-axis perpendicular to the orbital plane of the planet. The planetary dipole axis is assumed to be directed along the z-axis. The magnetospheric field is compressed in the hemisphere facing the streamer because of the wind ram pressure. On the other hand, the planetary field is unperturbed on the opposite hemisphere pointing away from the streamer. The solid lines represent the magnetic field lines in the case of the magnetosphere compressed by the streamer, while the dashed lines show the unperturbed configuration of the magnetic field, symmetric of that on the opposite unperturbed hemisphere."
+            "url": "https://arxiv.org/html/2610.32815v2/RadiusN.svg",
+            "caption": "Evolution of radius ( left ), atmospheric mass fraction ( middle ), and mass-loss rate ( right ) of V1298 Tau b considering the mass from L26. Solid and dashed lines represent future and past evolution, respectively. The red circle shows the position of V1298 Tau b at 12 Myr."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.32815v2/RM.png",
-        "thumbnailAlt": "Top : Phase-folded HARPS-N RV time-series for night 1 (blue squares) and night 2 (yellow diamonds). The contribution from stellar activity has been removed. The thick black line shows the RML component of the best-fit model. Bottom : Same but with the contribution from the RML effect removed. The th",
+        "thumbnailUrl": "https://arxiv.org/html/2610.32815v2/rest_frame.svg",
+        "thumbnailAlt": "Time-averaged spectra for each night in the telluric rest frame, with the H 2 O telluric absorption line at approximately 10835.1 Å and the OH telluric emission doublets shown in black and purple, respectively. For clarity, the averaged spectra are displayed after being normalised by their median va",
         "catchupDate": "2026-11-19"
       },
       {
@@ -852,9 +974,17 @@
             "caption": "Structural ranges of Ganymede’s interior consistent with the moment of inertia factor of 0.3156 (shaded region), assuming various chondritic compositions (H, L, LL, CI, CM, CO, CV, and CK) for the bulk rock-metal fraction. Dotted lines indicate contours of rocky mantle thickness (D mntl ). Colored lines denote the specific viable ranges for each assumed chondrite composition. Chondritic models whose structural parameters fall outside the permissible MoI range (shaded region) under a given hydrosphere density are incompatible and thus omitted from the respective panel."
           },
           {
+            "url": "https://arxiv.org/html/2611.05727v2/fe_fes_phase_diagram.svg",
+            "caption": "Model melting temperatures as a function of bulk core sulfur content in the Fe-FeS for pressures from 4 to 10 GPa. Melting temperatures of pure Fe, pure FeS, and eutectic compositions match available data from the literature ( Boehler, 1992 ; Fei et al., 1995 ; Boehler, 1996 ; Fei et al., 1997 ; Fei et al., 2000 ) . Temperatures are the result of linear interpolation between pure end-members and eutectic values at intermediate compositions."
+          },
+          {
             "url": "https://arxiv.org/html/2611.05727v2/LLmin_temperature.png",
             "caption": "Representative thermo-chemical evolution model of (a) temperature profile changing with time of the rocky mantle and the metallic core, (b) sulfur content changing with time of the core, (c) the area power density available for the dynamo ϕ all \\phi_{\\mathrm{all}} and the contributions of ϕ ad \\phi_{\\mathrm{ad}} and ϕ s \\phi_{\\mathrm{s}} , and (d) the dipole surface magnetic field strength with the observed value of 719 nT ( Kivelson et al., 2002 ) . In this model, assumed radius of the metallic core is 690 km, the bulk sulfur content is 16.7 wt%, the bulk density of the hydrosphere is 1,200 kg m -3 , and the LL chondritic composition is assumed. Note that in panel (b), the uniform color distribution represents an entirely molten regime without core solidification.",
             "captionLatex": "Representative thermo-chemical evolution model of (a) temperature profile changing with time of the rocky mantle and the metallic core, (b) sulfur content changing with time of the core, (c) the area power density available for the dynamo $\\phi_{\\mathrm{all}}$ and the contributions of $\\phi_{\\mathrm{ad}}$ and $\\phi_{\\mathrm{s}}$ , and (d) the dipole surface magnetic field strength with the observed value of 719 nT ( Kivelson et al., 2002 ) . In this model, assumed radius of the metallic core is 690 km, the bulk sulfur content is 16.7 wt%, the bulk density of the hydrosphere is 1,200 kg m -3 , and the LL chondritic composition is assumed. Note that in panel (b), the uniform color distribution represents an entirely molten regime without core solidification."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.05727v2/LLmin_temperature_profiles.svg",
+            "caption": "Temperature profiles at 0, 500, 1500, 3000, and 4500 Myr for the case shown in Figure 3 . The vertical gray line indicates the location of the CMB."
           },
           {
             "url": "https://arxiv.org/html/2611.05727v2/CKmax_temperature.png",
@@ -870,13 +1000,8 @@
             "caption": "Same as Figure 3 but assumed radius of the metallic core is 830 km, the bulk sulfur content is 12.9 wt%, the bulk density of the hydrosphere is 1,300 kg m -3 , and the H chondritic composition is assumed, representing the Fe-snow regime that sustains an active present-day dynamo."
           },
           {
-            "url": "https://arxiv.org/html/2611.05727v2/CMmid_temperature.png",
-            "caption": "Same as Figure 3 but assumed radius of the metallic core is 720 km, the bulk sulfur content is 34.0 wt%, the bulk density of the hydrosphere is 1,200 kg m -3 , and the CM chondritic composition is assumed, representing the FeS-layer solidification regime."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.05727v2/interior_mf.png",
-            "caption": "Estimated present-day surface magnetic field strength (nT) of Ganymede, indicated by the numbers adjacent to the symbols, plotted on the viable interior structure ranges shown in Figure 1 . The grey shaded region represents the structural ranges consistent with the moment of inertia factor of 0.3156 for various chondritic compositions, and the dotted lines indicate contours of rocky mantle thickness. The symbols represent the following core and dynamo regimes: open circle ( ○ \\bigcirc ) denotes structures with no core solidification and no magnetic field generation. Open square ( □ \\square ) indicates structures where the dynamo region has disappeared, failing to sustain a field. Filled circles (•) represent structures with an entirely molten core that successfully generates a field. Filled squares ( ■ \\blacksquare ) indicate structures with core solidification and active magnetic field generation.",
-            "captionLatex": "Estimated present-day surface magnetic field strength (nT) of Ganymede, indicated by the numbers adjacent to the symbols, plotted on the viable interior structure ranges shown in Figure 1 . The grey shaded region represents the structural ranges consistent with the moment of inertia factor of 0.3156 for various chondritic compositions, and the dotted lines indicate contours of rocky mantle thickness. The symbols represent the following core and dynamo regimes: open circle ( $\\bigcirc$ ) denotes structures with no core solidification and no magnetic field generation. Open square ( $\\square$ ) indicates structures where the dynamo region has disappeared, failing to sustain a field. Filled circles (•) represent structures with an entirely molten core that successfully generates a field. Filled squares ( $\\blacksquare$ ) indicate structures with core solidification and active magnetic field generation."
+            "url": "https://arxiv.org/html/2611.05727v2/Hmax_temperature_profiles.svg",
+            "caption": "Temperature profiles at 0, 500, 1500, 3000, and 4500 Myr for the case shown in Figure 7 . The vertical gray line indicates the location of the CMB."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2611.05727v2/figure1.png",

@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 28,
     "total": 28,
-    "found": 21
+    "found": 27
   },
   "counts": {
     "new": 12,
@@ -61,6 +61,16 @@
             "caption": "Sky locations of the pulsars in NANOGrav’s 15-year data set (grey stars) and our injected SMBHB signals (diamonds). The color axis represents the log-likelihood ratio of each binary, averaged across each combination of injected parameters."
           },
           {
+            "url": "https://arxiv.org/html/2611.26681v1/skew_gwb.svg",
+            "caption": "Recovered GWB parameters for a power law fit ( γ GWB \\gamma_{\\rm GWB} and log 10 ​ A GWB \\mathrm{log}_{10}A_{\\rm GWB} ) to datasets containing both a GWB and a CW. The difference from the injected values (gray dashed lines) varies strongly as a function of the CW frequency f C ​ W f_{CW} (purple hues). As a comparison, the recovered parameters for GWB-only data sets are shown (open blue points).",
+            "captionLatex": "Recovered GWB parameters for a power law fit ( $\\gamma_{\\rm GWB}$ and $\\mathrm{log}_{10}A_{\\rm GWB}$ ) to datasets containing both a GWB and a CW. The difference from the injected values (gray dashed lines) varies strongly as a function of the CW frequency $f_{CW}$ (purple hues). As a comparison, the recovered parameters for GWB-only data sets are shown (open blue points)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26681v1/skew_gwb_mc.svg",
+            "caption": "Recovered GWB parameters for a power law fit ( γ GWB \\gamma_{\\rm GWB} and log 10 ​ A GWB \\mathrm{log}_{10}A_{\\rm GWB} ) to datasets containing both a GWB and a CW, separated by the chirp mass ℳ \\mathcal{M} of the injected signal.",
+            "captionLatex": "Recovered GWB parameters for a power law fit ( $\\gamma_{\\rm GWB}$ and $\\mathrm{log}_{10}A_{\\rm GWB}$ ) to datasets containing both a GWB and a CW, separated by the chirp mass $\\mathcal{M}$ of the injected signal."
+          },
+          {
             "url": "https://arxiv.org/html/2611.26681v1/figures/free_spec_3panel_55_remade.png",
             "caption": "Bayesian “free-spectrum” analyses showing posteriors (violins) of variance at frequencies i / T i/T in one realization of our data set containing either a GWB (blue) or a GWB+CW (peach and purple). These illustrate the recovery of injected power-law GWB (red line) and CW (gray dashed line). The CW frequencies seen in each pulsar (the ”pulsar-term frequencies”) are shown in light gray.",
             "captionLatex": "Bayesian “free-spectrum” analyses showing posteriors (violins) of variance at frequencies $i/T$ in one realization of our data set containing either a GWB (blue) or a GWB+CW (peach and purple). These illustrate the recovery of injected power-law GWB (red line) and CW (gray dashed line). The CW frequencies seen in each pulsar (the ”pulsar-term frequencies”) are shown in light gray."
@@ -69,6 +79,19 @@
             "url": "https://arxiv.org/html/2611.26681v1/skew_cw_side.png",
             "caption": "When jointly modeling CWs and a CURN process, the clear ℳ \\mathcal{M} and f GW f_{\\rm GW} correlations disappear (left panel), but there is still significant skew between the recovered GWB parameters when there is a CW injected (orange and purple points) versus without (blue circles). This bias is larger for CWs injected at sky locations with ϕ < 12 \\phi<12 h. If the CW parameters are consistent with the injected values (right panel), there is no longer a significant difference in our parameter estimation as compared to the GWB-only data sets.",
             "captionLatex": "When jointly modeling CWs and a CURN process, the clear $\\mathcal{M}$ and $f_{\\rm GW}$ correlations disappear (left panel), but there is still significant skew between the recovered GWB parameters when there is a CW injected (orange and purple points) versus without (blue circles). This bias is larger for CWs injected at sky locations with $\\phi<12$ h. If the CW parameters are consistent with the injected values (right panel), there is no longer a significant difference in our parameter estimation as compared to the GWB-only data sets."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26681v1/binned_scaling.svg",
+            "caption": "As expected, increasing the strain amplitude of a CW results in a stronger resulting value of ρ G ​ W ​ B \\rho_{GWB} due to similarities between the two signals (blue points). However, when a true GWB is also present, the background saturates the ρ GWB \\rho_{\\rm GWB} calculation at low injected CW strains, producing GWB results as expected without a CW present.",
+            "captionLatex": "As expected, increasing the strain amplitude of a CW results in a stronger resulting value of $\\rho_{GWB}$ due to similarities between the two signals (blue points). However, when a true GWB is also present, the background saturates the $\\rho_{\\rm GWB}$ calculation at low injected CW strains, producing GWB results as expected without a CW present."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26681v1/rates_tracks_gwb.svg",
+            "caption": "As the log-likelihood ratio of the GWB+CW model increases, the uncertainty on the parameter estimation of strain, CW frequency, chirp mass, and sky position (purple points) tightens according to a power law (purple curves). The slope of the uncertainty evolution is strongly dependent on if the GWB is present (solid curves) or not (dashed curves) as well as the frequency of the observed CW (color)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26681v1/binned_scaling_OS_base_MC.svg",
+            "caption": "GWB signal-to-noise ratios calculated using the NMOS, based on analyses that only model a CURN process (top panel) versus those that also include a CW in the signal model (bottom panel). Neglecting to include the CW induces a significant bias in the MCOS S/N that is correlated to the strain of the CW. Modeling the CW removes the bias, and successfully recovers the original average HD S/N present in the data sets before the CW injection."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2611.26681v1/sim_map_avg_snr_nihan.png",
@@ -99,32 +122,32 @@
             "caption": ": The BL Lac models used as a template for all our LSP sources. Top: Fitted SED. Black stars represent the frequency-binned data. Bottom: Predicted PD. The dotted blue line represents the hadronic model, the dashed black line represents the leptonic, and the dash-dotted magenta line the hybrid. The blue shaded area highlights the GOSoX observation band (0.2-0.4 keV)."
           },
           {
+            "url": "https://arxiv.org/html/2611.26682v1/rbpl_pd_vs_peak.svg",
+            "caption": ": Median optical PD of each source in the RoboPol sample, calculated from all available PD measurements, plotted as a function of the synchrotron peak frequency reported in 4FGL-DR3."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26682v1/rbpl_pd_vs_peak_binned.svg",
+            "caption": ": Median optical PD of the RoboPol sources, calculated from all available PD measurements for each source and subsequently binned by synchrotron peak frequency, plotted as a function of the synchrotron peak frequency reported in 4FGL-DR3."
+          },
+          {
             "url": "https://arxiv.org/html/2611.26682v1/Images/LSP_allmodels_redsox_1000000s.png",
-            "caption": "Figure 2 from the paper"
-          },
-          {
-            "url": "https://arxiv.org/html/2611.26682v1/Images/ISP_allmodels_redsox_1000000s.png",
-            "caption": "Figure 3 from the paper"
-          },
-          {
-            "url": "https://arxiv.org/html/2611.26682v1/Images/HSP_allmodels_redsox_300000s.png",
             "caption": "Figure 4 from the paper"
           },
           {
-            "url": "https://arxiv.org/html/2611.26682v1/Images/LSP.png",
+            "url": "https://arxiv.org/html/2611.26682v1/Images/ISP_allmodels_redsox_1000000s.png",
             "caption": "Figure 5 from the paper"
           },
           {
-            "url": "https://arxiv.org/html/2611.26682v1/Images/ISP.png",
+            "url": "https://arxiv.org/html/2611.26682v1/Images/HSP_allmodels_redsox_300000s.png",
             "caption": "Figure 6 from the paper"
           },
           {
-            "url": "https://arxiv.org/html/2611.26682v1/Images/HSP.png",
+            "url": "https://arxiv.org/html/2611.26682v1/Images/LSP.png",
             "caption": "Figure 7 from the paper"
           },
           {
-            "url": "https://arxiv.org/html/2611.26682v1/Images/Mrk501_model.png",
-            "caption": "(a) Mrk 501 (HSP)"
+            "url": "https://arxiv.org/html/2611.26682v1/Images/ISP.png",
+            "caption": "Figure 8 from the paper"
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2611.26682v1/Images/BLLac_model.png",
@@ -198,13 +221,37 @@
             "captionLatex": "Three-color Chandra X-ray image of NGC 1300 constructed from the stacked observations. Red, green and blue correspond to the 0.3–1, 1–2 and 2–10 keV energy bands, respectively. The image is centered on source X12 at R.A. $=03^{\\rm h}19^{\\rm m}41.06^{\\rm s}$ and Dec. $=-19^{\\circ}24^{\\prime}40.31^{\\prime\\prime}$ (J2000). X-ray sources detected within the adopted optical extent of NGC 1300 are marked and labeled X1–X42. Sources classified as secure ULXs and ULX candidates are highlighted in green, while the remaining detected sources are shown in white. The large dashed ellipse denotes the adopted $D_{25}$ region of the galaxy. North is up and east is to the left, as indicated by the orientation marker in the lower-right corner. The scale bar corresponds to $0.5^{\\prime}$ ( $\\simeq 3.0$ kpc at a distance of 20.7 Mpc)."
           },
           {
+            "url": "https://arxiv.org/html/2611.26733v1/ngc1300_XLF_12epochs.svg",
+            "caption": "Cumulative 0.3–10 keV X-ray luminosity functions (XLFs) of the off-nuclear sources in NGC 1300 for the 12 individual Chandra observations. The nuclear source X12 is excluded. The XLFs are fitted above L X = 10 38 L_{\\rm X}=10^{38} erg s -1 with single and broken power-law models, shown by the dashed and solid curves, respectively. For the broken power-law fits, β 1 \\beta_{1} and β 2 \\beta_{2} denote the cumulative slopes below and above the break luminosity L b L_{\\rm b} . The reported Δ ​ BIC \\Delta{\\rm BIC} is defined as BIC single − BIC broken {\\rm BIC}_{\\rm single}-{\\rm BIC}_{\\rm broken} , such that positive values favor the broken power-law model.",
+            "captionLatex": "Cumulative 0.3–10 keV X-ray luminosity functions (XLFs) of the off-nuclear sources in NGC 1300 for the 12 individual Chandra observations. The nuclear source X12 is excluded. The XLFs are fitted above $L_{\\rm X}=10^{38}$ erg s -1 with single and broken power-law models, shown by the dashed and solid curves, respectively. For the broken power-law fits, $\\beta_{1}$ and $\\beta_{2}$ denote the cumulative slopes below and above the break luminosity $L_{\\rm b}$ . The reported $\\Delta{\\rm BIC}$ is defined as ${\\rm BIC}_{\\rm single}-{\\rm BIC}_{\\rm broken}$ , such that positive values favor the broken power-law model."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26733v1/Hardness.svg",
+            "caption": "Hardness–intensity diagrams for the selected ULXs and ULX candidates in NGC 1300. The hardness ratio is defined as HR = ( H − S ) / ( H + S ) {\\rm HR}=(H-S)/(H+S) , where S S and H H are the 0.3–2 and 2–10 keV fluxes, respectively, while the intensity is represented by the 0.3–10 keV X-ray luminosity, L X L_{\\rm X} . The sample comprises five ULXs (X2, X11, X21, X29, and X32) and three ULX candidates (X8, X16, and X28). Only epochs for which both the lower and upper uncertainties on HR are ≤ 0.40 \\leq 0.40 are shown, and each source is required to have at least four such measurements. Error bars represent the propagated uncertainties in HR and L X L_{\\rm X} . The horizontal dashed line marks HR = 0 {\\rm HR}=0 , and the vertical dashed line indicates the ULX luminosity threshold at L X = 10 39 ​ erg ​ s − 1 L_{\\rm X}=10^{39}\\penalty\\ {\\rm erg\\penalty\\ s^{-1}} . The orange lines connect consecutive epochs in chronological order.",
+            "captionLatex": "Hardness–intensity diagrams for the selected ULXs and ULX candidates in NGC 1300. The hardness ratio is defined as ${\\rm HR}=(H-S)/(H+S)$ , where $S$ and $H$ are the 0.3–2 and 2–10 keV fluxes, respectively, while the intensity is represented by the 0.3–10 keV X-ray luminosity, $L_{\\rm X}$ . The sample comprises five ULXs (X2, X11, X21, X29, and X32) and three ULX candidates (X8, X16, and X28). Only epochs for which both the lower and upper uncertainties on HR are $\\leq 0.40$ are shown, and each source is required to have at least four such measurements. Error bars represent the propagated uncertainties in HR and $L_{\\rm X}$ . The horizontal dashed line marks ${\\rm HR}=0$ , and the vertical dashed line indicates the ULX luminosity threshold at $L_{\\rm X}=10^{39}\\penalty\\ {\\rm erg\\penalty\\ s^{-1}}$ . The orange lines connect consecutive epochs in chronological order."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26733v1/lc_x32.svg",
+            "caption": "Long-term 0.3–10 keV X-ray luminosity evolution of X32 in NGC 1300. Red and black points show the Chandra and Swift /XRT X-ray luminosities, respectively, and downward arrows indicate upper limits. The upper inset shows an enlarged view of the Swift /XRT observations, with a further zoom on the densely sampled interval around MJD 59920–59950. The lower inset shows an enlarged view of the Chandra observations obtained in 2024–2025."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26733v1/SFR_HMXB_expectation.svg",
+            "caption": "Number of sources with L X ≥ 10 39 ​ erg ​ s − 1 L_{\\rm X}\\geq 10^{39}\\penalty\\ {\\rm erg\\penalty\\ s^{-1}} in each Chandra observation of NGC 1300. The dashed line shows the number of HMXBs predicted from the SFR-scaled XLF of ( Mineo et al., 2012 ) for SFR = 1.4 ​ M ⊙ ​ yr − 1 {\\rm SFR}=1.4\\penalty\\ M_{\\odot}\\,{\\rm yr}^{-1} , and the shaded region indicates the 0.34-dex scatter in the XLF normalization.",
+            "captionLatex": "Number of sources with $L_{\\rm X}\\geq 10^{39}\\penalty\\ {\\rm erg\\penalty\\ s^{-1}}$ in each Chandra observation of NGC 1300. The dashed line shows the number of HMXBs predicted from the SFR-scaled XLF of ( Mineo et al., 2012 ) for ${\\rm SFR}=1.4\\penalty\\ M_{\\odot}\\,{\\rm yr}^{-1}$ , and the shaded region indicates the 0.34-dex scatter in the XLF normalization."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26733v1/histogramLX.svg",
+            "caption": "X-ray luminosity distributions of the sources in NGC 1300 for the 12 individual Chandra observations. The gray filled histograms show the measured 0.3–10 keV luminosities, L X L_{\\rm X} , while the black dashed step histograms indicate the corresponding upper-limit distributions for non-detections. Identical logarithmic luminosity bins are used in all panels to facilitate a direct comparison between epochs. The blue dashed vertical lines mark L X = 10 38 L_{\\rm X}=10^{38} and 10 39 ​ erg ​ s − 1 10^{39}\\penalty\\ {\\rm erg\\penalty\\ s^{-1}} , separating the adopted faint, bright, and ULX luminosity regimes.",
+            "captionLatex": "X-ray luminosity distributions of the sources in NGC 1300 for the 12 individual Chandra observations. The gray filled histograms show the measured 0.3–10 keV luminosities, $L_{\\rm X}$ , while the black dashed step histograms indicate the corresponding upper-limit distributions for non-detections. Identical logarithmic luminosity bins are used in all panels to facilitate a direct comparison between epochs. The blue dashed vertical lines mark $L_{\\rm X}=10^{38}$ and $10^{39}\\penalty\\ {\\rm erg\\penalty\\ s^{-1}}$ , separating the adopted faint, bright, and ULX luminosity regimes."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26733v1/ngc1300_selected_lightcurves_3x2.svg",
+            "caption": "Long-term 0.3–10 keV X-ray light curves of six selected sources in NGC 1300 during the 2024–2025 Chandra monitoring campaign. From left to right, the upper panels show X17, X19, and X21, while the lower panels show X23, X28, and X29. Luminosities are plotted as a function of MJD, with asymmetric uncertainties shown by the error bars. The horizontal dashed line in each panel indicates the luminosity measured in the archival 2009 Chandra observation (ObsID 11775)."
+          },
+          {
             "url": "https://arxiv.org/html/2611.26733v1/fig/swiftxrt.jpeg",
             "caption": "Stacked 0.3–10 keV Swift /XRT image of NGC 1300. The white circles, each with a radius of 20 ​ ″ 20\\arcsec , mark the Chandra -resolved sources X17, X19, X23, X28, and X32 used in the long-term variability analysis. The green dashed circle marks the center of NGC 1300. North is up and east is to the left.",
             "captionLatex": "Stacked 0.3–10 keV Swift /XRT image of NGC 1300. The white circles, each with a radius of $20\\arcsec$ , mark the Chandra -resolved sources X17, X19, X23, X28, and X32 used in the long-term variability analysis. The green dashed circle marks the center of NGC 1300. North is up and east is to the left."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.26733v1/jwstnircam.png",
-            "caption": "JWST/NIRCam three-color image of NGC 1300 with the positions of the X-ray sources detected with Chandra marked by magenta circles and labeled X1–X42. The X-ray source population is distributed across the optical disk, with a substantial fraction of the sources projected along or close to the prominent spiral-arm structures. The orientation and angular scale are indicated in the image."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2611.26733v1/ds9.png",
@@ -285,9 +332,30 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2611.27051v1/contour1.svg",
+            "caption": "Logarithmic contours of the EW for Ly α \\alpha , C iv , H α \\alpha , and He i λ ​ 5876 \\lambda 5876 in the gas hydrogen number density–incident ionizing photon flux plane for photoionized clouds with N H = 10 23 ​ cm − 2 N_{\\rm H}=10^{23}\\rm cm^{-2} . The black star marks the location of the maximum EW, and the contours decrease in intervals of 0.2 dex (dot-dashed lines). The gray dashed lines indicate constant ionization parameters ( U H U_{\\mathrm{H}} ). The peak EWs occur in distinct regions. Hence, line ratios can be used to constrain the spatial distribution of the BLR.",
+            "captionLatex": "Logarithmic contours of the EW for Ly $\\alpha$ , C iv , H $\\alpha$ , and He i $\\lambda 5876$ in the gas hydrogen number density–incident ionizing photon flux plane for photoionized clouds with $N_{\\rm H}=10^{23}\\rm cm^{-2}$ . The black star marks the location of the maximum EW, and the contours decrease in intervals of 0.2 dex (dot-dashed lines). The gray dashed lines indicate constant ionization parameters ( $U_{\\mathrm{H}}$ ). The peak EWs occur in distinct regions. Hence, line ratios can be used to constrain the spatial distribution of the BLR."
+          },
+          {
             "url": "https://arxiv.org/html/2611.27051v1/contour2.png",
             "caption": "⟨ χ 2 ⟩ \\langle\\chi^{2}\\rangle values for Mrk 509. The red points mark the parameter set corresponding to the minimum ⟨ χ 2 ⟩ \\langle\\chi^{2}\\rangle , which is adopted to construct the DC templates used in subsequent analysis. The gray dashed contours indicate levels at 2, 4, and 8 times the minimum ⟨ χ 2 ⟩ \\langle\\chi^{2}\\rangle value.",
             "captionLatex": "$\\langle\\chi^{2}\\rangle$ values for Mrk 509. The red points mark the parameter set corresponding to the minimum $\\langle\\chi^{2}\\rangle$ , which is adopted to construct the DC templates used in subsequent analysis. The gray dashed contours indicate levels at 2, 4, and 8 times the minimum $\\langle\\chi^{2}\\rangle$ value."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27051v1/template3.svg",
+            "caption": "Normalized DC templates for the 31"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27051v1/two_sources4.svg",
+            "caption": "Spectral decomposition results for Mrk 509 and Mrk 590"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27051v1/DC_fraction5.svg",
+            "caption": "Average DC fraction, derived from spectral fitting. The blue curve shows the results for sources whose spectra simultaneously cover both the Balmer and Paschen jumps, while the pink curve includes all 31"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27051v1/DC_compare6.svg",
+            "caption": "Left: Comparison of our best-fit results with their various results reported by [ 39 ] at 8000 Å. The gray points represent their estimates, while the red inverted triangles denote our derived values. “PL”, “SSD”, and “SingleG” refer to the single power-law, standard disk, and single-age stellar population host models, respectively. Most of our results are generally consistent with the range spanned by their various model configurations."
           },
           {
             "url": "https://arxiv.org/html/2611.27051v1/jump_ratio7.png",
@@ -295,13 +363,12 @@
             "captionLatex": "Left: Comparison of the DC components derived from single-jump fitting under limited spectral coverage with those from two-jump fitting. Shown are the ratios of the DC fractions derived using only the Balmer jump (blue) and only the Paschen jump (orange), $F_{\\mathrm{DC,part}}$ , relative to those derived from fitting both jumps, $F_{\\mathrm{DC,tot}}$ . The shaded regions show the 1 $\\sigma$ dispersion. The results indicate that Balmer-jump fits are more robust, while Paschen-jump fits are usually overestimated. Right: Example of the spectral decomposition results of Mrk 1239, comparing the results obtained from two-jump fitting and single-jump fitting. The top panel shows the decomposition result obtained from fitting both jumps, while the bottom panel shows the decomposition results obtained by fitting only the Balmer jump and only the Paschen jump. The gray dashed line marks the wavelength to separate the blue and red spectral regions."
           },
           {
-            "url": "https://arxiv.org/html/2611.27051v1/disk_A1.png",
-            "caption": "Figure A1: Comparison of the DC contributions derived using three different accretion disk models for Mrk 1048. The upper three panels present the spectral decomposition results obtained with the BPL, PL, and SSD accretion disk models, respectively, with the corresponding χ 2 \\chi^{2} values shown in the lower part of each panel. In the χ 2 \\chi^{2} plots, dark curves mark the wavelength regions included in the continuum fitting, whereas light curves indicate the regions excluded from the fitting. In the bottom panel, the blue, green, and orange curves represent the DC fractions derived from the BPL, PL, and SSD decomposition results, respectively. These results illustrate the dependence of the derived DC fractions on the adopted disk model.",
-            "captionLatex": "Figure A1: Comparison of the DC contributions derived using three different accretion disk models for Mrk 1048. The upper three panels present the spectral decomposition results obtained with the BPL, PL, and SSD accretion disk models, respectively, with the corresponding $\\chi^{2}$ values shown in the lower part of each panel. In the $\\chi^{2}$ plots, dark curves mark the wavelength regions included in the continuum fitting, whereas light curves indicate the regions excluded from the fitting. In the bottom panel, the blue, green, and orange curves represent the DC fractions derived from the BPL, PL, and SSD decomposition results, respectively. These results illustrate the dependence of the derived DC fractions on the adopted disk model."
+            "url": "https://arxiv.org/html/2611.27051v1/error8.svg",
+            "caption": "Left: The results of DC component fitting for 100 simulated spectra with randomly perturbed accretion-disk components. The top panel presents the true DC component (black dashed line), and the median recovered DC components with different templates (solid curves). Shaded regions indicate the NMAD. Blue and orange curves indicate results from Mrk 509 and NGC 5548, respectively. The bottom panel gives the ratio of recovered to true DC components. These results demonstrate that the DC component can be recovered with a suitable template. An inappropriate template introduces wavelength-dependent systematic biases."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.27051v1/contour2.png",
-        "thumbnailAlt": "⟨ χ 2 ⟩ \\langle\\chi^{2}\\rangle values for Mrk 509. The red points mark the parameter set corresponding to the minimum ⟨ χ 2 ⟩ \\langle\\chi^{2}\\rangle , which is adopted to construct the DC templates used in subsequent analysis. The gray dashed contours indicate levels at 2, 4, and 8 times the minimum",
+        "thumbnailUrl": "https://arxiv.org/html/2611.27051v1/contour1.svg",
+        "thumbnailAlt": "Logarithmic contours of the EW for Ly α \\alpha , C iv , H α \\alpha , and He i λ ​ 5876 \\lambda 5876 in the gas hydrogen number density–incident ionizing photon flux plane for photoionized clouds with N H = 10 23 ​ cm − 2 N_{\\rm H}=10^{23}\\rm cm^{-2} . The black star marks the location of the maximum",
         "catchupDate": "2026-11-23"
       },
       {
@@ -360,6 +427,10 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2611.27527v1/burst4_on_off_acf_paper.svg",
+            "caption": ": Comparison of the frequency ACFs computed from the on- and off-burst regions of a representative FRB 20240114A burst observed with the Effelsberg UBB receiver (in Band 1, 1290–1939 MHz), after applying the bandpass normalization. The on-burst ACF shows the characteristic wiggles at larger frequency lags, while these structures are absent from the off-burst ACF, indicating that they are unlikely to originate from residual instrumental structure associated with the receiver backend."
+          },
+          {
             "url": "https://arxiv.org/html/2611.27527v1/simulated_2D_fields_Bnu20_vs_Bnu180_20260920_002652.png",
             "caption": ": Simulated two-dimensional scintillation fields for two different values of the ratio between the observing bandwidth B B and the injected scintillation decorrelation bandwidth ν s \\nu_{s} . Left: B / ν s = 20 B/\\nu_{s}=20 , resulting in more isolated scintles across the band. Right: B / ν s = 180 B/\\nu_{s}=180 , producing a much denser scintillation pattern with a larger number of independent scintles.",
             "captionLatex": ": Simulated two-dimensional scintillation fields for two different values of the ratio between the observing bandwidth $B$ and the injected scintillation decorrelation bandwidth $\\nu_{s}$ . Left: $B/\\nu_{s}=20$ , resulting in more isolated scintles across the band. Right: $B/\\nu_{s}=180$ , producing a much denser scintillation pattern with a larger number of independent scintles."
@@ -370,18 +441,33 @@
             "captionLatex": ": Top: Examples of individual simulated ACF realizations (grey) for different scintle numbers, compared with the theoretical Lorentzian expectation (black). The yellow dashed line represents the fit obtained with our analysis pipeline. As the number of scintles decreases (right to left), the ACF becomes increasingly noisy and exhibits larger deviations from the ideal profile. Bottom: Comparison between the theoretical Lorentzian ACF (black) and the mean ACF (red) obtained by averaging 50 independent simulated ACFs, shown in the background. The dashed orange curve represents the Lorentzian fit recovered by our developed pipeline. In all simulations, the input scintillation bandwidth is $\\nu_{s,\\mathrm{input}}=1\\penalty\\ \\mathrm{kHz}$ , while the boxes report the fitted $\\nu_{s}$ for both the individual realizations (top panels) and the mean ACFs (bottom panels)."
           },
           {
+            "url": "https://arxiv.org/html/2611.27527v1/FSE_comparison_rep_021.svg",
+            "caption": ": Comparison between the empirical uncertainty on the scintillation bandwidth and the FSE. For each simulated scintle case, the orange bars show the standard deviation of the recovered scintillation bandwidths across 50 randomly selected realizations. The FSE predictions (Equation 7 ) are evaluated using ν s , input \\nu_{\\rm s,input} for three different values of the filling factor, η = 0.1 \\eta=0.1 , 0.2 0.2 , and 0.3 0.3 , and are shown using different shades of blue. The black diamonds represent the median of the formal uncertainties from the individual ACF fits, highlighting that the fitting uncertainties are substantially smaller than the empirical scatter and therefore underestimate the true measurement uncertainty, particularly at low N scint N_{\\rm scint} . The same comparison is repeated for 1000 random selections of 50 realizations, with qualitatively similar behaviour.",
+            "captionLatex": ": Comparison between the empirical uncertainty on the scintillation bandwidth and the FSE. For each simulated scintle case, the orange bars show the standard deviation of the recovered scintillation bandwidths across 50 randomly selected realizations. The FSE predictions (Equation 7 ) are evaluated using $\\nu_{\\rm s,input}$ for three different values of the filling factor, $\\eta=0.1$ , $0.2$ , and $0.3$ , and are shown using different shades of blue. The black diamonds represent the median of the formal uncertainties from the individual ACF fits, highlighting that the fitting uncertainties are substantially smaller than the empirical scatter and therefore underestimate the true measurement uncertainty, particularly at low $N_{\\rm scint}$ . The same comparison is repeated for 1000 random selections of 50 realizations, with qualitatively similar behaviour."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27527v1/eta_recovered_vs_Nscint.svg",
+            "caption": ": Recovery of the effective filling factor, η \\eta , for the different simulated scintle cases. For each N scint N_{\\rm scint} , η \\eta is inferred from the measured scatter of the scintillation bandwidths recovered from the simulated spectra and using the known ν s , input \\nu_{\\rm s,input} in the FSE. The analysis is repeated for 1000 random selections of 50 realizations from the full simulated ensemble. White diamonds show the median recovered η \\eta , while the horizontal error bars indicate the 15th–90th percentile range of the resulting distributions. For the N scint ≤ 25 N_{\\rm scint}\\leq 25 cases, the inversion yields η < 0 \\eta<0 , which has no physical interpretation. The vertical dashed line marks the reference value η = 0.2 \\eta=0.2 .",
+            "captionLatex": ": Recovery of the effective filling factor, $\\eta$ , for the different simulated scintle cases. For each $N_{\\rm scint}$ , $\\eta$ is inferred from the measured scatter of the scintillation bandwidths recovered from the simulated spectra and using the known $\\nu_{\\rm s,input}$ in the FSE. The analysis is repeated for 1000 random selections of 50 realizations from the full simulated ensemble. White diamonds show the median recovered $\\eta$ , while the horizontal error bars indicate the 15th–90th percentile range of the resulting distributions. For the $N_{\\rm scint}\\leq 25$ cases, the inversion yields $\\eta"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27527v1/gamma_all_Nscint.svg",
+            "caption": ": Distributions of the recovered-to-input scintillation bandwidth ratio, ν s ′ / ν s , input \\nu_{s}^{\\prime}/\\nu_{s,\\rm input} , for different simulated values of N scint N_{\\rm scint} . Each histogram shows the distribution obtained from the individual simulated realizations, while the solid curves show the corresponding Gamma model from the simultaneous fit to all N scint N_{\\rm scint} cases. The shape parameter is given by α = x ​ N scint \\alpha=xN_{\\rm scint} , with the best-fitting global parameter x = 0.126 x=0.126 . The vertical dashed line marks ν s ′ / ν s , input = 1 \\nu_{s}^{\\prime}/\\nu_{s,\\rm input}=1 , corresponding to perfect recovery of the input scintillation bandwidth. The distributions become progressively broader and more asymmetric toward low N scint N_{\\rm scint} , illustrating the increasing scatter in the recovered ν s \\nu_{s} .",
+            "captionLatex": ": Distributions of the recovered-to-input scintillation bandwidth ratio, $\\nu_{s}^{\\prime}/\\nu_{s,\\rm input}$ , for different simulated values of $N_{\\rm scint}$ . Each histogram shows the distribution obtained from the individual simulated realizations, while the solid curves show the corresponding Gamma model from the simultaneous fit to all $N_{\\rm scint}$ cases. The shape parameter is given by $\\alpha=xN_{\\rm scint}$ , with the best-fitting global parameter $x=0.126$ . The vertical dashed line marks $\\nu_{s}^{\\prime}/\\nu_{s,\\rm input}=1$ , corresponding to perfect recovery of the input scintillation bandwidth. The distributions become progressively broader and more asymmetric toward low $N_{\\rm scint}$ , illustrating the increasing scatter in the recovered $\\nu_{s}$ ."
+          },
+          {
             "url": "https://arxiv.org/html/2611.27527v1/FOUR_SELECTED_BURSTS_29_24_30_3_lse.png",
             "caption": ": Example bursts from FRB 20240114A observed in UBB Band 2 and their corresponding frequency ACFs. The black curves show the best-fitting Lorentzian models. The scintillation bandwidth, ν s \\nu_{s} , obtained from each individual ACF and its associated formal fit uncertainty are reported in each panel.",
             "captionLatex": ": Example bursts from FRB 20240114A observed in UBB Band 2 and their corresponding frequency ACFs. The black curves show the best-fitting Lorentzian models. The scintillation bandwidth, $\\nu_{s}$ , obtained from each individual ACF and its associated formal fit uncertainty are reported in each panel."
           },
           {
-            "url": "https://arxiv.org/html/2611.27527v1/posterior_nus.png",
-            "caption": ": Individual scintillation bandwidth measurements and posterior estimates for the bursts in UBB Band 2. Black crosses show the measured scintillation bandwidths ν s ′ \\nu_{s}^{\\prime} , with marker size scaling with burst S/N. The coloured points show the median of the posterior distribution for the underlying ν s \\nu_{s} , with the error bars indicating the corresponding 68% reliable intervals (16th–84th percentiles). The colour indicates N scint N_{\\rm scint} , calculated using the usable bandwidth of each burst and ν ¯ s = 17.49 \\overline{\\nu}_{s}=17.49 MHz obtained from the weighted-average ACF. The posterior estimates are generally consistent with the measured values, with broad and asymmetric intervals reflecting the larger uncertainty expected in the low- N scint N_{\\rm scint} regime.",
-            "captionLatex": ": Individual scintillation bandwidth measurements and posterior estimates for the bursts in UBB Band 2. Black crosses show the measured scintillation bandwidths $\\nu_{s}^{\\prime}$ , with marker size scaling with burst S/N. The coloured points show the median of the posterior distribution for the underlying $\\nu_{s}$ , with the error bars indicating the corresponding 68% reliable intervals (16th–84th percentiles). The colour indicates $N_{\\rm scint}$ , calculated using the usable bandwidth of each burst and $\\overline{\\nu}_{s}=17.49$ MHz obtained from the weighted-average ACF. The posterior estimates are generally consistent with the measured values, with broad and asymmetric intervals reflecting the larger uncertainty expected in the low- $N_{\\rm scint}$ regime."
+            "url": "https://arxiv.org/html/2611.27527v1/bootstrap_distribution_big_font.svg",
+            "caption": ": Top:Bootstrap distribution of the scintillation bandwidth recovered from the weighted-average ACF using the single-Lorentzian model. The dashed lines indicate the 16th and 84th percentiles of the recovered ν ¯ s \\overline{\\nu}_{s} distribution. Bottom: Weighted-average ACF obtained from 33 bursts in UBB Band 2, shown in black, with the ACFs of the individual bursts displayed in the background. The best-fitting single- and double-Lorentzian models are overlaid for comparison. The single-Lorentzian fit provides a single characteristic scintillation bandwidth, ν ¯ s \\overline{\\nu}_{s} , whereas the double-Lorentzian model yields two characteristic scintillation scales, ν ¯ s , 1 \\overline{\\nu}_{s,1} and ν ¯ s , 2 \\overline{\\nu}_{s,2} .",
+            "captionLatex": ": Top:Bootstrap distribution of the scintillation bandwidth recovered from the weighted-average ACF using the single-Lorentzian model. The dashed lines indicate the 16th and 84th percentiles of the recovered $\\overline{\\nu}_{s}$ distribution. Bottom: Weighted-average ACF obtained from 33 bursts in UBB Band 2, shown in black, with the ACFs of the individual bursts displayed in the background. The best-fitting single- and double-Lorentzian models are overlaid for comparison. The single-Lorentzian fit provides a single characteristic scintillation bandwidth, $\\overline{\\nu}_{s}$ , whereas the double-Lorentzian model yields two characteristic scintillation scales, $\\overline{\\nu}_{s,1}$ and $\\overline{\\nu}_{s,2}$ ."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.27527v1/simulated_2D_fields_Bnu20_vs_Bnu180_20260920_002652.png",
-        "thumbnailAlt": ": Simulated two-dimensional scintillation fields for two different values of the ratio between the observing bandwidth B B and the injected scintillation decorrelation bandwidth ν s \\nu_{s} . Left: B / ν s = 20 B/\\nu_{s}=20 , resulting in more isolated scintles across the band. Right: B / ν s = 180 ",
+        "thumbnailUrl": "https://arxiv.org/html/2611.27527v1/burst4_on_off_acf_paper.svg",
+        "thumbnailAlt": ": Comparison of the frequency ACFs computed from the on- and off-burst regions of a representative FRB 20240114A burst observed with the Effelsberg UBB receiver (in Band 1, 1290–1939 MHz), after applying the bandpass normalization. The on-burst ACF shows the characteristic wiggles at larger frequenc",
         "catchupDate": "2026-11-23"
       },
       {
@@ -402,7 +488,48 @@
         "categories": [
           "astro-ph.HE"
         ],
-        "catchupDate": "2026-11-23"
+        "catchupDate": "2026-11-23",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.27693v1/Lightcurve_RX_J0209.svg",
+            "caption": "XMM- Newton EPIC-pn light-curve of RX J0209.6 in the 0.3-10 keV energy band, with time bins of 50 seconds."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27693v1/RX_J0209_final.svg",
+            "caption": "RGS 1/2 (in black and red) and EPIC-pn (in blue) data along with the residuals depending on the model applied. The RGS 1/2 data are regrouped by a factor of 8 directly in spex for plotting purpose. Plot residuals, from top to bottom: continuum; continuum + cie ; continuum + pion ; continuum + xabs ; continuum + pion + xabs ; continuum + pion + 2*xabs ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27693v1/plot_RGS_residuals.svg",
+            "caption": "RGS 1/2 spectral residuals, shown in black and blue respectively, after best-fit continuum modelling. Data are regrouped by a factor of 15 in spex for display purposes only (top panel). Gaussian line scan with different line widths for the RGS data (7-37 Å). The dark and light grey-shaded areas indicate the 3 σ \\sigma and 5 σ \\sigma single-trial significances, respectively (bottom panel).",
+            "captionLatex": "RGS 1/2 spectral residuals, shown in black and blue respectively, after best-fit continuum modelling. Data are regrouped by a factor of 15 in spex for display purposes only (top panel). Gaussian line scan with different line widths for the RGS data (7-37 Å). The dark and light grey-shaded areas indicate the 3 $\\sigma$ and 5 $\\sigma$ single-trial significances, respectively (bottom panel)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27693v1/RXJ0209_cie_1000_kms_01CBR_CS_3DCBRinsets_new_bin.svg",
+            "caption": "Grid of collisionally-ionised emitting plasma in equilibrium. The contour plot lines indicate the significance at 3,4,5 σ \\sigma . The inset plot shows the secondary solution which produces the O VII lines.",
+            "captionLatex": "Grid of collisionally-ionised emitting plasma in equilibrium. The contour plot lines indicate the significance at 3,4,5 $\\sigma$ . The inset plot shows the secondary solution which produces the O VII lines."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27693v1/pion_1000_kms_01PBR_CS_3DPBR.svg",
+            "caption": "Grid scan of photo-ionised emitting plasma in equilibrium. The contour plot lines indicate the significance at 3,4,5 σ \\sigma .",
+            "captionLatex": "Grid scan of photo-ionised emitting plasma in equilibrium. The contour plot lines indicate the significance at 3,4,5 $\\sigma$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27693v1/py_SED_frame2_only.svg",
+            "caption": "Spectral energy distribution from optical to the hard X-rays energy band (0.0001-100 keV, top panel), ionisation balance (middle panel) and thermal-stability curves (bottom panel) computed for the XMM- Newton spectrum. The regions in which there are thermal instabilities are identified by the segments with negative slopes. Thicker segments show the ranges of the best-fitting solutions."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27693v1/rgs_flux_OVII_plot_absorber.svg",
+            "caption": "Left: Zoom on the O VII emission triplet (r: resonance, i: intercombination, f: forbidden) as fitted with three Gaussian lines in the RGS spectrum. The red-dashed lines indicate the laboratory wavelength of the O VII triplet lines. Right: R ratio curve for the O VII triplet vs the electron density. The black-dotted line indicates the observed value through the ratio R = f i R=\\frac{f}{i} . The grey shadow region represents the uncertainties associated with the R value.",
+            "captionLatex": "Left: Zoom on the O VII emission triplet (r: resonance, i: intercombination, f: forbidden) as fitted with three Gaussian lines in the RGS spectrum. The red-dashed lines indicate the laboratory wavelength of the O VII triplet lines. Right: R ratio curve for the O VII triplet vs the electron density. The black-dotted line indicates the observed value through the ratio $R=\\frac{f}{i}$ . The grey shadow region represents the uncertainties associated with the R value."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27693v1/RX_J0209_xabs_1000_1000_kms_01XBR_CS_3DXBR.svg",
+            "caption": "Grids scan of photo-ionised absorbing plasma in equilibrium with one (top panel) and two (bottom panel) xabs components, respectively. The bottom grids scan was produced by adding a second xabs component and re-running the scan starting from the best-fit solutions identified in the top grid. The contour plot lines indicate the significance at 3,4,5 σ \\sigma .",
+            "captionLatex": "Grids scan of photo-ionised absorbing plasma in equilibrium with one (top panel) and two (bottom panel) xabs components, respectively. The bottom grids scan was produced by adding a second xabs component and re-running the scan starting from the best-fit solutions identified in the top grid. The contour plot lines indicate the significance at 3,4,5 $\\sigma$ ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.27693v1/Lightcurve_RX_J0209.svg",
+        "thumbnailAlt": "XMM- Newton EPIC-pn light-curve of RX J0209.6 in the 0.3-10 keV energy band, with time bins of 50 seconds."
       },
       {
         "absId": "2611.27742",
@@ -424,41 +551,48 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2611.27742v1/ztf_footprint_gradient.png",
-            "caption": "(a) ZTF era"
+            "url": "https://arxiv.org/html/2611.27742v1/MF_comparison.svg",
+            "caption": ": Comparison of galaxy and black hole mass functions at different redshifts. Solid lines show the galaxy stellar mass function (GSMF; ϕ ⁡ ( M gal , ⋆ , z ) \\phi(M_{\\mathrm{gal,\\star}},z) ), while dashed lines indicate the massive black hole mass function (MBHMF; ϕ ⁡ ( M ∙ ) ∝ ϕ ⁡ ( M gal , ⋆ , z ) \\phi(M_{\\bullet})\\propto\\phi(M_{\\mathrm{gal,\\star}},z) ). The MBHMF is calculated for two scaling relations. The lower axis shows log 10 ⁡ ( M gal / M ⊙ ) \\log_{10}(M_{\\mathrm{gal}}/M_{\\odot}) , and the upper axis shows log 10 ⁡ ( M ∙ / M ⊙ ) \\log_{10}(M_{\\bullet}/M_{\\odot}) , for direct comparison. The vertical axis represents the logarithm of the comoving number density, log 10 ⁡ ( ϕ / cMpc − 3 ​ dex − 1 ) \\log_{10}(\\phi/\\mathrm{cMpc}^{-3}~\\mathrm{dex}^{-1}) .",
+            "captionLatex": ": Comparison of galaxy and black hole mass functions at different redshifts. Solid lines show the galaxy stellar mass function (GSMF; $\\phi(M_{\\mathrm{gal,\\star}},z)$ ), while dashed lines indicate the massive black hole mass function (MBHMF; $\\phi(M_{\\bullet})\\propto\\phi(M_{\\mathrm{gal,\\star}},z)$ ). The MBHMF is calculated for two scaling relations. The lower axis shows $\\log_{10}(M_{\\mathrm{gal}}/M_{\\odot})$ , and the upper axis shows $\\log_{10}(M_{\\bullet}/M_{\\odot})$ , for direct comparison. The vertical axis represents the logarithm of the comoving number density, $\\log_{10}(\\phi/\\mathrm{cMpc}^{-3}~\\mathrm{dex}^{-1})$ ."
           },
           {
-            "url": "https://arxiv.org/html/2611.27742v1/lsst_footprint_gradient.png",
-            "caption": "(b) LSST/Rubin era"
+            "url": "https://arxiv.org/html/2611.27742v1/nucleation_occupation_fraction.svg",
+            "caption": ": Nucleation fraction f nucl ​ ( M gal , ⋆ ) f_{\\mathrm{nucl}}(M_{\\mathrm{gal,\\star}}) (left-hand axis), and MBH occupation fraction f occ ​ ( M gal , ⋆ ) f_{\\mathrm{occ}}(M_{\\mathrm{gal,\\star}}) (right-hand axis), as a function of logarithmic galaxy stellar mass log 10 ⁡ ( M gal , ⋆ ) \\log_{10}(M_{\\mathrm{gal},\\star}) . Solid curves show the two nucleation-fraction prescriptions and the dashed curves show the two occupation-fraction assumptions. The combination of the two nucleation-fraction and two occupation-fraction results in the four population scenarios (Table 3 ).",
+            "captionLatex": ": Nucleation fraction $f_{\\mathrm{nucl}}(M_{\\mathrm{gal,\\star}})$ (left-hand axis), and MBH occupation fraction $f_{\\mathrm{occ}}(M_{\\mathrm{gal,\\star}})$ (right-hand axis), as a function of logarithmic galaxy stellar mass $\\log_{10}(M_{\\mathrm{gal},\\star})$ . Solid curves show the two nucleation-fraction prescriptions and the dashed curves show the two occupation-fraction assumptions. The combination of the two nucleation-fraction and two occupation-fraction results in the four population scenarios (Table 3 )."
           },
           {
-            "url": "https://arxiv.org/html/2611.27742v1/ppd_AB_shared.png",
-            "caption": ": \\Aclp PPD for the shared hyperparameters, the MBH mass (left of each pair) and the redshift (right), for Model 𝒜 \\mathcal{A} (left) and Model ℬ \\mathcal{B} (right). Coloured lines show the median and shaded bands the 90 % 90\\% interval over posterior samples, for the EMRI -only (pink), EMRI + ZTF (green), EMRI + LSST (blue) and EMRI + ZTF + LSST (orange) catalogues. The black lines show the eight underlying simulated population scenarios (Table 4 ).",
-            "captionLatex": ": \\Aclp PPD for the shared hyperparameters, the MBH mass (left of each pair) and the redshift (right), for Model $\\mathcal{A}$ (left) and Model $\\mathcal{B}$ (right). Coloured lines show the median and shaded bands the $90\\%$ interval over posterior samples, for the EMRI -only (pink), EMRI + ZTF (green), EMRI + LSST (blue) and EMRI + ZTF + LSST (orange) catalogues. The black lines show the eight underlying simulated population scenarios (Table 4 )."
+            "url": "https://arxiv.org/html/2611.27742v1/scaling_relations.svg",
+            "caption": ": MBH mass ( log 10 ⁡ M ∙ \\log_{10}M_{\\bullet} ) as a function of galaxy stellar mass ( M gal , ⋆ M_{\\mathrm{gal,\\star}} ) for the sampled galaxy population, assigned by two methods. Purple circles show M ∙ M_{\\bullet} obtained from the M ∙ M_{\\bullet} – σ \\sigma relation, with σ \\sigma derived from the virial relation of Eq. ( 3 ). Pink stars show M ∙ M_{\\bullet} obtained directly from M gal , ⋆ M_{\\mathrm{gal,\\star}} through Eq. ( 5 ) for the same galaxies.",
+            "captionLatex": ": MBH mass ( $\\log_{10}M_{\\bullet}$ ) as a function of galaxy stellar mass ( $M_{\\mathrm{gal,\\star}}$ ) for the sampled galaxy population, assigned by two methods. Purple circles show $M_{\\bullet}$ obtained from the $M_{\\bullet}$ – $\\sigma$ relation, with $\\sigma$ derived from the virial relation of Eq. ( 3 ). Pink stars show $M_{\\bullet}$ obtained directly from $M_{\\mathrm{gal,\\star}}$ through Eq. ( 5 ) for the same galaxies."
           },
           {
-            "url": "https://arxiv.org/html/2611.27742v1/ppd_AB_unshared.png",
-            "caption": ": Similar to Fig. 10 , PPD for the unshared parameters a ∙ a_{\\bullet} (left of each pair) and e pl e_{\\mathrm{pl}} (right), for Model 𝒜 \\mathcal{A} (left) and Model ℬ \\mathcal{B} (right). Coloured lines show the median and shaded bands the 90 % 90\\% interval over posterior samples; we only show results for the EMRI -only analysis as the TDE add negligible information on these parameters. The black lines show the eight underlying simulated population scenarios (Table 4 ).",
-            "captionLatex": ": Similar to Fig. 10 , PPD for the unshared parameters $a_{\\bullet}$ (left of each pair) and $e_{\\mathrm{pl}}$ (right), for Model $\\mathcal{A}$ (left) and Model $\\mathcal{B}$ (right). Coloured lines show the median and shaded bands the $90\\%$ interval over posterior samples; we only show results for the EMRI -only analysis as the TDE add negligible information on these parameters. The black lines show the eight underlying simulated population scenarios (Table 4 )."
+            "url": "https://arxiv.org/html/2611.27742v1/NSC_cusp_evolution_timeline.svg",
+            "caption": ": Evolution of NSC properties after galaxy–galaxy major mergers for two redshifts. The orange curve shows the normalised major merger rate φ MM ​ ( z ) \\varphi_{\\mathrm{MM}}(z) of our fiducial model, O’Leary et al. (2020) . The dashed curves show the survival function S ⁡ ( z ) S(z) for the three merger models (Table 1 ) The vertical grey dashed lines mark the sampled last-major-merger times t LMM t_{\\mathrm{LMM}} of the two galaxies at different redshifts, each followed by a shaded cusp regrowth phase of duration κ ​ t rlx \\kappa t_{\\mathrm{rlx}} during which the cusp age is zero. Thereafter, the cusp age T c = t − t on T_{\\mathrm{c}}=t-t_{\\mathrm{on}} grows linearly. The z obs = 1.0 z_{\\mathrm{obs}}=1.0 galaxy has a sampled merger at t LMM , 1 = 5.3 ​ Gyr t_{\\mathrm{LMM},1}=5.3~\\mathrm{Gyr} , whereas the z obs = 0.1 z_{\\mathrm{obs}}=0.1 galaxy has t LMM , 2 = 0.4 ​ Gyr t_{\\mathrm{LMM},2}=0.4~\\mathrm{Gyr} , close to the earliest epoch simulated ( z max = 12 z_{\\mathrm{max}}=12 ), and therefore hosts a maximally old cusp at the time of observation.",
+            "captionLatex": ": Evolution of NSC properties after galaxy–galaxy major mergers for two redshifts. The orange curve shows the normalised major merger rate $\\varphi_{\\mathrm{MM}}(z)$ of our fiducial model, O’Leary et al. (2020) . The dashed curves show the survival function $S(z)$ for the three merger models (Table 1 ) The vertical grey dashed lines mark the sampled last-major-merger times $t_{\\mathrm{LMM}}$ of the two galaxies at different redshifts, each followed by a shaded cusp regrowth phase of duration $\\kappa t_{\\mathrm{rlx}}$ during which the cusp age is zero. Thereafter, the cusp age $T_{\\mathrm{c}}=t-t_{\\mathrm{on}}$ grows linearly. The $z_{\\mathrm{obs}}=1.0$ galaxy has a sampled merger at $t_{\\mathrm{LMM},1}=5.3~\\mathrm{Gyr}$ , whereas the $z_{\\mathrm{obs}}=0.1$ galaxy has $t_{\\mathrm{LMM},2}=0.4~\\mathrm{Gyr}$ , close to the earliest epoch simulated ( $z_{\\mathrm{max}}=12$ ), and therefore hosts a maximally old cusp at the time of observation."
           },
           {
-            "url": "https://arxiv.org/html/2611.27742v1/violin_AB_v4.png",
-            "caption": ": Marginal posteriors of the shared hyperparameters for each scenario-catalogue combination, for Model 𝒜 \\mathcal{A} (top) and Model ℬ \\mathcal{B} (bottom).",
-            "captionLatex": ": Marginal posteriors of the shared hyperparameters for each scenario-catalogue combination, for Model $\\mathcal{A}$ (top) and Model $\\mathcal{B}$ (bottom)."
+            "url": "https://arxiv.org/html/2611.27742v1/average_rates_vs_MBH_sigma0.svg",
+            "caption": ": Average per-galaxy EMRI (squares) and TDE (circles) rates as a function of MBH mass M ∙ M_{\\bullet} at σ = σ 0 \\sigma=\\sigma_{0} , derived from the simulations of Broggi et al. (2022) .",
+            "captionLatex": ": Average per-galaxy EMRI (squares) and TDE (circles) rates as a function of MBH mass $M_{\\bullet}$ at $\\sigma=\\sigma_{0}$ , derived from the simulations of Broggi et al. (2022) ."
           },
           {
-            "url": "https://arxiv.org/html/2611.27742v1/combined_dominant_scenario_grid_oleary21_TDE.png",
-            "caption": ": Simulated TDE production weight (after nucleation, MBH occupation, and the active-cusp cut) binned on a ( z , log 10 ⁡ M ⋆ ) (z,\\log_{10}M_{\\star}) grid for each of the eight population scenarios (Table 3 ), under the fiducial O’Leary et al. (2020) merger-rate model. The star marks the smoothed peak-weight bin in each panel; the dashed red lines and shaded regions mark the stated validity bounds ( z ≤ 6 z\\leq 6 , M ⋆ ≥ 10 9.7 ​ M ⊙ M_{\\star}\\geq 10^{9.7}~M_{\\odot} ) of O’Leary et al. (2020) , so that the fraction of each panel outside the shading is the fraction of the simulated production for which the merger rate is applied within its measured domain.",
-            "captionLatex": ": Simulated TDE production weight (after nucleation, MBH occupation, and the active-cusp cut) binned on a $(z,\\log_{10}M_{\\star})$ grid for each of the eight population scenarios (Table 3 ), under the fiducial O’Leary et al. (2020) merger-rate model. The star marks the smoothed peak-weight bin in each panel; the dashed red lines and shaded regions mark the stated validity bounds ( $z\\leq 6$ , $M_{\\star}\\geq 10^{9.7}~M_{\\odot}$ ) of O’Leary et al. (2020) , so that the fraction of each panel outside the shading is the fraction of the simulated production for which the merger rate is applied within its measured domain."
+            "url": "https://arxiv.org/html/2611.27742v1/MBHspin_eccentricity_vs_MBH.svg",
+            "caption": ": Functional forms of the MBH spin ( a ∙ a_{\\bullet} ; top) and plunge-eccentricity ( e pl e_{\\mathrm{pl}} ; bottom) as a function of MBH mass used in catalogue source generation (Table 3 ).",
+            "captionLatex": ": Functional forms of the MBH spin ( $a_{\\bullet}$ ; top) and plunge-eccentricity ( $e_{\\mathrm{pl}}$ ; bottom) as a function of MBH mass used in catalogue source generation (Table 3 )."
           },
           {
-            "url": "https://arxiv.org/html/2611.27742v1/combined_dominant_scenario_grid_oleary21_EMRI.png",
-            "caption": ": Simulated EMRI production weight (after nucleation, MBH occupation, and the active-cusp cut) binned on a ( z , log 10 ⁡ M ⋆ ) (z,\\log_{10}M_{\\star}) grid for each of the eight population scenarios (Table 3 ), under the fiducial O’Leary et al. (2020) merger-rate model. As in Fig. 16 , but for EMRI . The star marks the smoothed peak-weight bin in each panel; the dashed red lines and shaded regions mark the stated validity bounds ( z ≤ 6 z\\leq 6 , M ⋆ ≥ 10 9.7 ​ M ⊙ M_{\\star}\\geq 10^{9.7}~M_{\\odot} ) of O’Leary et al. (2020) , so that the fraction of each panel outside the shading is the fraction of the simulated production for which the merger rate is applied within its measured domain.",
-            "captionLatex": ": Simulated EMRI production weight (after nucleation, MBH occupation, and the active-cusp cut) binned on a $(z,\\log_{10}M_{\\star})$ grid for each of the eight population scenarios (Table 3 ), under the fiducial O’Leary et al. (2020) merger-rate model. As in Fig. 16 , but for EMRI . The star marks the smoothed peak-weight bin in each panel; the dashed red lines and shaded regions mark the stated validity bounds ( $z\\leq 6$ , $M_{\\star}\\geq 10^{9.7}~M_{\\odot}$ ) of O’Leary et al. (2020) , so that the fraction of each panel outside the shading is the fraction of the simulated production for which the merger rate is applied within its measured domain."
+            "url": "https://arxiv.org/html/2611.27742v1/merger_model_impact_counts_oleary.svg",
+            "caption": ": Impact of the merger-rate model choice on the detected EMRI ( top ) and TDE - ZTF ( bottom ) counts, for each of the eight population scenarios (Table 3 ), for 100 100{} realisations per scenario for the O’Leary et al. (2020) merger model. Other merger models (Table 1 ) are shown in Fig. 18 . Boxes show the interquartile range with the median indicated by the horizontal black line; whiskers extend to the 5th and 95th percentiles. Detections are shown for a 6 ​ yr 6~\\mathrm{yr} LISA mission for EMRI and for 8.75 ​ yr 8.75~\\mathrm{yr} ZTF - TDE observations. The dashed line shows confirmed ZTF - TDE detections ( van Velzen and others, 2021 ; Hammerstein and others, 2023 ; Yao and others, 2023 ) .",
+            "captionLatex": ": Impact of the merger-rate model choice on the detected EMRI ( top ) and TDE - ZTF ( bottom ) counts, for each of the eight population scenarios (Table 3 ), for $100{}$ realisations per scenario for the O’Leary et al. (2020) merger model. Other merger models (Table 1 ) are shown in Fig. 18 . Boxes show the interquartile range with the median indicated by the horizontal black line; whiskers extend to the 5th and 95th percentiles. Detections are shown for a $6~\\mathrm{yr}$ LISA mission for EMRI and for $8.75~\\mathrm{yr}$ ZTF - TDE observations. The dashed line shows confirmed ZTF - TDE detections ( van Velzen and others, 2021 ; Hammerstein and others, 2023 ; Yao and others, 2023 ) ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27742v1/emri_tde_ratio_oleary21_combined.svg",
+            "caption": ": Number of detected EMRI against the number of detected TDE for the eight population scenarios (Table 3 ) under the fiducial O’Leary et al. (2020) merger-rate model. Each marker shows the median over the 100 100{} realisations of a scenario, with error bars spanning the 5th to 95th percentiles in both counts; circles use ZTF TDE and squares use LSST TDE , and colours identify the scenario. Grey lines are lines of constant N EMRI / N TDE N_{\\mathrm{EMRI}}/N_{\\mathrm{TDE}} . The dashed vertical line marks the number of TDE observed by ZTF ( Hammerstein and others, 2023 ) . The scenario medians correspond to 0.021 0.021 – 0.043 0.043 EMRI per ZTF TDE and ( 4.6 CLOSE (4.6 – OPEN 6.8 ) × 10 − 4 6.8)\\times 10^{-4} per LSST TDE .",
+            "captionLatex": ": Number of detected EMRI against the number of detected TDE for the eight population scenarios (Table 3 ) under the fiducial O’Leary et al. (2020) merger-rate model. Each marker shows the median over the $100{}$ realisations of a scenario, with error bars spanning the 5th to 95th percentiles in both counts; circles use ZTF TDE and squares use LSST TDE , and colours identify the scenario. Grey lines are lines of constant $N_{\\mathrm{EMRI}}/N_{\\mathrm{TDE}}$ . The dashed vertical line marks the number of TDE observed by ZTF ( Hammerstein and others, 2023 ) . The scenario medians correspond to $0.021$ – $0.043$ EMRI per ZTF TDE and $(4.6$ – $6.8)\\times 10^{-4}$ per LSST TDE ."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.27742v1/ztf_footprint_gradient.png",
-        "thumbnailAlt": "(a) ZTF era",
+        "thumbnailUrl": "https://arxiv.org/html/2611.27742v1/MF_comparison.svg",
+        "thumbnailAlt": ": Comparison of galaxy and black hole mass functions at different redshifts. Solid lines show the galaxy stellar mass function (GSMF; ϕ ⁡ ( M gal , ⋆ , z ) \\phi(M_{\\mathrm{gal,\\star}},z) ), while dashed lines indicate the massive black hole mass function (MBHMF; ϕ ⁡ ( M ∙ ) ∝ ϕ ⁡ ( M gal , ⋆ , z ) \\",
         "catchupDate": "2026-11-23"
       },
       {
@@ -592,6 +726,31 @@
             "captionLatex": ": Time evolution in the CGM-Z0.3 (left) and GC-Z1 (right) runs, showing volume-weighted projections of temperature $T$ (top) and soft X-ray emissivities from CX $\\epsilon_{\\mathrm{CX}}$ (middle) and thermal emission $\\epsilon_{\\mathrm{th}}$ (bottom). CX emission is confined to the corrugated cold-hot mixing interface, while thermal soft X-ray emission traces the hot phase."
           },
           {
+            "url": "https://arxiv.org/html/2611.26684v1/CX_vs_thermal.svg",
+            "caption": ": Volume-weighted distributions of the 0.5 0.5 – 2 2 keV CX (blue) and thermal (orange) emissivities within the saturated turbulent mixing layers for CGM-Z0.3 (left), CGM-Z0.3-Ph (middle), and GC-Z1 (right). To isolate the mixing layer from the imposed hot-phase flow, we exclude cells with v x > ⟨ v x ⟩ T v_{x}>\\langle v_{x}\\rangle_{T} , where ⟨ v x ⟩ T \\langle v_{x}\\rangle_{T} is the temperature-weighted mean shear velocity. Distributions are time-averaged over the saturated phase of each run ( 80 80 – 100 100 Myr for the CGM runs; 0.40 0.40 – 0.60 0.60 Myr for GC-Z1 ). CX extends to higher emissivities than thermal emission in all three runs.",
+            "captionLatex": ": Volume-weighted distributions of the $0.5$ – $2$ keV CX (blue) and thermal (orange) emissivities within the saturated turbulent mixing layers for CGM-Z0.3 (left), CGM-Z0.3-Ph (middle), and GC-Z1 (right). To isolate the mixing layer from the imposed hot-phase flow, we exclude cells with $v_{x}>\\langle v_{x}\\rangle_{T}$ , where $\\langle v_{x}\\rangle_{T}$ is the temperature-weighted mean shear velocity. Distributions are time-averaged over the saturated phase of each run ( $80$ – $100$ Myr for the CGM runs; $0.40$ – $0.60$ Myr for GC-Z1 ). CX extends to higher emissivities than thermal emission in all three runs."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26684v1/CX_OVIII.svg",
+            "caption": ": Normalized contributions per logarithmic temperature interval from the CX soft X-ray emissivity (solid blue) and O VIII number density in the saturated mixing layers of CGM-Z0.3 (left), CGM-Z0.3-Ph (middle), and GC-Z1 (right). Solid green and orange curves show O VIII with and without CX, respectively. Dashed gray curves give the equilibrium reference: CIE in the left and right panels, and PIE in the middle panel. Each curve is normalized to its own integral; spatial selection and time averaging follow Fig. 2 . CX emission is concentrated at T ∼ 10 4 T\\sim 10^{4} – 10 5 10^{5} K, where the NEI distributions retain O VIII far below the temperatures favored by the equilibrium reference. CX reduces the relative contribution from the cool gas.",
+            "captionLatex": ": Normalized contributions per logarithmic temperature interval from the CX soft X-ray emissivity (solid blue) and O VIII number density in the saturated mixing layers of CGM-Z0.3 (left), CGM-Z0.3-Ph (middle), and GC-Z1 (right). Solid green and orange curves show O VIII with and without CX, respectively. Dashed gray curves give the equilibrium reference: CIE in the left and right panels, and PIE in the middle panel. Each curve is normalized to its own integral; spatial selection and time averaging follow Fig. 2 . CX emission is concentrated at $T\\sim 10^{4}$ – $10^{5}$ K, where the NEI distributions retain O VIII far below the temperatures favored by the equilibrium reference. CX reduces the relative contribution from the cool gas."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26684v1/OVIII_fraction.svg",
+            "caption": ": O VIII fraction f OVIII = n OVIII / n O f_{\\mathrm{OVIII}}=n_{\\mathrm{OVIII}}/n_{\\mathrm{O}} versus temperature, without (top) and with (bottom) photoionization. Solid blue and orange curves show the mean fractions within temperature bins in the CGM mixing layers without and with CX, respectively; shaded bands span the 16th–84th percentiles. Solid gray curves show the time-dependent ion fraction in a uniform parcel cooling at constant external pressure, initialized at T = 10 7 T=10^{7} K and n H = 10 − 5 ​ cm − 3 n_{\\mathrm{H}}=10^{-5}~\\mathrm{cm^{-3}} , at the same pressure as the CGM runs. Dashed dark gray curves show the corresponding CIE (top) and PIE (bottom) reference fractions. Mixing sustains more O VIII in cool gas than isobaric radiative cooling alone, especially without photoionization; CX lowers the fraction at the cool end of the mixing layer.",
+            "captionLatex": ": O VIII fraction $f_{\\mathrm{OVIII}}=n_{\\mathrm{OVIII}}/n_{\\mathrm{O}}$ versus temperature, without (top) and with (bottom) photoionization. Solid blue and orange curves show the mean fractions within temperature bins in the CGM mixing layers without and with CX, respectively; shaded bands span the 16th–84th percentiles. Solid gray curves show the time-dependent ion fraction in a uniform parcel cooling at constant external pressure, initialized at $T=10^{7}$ K and $n_{\\mathrm{H}}=10^{-5}~\\mathrm{cm^{-3}}$ , at the same pressure as the CGM runs. Dashed dark gray curves show the corresponding CIE (top) and PIE (bottom) reference fractions. Mixing sustains more O VIII in cool gas than isobaric radiative cooling alone, especially without photoionization; CX lowers the fraction at the cool end of the mixing layer."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26684v1/cx_Q_dependence.svg",
+            "caption": ": Time evolution of the CX soft X-ray surface brightness Q CX Q_{\\mathrm{CX}} defined by Eq. ( 11 ). Top: CGM-Z0.1 (solid blue), CGM-Z0.3 (solid orange), CGM-Z1 (solid green), and GC-Z1 (solid red). Dashed orange and red curves show the corresponding high-resolution (HR) runs; the dash-dotted orange curve shows CGM-Z0.3-Ph . CGM and GC times are read from the lower and upper axes, respectively. Bottom: the 0.3 ​ Z ⊙ 0.3\\,Z_{\\odot} CGM shear sequence with v hot = 25 v_{\\mathrm{hot}}=25 (red), 50 50 (orange), 100 100 (green), and 150 ​ km ​ s − 1 150~\\mathrm{km~s^{-1}} (blue).",
+            "captionLatex": ": Time evolution of the CX soft X-ray surface brightness $Q_{\\mathrm{CX}}$ defined by Eq. ( 11 ). Top: CGM-Z0.1 (solid blue), CGM-Z0.3 (solid orange), CGM-Z1 (solid green), and GC-Z1 (solid red). Dashed orange and red curves show the corresponding high-resolution (HR) runs; the dash-dotted orange curve shows CGM-Z0.3-Ph . CGM and GC times are read from the lower and upper axes, respectively. Bottom: the $0.3\\,Z_{\\odot}$ CGM shear sequence with $v_{\\mathrm{hot}}=25$ (red), $50$ (orange), $100$ (green), and $150~\\mathrm{km~s^{-1}}$ (blue)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26684v1/cooling_strength_scaling.svg",
+            "caption": ": Saturated CX soft X-ray surface brightness (blue circles; left y y -axis) and bolometric thermal cooling surface brightness (orange squares; right y y -axis) as functions of the normalized cooling coefficient, for the CGM-Z1 cooling-strength sequence. Solid and dashed lines show power-law fits, Q CX ∝ Λ 0.7 Q_{\\mathrm{CX}}\\propto\\Lambda^{0.7} and Q th ∝ Λ 0.5 Q_{\\mathrm{th}}\\propto\\Lambda^{0.5} , respectively.",
+            "captionLatex": ": Saturated CX soft X-ray surface brightness (blue circles; left $y$ -axis) and bolometric thermal cooling surface brightness (orange squares; right $y$ -axis) as functions of the normalized cooling coefficient, for the CGM-Z1 cooling-strength sequence. Solid and dashed lines show power-law fits, $Q_{\\mathrm{CX}}\\propto\\Lambda^{0.7}$ and $Q_{\\mathrm{th}}\\propto\\Lambda^{0.5}$ , respectively."
+          },
+          {
             "url": "https://arxiv.org/html/2611.26684v1/sxcx_temperature_surface.png",
             "caption": ": Three orthographic views of the isosurface ϵ CX = 10 − 33 ​ erg ​ s − 1 ​ cm − 3 \\epsilon_{\\mathrm{CX}}=10^{-33}~\\mathrm{erg~s^{-1}~cm^{-3}} in the CGM-Z0.3-HR run at t = 33 ​ Myr t=33\\,\\mathrm{Myr} within the saturated stage, colored by the local gas temperature. The left panel is a top-down view normal to the initial interface, seen from the cold phase; the middle panel is an edge-on view parallel to the interface; and the right panel is a bottom-up view normal to the interface, seen from the hot phase. The CX-emitting region forms fragmented, highly corrugated sheets and filaments that occupy a geometrically thin mixing layer while providing a large cold-hot contact area. An interactive 3D version of this figure is available at https://skfb.ly/pO8Yw .",
             "captionLatex": ": Three orthographic views of the isosurface $\\epsilon_{\\mathrm{CX}}=10^{-33}~\\mathrm{erg~s^{-1}~cm^{-3}}$ in the CGM-Z0.3-HR run at $t=33\\,\\mathrm{Myr}$ within the saturated stage, colored by the local gas temperature. The left panel is a top-down view normal to the initial interface, seen from the cold phase; the middle panel is an edge-on view parallel to the interface; and the right panel is a bottom-up view normal to the interface, seen from the hot phase. The CX-emitting region forms fragmented, highly corrugated sheets and filaments that occupy a geometrically thin mixing layer while providing a large cold-hot contact area. An interactive 3D version of this figure is available at https://skfb.ly/pO8Yw ."
@@ -659,8 +818,24 @@
             "captionLatex": "All sources in the parent $u$ -to-IRAC catalog are color-coded and size-coded by the targeting priority weight $w$ defined in Section IV.1 . Darker color and larger marker size represent higher targeting priority weight. The definition of $\\Delta_{\\mathrm{slope}}$ , the UV-optical slope contrast is provided in Equation D3 ."
           },
           {
-            "url": "https://arxiv.org/html/2611.26685v1/completeness_15_areas.png",
-            "caption": "Figure C2: The completeness of each subregions of the HSC D/UD fields (depending on the different combination of imaging depth i the optical and near-infrared) is shown as a function of redshift and optical luminosity. The red dashed lines show the parameter spaces where our selections is 50% complete."
+            "url": "https://arxiv.org/html/2611.26685v1/ha_example_w_sed.svg",
+            "caption": "Three examples of the H α \\alpha emission line among the six spectroscopically confirmed broad-line LRD are shown in top with their photometric SEDs shown on the bottom panels. The light and dark gray colors represent the observed and smoothed (FWHM=7 Å) spectra, respectively. The green color represents the uncertainty. Emission lines including H α \\alpha and the [O iii ] doublet are labeled in objects where they are detected. Bottom: We show photometric SEDs of objects with confirmed spectroscopic redshifts. On the top corner of each panel, we list the hydrogen emission lines detected in these sources. In the background, we overplot the NIRSpec/PRISM spectra of RUBIES-BLAGN-1 [ 69 ] and UNCOVER-4286 [ 18 ] , two LRDs identified by JWST.",
+            "captionLatex": "Three examples of the H $\\alpha$ emission line among the six spectroscopically confirmed broad-line LRD are shown in top with their photometric SEDs shown on the bottom panels. The light and dark gray colors represent the observed and smoothed (FWHM=7 Å) spectra, respectively. The green color represents the uncertainty. Emission lines including H $\\alpha$ and the [O iii ] doublet are labeled in objects where they are detected. Bottom: We show photometric SEDs of objects with confirmed spectroscopic redshifts. On the top corner of each panel, we list the hydrogen emission lines detected in these sources. In the background, we overplot the NIRSpec/PRISM spectra of RUBIES-BLAGN-1 [ 69 ] and UNCOVER-4286 [ 18 ] , two LRDs identified by JWST."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26685v1/zspec_zphot.svg",
+            "caption": "The comparison of photometric redshift and spectroscopic redshifts are shown. Stars with dark edges represent objects with broad H α \\alpha emission, and those with gray edges represent objects with only Ly α \\alpha detected. Objects without any detected emission lines are shown with vertical bars at the median of their photometric redshift estimations.",
+            "captionLatex": "The comparison of photometric redshift and spectroscopic redshifts are shown. Stars with dark edges represent objects with broad H $\\alpha$ emission, and those with gray edges represent objects with only Ly $\\alpha$ detected. Objects without any detected emission lines are shown with vertical bars at the median of their photometric redshift estimations."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26685v1/lf_two_panel.svg",
+            "caption": "Left: The optical luminosity function of LRDs at 2.10 < z < 2.55 2.10<z<2.55 . The empty and solid diamonds are the luminosity function computed with purely the photometric sample (without spectroscopic calibration; Equation 4 ) and that computed with the spectroscopic calibration on the purity rate (Equation 1 ). The gray shaded area roughly corresponds to the H H and K K 3 ​ σ 3\\sigma limit for blind point-source detections at z ∼ 2.3 z\\sim 2.3 . Although we do detect sources below the limit due to the forced photometry nature of the parent u u -to-IRAC catalogs (see Section II ), the selection is not as robust at those luminosities. The best-fit Schechter function to the spectroscopic luminosity function is also shown along with the 1 ​ σ 1\\sigma confidence interval. The quasar luminosity function at 2.22 < z < 3.5 2.22<z<3.5 [ 58 ] is shown as the blue curve. The galaxy luminosity function at 2.1 < z < 2.7 2.1<z<2.7 [ 46 ] is shown as the dotted curve. Right: The optical luminosity functions of LRDs at a range of redshift in the literature [ 31 , 28 , 45 , 43 ] are shown against each other.",
+            "captionLatex": "Left: The optical luminosity function of LRDs at $2.10 4 ) and that computed with the spectroscopic calibration on the purity rate (Equation 1 ). The gray shaded area roughly corresponds to the $H$ and $K$ $3\\sigma$ limit for blind point-source detections at $z\\sim 2.3$ . Although we do detect sources below the limit due to the forced photometry nature of the parent $u$ -to-IRAC catalogs (see Section II ), the selection is not as robust at those luminosities. The best-fit Schechter function to the spectroscopic luminosity function is also shown along with the $1\\sigma$ confidence interval. The quasar luminosity function at $2.22 [ 58 ] is shown as the blue curve. The galaxy luminosity function at $2.1 [ 46 ] is shown as the dotted curve. Right: The optical luminosity functions of LRDs at a range of redshift in the literature [ 31 , 28 , 45 , 43 ] are shown against each other."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26685v1/zevolution.svg",
+            "caption": "Our photometric (empty red circle) and spectroscopy-calibrated (filled red circle) LRD abundances are shown against LRD abundances at a range of redshifts (yellow points; Kokorev et al. 31 , Kapoor et al. 28 , Ma et al. 43 , Weibel et al. 71 , Zhuang et al. 82 ). Estimations with photometric samples are shown as empty markers, and those with spectroscopic samples are shown as filled markers. All LRD number density estimations are integrated down to M 5500 = − 20.5 M_{5500}=-20.5 (for estimation USING M 5100 M_{5100} , we apply a M 5500 − M 5100 = − 0.26 M_{5500}-M_{5100}=-0.26 correction estimated from our photometric). The quasar abundance evolution [ 32 ] is also shown against that of LRDs.",
+            "captionLatex": "Our photometric (empty red circle) and spectroscopy-calibrated (filled red circle) LRD abundances are shown against LRD abundances at a range of redshifts (yellow points; Kokorev et al. 31 , Kapoor et al. 28 , Ma et al. 43 , Weibel et al. 71 , Zhuang et al. 82 ). Estimations with photometric samples are shown as empty markers, and those with spectroscopic samples are shown as filled markers. All LRD number density estimations are integrated down to $M_{5500}=-20.5$ (for estimation USING $M_{5100}$ , we apply a $M_{5500}-M_{5100}=-0.26$ correction estimated from our photometric). The quasar abundance evolution [ 32 ] is also shown against that of LRDs."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2611.26685v1/footprint.png",
@@ -686,11 +861,39 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2611.26973v1/kap_comparison.png",
+            "url": "https://arxiv.org/html/2611.26973v1/MR_and_Mdot_GW.svg",
             "caption": "Figure 1 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26973v1/Teff_and_Mg_GW.svg",
+            "caption": "Figure 2 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26973v1/Irradiation.svg",
+            "caption": "Figure 3 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26973v1/opacity_mass_evolution.svg",
+            "caption": "Figure 4 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26973v1/MB_comparison.svg",
+            "caption": "Figure 5 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26973v1/MB_comparison2.svg",
+            "caption": "Figure 6 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26973v1/MB_comparison2_observables.svg",
+            "caption": "Figure 7 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2611.26973v1/MB_comparison_eCV.svg",
+            "caption": "Figure 8 from the paper"
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.26973v1/kap_comparison.png",
+        "thumbnailUrl": "https://arxiv.org/html/2611.26973v1/MR_and_Mdot_GW.svg",
         "thumbnailAlt": "Figure 1 from the paper",
         "catchupDate": "2026-11-23"
       },
@@ -747,7 +950,36 @@
           "nucl-th",
           "astro-ph.HE"
         ],
-        "catchupDate": "2026-11-23"
+        "catchupDate": "2026-11-23",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.27628v1/111.svg",
+            "caption": "(color online) L ν L_{\\nu} for Urca pair 29 Na- 29 Mg as a function of crust temperature. Our predictions at 5.5 × \\times 10 14 G, 5.5 × \\times 10 15 G and 5.5 × \\times 10 16 G are shown as solid orange, green and red lines, respectively. For comparison, results in the absence of magnetic field effect for Ref. [ 52 ] and Ref. [ 63 ] are denoted as black short-dashed and blue dash-dotted lines. g.s. (all) labels ground-state transition (all transitions).",
+            "captionLatex": "(color online) $L_{\\nu}$ for Urca pair 29 Na- 29 Mg as a function of crust temperature. Our predictions at 5.5 $\\times$ 10 14 G, 5.5 $\\times$ 10 15 G and 5.5 $\\times$ 10 16 G are shown as solid orange, green and red lines, respectively. For comparison, results in the absence of magnetic field effect for Ref. [ 52 ] and Ref. [ 63 ] are denoted as black short-dashed and blue dash-dotted lines. g.s. (all) labels ground-state transition (all transitions)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27628v1/3ff22.svg",
+            "caption": "(color online) L ν L_{\\nu} for only ground state (blue line, g.s.) and all transitions (orange line, all) where Urca pair 29 Na- 29 Mg is formed at different magnetic field. T 9 T_{9} = 0.5 is set to be the crust temperature. Examples of 29 Na- 29 Mg formed at ρ ​ Y e \\rho Y_{e} = = 1.89 × \\times 10 10 10^{10} g cm -3 denoted as black stars.",
+            "captionLatex": "(color online) $L_{\\nu}$ for only ground state (blue line, g.s.) and all transitions (orange line, all) where Urca pair 29 Na- 29 Mg is formed at different magnetic field. $T_{9}$ = 0.5 is set to be the crust temperature. Examples of 29 Na- 29 Mg formed at $\\rho Y_{e}$ $=$ 1.89 $\\times$ $10^{10}$ g cm -3 denoted as black stars."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27628v1/Figf34.svg",
+            "caption": "(color online) Upper and lower panels show L ν L_{\\nu} and μ e \\mu_{e} as a function of magnetic field at fixed ρ ​ Y e \\rho Y_{e} = = 1.89 × \\times 10 10 10^{10} g cm -3 , corresponding to the formation density of the Urca pair 29 Na- 29 Mg at B B = 0 G. Blue dashed, purple dash-dotted and orange solid lines represent the contributions from ground-state (g.s.), excited-state (e.s.), and all transitions, respectively. T 9 T_{9} = 0.5 is set to be the crust temperature. Black stars mark examples of 29 Na- 29 Mg formed under extremely strong magnetic fields.",
+            "captionLatex": "(color online) Upper and lower panels show $L_{\\nu}$ and $\\mu_{e}$ as a function of magnetic field at fixed $\\rho Y_{e}$ $=$ 1.89 $\\times$ $10^{10}$ g cm -3 , corresponding to the formation density of the Urca pair 29 Na- 29 Mg at $B$ = 0 G. Blue dashed, purple dash-dotted and orange solid lines represent the contributions from ground-state (g.s.), excited-state (e.s.), and all transitions, respectively. $T_{9}$ = 0.5 is set to be the crust temperature. Black stars mark examples of 29 Na- 29 Mg formed under extremely strong magnetic fields."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27628v1/B2.svg",
+            "caption": "(color online) ρ ​ Y e \\rho Y_{e} as a function of magnetic field at fixed μ e \\mu_{e} where Urca pair 29 Na- 29 Mg forms with temperature T 9 T_{9} = 0.5.",
+            "captionLatex": "(color online) $\\rho Y_{e}$ as a function of magnetic field at fixed $\\mu_{e}$ where Urca pair 29 Na- 29 Mg forms with temperature $T_{9}$ = 0.5."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27628v1/B1.svg",
+            "caption": "(color online) μ e \\mu_{e} as a function of magnetic field at fixed ρ ​ Y e \\rho Y_{e} = 1.89 × \\times 10 10 10^{10} g cm -3 , corresponding to the Urca pair 29 Na- 29 Mg formation density at B B = 0 G with temperature T 9 T_{9} = 0.5.",
+            "captionLatex": "(color online) $\\mu_{e}$ as a function of magnetic field at fixed $\\rho Y_{e}$ = 1.89 $\\times$ $10^{10}$ g cm -3 , corresponding to the Urca pair 29 Na- 29 Mg formation density at $B$ = 0 G with temperature $T_{9}$ = 0.5."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.27628v1/111.svg",
+        "thumbnailAlt": "(color online) L ν L_{\\nu} for Urca pair 29 Na- 29 Mg as a function of crust temperature. Our predictions at 5.5 × \\times 10 14 G, 5.5 × \\times 10 15 G and 5.5 × \\times 10 16 G are shown as solid orange, green and red lines, respectively. For comparison, results in the absence of magnetic field effe"
       },
       {
         "absId": "2611.27669",
@@ -767,7 +999,46 @@
           "astro-ph.HE",
           "astro-ph.SR"
         ],
-        "catchupDate": "2026-11-23"
+        "catchupDate": "2026-11-23",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.27669v1/fig1.svg",
+            "caption": "Nuclear reach in the primary combined posterior. Solid curves give the expected independent lead-measurement gain; dashed curves give nuclear-only ceilings. (a) Mass dependence at SD 0.030 fm. Filled/open markers denote gains/ceilings with 95% whole-draw sensitivity intervals. The diamond marks the ordering crossover. (b) Precision dependence at 1.4 ​ M ⊙ 1.4M_{\\odot} ; stars mark 10% and 20% radius gains. Vertical lines mark the 30-mfm design and PREX-II’s 71-mfm SD as precision comparators, without conditioning on PREX-II’s central value. Here 1 ​ mfm = 10 − 3 1\\,\\mathrm{mfm}=10^{-3} fm. Vertical axes are logarithmic; each observable uses its own current variance.",
+            "captionLatex": "Nuclear reach in the primary combined posterior. Solid curves give the expected independent lead-measurement gain; dashed curves give nuclear-only ceilings. (a) Mass dependence at SD 0.030 fm. Filled/open markers denote gains/ceilings with 95% whole-draw sensitivity intervals. The diamond marks the ordering crossover. (b) Precision dependence at $1.4M_{\\odot}$ ; stars mark 10% and 20% radius gains. Vertical lines mark the 30-mfm design and PREX-II’s 71-mfm SD as precision comparators, without conditioning on PREX-II’s central value. Here $1\\,\\mathrm{mfm}=10^{-3}$ fm. Vertical axes are logarithmic; each observable uses its own current variance."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27669v1/fig2.svg",
+            "caption": "Observations reshape radius–Love compensation in the primary UNEDF0 family at 1.4 ​ M ⊙ 1.4M_{\\odot} . For x = ln ⁡ ( R / 1 ​ km ) x=\\ln(R/1\\,\\mathrm{km}) and z = ln ⁡ k 2 z=\\ln k_{2} , each point is a conditional mean over cores, matches and branches at one nuclear draw; marker area increases with its probability. Brackets denote the nuclear-draw average. Centered coordinates sum to the conditional change in ln ⁡ Λ \\ln\\Lambda . The dashed line gives the theoretical cancellation condition 5 ​ ( μ x − ⟨ μ x ⟩ ) + ( μ z − ⟨ μ z ⟩ ) = 0 5(\\mu_{x}-\\langle\\mu_{x}\\rangle)+(\\mu_{z}-\\langle\\mu_{z}\\rangle)=0 . All panels share axes.",
+            "captionLatex": "Observations reshape radius–Love compensation in the primary UNEDF0 family at $1.4M_{\\odot}$ . For $x=\\ln(R/1\\,\\mathrm{km})$ and $z=\\ln k_{2}$ , each point is a conditional mean over cores, matches and branches at one nuclear draw; marker area increases with its probability. Brackets denote the nuclear-draw average. Centered coordinates sum to the conditional change in $\\ln\\Lambda$ . The dashed line gives the theoretical cancellation condition $5(\\mu_{x}-\\langle\\mu_{x}\\rangle)+(\\mu_{z}-\\langle\\mu_{z}\\rangle)=0$ . All panels share axes."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27669v1/fig3.svg",
+            "caption": "Complementary observations access density-profile information across four updated families. Points give the expected remaining ln ⁡ k 2 ​ ( 1.4 ​ M ⊙ ) \\ln k_{2}(1.4M_{\\odot}) variance after a 0.3-km-SD pulsar radius alone or that radius paired with a different binary’s effective tide at 0.1 log-tidal SD. Each row is normalized to its own current posterior variance; connecting lines guide the comparison. Source masses are specified in the text. All cases average over predictive outcomes and use independent measurement noise. Covariant-row whiskers span the nested and independent sampling controls; they are not credible intervals.",
+            "captionLatex": "Complementary observations access density-profile information across four updated families. Points give the expected remaining $\\ln k_{2}(1.4M_{\\odot})$ variance after a 0.3-km-SD pulsar radius alone or that radius paired with a different binary’s effective tide at 0.1 log-tidal SD. Each row is normalized to its own current posterior variance; connecting lines guide the comparison. Source masses are specified in the text. All cases average over predictive outcomes and use independent measurement noise. Covariant-row whiskers span the nested and independent sampling controls; they are not credible intervals."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27669v1/figs1.svg",
+            "caption": "Figure S1: Structural counterpart of compensation between radius and Love number in the primary combined posterior at 1.4 ​ M ⊙ 1.4M_{\\odot} . (a) Group averaged enclosed mass profiles for nuclear inputs in the lower and higher conditional radius quarters and the middle half. Groups contain 25%, 25% and 50% of nuclear posterior probability. Each nuclear input retains its conditional distribution of cores, matching densities and configurations. The dashed q 3 q^{3} curve is a uniform energy density reference. Dots at q = 1 / 2 q=1/2 identify the mean enclosed mass fractions in the two outer groups. (b) Each point gives one nuclear input’s conditional mean mass fraction inside R / 2 R/2 against centered mean log radius, with x = ln ⁡ ( R / 1 ​ km ) x=\\ln(R/1\\,\\mathrm{km}) . Marker area follows its posterior probability. The stated correlation uses those probabilities. The curves and points describe equilibrium ensembles rather than a temporal evolution of one star.",
+            "captionLatex": "Figure S1: Structural counterpart of compensation between radius and Love number in the primary combined posterior at $1.4M_{\\odot}$ . (a) Group averaged enclosed mass profiles for nuclear inputs in the lower and higher conditional radius quarters and the middle half. Groups contain 25%, 25% and 50% of nuclear posterior probability. Each nuclear input retains its conditional distribution of cores, matching densities and configurations. The dashed $q^{3}$ curve is a uniform energy density reference. Dots at $q=1/2$ identify the mean enclosed mass fractions in the two outer groups. (b) Each point gives one nuclear input’s conditional mean mass fraction inside $R/2$ against centered mean log radius, with $x=\\ln(R/1\\,\\mathrm{km})$ . Marker area follows its posterior probability. The stated correlation uses those probabilities. The curves and points describe equilibrium ensembles rather than a temporal evolution of one star."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27669v1/figs2.svg",
+            "caption": "Figure S2: Prior predictive nuclear reach in the continuous sound speed families before stellar observations: (a) radius and (b) ln ⁡ Λ \\ln\\Lambda variance reduction. Color and symbol identify UNEDF0 or UNEDF1 consistently in both panels. Solid lines and filled markers give the expected gain from an independent lead measurement with SD 0.030 fm. Dashed lines and open markers give the ceiling for arbitrary nuclear only measurements. Each fraction uses its own calibration and observable variance, with the three matching densities pooled. Labels mark calculated 1.4 ​ M ⊙ 1.4M_{\\odot} values. Straight segments guide the eye between the three calculated masses. The prior includes physical screening and each calibration’s local HFB lead response.",
+            "captionLatex": "Figure S2: Prior predictive nuclear reach in the continuous sound speed families before stellar observations: (a) radius and (b) $\\ln\\Lambda$ variance reduction. Color and symbol identify UNEDF0 or UNEDF1 consistently in both panels. Solid lines and filled markers give the expected gain from an independent lead measurement with SD 0.030 fm. Dashed lines and open markers give the ceiling for arbitrary nuclear only measurements. Each fraction uses its own calibration and observable variance, with the three matching densities pooled. Labels mark calculated $1.4M_{\\odot}$ values. Straight segments guide the eye between the three calculated masses. The prior includes physical screening and each calibration’s local HFB lead response."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27669v1/figs3.svg",
+            "caption": "Figure S3: Microscopic framework test of conditional compensation at 1.4 ​ M ⊙ 1.4M_{\\odot} . The primary UNEDF0 and covariant continuous core posteriors use the same stellar likelihoods. Each point averages over the allowed cores, matches and branches at one nuclear draw. Coordinates are centered on their nuclear posterior averages and normalized by each posterior’s total log tidal SD σ ℓ = Var ⁡ ( ln ⁡ Λ | 𝒟 ) \\sigma_{\\ell}=\\sqrt{\\operatorname{Var}(\\ln\\Lambda|\\mathcal{D})} . Marker area increases with nuclear draw probability. The dashed line is exact cancellation, not a fitted relation. The two posteriors have similarly strong anticorrelation but different response amplitude ratios ν \\nu . Correlation and response amplitude matching determine the strength of cancellation.",
+            "captionLatex": "Figure S3: Microscopic framework test of conditional compensation at $1.4M_{\\odot}$ . The primary UNEDF0 and covariant continuous core posteriors use the same stellar likelihoods. Each point averages over the allowed cores, matches and branches at one nuclear draw. Coordinates are centered on their nuclear posterior averages and normalized by each posterior’s total log tidal SD $\\sigma_{\\ell}=\\sqrt{\\operatorname{Var}(\\ln\\Lambda|\\mathcal{D})}$ . Marker area increases with nuclear draw probability. The dashed line is exact cancellation, not a fitted relation. The two posteriors have similarly strong anticorrelation but different response amplitude ratios $\\nu$ . Correlation and response amplitude matching determine the strength of cancellation."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.27669v1/figs4.svg",
+            "caption": "Figure S4: Primary posterior precision dependence of the paired source forecast. Curves give expected remaining ln ⁡ k 2 ​ ( 1.4 ​ M ⊙ ) \\ln k_{2}(1.4M_{\\odot}) variance for three pulsar radius precisions versus log effective tidal SD. Dots are calculated cases joined as guides. Reference levels show present variance, radius alone at 0.3 km SD and exact nuclear parameters. The open diamond adds the linear mass error control at the reference precision pair.",
+            "captionLatex": "Figure S4: Primary posterior precision dependence of the paired source forecast. Curves give expected remaining $\\ln k_{2}(1.4M_{\\odot})$ variance for three pulsar radius precisions versus log effective tidal SD. Dots are calculated cases joined as guides. Reference levels show present variance, radius alone at 0.3 km SD and exact nuclear parameters. The open diamond adds the linear mass error control at the reference precision pair."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2611.27669v1/fig1.svg",
+        "thumbnailAlt": "Nuclear reach in the primary combined posterior. Solid curves give the expected independent lead-measurement gain; dashed curves give nuclear-only ceilings. (a) Mass dependence at SD 0.030 fm. Filled/open markers denote gains/ceilings with 95% whole-draw sensitivity intervals. The diamond marks the "
       }
     ],
     "repl": [
@@ -788,7 +1059,31 @@
           "astro-ph.HE",
           "gr-qc"
         ],
-        "catchupDate": "2026-11-23"
+        "catchupDate": "2026-11-23",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2601.05048v3/V_b8_E_leq3.svg",
+            "caption": "Effective potential V ⁡ ( θ ) V(\\theta) governing the latitudinal motion for ℓ = − κ ​ 𝒫 \\ell=-\\kappa{\\mathcal{P}} . The plots are performed for β = 8 \\beta=8 and for various values of ε \\varepsilon ensuring a stable equilibrium at θ = 0 \\theta=0 , according to Eq. ( 4.23 ), i.e. ε < 3 \\varepsilon<3 (left panel) or ε > 5 \\varepsilon>5 (right panel). Notice that in all cases, θ = 0 \\theta=0 is a (local) minimum of V V and that the marginal cases ε = 3 \\varepsilon=3 and ε = 5 \\varepsilon=5 are included in the plots.",
+            "captionLatex": "Effective potential $V(\\theta)$ governing the latitudinal motion for $\\ell=-\\kappa{\\mathcal{P}}$ . The plots are performed for $\\beta=8$ and for various values of $\\varepsilon$ ensuring a stable equilibrium at $\\theta=0$ , according to Eq. ( 4.23 ), i.e. $\\varepsilon 5$ (right panel). Notice that in all cases, $\\theta=0$ is a (local) minimum of $V$ and that the marginal cases $\\varepsilon=3$ and $\\varepsilon=5$ are included in the plots."
+          },
+          {
+            "url": "https://arxiv.org/html/2601.05048v3/V_b8_3leq_E_leq5.svg",
+            "caption": "Effective potential V ⁡ ( θ ) V(\\theta) governing the latitudinal motion for ℓ = − κ ​ 𝒫 \\ell=-\\kappa{\\mathcal{P}} and β = 8 \\beta=8 . Contrary to Fig. 1 , the chosen values of ε \\varepsilon are such that the equilibrium position at θ = 0 \\theta=0 is unstable: it corresponds to a local maximum of V ⁡ ( θ ) V(\\theta) . According to Eq. ( 4.23 ) with β = 8 \\beta=8 , these values are in the range 3 < ε < 5 3<\\varepsilon<5 (the marginal cases ε = 3 \\varepsilon=3 and ε = 5 \\varepsilon=5 are included in the plots). Notice that a stable equilibrium position occurs at θ = θ ∗ ∈ ( 0 , π / 2 ) \\theta=\\theta_{*}\\in(0,\\pi/2) .",
+            "captionLatex": "Effective potential $V(\\theta)$ governing the latitudinal motion for $\\ell=-\\kappa{\\mathcal{P}}$ and $\\beta=8$ . Contrary to Fig. 1 , the chosen values of $\\varepsilon$ are such that the equilibrium position at $\\theta=0$ is unstable: it corresponds to a local maximum of $V(\\theta)$ . According to Eq. ( 4.23 ) with $\\beta=8$ , these values are in the range $3<\\varepsilon<5$ (the marginal cases $\\varepsilon=3$ and $\\varepsilon=5$ are included in the plots). Notice that a stable equilibrium position occurs at $\\theta=\\theta_{*}\\in(0,\\pi/2)$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2601.05048v3/z_a_010.svg",
+            "caption": "Redshift factor z z along the Northern rotation axis ( θ = 0 \\theta=0 ) as a function of the emission radius r em r_{\\rm em} , for various values of the ratio β / ε \\beta/\\varepsilon and for a / M = 0.1 a/M=0.1 (top figures) and a / M = 0.5 a/M=0.5 (bottom figures). Since z z is diverging for r → r + r\\to r_{+} (the horizon), the plots in the left figures start at r = 1.01 ​ r + r=1.01\\,r_{+} .",
+            "captionLatex": "Redshift factor $z$ along the Northern rotation axis ( $\\theta=0$ ) as a function of the emission radius $r_{\\rm em}$ , for various values of the ratio $\\beta/\\varepsilon$ and for $a/M=0.1$ (top figures) and $a/M=0.5$ (bottom figures). Since $z$ is diverging for $r\\to r_{+}$ (the horizon), the plots in the left figures start at $r=1.01\\,r_{+}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2601.05048v3/z_a_090.svg",
+            "caption": "Same as Fig. 3 but for a / M = 0.9 a/M=0.9 (top figures) and a / M = 0.98 a/M=0.98 (bottom figures).",
+            "captionLatex": "Same as Fig. 3 but for $a/M=0.9$ (top figures) and $a/M=0.98$ (bottom figures)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2601.05048v3/V_b8_E_leq3.svg",
+        "thumbnailAlt": "Effective potential V ⁡ ( θ ) V(\\theta) governing the latitudinal motion for ℓ = − κ ​ 𝒫 \\ell=-\\kappa{\\mathcal{P}} . The plots are performed for β = 8 \\beta=8 and for various values of ε \\varepsilon ensuring a stable equilibrium at θ = 0 \\theta=0 , according to Eq. ( 4.23 ), i.e. ε < 3 \\varepsilon<"
       },
       {
         "absId": "2606.10017",
@@ -809,7 +1104,51 @@
           "astro-ph.GA",
           "hep-ph"
         ],
-        "catchupDate": "2026-11-23"
+        "catchupDate": "2026-11-23",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2606.10017v3/Gamma_inel_OldNew_paper.svg",
+            "caption": ": Γ inel \\Gamma_{\\rm inel} for different species shown as a function of K / n K/n (kinetic energy divided by the mass number, i.e. kinetic energy per nucleon).",
+            "captionLatex": ": $\\Gamma_{\\rm inel}$ for different species shown as a function of $K/n$ (kinetic energy divided by the mass number, i.e. kinetic energy per nucleon)."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.10017v3/pbar_SLIM_NFW_1.0e+02_bb_Ann.svg",
+            "caption": "Antiproton fluxes (IS) from DM ​ DM → 𝒃 ​ 𝒃 ¯ {\\rm DM\\,DM}\\rightarrow\\bm{b\\bar{b}} annihilations, under the Slim propagation scheme, compared to the previous PPPC4DMID results. The three columns correspond to NFW, Einasto and Burkert DM profiles, respectively, while the four lines correspond to DM masses of 10 2 10^{2} , 10 3 10^{3} , 10 4 10^{4} and 10 5 10^{5} GeV, respectively.",
+            "captionLatex": "Antiproton fluxes (IS) from ${\\rm DM\\,DM}\\rightarrow\\bm{b\\bar{b}}$ annihilations, under the Slim propagation scheme, compared to the previous PPPC4DMID results. The three columns correspond to NFW, Einasto and Burkert DM profiles, respectively, while the four lines correspond to DM masses of $10^{2}$ , $10^{3}$ , $10^{4}$ and $10^{5}$ GeV, respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.10017v3/pbar_BIG_NFW_1.0e+02_bb_Ann.svg",
+            "caption": "Antiproton fluxes (IS) from DM ​ DM → 𝒃 ​ 𝒃 ¯ {\\rm DM\\,DM}\\rightarrow\\bm{b\\bar{b}} annihilations, under the Big propagation scheme, compared to the previous PPPC4DMID results. The rows and columns are as in Fig. 2 .",
+            "captionLatex": "Antiproton fluxes (IS) from ${\\rm DM\\,DM}\\rightarrow\\bm{b\\bar{b}}$ annihilations, under the Big propagation scheme, compared to the previous PPPC4DMID results. The rows and columns are as in Fig. 2 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.10017v3/pbar_QUAINT_NFW_1.0e+02_bb_Ann.svg",
+            "caption": "Antiproton fluxes (IS) from DM ​ DM → 𝒃 ​ 𝒃 ¯ {\\rm DM\\,DM}\\rightarrow\\bm{b\\bar{b}} annihilations, under the Quaint propagation scheme, compared to the previous PPPC4DMID results. The rows and columns are as in Fig. 2 .",
+            "captionLatex": "Antiproton fluxes (IS) from ${\\rm DM\\,DM}\\rightarrow\\bm{b\\bar{b}}$ annihilations, under the Quaint propagation scheme, compared to the previous PPPC4DMID results. The rows and columns are as in Fig. 2 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.10017v3/pbar_BIG_NFW_1.0e+02_uu_Ann.svg",
+            "caption": "Antiproton fluxes (IS) from DM ​ DM → 𝒖 ​ 𝒖 ¯ {\\rm DM\\,DM}\\rightarrow\\bm{u\\bar{u}} annihilations, under the Big propagation scheme, compared to the previous PPPC4DMID results (for 𝒒 ​ 𝒒 ¯ \\bm{q\\bar{q}} ). The rows and columns are as in Fig. 2 .",
+            "captionLatex": "Antiproton fluxes (IS) from ${\\rm DM\\,DM}\\rightarrow\\bm{u\\bar{u}}$ annihilations, under the Big propagation scheme, compared to the previous PPPC4DMID results (for $\\bm{q\\bar{q}}$ ). The rows and columns are as in Fig. 2 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.10017v3/pbar_BIG_NFW_1.0e+02_WW_Ann.svg",
+            "caption": "Antiproton fluxes (IS) from DM ​ DM → 𝑾 + ​ 𝑾 − {\\rm DM\\,DM}\\rightarrow\\bm{W^{+}W^{-}} annihilations, under the Big propagation scheme, compared to the previous PPPC4DMID results. The rows and columns are as in Fig. 2 .",
+            "captionLatex": "Antiproton fluxes (IS) from ${\\rm DM\\,DM}\\rightarrow\\bm{W^{+}W^{-}}$ annihilations, under the Big propagation scheme, compared to the previous PPPC4DMID results. The rows and columns are as in Fig. 2 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.10017v3/pbar_SLIM_NFW_1.0e+02_bb_Dec.svg",
+            "caption": "Antiproton fluxes (IS) from DM → 𝒃 ​ 𝒃 ¯ {\\rm DM}\\rightarrow\\bm{b\\bar{b}} decays , under the Slim (left column), Big (middle column) and Quaint (right column) propagation schemes, compared to the previous PPPC4DMID results. We fix for definiteness an NFW DM profile, and the rows are as in Fig. 2 .",
+            "captionLatex": "Antiproton fluxes (IS) from ${\\rm DM}\\rightarrow\\bm{b\\bar{b}}$ decays , under the Slim (left column), Big (middle column) and Quaint (right column) propagation schemes, compared to the previous PPPC4DMID results. We fix for definiteness an NFW DM profile, and the rows are as in Fig. 2 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.10017v3/Dbar_SLIM_NFW_1.0e+02_bb_Ann.svg",
+            "caption": "Anti-deuteron fluxes (IS) from DM ​ DM → 𝒃 ​ 𝒃 ¯ {\\rm DM\\,DM}\\rightarrow\\bm{b\\bar{b}} , under the Slim (left column), Big (middle column) and Quaint (right column) propagation schemes, compared to the previous PPPC4DMID results. We fix for definiteness an NFW DM profile. Like before, the four rows correspond to DM masses of 10 2 10^{2} , 10 3 10^{3} , 10 4 10^{4} and 10 5 10^{5} GeV, respectively.",
+            "captionLatex": "Anti-deuteron fluxes (IS) from ${\\rm DM\\,DM}\\rightarrow\\bm{b\\bar{b}}$ , under the Slim (left column), Big (middle column) and Quaint (right column) propagation schemes, compared to the previous PPPC4DMID results. We fix for definiteness an NFW DM profile. Like before, the four rows correspond to DM masses of $10^{2}$ , $10^{3}$ , $10^{4}$ and $10^{5}$ GeV, respectively."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2606.10017v3/Gamma_inel_OldNew_paper.svg",
+        "thumbnailAlt": ": Γ inel \\Gamma_{\\rm inel} for different species shown as a function of K / n K/n (kinetic energy divided by the mass number, i.e. kinetic energy per nucleon)."
       },
       {
         "absId": "2608.09014",
@@ -834,6 +1173,40 @@
             "url": "https://arxiv.org/html/2608.09014v2/preview.png",
             "caption": "Sky distribution of the FRB sample and the masked tSZ map. (a) The spatial distribution of FRBs and galaxy clusters. Blue and green dots represent clusters from the PSZ2 and MCXC-II catalogs, respectively. Crosses indicate FRBs located within a 3 ​ θ 500 3\\theta_{500} exclusion radius of any cluster and these are discarded. Orange dots represent the final FRB sample retained for the cross-correlation measurement. (b) The masked Compton- y y parameter map. Circular regions within a 3 ​ θ 500 3\\theta_{500} radius around all cataloged clusters are excluded to isolate the hotter diffuse WHIM signal. The exclusion mask is smoothed using a cosine apodization to prevent ringing artifacts. The Galactic plane and bright point sources are also masked out.",
             "captionLatex": "Sky distribution of the FRB sample and the masked tSZ map. (a) The spatial distribution of FRBs and galaxy clusters. Blue and green dots represent clusters from the PSZ2 and MCXC-II catalogs, respectively. Crosses indicate FRBs located within a $3\\theta_{500}$ exclusion radius of any cluster and these are discarded. Orange dots represent the final FRB sample retained for the cross-correlation measurement. (b) The masked Compton- $y$ parameter map. Circular regions within a $3\\theta_{500}$ radius around all cataloged clusters are excluded to isolate the hotter diffuse WHIM signal. The exclusion mask is smoothed using a cosine apodization to prevent ringing artifacts. The Galactic plane and bright point sources are also masked out."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.09014v2/redshift_cropped.svg",
+            "caption": "Redshift distribution of FRBs in CHIME/FRB Catalog 2. Blue bars are a histogram of the median pseudo redshift of each FRB. The red curve is the interpolated redshift distribution given by smoothing the logarithmic KDE curve."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.09014v2/plot_new_1theta.svg",
+            "caption": "Angular cross-power spectrum between the FRB dispersion measures and the tSZ Compton- y y parameter. The blue points show the full-sample decoupled spectrum for the 1 ​ θ 500 1\\theta_{500} mask, with jackknife uncertainties. The solid black line is the median model spectrum from the joint posterior samples of f WHIM f_{\\rm WHIM} and ℓ loc \\ell_{\\rm loc} . The dashed lines and shaded region show the 5th-95th percentile interval, illustrating the posterior uncertainty envelopes.",
+            "captionLatex": "Angular cross-power spectrum between the FRB dispersion measures and the tSZ Compton- $y$ parameter. The blue points show the full-sample decoupled spectrum for the $1\\theta_{500}$ mask, with jackknife uncertainties. The solid black line is the median model spectrum from the joint posterior samples of $f_{\\rm WHIM}$ and $\\ell_{\\rm loc}$ . The dashed lines and shaded region show the 5th-95th percentile interval, illustrating the posterior uncertainty envelopes."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.09014v2/corner.svg",
+            "caption": "Posterior constraints on the hotter WHIM baryon fraction and FRB localization scale. The plot shows the marginalized distributions and joint contours for the 1 ​ θ 500 1\\theta_{500} mask (blue) and 3 ​ θ 500 3\\theta_{500} mask (orange). For the 1 ​ θ 500 1\\theta_{500} mask, the posterior medians and central 68 % 68\\% credible intervals are f WHIM = 0.375 − 0.161 + 0.165 f_{\\rm WHIM}=0.375^{+0.165}_{-0.161} and ℓ loc = 1096 − 601 + 608 \\ell_{\\rm loc}=1096^{+608}_{-601} . The corresponding 3 ​ θ 500 3\\theta_{500} results are f WHIM = 0.297 − 0.156 + 0.166 f_{\\rm WHIM}=0.297^{+0.166}_{-0.156} and ℓ loc = 1023 − 610 + 654 \\ell_{\\rm loc}=1023^{+654}_{-610} .",
+            "captionLatex": "Posterior constraints on the hotter WHIM baryon fraction and FRB localization scale. The plot shows the marginalized distributions and joint contours for the $1\\theta_{500}$ mask (blue) and $3\\theta_{500}$ mask (orange). For the $1\\theta_{500}$ mask, the posterior medians and central $68\\%$ credible intervals are $f_{\\rm WHIM}=0.375^{+0.165}_{-0.161}$ and $\\ell_{\\rm loc}=1096^{+608}_{-601}$ . The corresponding $3\\theta_{500}$ results are $f_{\\rm WHIM}=0.297^{+0.166}_{-0.156}$ and $\\ell_{\\rm loc}=1023^{+654}_{-610}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.09014v2/theory_comparison.svg",
+            "caption": "Response of the theoretical cross-power spectrum to projected cluster holes. The curves show the fiducial S19 template (blue) and the templates with catalog-matched 1 ​ θ 500 1\\theta_{500} (orange) and 3 ​ θ 500 3\\theta_{500} (green) holes. For comparison, all curves use f WHIM = 1 f_{\\rm WHIM}=1 and ℓ loc = 1000 \\ell_{\\rm loc}=1000 , with the same SZ beam and pixel window.",
+            "captionLatex": "Response of the theoretical cross-power spectrum to projected cluster holes. The curves show the fiducial S19 template (blue) and the templates with catalog-matched $1\\theta_{500}$ (orange) and $3\\theta_{500}$ (green) holes. For comparison, all curves use $f_{\\rm WHIM}=1$ and $\\ell_{\\rm loc}=1000$ , with the same SZ beam and pixel window."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.09014v2/cluster_dm_spectrum_summary.svg",
+            "caption": "Residual cluster DM from FRB localization errors. Blue points show the current observed DM- y y spectra, and orange points show the means of 32 simulated cluster-DM spectra. Orange error bars are the standard deviations across the localization realizations. The left and right panels use 1 ​ θ 500 1\\theta_{500} and 3 ​ θ 500 3\\theta_{500} masks, respectively.",
+            "captionLatex": "Residual cluster DM from FRB localization errors. Blue points show the current observed DM- $y$ spectra, and orange points show the means of 32 simulated cluster-DM spectra. Orange error bars are the standard deviations across the localization realizations. The left and right panels use $1\\theta_{500}$ and $3\\theta_{500}$ masks, respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.09014v2/nilc_cilc_dm_spectrum_1theta.svg",
+            "caption": "NILC and CILC map comparison. The DM- y y cross-power spectra are measured with the PR4 NILC map (left) and the CIB-deprojected CILC map (right). Both use the 1 ​ θ 500 1\\theta_{500} cluster exclusion. Central points are the full-sample estimates, and error bars are from 53 paired sky-jackknife regions.",
+            "captionLatex": "NILC and CILC map comparison. The DM- $y$ cross-power spectra are measured with the PR4 NILC map (left) and the CIB-deprojected CILC map (right). Both use the $1\\theta_{500}$ cluster exclusion. Central points are the full-sample estimates, and error bars are from 53 paired sky-jackknife regions."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.09014v2/ne2001_dm_spectrum_summary.svg",
+            "caption": "Galactic DM template test. Observed DM- y y cross-power spectra and NE2001- y y spectra for the 1 ​ θ 500 1\\theta_{500} (left) and 3 ​ θ 500 3\\theta_{500} (right) cluster masks. Central values are full-sample means, and error bars are sky-jackknife uncertainties.",
+            "captionLatex": "Galactic DM template test. Observed DM- $y$ cross-power spectra and NE2001- $y$ spectra for the $1\\theta_{500}$ (left) and $3\\theta_{500}$ (right) cluster masks. Central values are full-sample means, and error bars are sky-jackknife uncertainties."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2608.09014v2/preview.png",
@@ -861,9 +1234,18 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2609.20787v2/sample_composition_pie.svg",
+            "caption": ": Sample composition for the GRBs at z < 0.35 z<0.35 considered in this work. The sample includes 11 SGRBs (defined as T 90 < T_{90}< 2 s), 10 LGRBs with associated SNe (Group A), 5 SN-less LGRBs (Group B), and 20 LGRBs with unconstrained progenitor systems (Group C). Percentages indicate the fractional contribution of each class to the full sample.",
+            "captionLatex": ": Sample composition for the GRBs at $z"
+          },
+          {
             "url": "https://arxiv.org/html/2609.20787v2/Fig/GRB_lightcurve_gallery.png",
             "caption": ": Swift /BAT mask-weighted light curves (15–350 keV) of the Group C sample: 18 LGRBs lacking SN associations as discussed in Sect. II (ULGRBs 090417B and 130925A are excluded). Black step lines show the 1 s uniformly binned peak-normalised count rate, with the light-gray bars indicating 1 ​ σ 1\\sigma uncertainties. Overplotted in red are the Bayesian blocks. Red dashed vertical lines and the shaded band mark the T 90 T_{90} interval.",
             "captionLatex": ": Swift /BAT mask-weighted light curves (15–350 keV) of the Group C sample: 18 LGRBs lacking SN associations as discussed in Sect. II (ULGRBs 090417B and 130925A are excluded). Black step lines show the 1 s uniformly binned peak-normalised count rate, with the light-gray bars indicating $1\\sigma$ uncertainties. Overplotted in red are the Bayesian blocks. Red dashed vertical lines and the shaded band mark the $T_{90}$ interval."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20787v2/grb_prompt_classification.svg",
+            "caption": ": The GRB classification through prompt emission properties: (a) the duration-hardness plane, (b) the variability timescale, (c) the Amati relation and (d) a t-SNE embedding of preprocessed Swift/BAT light curves at perplexity 30. For Group B in panel c, the whole-burst measurements (open black circles) lie within or near the LGRB population, whereas the harder main-emission episodes (filled black circles) depart from the canonical Amati locus. An interactive version of this figure is available online, in which hovering over a data point displays the GRB properties; dragging over a region of a panel zooms into it; clicking on a legend entry hides or shows the corresponding group; and selecting an individual burst from the drop-down menus highlights it in all four panels and, for bursts in Group C, displays its redshift track in panel c."
           },
           {
             "url": "https://arxiv.org/html/2609.20787v2/Fig/npcc.png",
@@ -876,33 +1258,23 @@
             "captionLatex": ": False-color $grz$ cutout images of the LGRBs in Group C from the Legacy Survey [ 54 ] . The image of GRB 051109B was instead acquired with the Keck Low Resolution Imaging Spectrometer (LRIS). The cyan circle marks the GRB localization region. Redshifts are reported in the lower-left corner of each panel, and the physical scale is shown in the lower-right corner. In the field of GRB 050911, three galaxy clusters are identified, and their members are marked by the colored circles. In the field of GRB 200716C the white contours show the peak of radio emission. The fields of GRBs 061021, 111225A, and 150727A are not shown as their faint host galaxies are not visible."
           },
           {
+            "url": "https://arxiv.org/html/2609.20787v2/SFR.svg",
+            "caption": ": Left panel: Star formation rate (SFR) of the candidate host galaxy versus its normalized rest-frame B-band luminosity. The data, compiled from the available literature and this work, are listed in Tab. 1 A1 . Downward arrows indicate upper limits. Pentagons, black diamonds, circles and squares represent Group A, Group B, Group C and early-type Group C hosts, respectively. The measurements refer to LGRBs in Group C after excluding chance alignments. No SFR measurement is available for the faint host galaxies of GRBs 111225A and 150727A. Light grey diamonds mark SGRBs hosts, only thise with P c ​ c < 3 % P_{cc}<3\\% are reported. The dashed blue line tracks the average specific SFR for Group A bursts, and its dispersion is shown by the blue shaded band. SGRBs and most SN-less LGRBs tend to lie below this value. Right panel: Host galaxy SFR as a function of the angular offset between the burst position and the host center. The horizontal axis uses an inverse hyperbolic sine (asinh) scale. The horizontal dashed line marks the median SFR for galaxies hosting GRB–SN (Group A). The blue solid curve shows the cumulative offset distribution from chance alignments with P cc < 0.03 P_{\\rm cc}<0.03 . An interactive version of this figure is available online, in which hovering over a data point displays the GRB name, and clicking on a legend entry hides or shows the corresponding burst.",
+            "captionLatex": ": Left panel: Star formation rate (SFR) of the candidate host galaxy versus its normalized rest-frame B-band luminosity. The data, compiled from the available literature and this work, are listed in Tab. 1 A1 . Downward arrows indicate upper limits. Pentagons, black diamonds, circles and squares represent Group A, Group B, Group C and early-type Group C hosts, respectively. The measurements refer to LGRBs in Group C after excluding chance alignments. No SFR measurement is available for the faint host galaxies of GRBs 111225A and 150727A. Light grey diamonds mark SGRBs hosts, only thise with $P_{cc} Right panel: Host galaxy SFR as a function of the angular offset between the burst position and the host center. The horizontal axis uses an inverse hyperbolic sine (asinh) scale. The horizontal dashed line marks the median SFR for galaxies hosting GRB–SN (Group A). The blue solid curve shows the cumulative offset distribution from chance alignments with $P_{\\rm cc} An interactive version of this figure is available online, in which hovering over a data point displays the GRB name, and clicking on a legend entry hides or shows the corresponding burst."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20787v2/SNKNconstraints.svg",
+            "caption": ": Constraints on the supernova (top) and kilonova (bottom) emission for our sample of nearby GRBs. Transient measurements (circles: detections; downward triangles: upper limits) are compared to the template lightcurves of SN1998bw and AT2017gfo. Δ ​ M \\Delta M is the difference between the observed measurement and the template at the same rest-frame epoch and at the same rest-frame wavelength. For each burst, only the tightest constraint is reported, and the corresponding measurements are listed in Tab. 1 A2 . The blue shaded band shows the dispersion of Group A bursts. The histogram reports the relative brightness distribution for a sample of stripped-envelope SNe from Prentice et al. [191] in the upper panel and for the kilonova model grid of Wollaeger et al. [254] in the lower.",
+            "captionLatex": ": Constraints on the supernova (top) and kilonova (bottom) emission for our sample of nearby GRBs. Transient measurements (circles: detections; downward triangles: upper limits) are compared to the template lightcurves of SN1998bw and AT2017gfo. $\\Delta M$ is the difference between the observed measurement and the template at the same rest-frame epoch and at the same rest-frame wavelength. For each burst, only the tightest constraint is reported, and the corresponding measurements are listed in Tab. 1 A2 . The blue shaded band shows the dispersion of Group A bursts. The histogram reports the relative brightness distribution for a sample of stripped-envelope SNe from Prentice et al. [191] in the upper panel and for the kilonova model grid of Wollaeger et al. [254] in the lower."
+          },
+          {
             "url": "https://arxiv.org/html/2609.20787v2/Fig/simlcbat.png",
             "caption": ": Left: BAT partial coding map and response grid, as defined in Lien et al. [142] . Right: Simulated light curves of GRB 051109B at z = 0.10 z=0.10 for grid IDs 17, 9, and 1, corresponding to partial coding 100%, 50%, and 4%, respectively. The light curves are shown in the 15–350 keV band, assuming 27,000 enabled detectors.",
             "captionLatex": ": Left: BAT partial coding map and response grid, as defined in Lien et al. [142] . Right: Simulated light curves of GRB 051109B at $z=0.10$ for grid IDs 17, 9, and 1, corresponding to partial coding 100%, 50%, and 4%, respectively. The light curves are shown in the 15–350 keV band, assuming 27,000 enabled detectors."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.20787v2/Fig/t90dist.png",
-            "caption": ": Duration distribution of Swift SGRBs, defined by T 90 < 2 T_{90}<2 s. The black curve represents a Gaussian fit to the distribution, centered at 0.5 s with σ \\sigma =0.54. The red histogram shows the candidate non-collapsar LGRBs identified at z ≲ z\\lesssim 0.35.",
-            "captionLatex": ": Duration distribution of Swift SGRBs, defined by $T_{90}"
-          },
-          {
-            "url": "https://arxiv.org/html/2609.20787v2/Fig/grbrate.png",
-            "caption": ": Event rate estimates for SGRBs (black circles), collapsar LGRBs (blue squares), and non-collapsar LGRBs (red diamond), not corrected for the unknown beaming factor f b f_{b} . All rates are renormalized to a common minimum peak luminosity of L min ≈ 10 50 ​ erg ​ s − 1 L_{\\min}\\approx 10^{50}\\,{\\rm erg\\,s^{-1}} . Literature values are taken from: Ando 9 (A04); Guetta and Piran 94 (GP06); Coward et al. 47 (C12); Wanderman and Piran 248 (WP15); Jin et al. 109 (J18); Dichiara et al. 58 (D20); Liang et al. 140 (L07); Wanderman and Piran 247 (WP10); Tan and Wang 224 (T15); Graff et al. 90 (G16); Lan et al. 127 (L19); Troja et al. 237 (T22).",
-            "captionLatex": ": Event rate estimates for SGRBs (black circles), collapsar LGRBs (blue squares), and non-collapsar LGRBs (red diamond), not corrected for the unknown beaming factor $f_{b}$ . All rates are renormalized to a common minimum peak luminosity of $L_{\\min}\\approx 10^{50}\\,{\\rm erg\\,s^{-1}}$ . Literature values are taken from: Ando 9 (A04); Guetta and Piran 94 (GP06); Coward et al. 47 (C12); Wanderman and Piran 248 (WP15); Jin et al. 109 (J18); Dichiara et al. 58 (D20); Liang et al. 140 (L07); Wanderman and Piran 247 (WP10); Tan and Wang 224 (T15); Graff et al. 90 (G16); Lan et al. 127 (L19); Troja et al. 237 (T22)."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.20787v2/Fig/merger_rate.png",
-            "caption": ": Comparison between the beaming-corrected rate of non-collapsars LGRBs (black curve with 68% uncertainty shown by the grey band) and the volumetric rates for different compact binary mergers (horizontal shaded bands): (a) NS–NS mergers [ 1 ] , (b) NS–BH mergers [ 1 ] , assuming only ≲ \\lesssim 15% produces an electromagnetic signal [ 19 ] , (c) NS–NS mergers, assuming only 25% produce LGRBs, and (d) NS–WD mergers [ 97 ] , assuming only 25% produce LGRBs. The beaming factor is defined as f b = 1 − cos ⁡ θ j f_{b}=1-\\cos\\theta_{j} , where θ j \\theta_{j} is the jet angle. The vertical bands show the range of jet angles for which the LGRB rate is consistent with the progenitor rate.",
-            "captionLatex": ": Comparison between the beaming-corrected rate of non-collapsars LGRBs (black curve with 68% uncertainty shown by the grey band) and the volumetric rates for different compact binary mergers (horizontal shaded bands): (a) NS–NS mergers [ 1 ] , (b) NS–BH mergers [ 1 ] , assuming only $\\lesssim$ 15% produces an electromagnetic signal [ 19 ] , (c) NS–NS mergers, assuming only 25% produce LGRBs, and (d) NS–WD mergers [ 97 ] , assuming only 25% produce LGRBs. The beaming factor is defined as $f_{b}=1-\\cos\\theta_{j}$ , where $\\theta_{j}$ is the jet angle. The vertical bands show the range of jet angles for which the LGRB rate is consistent with the progenitor rate."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.20787v2/Fig/GRB111225A_spectrum.png",
-            "caption": "Figure A1 : Keck/LRIS ( T 0 + 0.82 T_{0}+0.82 d, black) and GTC/OSIRIS [ 228 , T 0 + 1.13 T_{0}+1.13 d, blue;] spectra of GRB 111225A. The Keck spectrum is scaled to the same-night LRIS R R -band photometry to correct for slit losses, whereas the GTC spectrum is rescaled for plotting purposes. Dashed lines are the corresponding error spectra. The nebular lines are marked. The inset shows the GRB localization (circle) on top of its faint host galaxy. The lower panels show our modeling of the H ​ α H\\alpha and H ​ β H\\beta lines. H β \\beta is strongly affected by sky emission and only marginally detected in the GTC spectrum.",
-            "captionLatex": "Figure A1 : Keck/LRIS ( $T_{0}+0.82$ d, black) and GTC/OSIRIS [ 228 , $T_{0}+1.13$ d, blue;] spectra of GRB 111225A. The Keck spectrum is scaled to the same-night LRIS $R$ -band photometry to correct for slit losses, whereas the GTC spectrum is rescaled for plotting purposes. Dashed lines are the corresponding error spectra. The nebular lines are marked. The inset shows the GRB localization (circle) on top of its faint host galaxy. The lower panels show our modeling of the $H\\alpha$ and $H\\beta$ lines. H $\\beta$ is strongly affected by sky emission and only marginally detected in the GTC spectrum."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.20787v2/Fig/GRB_lightcurve_gallery.png",
-        "thumbnailAlt": ": Swift /BAT mask-weighted light curves (15–350 keV) of the Group C sample: 18 LGRBs lacking SN associations as discussed in Sect. II (ULGRBs 090417B and 130925A are excluded). Black step lines show the 1 s uniformly binned peak-normalised count rate, with the light-gray bars indicating 1 ​ σ 1\\sigm",
+        "thumbnailUrl": "https://arxiv.org/html/2609.20787v2/sample_composition_pie.svg",
+        "thumbnailAlt": ": Sample composition for the GRBs at z < 0.35 z<0.35 considered in this work. The sample includes 11 SGRBs (defined as T 90 < T_{90}< 2 s), 10 LGRBs with associated SNe (Group A), 5 SN-less LGRBs (Group B), and 20 LGRBs with unconstrained progenitor systems (Group C). Percentages indicate the fracti",
         "catchupDate": "2026-11-23"
       },
       {
@@ -935,6 +1307,21 @@
             "captionLatex": "A perturbation to the jet material grows as the material moves along the jet axis, $z$ . To produce the parameter spaces shown in Figure 1 , for each given set of parameters, we integrate the number of times an initial perturbation grows by a factor of $e$ from $z=2z_{m}$ to $z=2000r_{G}$ , shown here in panel a. Here we show the perturbed region as a significant fraction of the jet, but contained within the jet. Our later derivation relies on the perturbations affecting the jet material on scales of the order of the jet width, but the perturbations may or may not affect the entire jet cross section. In Figures 3 and 8 , we integrate along the jet height, showing the cumulative growth of a perturbation from $z=2z_{m}$ to the height shown, illustrated here in panel b)."
           },
           {
+            "url": "https://arxiv.org/html/2609.25842v2/growth_rates_by_parameter.svg",
+            "caption": "Growth of KI over 10 − 8 10^{-8} pc. Our fiducial model has the following parameters: a ⋆ = 0.5 a_{\\star}=0.5 , q 2 = 1.4 q_{2}=1.4 , a Γ = 0.5 a_{\\Gamma}=0.5 , Γ max = 5 \\Gamma_{\\rm{max}}=5 . The fiducial model is shown as a dashed line in each panel. We vary one parameter per panel as shown in the legends. Increasing Γ max \\Gamma_{\\rm{max}} to 10 10 increases the stability, however all models still reach at least 4 4 e-foldings by 10 − 8 10^{-8} pc. Lowering the maximum Lorentz factor makes a given jet model less stable. We assume a black hole mass of 10 ​ M ⊙ 10\\,\\rm{M}_{\\odot} . The spin a ∗ a_{*} influences the stability predominantly through the pitch of the magnetic field. See panel b of Figure 2 for an illustration.",
+            "captionLatex": "Growth of KI over $10^{-8}$ pc. Our fiducial model has the following parameters: $a_{\\star}=0.5$ , $q_{2}=1.4$ , $a_{\\Gamma}=0.5$ , $\\Gamma_{\\rm{max}}=5$ . The fiducial model is shown as a dashed line in each panel. We vary one parameter per panel as shown in the legends. Increasing $\\Gamma_{\\rm{max}}$ to $10$ increases the stability, however all models still reach at least $4$ e-foldings by $10^{-8}$ pc. Lowering the maximum Lorentz factor makes a given jet model less stable. We assume a black hole mass of $10\\,\\rm{M}_{\\odot}$ . The spin $a_{*}$ influences the stability predominantly through the pitch of the magnetic field. See panel b of Figure 2 for an illustration."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25842v2/fiducial_jet.svg",
+            "caption": "The e-foldings, jet radius and bulk Lorentz factor of the fiducial jet model from Figure 3 , with the following parameters: a ⋆ = 0.5 a_{\\star}=0.5 , q 2 = 1.4 q_{2}=1.4 , a Γ = 0.5 a_{\\Gamma}=0.5 , Γ max = 5 \\Gamma_{\\rm{max}}=5 . The KI develops within the acceleration region of the jet, with the vertical line in the first panel showing the height at which 3 e-foldings are reached, before the height where the jet becomes conical, shown by the vertical line in the bottom panel.",
+            "captionLatex": "The e-foldings, jet radius and bulk Lorentz factor of the fiducial jet model from Figure 3 , with the following parameters: $a_{\\star}=0.5$ , $q_{2}=1.4$ , $a_{\\Gamma}=0.5$ , $\\Gamma_{\\rm{max}}=5$ . The KI develops within the acceleration region of the jet, with the vertical line in the first panel showing the height at which 3 e-foldings are reached, before the height where the jet becomes conical, shown by the vertical line in the bottom panel."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25842v2/magnetic_fields_with_height.svg",
+            "caption": "Properties of the jet magnetic field with height, assuming a jet power of 10 38 ​ erg ​ s − 1 10^{38}\\rm{erg\\,s}^{-1} for the fiducial jet model from Figure 3 , with the following parameters: a ⋆ = 0.5 a_{\\star}=0.5 , q 2 = 1.4 q_{2}=1.4 , a Γ = 0.5 a_{\\Gamma}=0.5 , Γ max = 5 \\Gamma_{\\rm{max}}=5 . ⟨ B z ′ ⟩ \\langle B^{\\prime}_{z}\\rangle is the poloidal magnetic field averaged across the jet radius; B ϕ ′ B^{\\prime}_{\\phi} is evaluated at the outer radius of the jet.",
+            "captionLatex": "Properties of the jet magnetic field with height, assuming a jet power of $10^{38}\\rm{erg\\,s}^{-1}$ for the fiducial jet model from Figure 3 , with the following parameters: $a_{\\star}=0.5$ , $q_{2}=1.4$ , $a_{\\Gamma}=0.5$ , $\\Gamma_{\\rm{max}}=5$ . $\\langle B^{\\prime}_{z}\\rangle$ is the poloidal magnetic field averaged across the jet radius; $B^{\\prime}_{\\phi}$ is evaluated at the outer radius of the jet."
+          },
+          {
             "url": "https://arxiv.org/html/2609.25842v2/dissipation_lengthscales.png",
             "caption": "Δ ​ z diss \\Delta z_{\\rm{diss}} estimated via scaling a dissipation timescale suggested by simulations to the width of jets given the 1D model once the KI has developed. The dissipation length scale is calculated as 750 ​ r j ​ ( e ​ foldings = 3 ) 750r_{j}(\\rm{e\\,foldings}=3) and we set a r = 1 a_{r}=1 . Each individual panel shows the dissipation length scale as a function of Γ max \\Gamma_{\\rm{max}} and q 2 q_{2} . The various panels show the dissipation length scale calculation for different pairs of a ⋆ a_{\\star} and a Γ a_{\\Gamma} .",
             "captionLatex": "$\\Delta z_{\\rm{diss}}$ estimated via scaling a dissipation timescale suggested by simulations to the width of jets given the 1D model once the KI has developed. The dissipation length scale is calculated as $750r_{j}(\\rm{e\\,foldings}=3)$ and we set $a_{r}=1$ . Each individual panel shows the dissipation length scale as a function of $\\Gamma_{\\rm{max}}$ and $q_{2}$ . The various panels show the dissipation length scale calculation for different pairs of $a_{\\star}$ and $a_{\\Gamma}$ ."
@@ -943,6 +1330,10 @@
             "url": "https://arxiv.org/html/2609.25842v2/dissipation_heights.png",
             "caption": "Height of 3 e-foldings with a r = 1 a_{r}=1 . As in Figure 6 , each individual panel shows the dissipation length scale as a function of Γ max \\Gamma_{\\rm{max}} and q 2 q_{2} . The various panels show the dissipation length scale calculation for different pairs of a ⋆ a_{\\star} and a Γ a_{\\Gamma} . The contours and hashing refer to estimates of the height of the first acceleration zone in the compact hard state jet, taken from Russell et al. (2020) .",
             "captionLatex": "Height of 3 e-foldings with $a_{r}=1$ . As in Figure 6 , each individual panel shows the dissipation length scale as a function of $\\Gamma_{\\rm{max}}$ and $q_{2}$ . The various panels show the dissipation length scale calculation for different pairs of $a_{\\star}$ and $a_{\\Gamma}$ . The contours and hashing refer to estimates of the height of the first acceleration zone in the compact hard state jet, taken from Russell et al. (2020) ."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.25842v2/growth_rates_by_parameter_slow.svg",
+            "caption": "Same as Figure 3 but for a final Lorentz factor of 2. Notice the change in scale on the height axis. The transition height for each curve is located at the beginning of the straight line section. These jets accelerate over a much shorter time and distance and have a smaller initial magnetisation. Whilst the magnetisation is lower, the KI grows beyond the linear limit at smaller heights, suggesting that the already lower energy in the magnetic field is transferred to other forms at a much lower height."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2609.25842v2/growth_rates_no_jets_many_Lorentz.png",
@@ -1024,24 +1415,39 @@
             "captionLatex": "Distribution of the sample in the $M_{\\rm BH}$ – $L_{\\rm bol}$ plane. Symbols are colour-coded by redshift. We compared our sample ( $M_{\\rm BH}$ values plotted here are, for simplicity, the mean values derived using all the available values reported in Tab. 3 ) with the X-ray selected type 1 AGN in XMM-COSMOS $0.04 Lusso et al. 2010 and the values of the X-ray unobscured ( $N_{H} Mejía-Restrepo et al. 2022 ."
           },
           {
+            "url": "https://arxiv.org/html/2610.10522v5/Gamma_Msedd.svg",
+            "caption": "Left panel : plot of Γ \\Gamma vs. M s , Edd M_{\\rm s,Edd} ; Right panel : plot of E c E_{\\rm c} vs M s , Edd M_{\\rm s,Edd} . The black horizontal dashed line marks the mean value of Γ \\Gamma and E c E_{\\rm c} for the sample of detected QSOs. Points with red edges are the ones belonging to the HYPERION sample. Violet shaded region marks the typical range of Γ \\Gamma ( ∼ 1.8 − 2 \\sim 1.8-2 ; e.g. Piconcelli et al. 2005 ; Ricci et al. 2017 ) and E c E_{\\rm c} ( ∼ 100 − 300 \\sim 100-300 keV; e.g. Fabian et al. 2015 ; Ricci et al. 2018 ; Lanzuisi et al. 2019 ) observed in low- z z unobscured AGN. We note that the M s , Edd M_{\\rm s,Edd} values plotted here are, for simplicity, the mean values derived using all the available values reported in Tab. 3 .",
+            "captionLatex": "Left panel : plot of $\\Gamma$ vs. $M_{\\rm s,Edd}$ ; Right panel : plot of $E_{\\rm c}$ vs $M_{\\rm s,Edd}$ . The black horizontal dashed line marks the mean value of $\\Gamma$ and $E_{\\rm c}$ for the sample of detected QSOs. Points with red edges are the ones belonging to the HYPERION sample. Violet shaded region marks the typical range of $\\Gamma$ ( $\\sim 1.8-2$ ; e.g. Piconcelli et al. 2005 ; Ricci et al. 2017 ) and $E_{\\rm c}$ ( $\\sim 100-300$ keV; e.g. Fabian et al. 2015 ; Ricci et al. 2018 ; Lanzuisi et al. 2019 ) observed in low- $z$ unobscured AGN. We note that the $M_{\\rm s,Edd}$ values plotted here are, for simplicity, the mean values derived using all the available values reported in Tab. 3 ."
+          },
+          {
             "url": "https://arxiv.org/html/2610.10522v5/vCIV_gamma.png",
             "caption": "Γ \\Gamma as a function of v C ​ iv v_{\\rm C\\penalty\\ \\textsc{iv}} . Points are colour coded for M s , Edd M_{\\rm s,Edd} . The horizontal dashed line represents the mean value of Γ \\Gamma . The solid black line indicates the best fitting relation, with the shaded region showing its 1 ​ σ 1\\sigma uncertainty",
             "captionLatex": "$\\Gamma$ as a function of $v_{\\rm C\\penalty\\ \\textsc{iv}}$ . Points are colour coded for $M_{\\rm s,Edd}$ . The horizontal dashed line represents the mean value of $\\Gamma$ . The solid black line indicates the best fitting relation, with the shaded region showing its $1\\sigma$ uncertainty"
           },
           {
-            "url": "https://arxiv.org/html/2610.10522v5/vCIV_plots1.png",
-            "caption": "Left panel : L 2 − 10 ​ k ​ e ​ V L_{\\rm 2-10keV} as a function of v C ​ iv v_{\\rm C\\penalty\\ \\textsc{iv}} ; Right panel : α OX \\alpha_{\\rm OX} as a function of v C ​ iv v_{\\rm C\\penalty\\ \\textsc{iv}} . Points are colour coded for M s , Edd M_{\\rm s,Edd} . The horizontal dashed line in each panel represents the mean value of the corresponding y-parameter. The cyan and magenta dotted lines represent the relations derived for the WISSH QSOs sample by Zappacosta et al. (2020) and Degli Agosti et al. (2025) , respectively.",
-            "captionLatex": "Left panel : $L_{\\rm 2-10keV}$ as a function of $v_{\\rm C\\penalty\\ \\textsc{iv}}$ ; Right panel : $\\alpha_{\\rm OX}$ as a function of $v_{\\rm C\\penalty\\ \\textsc{iv}}$ . Points are colour coded for $M_{\\rm s,Edd}$ . The horizontal dashed line in each panel represents the mean value of the corresponding y-parameter. The cyan and magenta dotted lines represent the relations derived for the WISSH QSOs sample by Zappacosta et al. (2020) and Degli Agosti et al. (2025) , respectively."
+            "url": "https://arxiv.org/html/2610.10522v5/gamma_distribution_comparison.svg",
+            "caption": "Probability density distributions of Γ \\Gamma for the z ≳ 6 z\\gtrsim 6 QSOs (blue) from this work and for the z ∼ 2 − 4 z\\sim 2-4 QSOs samples (purple) from Degli Agosti et al. 2025 . Dashed lines represent the median value of the distributions (see Tab. 7 ).",
+            "captionLatex": "Probability density distributions of $\\Gamma$ for the $z\\gtrsim 6$ QSOs (blue) from this work and for the $z\\sim 2-4$ QSOs samples (purple) from Degli Agosti et al. 2025 . Dashed lines represent the median value of the distributions (see Tab. 7 )."
           },
           {
-            "url": "https://arxiv.org/html/2610.10522v5/fraction_above_threshold.png",
-            "caption": "Cumulative fraction of sources with Γ \\Gamma above a given threshold for sample of z ≳ 6 z\\gtrsim 6 QSOs analysed in this work (blue) and for the WISSH z ∼ 2 − 4 z\\sim 2-4 QSOs sample (purple). The distribution confirms that our sample of z ≳ 6 z\\gtrsim 6 QSOs is characterised by systematically steep X-ray spectra, with a significant fraction of sources exhibiting Γ > 2.4 \\Gamma>2.4 .",
-            "captionLatex": "Cumulative fraction of sources with $\\Gamma$ above a given threshold for sample of $z\\gtrsim 6$ QSOs analysed in this work (blue) and for the WISSH $z\\sim 2-4$ QSOs sample (purple). The distribution confirms that our sample of $z\\gtrsim 6$ QSOs is characterised by systematically steep X-ray spectra, with a significant fraction of sources exhibiting $\\Gamma>2.4$ ."
+            "url": "https://arxiv.org/html/2610.10522v5/Ec_histograms_detection_lolim.svg",
+            "caption": "High-energy cutoff distribution. Detections are shown in hatched purple, while lower limits are shown in pink. The dashed vertical line marks the restricted mean cutoff energy derived from the Kaplan–Meier estimator ⟨ E c ⟩ KM = 30.0 ± 3.7 \\langle E_{\\rm c}\\rangle_{\\rm KM}=30.0\\pm 3.7 keV.",
+            "captionLatex": "High-energy cutoff distribution. Detections are shown in hatched purple, while lower limits are shown in pink. The dashed vertical line marks the restricted mean cutoff energy derived from the Kaplan–Meier estimator $\\langle E_{\\rm c}\\rangle_{\\rm KM}=30.0\\pm 3.7$ keV."
           },
           {
-            "url": "https://arxiv.org/html/2610.10522v5/bias_Ec.png",
-            "caption": "The \"spectral cutoff energy bias\" ( R ​ ( E c ) EB R(E_{\\rm c})_{\\rm EB} ) as a function of high-energy cutoff ( E c E_{\\rm c} ), for XMM-Newton , Chandra , and NewAthena /WFI. Count rates ratios in the 0.3–2 keV, 0.3–7 keV and 2–10 keV bands are shown in top panels, middle panels and bottom panels, respectively. Different curves correspond to increasing redshift from z = 5 z=5 (yellow) to z = 10 z=10 (dark purple). The intrinsic rest-frame 2–10 keV luminosity is held fixed.",
-            "captionLatex": "The \"spectral cutoff energy bias\" ( $R(E_{\\rm c})_{\\rm EB}$ ) as a function of high-energy cutoff ( $E_{\\rm c}$ ), for XMM-Newton , Chandra , and NewAthena /WFI. Count rates ratios in the 0.3–2 keV, 0.3–7 keV and 2–10 keV bands are shown in top panels, middle panels and bottom panels, respectively. Different curves correspond to increasing redshift from $z=5$ (yellow) to $z=10$ (dark purple). The intrinsic rest-frame 2–10 keV luminosity is held fixed."
+            "url": "https://arxiv.org/html/2610.10522v5/Ec_Lx.svg",
+            "caption": "L 2 − 10 ​ keV L_{2-10\\,\\rm keV} versus E c E_{\\rm c} . The upper x-axis shows the corresponding electron temperature, k ​ T e kT_{e} assuming a slab corona. Sources analysed in this work are the red stars. We report also a compilation of values from the literature: binned average of the values of the BASS survey from Ricci et al. 2018 (magenta triangles), z < 1 z<1 values collected by Lanzuisi et al. 2019 (turquoise squares), z < 1 z<1 values by Bertola et al. 2022 (turquoise circles), z < 1 z<1 high-luminous AGN ( Kammoun et al. 2017 ; Reeves et al. 2021 ; Marinucci et al. 2022 ; Kammoun et al. 2023 ; Lanzuisi et al. 2024 , turquoise pentagons) , 0.1 < z < 0.4 0.1<z<0.4 values from Peluso et al. 2026 (azure diamonds), 1 < z < 4 1<z<4 values collected by Bertola et al. 2022 (azure circles), 1 < z < 3 1<z<3 values from Borrelli et al. in prep. (azure squares), z < 1 z<1 highly accreting AGN from Tortosa et al. 2023 (pink crosses). Yellow star is the median values of the sources considered in this work and the yellow circle is the median values from 110 . Yellow regions are the forbidden regions (for a slab corona model) due to runaway electron-positron pair production ( Svensson 1984 , see) for log ⁡ ( M BH / M ⊙ ) = 8.5 \\log(M_{\\rm BH}/M_{\\odot})=8.5 and log ⁡ ( M BH / M ⊙ ) = 9.5 \\log(M_{\\rm BH}/M_{\\odot})=9.5 .",
+            "captionLatex": "$L_{2-10\\,\\rm keV}$ versus $E_{\\rm c}$ . The upper x-axis shows the corresponding electron temperature, $kT_{e}$ assuming a slab corona. Sources analysed in this work are the red stars. We report also a compilation of values from the literature: binned average of the values of the BASS survey from Ricci et al. 2018 (magenta triangles), $z Lanzuisi et al. 2019 (turquoise squares), $z Bertola et al. 2022 (turquoise circles), $z ( Kammoun et al. 2017 ; Reeves et al. 2021 ; Marinucci et al. 2022 ; Kammoun et al. 2023 ; Lanzuisi et al. 2024 , turquoise pentagons) , $0.1 Peluso et al. 2026 (azure diamonds), $1 Bertola et al. 2022 (azure circles), $1 Tortosa et al. 2023 (pink crosses). Yellow star is the median values of the sources considered in this work and the yellow circle is the median values from 110 . Yellow regions are the forbidden regions (for a slab corona model) due to runaway electron-positron pair production ( Svensson 1984 , see) for $\\log(M_{\\rm BH}/M_{\\odot})=8.5$ and $\\log(M_{\\rm BH}/M_{\\odot})=9.5$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.10522v5/aox_LUV.svg",
+            "caption": "Left panel: α OX \\alpha_{\\rm OX} as a function of L 2500 L_{\\rm 2500} . Black dashed line refers to the best-fit relation from Lusso & Risaliti 2016 , purple dotted-dashed line refers to the best-fit relation from Martocchia et al. 2017 ; Right Panel: Δ ⁡ ( α OX ) = α OX − α OX , RL16 \\Delta(\\alpha_{\\rm OX})=\\alpha_{\\rm OX}-\\alpha_{\\rm OX,RL16} as a function of L 2500 L_{\\rm 2500} ; blue shaded region includes the X-ray weak QSOs ( Luo et al. 2015 ) . In all the panels the sources analysed in this work are the red stars. We plot for comparison the following samples: X-ray selected type 1 AGN in XMM-COSMOS 0.04 < z < 4.5 0.04<z<4.5 from Lusso & Risaliti 2016 (gray points), WISSH QSOs at z ∼ 2 − 4 z\\sim 2-4 from Degli Agosti et al. 2025 (purple squares), local AGN/NLS1s from Liu et al. 2021 (blue diamonds), nearby 0.40 < z < 0.75 0.40<z<0.75 highly accreting AGN from Laurenti et al. 2022 (dark green triangles), SDSS DR7 QSOs at z ≃ 3.0 − 3.3 z\\simeq 3.0-3.3 from Trefoloni et al. 2023 (turquoise inverted triangles).",
+            "captionLatex": "Left panel: $\\alpha_{\\rm OX}$ as a function of $L_{\\rm 2500}$ . Black dashed line refers to the best-fit relation from Lusso & Risaliti 2016 , purple dotted-dashed line refers to the best-fit relation from Martocchia et al. 2017 ; Right Panel: $\\Delta(\\alpha_{\\rm OX})=\\alpha_{\\rm OX}-\\alpha_{\\rm OX,RL16}$ as a function of $L_{\\rm 2500}$ ; blue shaded region includes the X-ray weak QSOs ( Luo et al. 2015 ) . In all the panels the sources analysed in this work are the red stars. We plot for comparison the following samples: X-ray selected type 1 AGN in XMM-COSMOS $0.04 Lusso & Risaliti 2016 (gray points), WISSH QSOs at $z\\sim 2-4$ from Degli Agosti et al. 2025 (purple squares), local AGN/NLS1s from Liu et al. 2021 (blue diamonds), nearby $0.40 Laurenti et al. 2022 (dark green triangles), SDSS DR7 QSOs at $z\\simeq 3.0-3.3$ from Trefoloni et al. 2023 (turquoise inverted triangles)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.10522v5/kbol_Lbol.svg",
+            "caption": "κ bol x \\kappa^{x}_{\\rm bol} as a function of L bol L_{\\rm bol} . The solid black line indicates the relation from Duras et al. 2020 , with the shaded region showing its 1 ​ σ 1\\sigma uncertainty. The sources analysed in this work are the red stars. We plot for comparison the following samples: X-ray selected type 1 AGN in XMM-COSMOS 0.04 < z < 4.5 0.04<z<4.5 from Lusso et al. 2010 (green points), WISSH QSOs at z ∼ 2 − 4 z\\sim 2-4 from Degli Agosti et al. 2025 (purple squares), local AGN/NLS1s from Liu et al. 2021 (blue diamonds), nearby 0.40 < z < 0.75 0.40<z<0.75 highly accreting AGN from Laurenti et al. 2022 (dark green triangles), SDSS DR7 QSOs at z ≃ 3.0 − 3.3 z\\simeq 3.0-3.3 from Trefoloni et al. 2023 (turquoise inverted triangles), z ≳ 6 z\\gtrsim 6 QSOs from Vito et al. 2019 (yellow pentagons), local highly accreting AGN from Tortosa et al. 2023 (pink crosses).",
+            "captionLatex": "$\\kappa^{x}_{\\rm bol}$ as a function of $L_{\\rm bol}$ . The solid black line indicates the relation from Duras et al. 2020 , with the shaded region showing its $1\\sigma$ uncertainty. The sources analysed in this work are the red stars. We plot for comparison the following samples: X-ray selected type 1 AGN in XMM-COSMOS $0.04 Lusso et al. 2010 (green points), WISSH QSOs at $z\\sim 2-4$ from Degli Agosti et al. 2025 (purple squares), local AGN/NLS1s from Liu et al. 2021 (blue diamonds), nearby $0.40 Laurenti et al. 2022 (dark green triangles), SDSS DR7 QSOs at $z\\simeq 3.0-3.3$ from Trefoloni et al. 2023 (turquoise inverted triangles), $z\\gtrsim 6$ QSOs from Vito et al. 2019 (yellow pentagons), local highly accreting AGN from Tortosa et al. 2023 (pink crosses)."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.10522v5/L-M.png",
@@ -1133,7 +1539,51 @@
           "astro-ph.HE",
           "hep-th"
         ],
-        "catchupDate": "2026-11-23"
+        "catchupDate": "2026-11-23",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2606.19446v3/MassRadiusRelation.svg",
+            "caption": ": Mass-radius relations for neutron stars with several nuclear-physics tabulated EoS considered in this work, together with the rest-mass polytrope ( ρ \\rho -Poly), defined by ϵ = ( p / K P ) 1 / 2 + p \\epsilon=(p/K_{P})^{1/2}+p with K P = 100 ​ M ⊙ 2 K_{P}=100M_{\\odot}^{2} , as a reference.",
+            "captionLatex": ": Mass-radius relations for neutron stars with several nuclear-physics tabulated EoS considered in this work, together with the rest-mass polytrope ( $\\rho$ -Poly), defined by $\\epsilon=(p/K_{P})^{1/2}+p$ with $K_{P}=100M_{\\odot}^{2}$ , as a reference."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.19446v3/TLNs.svg",
+            "caption": ": Left: The static TLNs c E c_{E} (top panel) and the dynamical TLNs c E ˙ c_{\\dot{E}} (bottom panel) for the realistic EoS as functions of compactness. Here, μ \\mu is normalized by the Schwarzschild radius r s = 2 ​ G ​ M r_{s}=2GM . Right: The corresponding Λ 0 \\Lambda_{0} (top) and Λ 2 \\Lambda_{2} (bottom) as functions of compactness.",
+            "captionLatex": ": Left: The static TLNs $c_{E}$ (top panel) and the dynamical TLNs $c_{\\dot{E}}$ (bottom panel) for the realistic EoS as functions of compactness. Here, $\\mu$ is normalized by the Schwarzschild radius $r_{s}=2GM$ . Right: The corresponding $\\Lambda_{0}$ (top) and $\\Lambda_{2}$ (bottom) as functions of compactness."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.19446v3/Evol_tides.svg",
+            "caption": ": Estimated evolution of c E + ω 2 ​ R ⋆ 3 / ( G ​ M ) ​ c E ˙ c_{E}+\\omega^{2}R_{\\star}^{3}/(GM)c_{\\dot{E}} as a function of the orbital length scale r r . Here, c E c_{E} and c E ˙ c_{\\dot{E}} are computed for the AP4 EoS with G ​ M / R ⋆ ≃ 0.153 GM/R_{\\star}\\simeq 0.153 . We set ω = ( G ​ M / r 3 ) 1 / 2 \\omega=(GM/r^{3})^{1/2} and μ = 1 / r \\mu=1/r , so that the logarithmic scale dependence of c E ˙ c_{\\dot{E}} is evaluated at the orbital scale.",
+            "captionLatex": ": Estimated evolution of $c_{E}+\\omega^{2}R_{\\star}^{3}/(GM)c_{\\dot{E}}$ as a function of the orbital length scale $r$ . Here, $c_{E}$ and $c_{\\dot{E}}$ are computed for the AP4 EoS with $GM/R_{\\star}\\simeq 0.153$ . We set $\\omega=(GM/r^{3})^{1/2}$ and $\\mu=1/r$ , so that the logarithmic scale dependence of $c_{\\dot{E}}$ is evaluated at the orbital scale."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.19446v3/UniversalRelations.svg",
+            "caption": ": Top: approximate universal relations between Λ 0 \\Lambda_{0} and Λ 2 \\Lambda_{2} with various EoS, demonstrating approximate universality at fixed μ ​ r s \\mu r_{s} . The black and red solid lines denote the fitting formulas ( 60 ) and ( 61 ) with μ ​ r s = 0.01 \\mu r_{s}=0.01 and μ ​ r s = 1 \\mu r_{s}=1 , respectively. Bottom: relative difference between the empirical fit and each data of ( Λ 0 , Λ 2 ) (\\Lambda_{0},\\Lambda_{2}) for a given stellar model and given μ ​ r s \\mu r_{s} .",
+            "captionLatex": ": Top: approximate universal relations between $\\Lambda_{0}$ and $\\Lambda_{2}$ with various EoS, demonstrating approximate universality at fixed $\\mu r_{s}$ . The black and red solid lines denote the fitting formulas ( 60 ) and ( 61 ) with $\\mu r_{s}=0.01$ and $\\mu r_{s}=1$ , respectively. Bottom: relative difference between the empirical fit and each data of $(\\Lambda_{0},\\Lambda_{2})$ for a given stellar model and given $\\mu r_{s}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.19446v3/Accuracy_fmodeApprox_omega.svg",
+            "caption": ": The ratio ω ∗ / ω f \\omega_{*}/\\omega_{f} as a function of G ​ M / R ⋆ GM/R_{\\star} for the rest-mass polytrope ϵ = ( p / K P ) 1 / 2 + p \\epsilon=(p/K_{P})^{1/2}+p with K P = 100 ​ M ⊙ 2 K_{P}=100M_{\\odot}^{2} . Deviations from unity indicate the extent to which the dynamical tidal response is captured by the f f -mode contribution.",
+            "captionLatex": ": The ratio $\\omega_{*}/\\omega_{f}$ as a function of $GM/R_{\\star}$ for the rest-mass polytrope $\\epsilon=(p/K_{P})^{1/2}+p$ with $K_{P}=100M_{\\odot}^{2}$ . Deviations from unity indicate the extent to which the dynamical tidal response is captured by the $f$ -mode contribution."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.19446v3/tidalphase.svg",
+            "caption": ": Absolute contributions to the tidal phase as a function of the dimensionless binary frequency x x , for a representative neutron-star binary with equal masses m NS = 2.2 ​ M ⊙ m_{\\text{\\tiny NS}}=2.2M_{\\odot} and AP4 EoS. The four contributions correspond to the leading static (5PN) tidal term ∝ Λ 0 \\propto\\Lambda_{0} (solid line), the two finite dynamical (8PN) terms ∝ Λ ¯ 2 \\propto\\bar{\\Lambda}_{2} (dashed line) and ∝ β 2 \\propto\\beta_{2} (dot-dashed line), and the logarithmic running term ∝ β 2 ​ log ⁡ x \\propto\\beta_{2}\\log x (dotted line), as defined in Eqs. ( 70 ) and ( 71 ). The static Love number contribution dominates across the entire inspiral band, while the finite 8PN dynamical term exceeds the logarithmic one, the latter being suppressed by additional factors of compactness, C − 3 C^{-3} .",
+            "captionLatex": ": Absolute contributions to the tidal phase as a function of the dimensionless binary frequency $x$ , for a representative neutron-star binary with equal masses $m_{\\text{\\tiny NS}}=2.2M_{\\odot}$ and AP4 EoS. The four contributions correspond to the leading static (5PN) tidal term $\\propto\\Lambda_{0}$ (solid line), the two finite dynamical (8PN) terms $\\propto\\bar{\\Lambda}_{2}$ (dashed line) and $\\propto\\beta_{2}$ (dot-dashed line), and the logarithmic running term $\\propto\\beta_{2}\\log x$ (dotted line), as defined in Eqs. ( 70 ) and ( 71 ). The static Love number contribution dominates across the entire inspiral band, while the finite 8PN dynamical term exceeds the logarithmic one, the latter being suppressed by additional factors of compactness, $C^{-3}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.19446v3/Fisher-NS.svg",
+            "caption": ": Relative 1 ​ σ 1\\sigma uncertainty on the static Λ 5PN \\Lambda_{\\text{\\tiny 5PN}} (left panel) and dynamical Λ 8PN \\Lambda_{\\text{\\tiny 8PN}} (right panel) TLN parameters, for an equal-mass, nonspinning binary neutron star system with individual masses m NS m_{\\text{\\tiny NS}} , observed by LVK O4 (dashed) and ET (solid), assuming a luminosity distance of d L = 100 ​ Mpc d_{\\text{\\tiny L}}=100\\,{\\rm Mpc} . The colored lines correspond to different choices of realistic EoS. A measurement with 100 % 100\\% error corresponds to the horizontal dashed line.",
+            "captionLatex": ": Relative $1\\sigma$ uncertainty on the static $\\Lambda_{\\text{\\tiny 5PN}}$ (left panel) and dynamical $\\Lambda_{\\text{\\tiny 8PN}}$ (right panel) TLN parameters, for an equal-mass, nonspinning binary neutron star system with individual masses $m_{\\text{\\tiny NS}}$ , observed by LVK O4 (dashed) and ET (solid), assuming a luminosity distance of $d_{\\text{\\tiny L}}=100\\,{\\rm Mpc}$ . The colored lines correspond to different choices of realistic EoS. A measurement with $100\\%$ error corresponds to the horizontal dashed line."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.19446v3/Mismatch-dyn-NS.svg",
+            "caption": ": Mismatch ℳ \\mathcal{M} between a template that includes the dynamical tidal phase ( Λ 8PN ≠ 0 \\Lambda_{\\text{\\tiny 8PN}}\\neq 0 ) and one that neglects it ( Λ 8PN = 0 \\Lambda_{\\text{\\tiny 8PN}}=0 ), as a function of the individual neutron star mass m NS m_{\\text{\\tiny NS}} , for an equal-mass, nonspinning binary at d L = 100 ​ Mpc d_{\\text{\\tiny L}}=100\\,{\\rm Mpc} . Horizontal dashed lines indicate the systematic-bias threshold 1 / ( 2 ​ ρ 2 ) 1/(2\\rho^{2}) for LVK O4 and ET, respectively. Colored lines correspond to different EoS. Systems above the ET threshold are those for which omitting the dynamical tide induces a statistically significant bias in the inference of the static Love number.",
+            "captionLatex": ": Mismatch $\\mathcal{M}$ between a template that includes the dynamical tidal phase ( $\\Lambda_{\\text{\\tiny 8PN}}\\neq 0$ ) and one that neglects it ( $\\Lambda_{\\text{\\tiny 8PN}}=0$ ), as a function of the individual neutron star mass $m_{\\text{\\tiny NS}}$ , for an equal-mass, nonspinning binary at $d_{\\text{\\tiny L}}=100\\,{\\rm Mpc}$ . Horizontal dashed lines indicate the systematic-bias threshold $1/(2\\rho^{2})$ for LVK O4 and ET, respectively. Colored lines correspond to different EoS. Systems above the ET threshold are those for which omitting the dynamical tide induces a statistically significant bias in the inference of the static Love number."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2606.19446v3/MassRadiusRelation.svg",
+        "thumbnailAlt": ": Mass-radius relations for neutron stars with several nuclear-physics tabulated EoS considered in this work, together with the rest-mass polytrope ( ρ \\rho -Poly), defined by ϵ = ( p / K P ) 1 / 2 + p \\epsilon=(p/K_{P})^{1/2}+p with K P = 100 ​ M ⊙ 2 K_{P}=100M_{\\odot}^{2} , as a reference."
       },
       {
         "absId": "2607.28736",
@@ -1199,5 +1649,7 @@
         "catchupDate": "2026-11-23"
       }
     ]
-  }
+  },
+  "figuresGeneratedAt": "2026-12-22T23:33:09.007Z",
+  "figuresVersion": 2
 }

@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 33,
     "total": 33,
-    "found": 31
+    "found": 32
   },
   "counts": {
     "new": 14,
@@ -232,19 +232,19 @@
             "captionLatex": "The color residuals of $Y-J$ (top), and $J-H$ (bottom) and their NMAD (shades) as a function of true flux. The red colors correspond to the LSST Science Pipelines (LSP) CModel algorithm and the blue colors to the Metadetection pgauss algorithm. We also show the results from the GAaP photometry from the LSP in green. Note that although the pgauss photometry shows a clear flux bias as shown in Fig. 4 , it shows almost indistinguishable performance in color retrieval compared with that of LSP CModel. Also note that while the flux scatter in Fig. 4 reaches a systematic uncertainty floor at the brighter end, there is no apparent systematic floor for the colors plotted here. Lastly, the scatter in color residuals with the LSP GAaP photometry shows a similar level of performance to that of the LSP CModel, despite its smaller scatter in flux residuals (Fig. 4 , bottom)."
           },
           {
-            "url": "https://arxiv.org/html/2610.22547v1/correlation_matrices_Roman_lsp.png",
-            "caption": "The correlation matrices between the fractional flux residuals of different Roman (top) and Rubin (bottom) bands. The correlations from the measured objects (Sec. 3 ) are shown in the left panel, and those from the model-prediction (Sec. 4.1 ) are shown in the middle panel. Shown in the right panels are the differences between the model predictions and the measured values. Note that for the Roman case, the correlation coefficients from the model prediction closely follow those from the measured data (correlation coefficients of ∼ \\sim 0.7-0.8, agreeing within 0.01), while there is moderate underestimation of the correlation coefficients for the Rubin bands (predicted correlations of 0.2-0.4, compared with truth of 0.2-0.7; up to the difference of ∼ \\sim 0.3). However, the reasonably similar color distributions between the model predictions and the measured data (Fig. 10 ) suggest that the underestimation of the correlation coefficients is likely due to a small fraction of color outliers or slight data skewness that the model cannot properly capture by construction.",
-            "captionLatex": "The correlation matrices between the fractional flux residuals of different Roman (top) and Rubin (bottom) bands. The correlations from the measured objects (Sec. 3 ) are shown in the left panel, and those from the model-prediction (Sec. 4.1 ) are shown in the middle panel. Shown in the right panels are the differences between the model predictions and the measured values. Note that for the Roman case, the correlation coefficients from the model prediction closely follow those from the measured data (correlation coefficients of $\\sim$ 0.7-0.8, agreeing within 0.01), while there is moderate underestimation of the correlation coefficients for the Rubin bands (predicted correlations of 0.2-0.4, compared with truth of 0.2-0.7; up to the difference of $\\sim$ 0.3). However, the reasonably similar color distributions between the model predictions and the measured data (Fig. 10 ) suggest that the underestimation of the correlation coefficients is likely due to a small fraction of color outliers or slight data skewness that the model cannot properly capture by construction."
+            "url": "https://arxiv.org/html/2610.22547v1/lsp_metacoadd_H158_error_budget_pgauss_mosaic1.svg",
+            "caption": "The fractional flux error budget for total empirical scatter (blue, NMAD), for isolated galaxies (orange, NMAD), and for the statistical scatter (green, RMS). The solid lines correspond to the CModel photometry from the LSST Science Pipelines, and the dashed lines to the pgauss photometry from Metadetection . Note that 1) the statistical error (green) explains a significant fraction of the total error budget (blue) on the dimmer end, but is negligible on the brighter end, 2) blending does not account for a significant fraction of the total error budget (blue vs. orange), and 3) the two photometry methods, in spite of their wildly different flux measurement algorithms, asymptote to a similar level of systematic error ( ∼ \\sim 7-8%) floor on the brighter end.",
+            "captionLatex": "The fractional flux error budget for total empirical scatter (blue, NMAD), for isolated galaxies (orange, NMAD), and for the statistical scatter (green, RMS). The solid lines correspond to the CModel photometry from the LSST Science Pipelines, and the dashed lines to the pgauss photometry from Metadetection . Note that 1) the statistical error (green) explains a significant fraction of the total error budget (blue) on the dimmer end, but is negligible on the brighter end, 2) blending does not account for a significant fraction of the total error budget (blue vs. orange), and 3) the two photometry methods, in spite of their wildly different flux measurement algorithms, asymptote to a similar level of systematic error ( $\\sim$ 7-8%) floor on the brighter end."
           },
           {
-            "url": "https://arxiv.org/html/2610.22547v1/romanY_rubin_u_r_fractional_flux_error.png",
-            "caption": "The theoretical fractional flux errors for galaxies as calculated in Sec. 4.3 , as a function of true magnitude, for the Roman Y and Rubin u , r u,r bands (left: Y, middle: u u , right: r r ). The black curves represent the median flux uncertainty from the empirical error modeling (Sec. 4.1 ) with LSST-Y1 depth. The other Roman bands exhibit a similar trend as the Y band plotted here, and for the Rubin bands, we select bands with the two extreme results in terms of the agreement between the theoretical error and the empirical error (violet: theoretical LSST-Y1, green: theoretical LSST-Y10). Note that for the Y and u band, the empirical errors (black lines) asymptote to the theoretical errors (colored dots) on the fainter end, which confirms the validity of our theoretical error calculation (Sec. 4.3 ), while for r band, there remains a systematic error floor.",
-            "captionLatex": "The theoretical fractional flux errors for galaxies as calculated in Sec. 4.3 , as a function of true magnitude, for the Roman Y and Rubin $u,r$ bands (left: Y, middle: $u$ , right: $r$ ). The black curves represent the median flux uncertainty from the empirical error modeling (Sec. 4.1 ) with LSST-Y1 depth. The other Roman bands exhibit a similar trend as the Y band plotted here, and for the Rubin bands, we select bands with the two extreme results in terms of the agreement between the theoretical error and the empirical error (violet: theoretical LSST-Y1, green: theoretical LSST-Y10). Note that for the Y and u band, the empirical errors (black lines) asymptote to the theoretical errors (colored dots) on the fainter end, which confirms the validity of our theoretical error calculation (Sec. 4.3 ), while for r band, there remains a systematic error floor."
+            "url": "https://arxiv.org/html/2610.22547v1/lsp_metacoadd_Y106_J129_color_error_budget_pgauss_mosaic1.svg",
+            "caption": "Similar to Fig. 6 , but for Y − - J color. Note that 1) the statistical scatter asymptotes to nearly zero at the brighter end, as opposed to the flux error case, and 2) for the dimmest magnitude bin, the statistical uncertainty explains ∼ \\sim 75% of the total variance (compared with ∼ \\sim 51% for the flux error case).",
+            "captionLatex": "Similar to Fig. 6 , but for Y $-$ J color. Note that 1) the statistical scatter asymptotes to nearly zero at the brighter end, as opposed to the flux error case, and 2) for the dimmest magnitude bin, the statistical uncertainty explains $\\sim$ 75% of the total variance (compared with $\\sim$ 51% for the flux error case)."
           },
           {
-            "url": "https://arxiv.org/html/2610.22547v1/FZB_photoz_ztrue_dz_H158.png",
-            "caption": "top : true redshift vs. photometric redshift from the perfect Rubin + Roman photometry (using true magnitudes with magnitude errors of 10 − 8 10^{-8} for all galaxies and bands; left), LSST-Y10 + Roman HLWAS medium tier theoretical errors (middle), and LSST-Y1 + Roman HLWAS medium tier theoretical errors (right). The cyan lines correspond to our outlier threshold ( | Δ ​ z | > 0.15 |\\Delta z|>0.15 ). bottom : photo- z z error as a function of Roman H-band magnitude. The cyan lines denote the 68% confidence interval.",
-            "captionLatex": "top : true redshift vs. photometric redshift from the perfect Rubin + Roman photometry (using true magnitudes with magnitude errors of $10^{-8}$ for all galaxies and bands; left), LSST-Y10 + Roman HLWAS medium tier theoretical errors (middle), and LSST-Y1 + Roman HLWAS medium tier theoretical errors (right). The cyan lines correspond to our outlier threshold ( $|\\Delta z|>0.15$ ). bottom : photo- $z$ error as a function of Roman H-band magnitude. The cyan lines denote the 68% confidence interval."
+            "url": "https://arxiv.org/html/2610.22547v1/color_residual_histograms_npixmin4_4sigma_deblendTrue_bkgFalse_GaaP1p0_mosaic1_all4.svg",
+            "caption": "The histograms of color residuals with respect to the truth for two forced Rubin colors ( u − g u-g , r − i r-i ) and one Rubin–Roman color ( i − Y i-{\\rm Y} ) using GAaP photometry (blue, Sec. 3.1 ). The red histogram represents the color residual distribution for the forced Roman Y − J Y-J color (also GAaP), for comparison. For each color, we also report the median bias and the NMAD scatter. Note that we only show the two Rubin colors, since the residuals of the other three Rubin colors qualitatively follow the trend in r-i colors.",
+            "captionLatex": "The histograms of color residuals with respect to the truth for two forced Rubin colors ( $u-g$ , $r-i$ ) and one Rubin–Roman color ( $i-{\\rm Y}$ ) using GAaP photometry (blue, Sec. 3.1 ). The red histogram represents the color residual distribution for the forced Roman $Y-J$ color (also GAaP), for comparison. For each color, we also report the median bias and the NMAD scatter. Note that we only show the two Rubin colors, since the residuals of the other three Rubin colors qualitatively follow the trend in r-i colors."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.22547v1/roman_vs_rubin_cutout_i_fov100arcsec.png",
@@ -352,6 +352,14 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2610.22613v1/fig-pipe-loc.svg",
+            "caption": "The number of lines of code comprising the LSST Science Pipelines software as a function of year. Line counts include comments but not blank lines. Python interfaces are implemented using pybind11 and those are counted as C++ code. For the purposes of this count, Science Pipelines software is defined as the lsst_distrib metapackage and does not include code from third-party packages or code from the Solar System Pipeline."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22613v1/pipe_viz_comcam_subset.svg",
+            "caption": "Example pipeline visualization of two selected tasks from the LSSTComCam/DRP-v2.yaml pipeline. The diagram illustrates the flow of datasets between tasks, with dashed lines indicating prerequisite calibration inputs. This visualization helps validate task dependencies and the expected sequence of execution."
+          },
+          {
             "url": "https://arxiv.org/html/2610.22613v1/solarsystempipeline.png",
             "caption": "Detection, attribution, linking, submission and precovery of moving sources within the nightly data: The attribution is performed in real time by the AP pipelines querying the mpsky service with resulting information attached to the alerts and queued for submission to the MPC. The linking is performed in daytime using heliolinx , with resulting links queued for submission to the MPC. Fetching of data from the MPC is performed automatically using PostgreSQL replication, with new data triggering recomputation of physical properties and precovery runs in the Daily Data Products Pipeline. Any observations discovered by the precovery procedure are queued for submission to the MPC, using the submission manager tool. The ephemeris cache is precomputed at dusk using Sorcha and mpsky , to enable fast attribution at nighttime. All timings denote design goals."
           },
@@ -364,12 +372,20 @@
             "caption": "An LSSTComCam Data Preview 1 cutout from a deep coadd image [ 102 ] at tract 5063 patch 34, with sources injected from the DC2 catalog [ 83 ] . The top panel is the original image and the middle panel shows the image with the injected sources. The bottom panel shows the difference between the two images."
           },
           {
+            "url": "https://arxiv.org/html/2610.22613v1/simple_1D_blend.svg",
+            "caption": "A 1D slice of two blended Gaussian sources illustrating how symmetry can be utilized to model blended sources."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22613v1/complex_1D_blend.svg",
+            "caption": "A 1D slice through three aligned Gaussian sources, demonstrating a failure case of relying on symmetry for generating deblender templates. Notice that for sources 2 and 3 the templates are reasonable but due to the inability of source 1 to use symmetry to constrain flux in the blended region, the resulting models for all three sources are poor. This catastrophic “three in a row” problem was part of the motivation for creating Scarlet to incorporate spectral information and a more rigorous iterative deblending algorithm."
+          },
+          {
             "url": "https://arxiv.org/html/2610.22613v1/sample_blend.png",
             "caption": "Example multi-object blend. The top row shows the observed multiband image (panel a) followed by the scarlet lite models of the four brightest sources (panels b through e). The bottom row shows the residual image when the scarlet lite models are subtracted from the observation (panel f) followed by the flux-conserved models (panels g through j), created by using the scarlet lite models as templates to redistribute flux from the observation so that the total flux is conserved. The flux-conserved models, injected in a noise-replaced image, are what the Science Pipelines use for measurement."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.22613v1/solarsystempipeline.png",
-        "thumbnailAlt": "Detection, attribution, linking, submission and precovery of moving sources within the nightly data: The attribution is performed in real time by the AP pipelines querying the mpsky service with resulting information attached to the alerts and queued for submission to the MPC. The linking is perform",
+        "thumbnailUrl": "https://arxiv.org/html/2610.22613v1/fig-pipe-loc.svg",
+        "thumbnailAlt": "The number of lines of code comprising the LSST Science Pipelines software as a function of year. Line counts include comments but not blank lines. Python interfaces are implemented using pybind11 and those are counted as C++ code. For the purposes of this count, Science Pipelines software is define",
         "catchupDate": "2026-10-19"
       },
       {
@@ -389,7 +405,7 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.22662v1/NGC4552_ALMA_WSU_ALMA2040_uv_coverage_flux_reduced_5x_10x.png",
+            "url": "https://arxiv.org/html/2610.22662v1/sensitivity.svg",
             "caption": ": Sensitivity to the correlated (resolved) source flux density on long baselines (from the LMT or NOEMA) to ALMA with FPT, comparing WSU to ALMA2040. The available 32 GHz bandwidth is split between the 1.3 mm “science” and the 3 mm “FPT calibration” bands. ALMA2040 can phase up fully at all bands. In the WSU configuration, separate sub-arrays are formed from 37 antennas, with an optimum sensitivity for 16 antennas phased up at 3 mm and 21 at 1.3 mm in this case study. Baselines to a phased ALMA2040 reach sub-mJy baseline sensitivity at 230 GHz, a 4× gain over ALMA WSU, opening faint sources to horizon-scale imaging."
           },
           {
@@ -397,7 +413,7 @@
             "caption": ": Multi-frequency reconstructions of synthetic data sets with eht-imaging ( Chael et al. 2023 ) . The M87 image models are taken from Tsunetoe et al. (2025) . The reconstructions compare the impact of ALMA2040 compared to ALMA WSU joining future EHT observations. ALMA2040 provides an excellent super-resolution to connect also the very small-scale jet structures to the horizon-scale properties of the accretion and completely eliminates all imaging artifacts."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.22662v1/NGC4552_ALMA_WSU_ALMA2040_uv_coverage_flux_reduced_5x_10x.png",
+        "thumbnailUrl": "https://arxiv.org/html/2610.22662v1/sensitivity.svg",
         "thumbnailAlt": ": Sensitivity to the correlated (resolved) source flux density on long baselines (from the LMT or NOEMA) to ALMA with FPT, comparing WSU to ALMA2040. The available 32 GHz bandwidth is split between the 1.3 mm “science” and the 3 mm “FPT calibration” bands. ALMA2040 can phase up fully at all bands. I",
         "catchupDate": "2026-10-19"
       },
@@ -482,9 +498,34 @@
             "captionLatex": "Architecture of the proposed multi-modal transmission forecasting model. The spatial block fuses four modalities: (a) a camera encoder of 24 horizon-locked sky maps by residual ChebConv; (b) a satellite encoder of native GOES ABI patches by dilated 2-D convolution, run once per unique $10$ min ABI scan and gathered onto the 24 camera times; (c) a wind and metadata encoder, with multi-head attention over DMW point clouds and an MLP on hour and scan age; (d) geometry fusion (pierce join) that samples the rectangular satellite features onto spherical sightlines at cloud-height decks. The temporal block (e) mixes the 24-frame history with a forecast query by a masked dilated 1-D convolution and a lead-conditioned attention pool. History is encoded once. A shared decoder then emits a residual on last-frame optical depth at each requested lead (90 s, 5 min, 20 min, 30 min), using that lead’s embedding and wind-displaced GOES pierce. The output updates a persistence baseline via the Beer–Lambert law (Eq. 6 )."
           },
           {
+            "url": "https://arxiv.org/html/2610.22725v1/skill_incoming_win.svg",
+            "caption": "Per-window skill of the proposed model versus Eulerian persistence (a), the deployed frozen-flow cross-correlation tracker (c), and SimVP (e) on the same holdout as Tab. 3 (mean observed DREAM transmission T ∈ [ 0.1 , 0.9 ] T\\in[0.1,0.9] ). Left: median Δ ​ MAYE = \\Delta\\mathrm{MAYE}= baseline − - Proposed versus the change in cloudy fraction Δ ​ f cloud \\Delta f_{\\mathrm{cloud}} (positive is incoming cloud). Whiskers are the interquartile range of windows in the bin. Right: fraction of windows where Proposed has lower MAYE than that baseline, with 16–84% bootstrap intervals on that fraction. The eight bars are defined in the text; a window can fall in more than one. Brown is H = 20 H=20 min; navy is H = 30 H=30 min. The win-fraction axis is broken below ∼ \\sim 0.3.",
+            "captionLatex": "Per-window skill of the proposed model versus Eulerian persistence (a), the deployed frozen-flow cross-correlation tracker (c), and SimVP (e) on the same holdout as Tab. 3 (mean observed DREAM transmission $T\\in[0.1,0.9]$ ). Left: median $\\Delta\\mathrm{MAYE}=$ baseline $-$ Proposed versus the change in cloudy fraction $\\Delta f_{\\mathrm{cloud}}$ (positive is incoming cloud). Whiskers are the interquartile range of windows in the bin. Right: fraction of windows where Proposed has lower MAYE than that baseline, with 16–84% bootstrap intervals on that fraction. The eight bars are defined in the text; a window can fall in more than one. Brown is $H=20$ min; navy is $H=30$ min. The win-fraction axis is broken below $\\sim$ 0.3."
+          },
+          {
             "url": "https://arxiv.org/html/2610.22725v1/forecast_successes.png",
             "caption": "Example + 20 +20 min cloud masks ( T ≤ 0.63 T\\leq 0.63 ) on the same holdout as Tab. 3 . Horizon-locked disks, north up. Boxed columns are last seen (last DREAM frame at t 0 t_{0} ), Proposed, and camera truth. (a),(b) incoming cloud on two nights. (c) clearing.",
             "captionLatex": "Example $+20$ min cloud masks ( $T\\leq 0.63$ ) on the same holdout as Tab. 3 . Horizon-locked disks, north up. Boxed columns are last seen (last DREAM frame at $t_{0}$ ), Proposed, and camera truth. (a),(b) incoming cloud on two nights. (c) clearing."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22725v1/ablation_satellite.svg",
+            "caption": "Satellite ablation on the same holdout as Tab. 3 . (a) Median Δ ​ MAYE = \\Delta\\mathrm{MAYE}= No satellite − - Proposed versus the change in cloudy fraction Δ ​ f cloud \\Delta f_{\\mathrm{cloud}} (positive is incoming cloud). Whiskers are the interquartile range of windows in the bin. Red is H = 20 H=20 min; navy is H = 30 H=30 min. (b) False-clear rate η FC \\eta_{\\mathrm{FC}} at H = 20 H=20 min on all windows, incoming windows ( Δ ​ f cloud ≥ 0.08 \\Delta f_{\\mathrm{cloud}}\\geq 0.08 ), and clearing windows ( Δ ​ f cloud ≤ − 0.08 \\Delta f_{\\mathrm{cloud}}\\leq-0.08 ).",
+            "captionLatex": "Satellite ablation on the same holdout as Tab. 3 . (a) Median $\\Delta\\mathrm{MAYE}=$ No satellite $-$ Proposed versus the change in cloudy fraction $\\Delta f_{\\mathrm{cloud}}$ (positive is incoming cloud). Whiskers are the interquartile range of windows in the bin. Red is $H=20$ min; navy is $H=30$ min. (b) False-clear rate $\\eta_{\\mathrm{FC}}$ at $H=20$ min on all windows, incoming windows ( $\\Delta f_{\\mathrm{cloud}}\\geq 0.08$ ), and clearing windows ( $\\Delta f_{\\mathrm{cloud}}\\leq-0.08$ )."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22725v1/ablation_dream.svg",
+            "caption": "DREAM ablation versus lead time on the same holdout as Tab. 4 , four independently trained seeds. Faint traces are individual seeds; markers and bars are the mean ± \\pm one seed standard deviation. Lower is better. (a) MAYE. (b) Absolute limiting-depth error | Δ ​ m 5 ​ σ | |\\Delta m_{5\\sigma}| . Labels give the mean reduction relative to No DREAM and the number of seeds in which Proposed has lower error.",
+            "captionLatex": "DREAM ablation versus lead time on the same holdout as Tab. 4 , four independently trained seeds. Faint traces are individual seeds; markers and bars are the mean $\\pm$ one seed standard deviation. Lower is better. (a) MAYE. (b) Absolute limiting-depth error $|\\Delta m_{5\\sigma}|$ . Labels give the mean reduction relative to No DREAM and the number of seeds in which Proposed has lower error."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22725v1/fc_vs_cover.svg",
+            "caption": "Clear-call risk on the same holdout as Tab. 3 . The vertical axis is P ⁡ ( true ​ cloud ∣ pred ​ clear ) P(\\mathrm{true\\ cloud}\\mid\\mathrm{pred\\ clear}) : a tile called clear at forecast T > 0.63 T>0.63 that is cloudy in the observed DREAM map at T ≤ 0.63 T\\leq 0.63 . Top: that rate against the window-mean transmission. Middle: the rate against cloud fraction, with the dashed line y = f cloud y=f_{\\mathrm{cloud}} . Bottom: the gap under that line. The shaded band on Proposed is the standard deviation across the four training seeds. Lower is a safer clear call. Columns are the four horizons.",
+            "captionLatex": "Clear-call risk on the same holdout as Tab. 3 . The vertical axis is $P(\\mathrm{true\\ cloud}\\mid\\mathrm{pred\\ clear})$ : a tile called clear at forecast $T>0.63$ that is cloudy in the observed DREAM map at $T\\leq 0.63$ . Top: that rate against the window-mean transmission. Middle: the rate against cloud fraction, with the dashed line $y=f_{\\mathrm{cloud}}$ . Bottom: the gap under that line. The shaded band on Proposed is the standard deviation across the four training seeds. Lower is a safer clear call. Columns are the four horizons."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22725v1/fc_buildup_stories.svg",
+            "caption": "Build-up only, on the same holdout. The vertical axis is P ⁡ ( true ​ cloud ∣ pred ​ clear ) − f cloud P(\\mathrm{true\\ cloud}\\mid\\mathrm{pred\\ clear})-f_{\\mathrm{cloud}} , as in the bottom row of Fig. 7 . Solid lines: one wind shift of the last frame matches the future cloud better than leaving it in place. Dashed lines: it does not. The shaded band is the standard deviation across the four training seeds.",
+            "captionLatex": "Build-up only, on the same holdout. The vertical axis is $P(\\mathrm{true\\ cloud}\\mid\\mathrm{pred\\ clear})-f_{\\mathrm{cloud}}$ , as in the bottom row of Fig. 7 . Solid lines: one wind shift of the last frame matches the future cloud better than leaving it in place. Dashed lines: it does not. The shaded band is the standard deviation across the four training seeds."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.22725v1/window_inputs.png",
@@ -575,7 +616,29 @@
           "astro-ph.IM",
           "stat.AP"
         ],
-        "catchupDate": "2026-10-19"
+        "catchupDate": "2026-10-19",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.22896v1/fig1_venn.svg",
+            "caption": "A Venn diagram showing three sets that Alice is included within, and some sets she is not. Her evidence is relevant to the inference of the relative sizes of nested sets she is in."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22896v1/fig2_abundance.svg",
+            "caption": "The likelihood function for the probability of observers arising at a given site ( θ ​ ϕ ) (\\theta\\phi) from Alice’s data. The data suggests that θ ​ ϕ \\theta\\phi is greater than about 1 / N 1/N . Here, the number of sites is N = 10 6 N=10^{6} for illustration.",
+            "captionLatex": "The likelihood function for the probability of observers arising at a given site $(\\theta\\phi)$ from Alice’s data. The data suggests that $\\theta\\phi$ is greater than about $1/N$ . Here, the number of sites is $N=10^{6}$ for illustration."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22896v1/fig3_abiogenesis.svg",
+            "caption": "The three likelihood functions for the abiogenesis rate parameter λ \\lambda . None of the likelihoods are incorrect, but they refer to different subsets of the available information. The likelihood in this work is for the data of existence, the current time, and the abiogenesis time. The Brewer (2008) likelihood is for just the abiogenesis time, with existence and the current time factored into the prior. The Kipping (2020) -style likelihood (with the denominator involving T T rather than t now t_{\\rm now} ) is for the abiogenesis time and the current time, with existence factored into the prior. For illustration purposes N N is set to 10 6 10^{6} , even though the actual number of habitable planets in the universe is plausibly larger.",
+            "captionLatex": "The three likelihood functions for the abiogenesis rate parameter $\\lambda$ . None of the likelihoods are incorrect, but they refer to different subsets of the available information. The likelihood in this work is for the data of existence, the current time, and the abiogenesis time. The Brewer (2008) likelihood is for just the abiogenesis time, with existence and the current time factored into the prior. The Kipping (2020) -style likelihood (with the denominator involving $T$ rather than $t_{\\rm now}$ ) is for the abiogenesis time and the current time, with existence factored into the prior. For illustration purposes $N$ is set to $10^{6}$ , even though the actual number of habitable planets in the universe is plausibly larger."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22896v1/fig4_abiogenesis_model.svg",
+            "caption": "The setup for the abiogenesis model. Each habitable planet has an opportunity for abiogenesis (open circles) and subsequent observers (filled circles)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.22896v1/fig1_venn.svg",
+        "thumbnailAlt": "A Venn diagram showing three sets that Alice is included within, and some sets she is not. Her evidence is relevant to the inference of the relative sizes of nested sets she is in."
       },
       {
         "absId": "2610.23140",
@@ -754,14 +817,25 @@
             "captionLatex": ": Cumulative energy as a function of retained singular-value index for kernels spanning six orders of magnitude in $w$ . Low- $w$ kernels are effectively rank-1, while $w=10^{6}$ requires $\\sim 29$ singular values for full reconstruction; the inset separates the overlapping low- $w$ curves."
           },
           {
+            "url": "https://arxiv.org/html/2610.23671v1/accuracy_ssim_energykeep.svg",
+            "caption": "(a)"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23671v1/energykeep_timing.svg",
+            "caption": "(b)"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23671v1/accuracy_ssim_wprojplanes.svg",
+            "caption": "(c)"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23671v1/wprojplanes_timing.svg",
+            "caption": "(d)"
+          },
+          {
             "url": "https://arxiv.org/html/2610.23671v1/15by15grid_dirty_difference.png",
             "caption": ": Dirty images of Dataset 1 (225 unit-flux point sources on a 15 × 15 15\\times 15 grid over an 8 ∘ 8^{\\circ} FoV) from (a) BRISK with interpolation and (b) wsclean ’s wgridder , with (c) their difference in per cent of the dirty-image peak.",
             "captionLatex": ": Dirty images of Dataset 1 (225 unit-flux point sources on a $15\\times 15$ grid over an $8^{\\circ}$ FoV) from (a) BRISK with interpolation and (b) wsclean ’s wgridder , with (c) their difference in per cent of the dirty-image peak."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.23671v1/gleam_small_dirty_difference.png",
-            "caption": ": Dirty images of the small GLEAM dataset (Dataset 3, 2048 2 2048^{2} pixels, 1 ∘ 1^{\\circ} FoV centred on the EoR1 field) from (a) BRISK with interpolation and (b) wsclean ’s wgridder , with (c) their difference in per cent of the dirty-image peak.",
-            "captionLatex": ": Dirty images of the small GLEAM dataset (Dataset 3, $2048^{2}$ pixels, $1^{\\circ}$ FoV centred on the EoR1 field) from (a) BRISK with interpolation and (b) wsclean ’s wgridder , with (c) their difference in per cent of the dirty-image peak."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.23671v1/compression_vs_support.png",
@@ -798,9 +872,34 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2610.22418v1/example_trap_3.svg",
+            "caption": "Example of a characterized charge trap in quadrant 1 of our CCD. The top panel shows the intensity (in units of electron charge) as a function of t ph t_{\\mathrm{ph}} fitted according to Eq. 1 after removing the pedestal term. The bottom panel shows τ e \\tau_{\\mathrm{e}} as a function of temperature for the same trap with the fitted line from Eq. 3 . The points are colored by temperature.",
+            "captionLatex": "Example of a characterized charge trap in quadrant 1 of our CCD. The top panel shows the intensity (in units of electron charge) as a function of $t_{\\mathrm{ph}}$ fitted according to Eq. 1 after removing the pedestal term. The bottom panel shows $\\tau_{\\mathrm{e}}$ as a function of temperature for the same trap with the fitted line from Eq. 3 . The points are colored by temperature."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22418v1/trap_distribution.svg",
+            "caption": "Probability density of the distance between all characterized traps, combining all four quadrants. The red curve and shaded band show the mean and 90% confidence interval from 10 4 10^{4} toy Monte-Carlo simulations assuming a spatially uniform trap distribution. We see reasonable agreement between the simulation and the data.",
+            "captionLatex": "Probability density of the distance between all characterized traps, combining all four quadrants. The red curve and shaded band show the mean and 90% confidence interval from $10^{4}$ toy Monte-Carlo simulations assuming a spatially uniform trap distribution. We see reasonable agreement between the simulation and the data."
+          },
+          {
             "url": "https://arxiv.org/html/2610.22418v1/characterized_traps.png",
             "caption": "All 1787 characterized traps, colored by observational group: “Long-Lifetime” (red; mostly > 0.4 >0.4 eV) and “Short-Lifetime” (blue; mostly ∼ 0.2 \\sim 0.2 – 0.3 0.3 eV). Top : Emission time τ e \\tau_{\\mathrm{e}} as a function of temperature. The shaded gray region marks the extrapolated regime where no trap has a direct measurement at any temperature. The dashed vertical line marks the SENSEI@SNOLAB operating temperature of 135 K. Bottom : Fitted trap energy E trap E_{\\mathrm{trap}} versus capture cross-section σ \\sigma for the same traps.",
             "captionLatex": "All 1787 characterized traps, colored by observational group: “Long-Lifetime” (red; mostly $>0.4$ eV) and “Short-Lifetime” (blue; mostly $\\sim 0.2$ – $0.3$ eV). Top : Emission time $\\tau_{\\mathrm{e}}$ as a function of temperature. The shaded gray region marks the extrapolated regime where no trap has a direct measurement at any temperature. The dashed vertical line marks the SENSEI@SNOLAB operating temperature of 135 K. Bottom : Fitted trap energy $E_{\\mathrm{trap}}$ versus capture cross-section $\\sigma$ for the same traps."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22418v1/tau_at_135k_overlay.svg",
+            "caption": "Histogram of the predicted emission time τ e \\tau_{\\mathrm{e}} at 135 K for all 1787 well-characterized traps. Light blue bars indicate the portion of the total population for which τ e \\tau_{\\mathrm{e}} was directly measured; dark blue bars indicate traps extrapolated using Eq. 3 .",
+            "captionLatex": "Histogram of the predicted emission time $\\tau_{\\mathrm{e}}$ at 135 K for all 1787 well-characterized traps. Light blue bars indicate the portion of the total population for which $\\tau_{\\mathrm{e}}$ was directly measured; dark blue bars indicate traps extrapolated using Eq. 3 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22418v1/prob_of_measuring_sigma_physical_dt1.svg",
+            "caption": "The probability of characterization based on the injection curve procedure vs trap energy and cross-section is shown in blue. In red we plot the characterized trap population. Regions in white have less than a 10% probability of being measured by the protocol used in this work. This assumes a trap effectiveness D t D_{\\mathrm{t}} of 1.",
+            "captionLatex": "The probability of characterization based on the injection curve procedure vs trap energy and cross-section is shown in blue. In red we plot the characterized trap population. Regions in white have less than a 10% probability of being measured by the protocol used in this work. This assumes a trap effectiveness $D_{\\mathrm{t}}$ of 1."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22418v1/results_comparison.svg",
+            "caption": "Exposure-independent (left) and exposure-dependent (right) rates for no-trap (blue) and trap (red) images for MINOS and SNOLAB science data-taking conditions. These assume a 3 h clear, and binned images use the same 32 row binning used in [ 13 ] . For the characterized population, differences are less than 1 % 1\\% , and therefore do not impact the SER. Explanations for deviations from the injected value are described in the text.",
+            "captionLatex": "Exposure-independent (left) and exposure-dependent (right) rates for no-trap (blue) and trap (red) images for MINOS and SNOLAB science data-taking conditions. These assume a 3 h clear, and binned images use the same 32 row binning used in [ 13 ] . For the characterized population, differences are less than $1\\%$ , and therefore do not impact the SER. Explanations for deviations from the injected value are described in the text."
           },
           {
             "url": "https://arxiv.org/html/2610.22418v1/figures/ser_relevance_surface_2k.png",
@@ -808,8 +907,8 @@
             "captionLatex": "2000 traps concentrated within narrow regions of $(E,\\sigma)$ space are simulated to study the effect on the SER. In red we show the regions of parameter space where such points contribute an excess of at least 10% to the measured SER from SENSEI@SNOLAB. Regions in white either do not contribute or contribute $ Sec. IV . A large fraction of the dangerous region is probed by this measurement, but there remain regions of parameter space that could contribute significantly."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.22418v1/characterized_traps.png",
-        "thumbnailAlt": "All 1787 characterized traps, colored by observational group: “Long-Lifetime” (red; mostly > 0.4 >0.4 eV) and “Short-Lifetime” (blue; mostly ∼ 0.2 \\sim 0.2 – 0.3 0.3 eV). Top : Emission time τ e \\tau_{\\mathrm{e}} as a function of temperature. The shaded gray region marks the extrapolated regime wher",
+        "thumbnailUrl": "https://arxiv.org/html/2610.22418v1/example_trap_3.svg",
+        "thumbnailAlt": "Example of a characterized charge trap in quadrant 1 of our CCD. The top panel shows the intensity (in units of electron charge) as a function of t ph t_{\\mathrm{ph}} fitted according to Eq. 1 after removing the pedestal term. The bottom panel shows τ e \\tau_{\\mathrm{e}} as a function of temperature",
         "catchupDate": "2026-10-19"
       },
       {
@@ -837,6 +936,21 @@
           {
             "url": "https://arxiv.org/html/2610.22474v1/plot_type_by_category_four_column.png",
             "caption": "Accuracy of identifying plot type (left) and real vs generated sky (right) for the three low-cost models. Models are offered explicit choices for each."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22474v1/angular_height_logratio_by_category.svg",
+            "caption": "Error distribution of angular height for GMM- and real-sky images measured as log-ratio, ℛ \\mathcal{R} . Zero indicates agreement with ground truth, ± \\pm 1 indicates predictions too large or too small by a factor of ten.",
+            "captionLatex": "Error distribution of angular height for GMM- and real-sky images measured as log-ratio, $\\mathcal{R}$ . Zero indicates agreement with ground truth, $\\pm$ 1 indicates predictions too large or too small by a factor of ten."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22474v1/realsky_angular_width_logratio.svg",
+            "caption": "Log-ratio error, ℛ \\mathcal{R} , of Gemini ’s angular-width answers for real-sky figures ( archive-light , blue; n = 85 n=85 ) and for 103 human-verified published figures from the Astronomy Image Explorer (orange).",
+            "captionLatex": "Log-ratio error, $\\mathcal{R}$ , of Gemini ’s angular-width answers for real-sky figures ( archive-light , blue; $n=85$ ) and for 103 human-verified published figures from the Astronomy Image Explorer (orange)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22474v1/realsky_angular_height_logratio.svg",
+            "caption": "As Figure 4 , for angular height: log-ratio error, ℛ \\mathcal{R} , of Gemini ’s answers for our real-sky figures ( archive-light , blue; n = 85 n=85 ) and for the 104 human-verified published figures (orange).",
+            "captionLatex": "As Figure 4 , for angular height: log-ratio error, $\\mathcal{R}$ , of Gemini ’s answers for our real-sky figures ( archive-light , blue; $n=85$ ) and for the 104 human-verified published figures (orange)."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.22474v1/example_images.png",
@@ -935,22 +1049,31 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.22614v1/DiscTrappingPaperFig1_v6.png",
-            "caption": "(a) SEM image of SiO 2 disc with 10 10 μ \\mu m diameter and 400 400 nm thickness, (b) optical microscope photo of 4 discs in the tip of a micropipette with a 30 μ \\mu m opening, (c) depiction of a disc in a standing wave optical trap with motional coordinate system, (d) amplitude spectral density of disc in trap recorded with a fiber balanced photodetector positioned in the z direction. The dashed vertical lines correspond to predicted frequencies for the motional peaks corresponding to the transverse (x,y), librational ( θ x , θ y \\theta_{x},\\theta_{y} ), and axial (z) motions.",
-            "captionLatex": "(a) SEM image of SiO 2 disc with $10$ $\\mu$ m diameter and $400$ nm thickness, (b) optical microscope photo of 4 discs in the tip of a micropipette with a 30 $\\mu$ m opening, (c) depiction of a disc in a standing wave optical trap with motional coordinate system, (d) amplitude spectral density of disc in trap recorded with a fiber balanced photodetector positioned in the z direction. The dashed vertical lines correspond to predicted frequencies for the motional peaks corresponding to the transverse (x,y), librational ( $\\theta_{x},\\theta_{y}$ ), and axial (z) motions."
+            "url": "https://arxiv.org/html/2610.22614v2/DiscTrappingPaperFig1_v7.png",
+            "caption": "(a) SEM image of SiO 2 disc with 10 μ \\penalty\\ \\mu m diameter and 400 400 nm thickness. Viewing angle is 60 degrees from the surface normal, (b) optical microscope photo of 4 discs in the tip of a micropipette with a 30 μ \\mu m opening, (c) depiction of a disc in a standing wave optical trap with motional coordinate system, (d) amplitude spectral density of disc in trap recorded with a fiber balanced photodetector positioned in the z direction. The dashed vertical lines correspond to predicted frequencies for the motional peaks corresponding to the transverse (x,y), librational ( θ x , θ y \\theta_{x},\\theta_{y} ), and axial (z) motions.",
+            "captionLatex": "(a) SEM image of SiO 2 disc with 10 $\\penalty\\ \\mu$ m diameter and $400$ nm thickness. Viewing angle is 60 degrees from the surface normal, (b) optical microscope photo of 4 discs in the tip of a micropipette with a 30 $\\mu$ m opening, (c) depiction of a disc in a standing wave optical trap with motional coordinate system, (d) amplitude spectral density of disc in trap recorded with a fiber balanced photodetector positioned in the z direction. The dashed vertical lines correspond to predicted frequencies for the motional peaks corresponding to the transverse (x,y), librational ( $\\theta_{x},\\theta_{y}$ ), and axial (z) motions."
           },
           {
-            "url": "https://arxiv.org/html/2610.22614v1/DiscTrappingPaperFig2_v2.png",
-            "caption": "(upper) Diagram of the optical trapping apparatus consisting of a 1560 nm laser forming a dual-beam standing wave optical trap in a vacuum chamber. The motion of a disc is recorded by imaging the scattered trap light onto segmented quadrant photodiodes (QPD)s or by using a homodyne-like interference signal collected through the fiber onto a balanced detector [ 64 ] . A wave division multiplexer (WDM) allows the introduction of light at a separate wavelength which can be used for linear optical feedback cooling. (lower) Additonal SEM images of the discs. The batch used for the data shown in Fig. 3 had a diameter of 9 μ \\mu m ± 1 ​ μ \\pm\\penalty\\ 1\\penalty\\ \\mu m. In some cases (left and middle) visible particulates have adhered to the edges of the disc for this batch which can break the cylindrical symmetry of the levitated object and lead to some variation in the trapping spectra.",
-            "captionLatex": "(upper) Diagram of the optical trapping apparatus consisting of a 1560 nm laser forming a dual-beam standing wave optical trap in a vacuum chamber. The motion of a disc is recorded by imaging the scattered trap light onto segmented quadrant photodiodes (QPD)s or by using a homodyne-like interference signal collected through the fiber onto a balanced detector [ 64 ] . A wave division multiplexer (WDM) allows the introduction of light at a separate wavelength which can be used for linear optical feedback cooling. (lower) Additonal SEM images of the discs. The batch used for the data shown in Fig. 3 had a diameter of 9 $\\mu$ m $\\pm\\penalty\\ 1\\penalty\\ \\mu$ m. In some cases (left and middle) visible particulates have adhered to the edges of the disc for this batch which can break the cylindrical symmetry of the levitated object and lead to some variation in the trapping spectra."
+            "url": "https://arxiv.org/html/2610.22614v2/DiscTrappingPaperFig2_v3.png",
+            "caption": "Diagram of the optical trapping apparatus consisting of a 1560 nm laser forming a dual-beam standing wave optical trap in a vacuum chamber. The motion of a disc is recorded by imaging the scattered trap light onto segmented quadrant photodiodes (QPD)s or by using a homodyne-like interference signal collected through the fiber onto a balanced detector [ 64 ] . A wave division multiplexer (WDM) allows the introduction of light at a separate wavelength which can be used for linear optical feedback cooling."
           },
           {
-            "url": "https://arxiv.org/html/2610.22614v1/DiscTrappingPaperFig3_labels_v1.png",
-            "caption": "Motional spectra representing typical discs in the optical trap. The left plots are the same particle as Fig. 1 , trapped in the standing wave with 50 mW power per beam at 0.25 mbar. The right plots are an additional particle, trapped at 60 mW power per beam at 0.3 mbar. For each particle, spectra are shown for a fiber detector in the top plot and two channels of a QPD in the bottom plot."
+            "url": "https://arxiv.org/html/2610.22614v2/DiscTrappingPaperFig3_labels_v3.png",
+            "caption": "Motional spectra representing typical discs in the optical trap. The left plots are the same particle as Fig. 1 , trapped in the standing wave with 50 mW power per beam at 0.25 mbar. The right plots are an additional particle, trapped at 60 mW power per beam at 0.3 mbar. For each particle, spectra are shown for the fiber-based detector in the top plot and two channels of a QPD in the bottom plot. Prominent peaks are labeled indicating assignments of the trap normal modes as further explained in the text. We postulate that peaks labeled in gray are associated with librational modes of the disc in the presence of imperfections."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22614v2/DiscTrappingPaperFigNew_v1.png",
+            "caption": "Additonal SEM images of the discs. The batch used for the data shown in Fig. 3 had a diameter of (9 OPEN ± 1 ) ​ μ \\pm\\penalty\\ 1)\\penalty\\ \\mu m. In some cases (left and middle) visible particulates have adhered to the edges of the disc for this batch which can break the cylindrical symmetry of the levitated object and lead to some variation in the trapping spectra. Viewing angle is 50 degrees with respect to the surface normal for the middle image, and zero degrees for the other two.",
+            "captionLatex": "Additonal SEM images of the discs. The batch used for the data shown in Fig. 3 had a diameter of (9 $\\pm\\penalty\\ 1)\\penalty\\ \\mu$ m. In some cases (left and middle) visible particulates have adhered to the edges of the disc for this batch which can break the cylindrical symmetry of the levitated object and lead to some variation in the trapping spectra. Viewing angle is 50 degrees with respect to the surface normal for the middle image, and zero degrees for the other two."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22614v2/fig_axial_linewidth_and_frequenciesR4PT5.svg",
+            "caption": "(a) Linewidth of the axial mode of the disc in Fig. 1 as a function of Pressure. Each data point represents the mean of Γ / ( 2 ​ π ) \\Gamma/(2\\pi) obtained over five data-sets of 1-second each and the error bars show the standard error of the mean. The theoretical prediction is calculated according to Eq. 2 with gray band representing values of Γ / ( 2 ​ π ) \\Gamma/(2\\pi) for all possible accommodation factors α c ∈ \\alpha_{c}\\in [0,1]. (b) Frequency vs Pressure for peaks reported in Fig. 1 . The frequencies of the observed peaks are independent of pressure in the 0.46 − 1.6 0.46-1.6 mbar range supporting the claim that they are not associated with rotational motion.",
+            "captionLatex": "(a) Linewidth of the axial mode of the disc in Fig. 1 as a function of Pressure. Each data point represents the mean of $\\Gamma/(2\\pi)$ obtained over five data-sets of 1-second each and the error bars show the standard error of the mean. The theoretical prediction is calculated according to Eq. 2 with gray band representing values of $\\Gamma/(2\\pi)$ for all possible accommodation factors $\\alpha_{c}\\in$ [0,1]. (b) Frequency vs Pressure for peaks reported in Fig. 1 . The frequencies of the observed peaks are independent of pressure in the $0.46-1.6$ mbar range supporting the claim that they are not associated with rotational motion."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.22614v1/DiscTrappingPaperFig1_v6.png",
-        "thumbnailAlt": "(a) SEM image of SiO 2 disc with 10 10 μ \\mu m diameter and 400 400 nm thickness, (b) optical microscope photo of 4 discs in the tip of a micropipette with a 30 μ \\mu m opening, (c) depiction of a disc in a standing wave optical trap with motional coordinate system, (d) amplitude spectral density of",
+        "thumbnailUrl": "https://arxiv.org/html/2610.22614v2/DiscTrappingPaperFig1_v7.png",
+        "thumbnailAlt": "(a) SEM image of SiO 2 disc with 10 μ \\penalty\\ \\mu m diameter and 400 400 nm thickness. Viewing angle is 60 degrees from the surface normal, (b) optical microscope photo of 4 discs in the tip of a micropipette with a 30 μ \\mu m opening, (c) depiction of a disc in a standing wave optical trap with m",
         "catchupDate": "2026-10-19"
       },
       {
@@ -1107,9 +1230,18 @@
             "caption": ": Oscilloscope capture of the CCD output (dark blue, 100 mV per division) and two clock signals making the CDS integration for reset level (magenta) and signal level (cyan) over several pixel cycles. The pixel period, shown by broken square, is about 34.1 µs. The horizontal dashed lines mark the two plateaus that are sampled for correlated double sampling, and the dashed boxes mark individual pixel cycles. The cycle in the second box has a different signal plateau from its neighbors, as expected for a pixel that contains signal charge for an X-ray hit."
           },
           {
+            "url": "https://arxiv.org/html/2610.22785v1/fig4.svg",
+            "caption": ": Dark signal of device GEDI7_-1_0 as a function of exposure time at 94.69 ± 0.04 94.69\\pm 0.04 K. The red solid line shows the best-fit linear function. The lower panel shows the fit residuals normalized by the statistical uncertainties of the data errors. The fitted slope is 26.12 ± 0.08 26.12\\pm 0.08 e - pixel -1 s -1 .",
+            "captionLatex": ": Dark signal of device GEDI7_-1_0 as a function of exposure time at $94.69\\pm 0.04$ K. The red solid line shows the best-fit linear function. The lower panel shows the fit residuals normalized by the statistical uncertainties of the data errors. The fitted slope is $26.12\\pm 0.08$ e - pixel -1 s -1 ."
+          },
+          {
             "url": "https://arxiv.org/html/2610.22785v1/figures/fig5a.png",
             "caption": ": X-ray response of device GEDI7_-1_0. Top left: raw frame under 55 Fe irradiation at 94.7 K. Top right: Pulse-height spectrum of single-pixel events obtained under 55 Fe irradiation. The red solid line shows the best-fit model, the sum of two Gaussians, and the dashed lines show the individual Mn K α \\alpha and Mn K β \\beta components. The lower panel shows the fit residuals normalized by the data error. Bottom: ( left ) 133 Ba and ( right ) 241 Am pulse-height spectra. Each line feature is identified on the plot.",
             "captionLatex": ": X-ray response of device GEDI7_-1_0. Top left: raw frame under 55 Fe irradiation at 94.7 K. Top right: Pulse-height spectrum of single-pixel events obtained under 55 Fe irradiation. The red solid line shows the best-fit model, the sum of two Gaussians, and the dashed lines show the individual Mn K $\\alpha$ and Mn K $\\beta$ components. The lower panel shows the fit residuals normalized by the data error. Bottom: ( left ) 133 Ba and ( right ) 241 Am pulse-height spectra. Each line feature is identified on the plot."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22785v1/fig6.svg",
+            "caption": ": Peak channel as a function of photon energy. The red solid line shows the best-fit linear function. The lower panel shows the fit residuals normalized by the statistical uncertainties of the peak positions."
           },
           {
             "url": "https://arxiv.org/html/2610.22785v1/figures/fig7.png",
@@ -1287,6 +1419,31 @@
             "url": "https://arxiv.org/html/2610.23142v1/figure1.png",
             "caption": ": Spectral Fisher-information geometry for the representative T eff = 3800 ​ K T_{\\rm eff}=3800\\,{\\rm K} , log ⁡ g = 0.0 \\log g=0.0 , ξ = 3 ​ km ​ s − 1 \\xi=3\\,{\\rm km\\,s^{-1}} , and [ Z ] = 0.0 [Z]=0.0 model at R = 2000 R=2000 and S / N = 200 {\\rm S/N}=200 per pixel. Panel (a) shows the correlations derived from the inverse spectral Fisher matrix, panel (b) gives the eigenvalues relative to that of the strongest mode, and panel (c) shows the eigenvector components in the scaled coordinates defined in Appendix B.1 . All panels refer to the spectral matrix before addition of the gravity prior, and the eigenmodes are ordered from the strongest to the weakest.",
             "captionLatex": ": Spectral Fisher-information geometry for the representative $T_{\\rm eff}=3800\\,{\\rm K}$ , $\\log g=0.0$ , $\\xi=3\\,{\\rm km\\,s^{-1}}$ , and $[Z]=0.0$ model at $R=2000$ and ${\\rm S/N}=200$ per pixel. Panel (a) shows the correlations derived from the inverse spectral Fisher matrix, panel (b) gives the eigenvalues relative to that of the strongest mode, and panel (c) shows the eigenvector components in the scaled coordinates defined in Appendix B.1 . All panels refer to the spectral matrix before addition of the gravity prior, and the eigenmodes are ordered from the strongest to the weakest."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23142v1/figure2.svg",
+            "caption": ": Cumulative metallicity information across the extended J J -band interval. The curves show the median cumulative raw information (blue) and nuisance-orthogonal information (orange) for [ Z ] [Z] across the six atmospheric nodes, while the shaded regions span their full ranges. Each curve is normalised by its total over 1.155 1.155 – 1.340 ​ μ ​ m 1.340\\,\\mu{\\rm m} ; the dashed line marks 1.22 ​ μ ​ m 1.22\\,\\mu{\\rm m} , the grey region denotes the excluded Mg i interval, and the dotted lines indicate selected Mg i and Al i features and the blended region near 1.243 ​ μ ​ m 1.243\\,\\mu{\\rm m}",
+            "captionLatex": ": Cumulative metallicity information across the extended $J$ -band interval. The curves show the median cumulative raw information (blue) and nuisance-orthogonal information (orange) for $[Z]$ across the six atmospheric nodes, while the shaded regions span their full ranges. Each curve is normalised by its total over $1.155$ – $1.340\\,\\mu{\\rm m}$ ; the dashed line marks $1.22\\,\\mu{\\rm m}$ , the grey region denotes the excluded Mg i interval, and the dotted lines indicate selected Mg i and Al i features and the blended region near $1.243\\,\\mu{\\rm m}$"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23142v1/figure3.svg",
+            "caption": ": Metallicity recovery from ten paired noise realisations using the standard, Gazak-like, and exact-Gazak continuum treatments at T eff = 3800 T_{\\rm eff}=3800 K, log ⁡ g = 0.0 \\log g=0.0 , ξ = 3 \\xi=3 km s -1 , and S / N = 200 \\mathrm{S/N}=200 per pixel. Panels (a) and (b) show [ Z ] in = 0.0 [Z]_{\\rm in}=0.0 and − 0.5 -0.5 , respectively, and the horizontal line marks exact recovery.",
+            "captionLatex": ": Metallicity recovery from ten paired noise realisations using the standard, Gazak-like, and exact-Gazak continuum treatments at $T_{\\rm eff}=3800$ K, $\\log g=0.0$ , $\\xi=3$ km s -1 , and $\\mathrm{S/N}=200$ per pixel. Panels (a) and (b) show $[Z]_{\\rm in}=0.0$ and $-0.5$ , respectively, and the horizontal line marks exact recovery."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23142v1/figure4.svg",
+            "caption": ": Metallicity recovery in the CNO cross-grid experiment. The columns show mocks generated with the solar, mild, and heavy mixtures, and the rows show [ Z ] in = 0.0 [Z]_{\\rm in}=0.0 and − 0.5 -0.5 ; black circles, blue squares, and orange triangles denote fits with the solar, mild, and heavy grids, respectively. Filled symbols mark matched mixtures, open symbols mark mismatches, and the grey bar in panel (c) gives the median 68% posterior interval for the 54 fits.",
+            "captionLatex": ": Metallicity recovery in the CNO cross-grid experiment. The columns show mocks generated with the solar, mild, and heavy mixtures, and the rows show $[Z]_{\\rm in}=0.0$ and $-0.5$ ; black circles, blue squares, and orange triangles denote fits with the solar, mild, and heavy grids, respectively. Filled symbols mark matched mixtures, open symbols mark mismatches, and the grey bar in panel (c) gives the median 68% posterior interval for the 54 fits."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23142v1/figure5.svg",
+            "caption": ": Raw and nuisance-orthogonal information densities for the representative T eff = 3800 ​ K T_{\\rm eff}=3800\\,{\\rm K} , log ⁡ g = 0.0 \\log g=0.0 , ξ = 3 ​ km ​ s − 1 \\xi=3\\,{\\rm km\\,s^{-1}} , and [ Z ] = 0.0 [Z]=0.0 node. Each panel gives the information per three pixels as a percentage of the corresponding total raw information; the annotation reports the independent-information fraction η α \\eta_{\\alpha} .",
+            "captionLatex": ": Raw and nuisance-orthogonal information densities for the representative $T_{\\rm eff}=3800\\,{\\rm K}$ , $\\log g=0.0$ , $\\xi=3\\,{\\rm km\\,s^{-1}}$ , and $[Z]=0.0$ node. Each panel gives the information per three pixels as a percentage of the corresponding total raw information; the annotation reports the independent-information fraction $\\eta_{\\alpha}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23142v1/figure_6.svg",
+            "caption": ": Global comparison between the observed spectra and the preferred model spectra for the Per OB1 sample. Black and colour lines show the observations and models, respectively, in the Y Y , J J , and K K bands. Only the retained pixels in the extended J J -band interval contributed to the inference; the Y Y - and K K -band models are posterior predictions. The spectra are shifted vertically and ordered by identifier, with both observations of BD+59 372 shown separately.",
+            "captionLatex": ": Global comparison between the observed spectra and the preferred model spectra for the Per OB1 sample. Black and colour lines show the observations and models, respectively, in the $Y$ , $J$ , and $K$ bands. Only the retained pixels in the extended $J$ -band interval contributed to the inference; the $Y$ - and $K$ -band models are posterior predictions. The spectra are shifted vertically and ordered by identifier, with both observations of BD+59 372 shown separately."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.23142v1/figure1.png",
@@ -1375,14 +1532,38 @@
             "captionLatex": ": Architecture of the PIAA-ZWFS and our optimisation framework. We simulate starlight from a point or resolved source through a telescope pupil. This then passes through a set of PIAA lenses for lossless apodisation, is focused on a phase mask and then re-imaged in the pupil plane through an inverse PIAA lens. The final image is formed by downsampling the intensity distribution. As the simulation is differentiable, we are able to compute the derivative of the output intensity with respect to the phase coefficient (“WFS $\\partial I/\\partial a_{k}$ ”). All pairs of the basis set are then used to calculate the Fisher information matrix of the system. The optimiser measures the average variance of a maximum-likelihood estimator (given by the trace of the inverse of the Fisher information matrix divided by the number of modes) and is able to access derivatives of this metric with respect to optical prescriptions in the PIAA lenses ( $\\bm{\\alpha}_{\\mathrm{qbfs}}$ ) and phase mask ( $\\bm{\\alpha}_{\\mathrm{mask}}$ ), converging on an optical design that best constrains the phase estimates."
           },
           {
+            "url": "https://arxiv.org/html/2606.28136v2/max_diff_freqs.svg",
+            "caption": ": Verification that PIAA-ZWFS can reach the sensitivity limit for high spatial frequencies. The information gained, normalised to that of an ideal wavefront sensor as a function of the spatial frequency of the applied mode. Solid lines show the quadrature averaged information gain to a single sine (dashed) or cosine (dotted) Fourier mode. A classical ZWFS is shown in red as a baseline. Our sensors are either optimised for a single high frequency (blue), to maximise the Fisher information of multiple frequencies (green) or to minimise the covariance to multiple frequencies (orange, 7 frequencies equally spaced between 0.01 and 8 cycles per pupil). Legend text shows the average variance of an estimator of each mode over the full basis set. For comparison with other work, the right axis marks the sensitivity ( = FI =\\sqrt{\\text{FI}} per radian at the centre wavelength).",
+            "captionLatex": ": Verification that PIAA-ZWFS can reach the sensitivity limit for high spatial frequencies. The information gained, normalised to that of an ideal wavefront sensor as a function of the spatial frequency of the applied mode. Solid lines show the quadrature averaged information gain to a single sine (dashed) or cosine (dotted) Fourier mode. A classical ZWFS is shown in red as a baseline. Our sensors are either optimised for a single high frequency (blue), to maximise the Fisher information of multiple frequencies (green) or to minimise the covariance to multiple frequencies (orange, 7 frequencies equally spaced between 0.01 and 8 cycles per pupil). Legend text shows the average variance of an estimator of each mode over the full basis set. For comparison with other work, the right axis marks the sensitivity ( $=\\sqrt{\\text{FI}}$ per radian at the centre wavelength)."
+          },
+          {
             "url": "https://arxiv.org/html/2606.28136v2/different_apertures.png",
             "caption": ": PIAA-ZWFS designs and behaviour for different apertures. The apodisation profile after the first lens pair (1 st row, showing | E | |E| ) concentrates the light in the centre of the pupil. The reference intensity (2 nd row, now at the sampling of the detector) scatters some light outside the pupil. The intensity change for an applied Fourier mode (3 rd and 4 th rows) shows a strong response, however if the inverse PIAA is omitted (3 rd row) the pattern is distorted and sensitivity is lost due to the higher sampling required.",
             "captionLatex": ": PIAA-ZWFS designs and behaviour for different apertures. The apodisation profile after the first lens pair (1 st row, showing $|E|$ ) concentrates the light in the centre of the pupil. The reference intensity (2 nd row, now at the sampling of the detector) scatters some light outside the pupil. The intensity change for an applied Fourier mode (3 rd and 4 th rows) shows a strong response, however if the inverse PIAA is omitted (3 rd row) the pattern is distorted and sensitivity is lost due to the higher sampling required."
           },
           {
+            "url": "https://arxiv.org/html/2606.28136v2/mag_change.svg",
+            "caption": ": PIAA-ZWFS performance on the ELT (240 pixels across the pupil diameter). Top: Loss (average variance of the maximum-likelihood estimate) normalised to photon count as a function of stellar magnitude. Different lines correspond to designs optimised for different read noise and/or stellar magnitude. The ideal WFS has the same read noise as the other sensors with solid lines ( 0.5 ​ e − 0.5e^{-} ). Bottom: reference intensities for the bright (left) and faint (middle) design, along with the difference of the two (right). The faint design has put the flux into fewer pixels, particularly outside of the pupil, minimising the effect of read noise.",
+            "captionLatex": ": PIAA-ZWFS performance on the ELT (240 pixels across the pupil diameter). Top: Loss (average variance of the maximum-likelihood estimate) normalised to photon count as a function of stellar magnitude. Different lines correspond to designs optimised for different read noise and/or stellar magnitude. The ideal WFS has the same read noise as the other sensors with solid lines ( $0.5e^{-}$ ). Bottom: reference intensities for the bright (left) and faint (middle) design, along with the difference of the two (right). The faint design has put the flux into fewer pixels, particularly outside of the pupil, minimising the effect of read noise."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.28136v2/bandwidth_dep.svg",
+            "caption": ": Wavefront sensor performance for different bandwidth on the Magellan aperture. Top : The average variance of the prediction as a function of changing bandwidth. A Zernike WFS with dot size 2 λ / D \\lambda/D (2.0 ZWFS, blue dashed) shows a large (23% at 0.3 bandwidth compared to monochromatic) degradation of performance with increasing bandwidth. We illustrate versions of our designs optimised for 20% (orange) and 1% (green) bandwidth. Designs optimised for larger bandwidths degrade less when compared to the 2.0 ZWFS. Designs without a PIAA (dashed) degrade faster and perform worse. The PIAA-ZWFS designed for broadband operation only performs 12% worse when compared to the monochromatic case. An ideal, achromatic wavefront sensor (black) performs well at all bandwidths. Bottom : The phase masks from the optimised designs. The addition of the PIAA results in a phase mask with less structure beyond 1 λ / D \\lambda/D , explaining the better robustness of chromatic effects. Optimising for a larger bandwidth increases the size of the dot slightly and makes it more uniform, except at the very centre.",
+            "captionLatex": ": Wavefront sensor performance for different bandwidth on the Magellan aperture. Top : The average variance of the prediction as a function of changing bandwidth. A Zernike WFS with dot size 2 $\\lambda/D$ (2.0 ZWFS, blue dashed) shows a large (23% at 0.3 bandwidth compared to monochromatic) degradation of performance with increasing bandwidth. We illustrate versions of our designs optimised for 20% (orange) and 1% (green) bandwidth. Designs optimised for larger bandwidths degrade less when compared to the 2.0 ZWFS. Designs without a PIAA (dashed) degrade faster and perform worse. The PIAA-ZWFS designed for broadband operation only performs 12% worse when compared to the monochromatic case. An ideal, achromatic wavefront sensor (black) performs well at all bandwidths. Bottom : The phase masks from the optimised designs. The addition of the PIAA results in a phase mask with less structure beyond 1 $\\lambda/D$ , explaining the better robustness of chromatic effects. Optimising for a larger bandwidth increases the size of the dot slightly and makes it more uniform, except at the very centre."
+          },
+          {
             "url": "https://arxiv.org/html/2606.28136v2/stellar_size_dep.png",
             "caption": ": Resolved objects on the ELT, Z band. Top: WFS performance as a function of stellar size. Performance declines with coherence, notably for the ideal WFS (black, dashed) which meets the quantum information (QI) bound (black dot) for point sources. Our optimised designs for resolved objects (orange and red) outperform the “ideal” system for D ⋆ = 0.8 ​ λ / D D_{\\star}=0.8\\lambda/D . Middle: Fisher Information (relative to the point source limit) vs. spatial frequency for each WFS at a different stellar size; solid lines illustrate the quadrature average of sine/cosine terms. Only the resolved-source-optimised PIAA-ZWFS resists sensitivity loss as stellar size increases. Bottom: Fisher information matrices for the 2 ZWFS (blue), point-optimised PIAA-ZWFS (green) and the resolved-source-optimised (1.5 λ / D \\lambda/D ) PIAA-ZWFS (red), with a common colour scale. The upper half has values inflated by a factor 5 to show detail. Insets state the average Fisher information (FI) and mean variance (Cov) per photon. While the 2 ZWFS has larger values on the diagonal than the point-optimised PIAA-ZWFS, the cross correlation terms (non-zero off diagonal) result in the same variance value. The resolved-source-optimised design has both high information and low cross terms.",
             "captionLatex": ": Resolved objects on the ELT, Z band. Top: WFS performance as a function of stellar size. Performance declines with coherence, notably for the ideal WFS (black, dashed) which meets the quantum information (QI) bound (black dot) for point sources. Our optimised designs for resolved objects (orange and red) outperform the “ideal” system for $D_{\\star}=0.8\\lambda/D$ . Middle: Fisher Information (relative to the point source limit) vs. spatial frequency for each WFS at a different stellar size; solid lines illustrate the quadrature average of sine/cosine terms. Only the resolved-source-optimised PIAA-ZWFS resists sensitivity loss as stellar size increases. Bottom: Fisher information matrices for the 2 ZWFS (blue), point-optimised PIAA-ZWFS (green) and the resolved-source-optimised (1.5 $\\lambda/D$ ) PIAA-ZWFS (red), with a common colour scale. The upper half has values inflated by a factor 5 to show detail. Insets state the average Fisher information (FI) and mean variance (Cov) per photon. While the 2 ZWFS has larger values on the diagonal than the point-optimised PIAA-ZWFS, the cross correlation terms (non-zero off diagonal) result in the same variance value. The resolved-source-optimised design has both high information and low cross terms."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.28136v2/recon_errors_binned_-1.67.svg",
+            "caption": ": Wavefront estimate errors under varying input aberration size for different wavefront sensors and reconstructors for a Zernike aberration basis drawn from a power law with exponent − 5 / 3 -5/3 . Results are binned by input OPD , with the line showing the median and the shaded area showing the 16-84 percentiles of each bin. The black dashed line indicates no reconstruction ( y = x y=x ). The PIAA-ZWFS outperforms the classical ZWFS ( 1.06 ​ λ / D 1.06\\lambda/D dot diameter) and the 2.0 2.0 variant. It is comparable with the ideal point source wavefront sensor. The performance of all linear reconstructors degrades equally fast with nonlinear behaviours. A nonlinear reconstructor performs well for all sensors and extends the range by over an order of magnitude.",
+            "captionLatex": ": Wavefront estimate errors under varying input aberration size for different wavefront sensors and reconstructors for a Zernike aberration basis drawn from a power law with exponent $-5/3$ . Results are binned by input OPD , with the line showing the median and the shaded area showing the 16-84 percentiles of each bin. The black dashed line indicates no reconstruction ( $y=x$ ). The PIAA-ZWFS outperforms the classical ZWFS ( $1.06\\lambda/D$ dot diameter) and the $2.0$ variant. It is comparable with the ideal point source wavefront sensor. The performance of all linear reconstructors degrades equally fast with nonlinear behaviours. A nonlinear reconstructor performs well for all sensors and extends the range by over an order of magnitude."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.28136v2/different_apertures_radial_profiles.svg",
+            "caption": ": Radial profiles from the original aperture (before) and the apodised intensity profile (after, as shown in Figure 3 )."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2606.28136v2/overview_fig.png",
@@ -1599,30 +1780,32 @@
             "captionLatex": "Schematic representation of the four processes by which light reaching a particle deposited on a surface with an angle $\\theta_{i}$ can be scattered at an angle $\\theta_{s}$ : (a) direct scattering; (b) scattering towards the surface and hence reflection; (c) reflection by the surface and then scattering; (d) reflection by the surface, scattering by the particle and reflection by the surface. Incident light is shown as thick red arrow, at an incident angle $\\theta_{i}$ defined counterclockwise with respect to the surface normal. Scattered light is shown as purple arrows, eventually emerging at an angle $\\theta_{s}$ defined clockwise with respect to the surface’s normal. The scattering angle relevant for the particle interaction assumes two separate values $\\theta_{E}$ and $\\theta_{O}$ in the case of even (cases (a) and (d)) or odd (cases (b) and (c)) number of surface reflections, respectively."
           },
           {
+            "url": "https://arxiv.org/html/2510.26919v2/logBRDF_0.3_pol1_polar_with-R-theta-dep.svg",
+            "caption": "(a) x = 0.3 x=0.3 , z = 1 z=1 .",
+            "captionLatex": "(a) $x=0.3$ , $z=1$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2510.26919v2/logBRDF_0.3_pol2_polar_with-R-theta-dep.svg",
+            "caption": "(b) x = 0.3 x=0.3 , z = 2 z=2 .",
+            "captionLatex": "(b) $x=0.3$ , $z=2$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2510.26919v2/logBRDF_300_pol1_polar_with-R-theta-dep.svg",
+            "caption": "(c) x = 300 x=300 , z = 1 z=1 .",
+            "captionLatex": "(c) $x=300$ , $z=1$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2510.26919v2/logBRDF_300_pol2_polar_with-R-theta-dep.svg",
+            "caption": "(d) x = 300 x=300 , z = 2 z=2 .",
+            "captionLatex": "(d) $x=300$ , $z=2$ ."
+          },
+          {
             "url": "https://arxiv.org/html/2510.26919v2/BRDF_all_with-R-theta-dep_O_1.png",
-            "caption": "Figure 3 from the paper"
+            "caption": "Figure 7 from the paper"
           },
           {
             "url": "https://arxiv.org/html/2510.26919v2/BRDF_all_with-R-theta-dep_E_1.png",
-            "caption": "Figure 4 from the paper"
-          },
-          {
-            "url": "https://arxiv.org/html/2510.26919v2/BRDF_all_with-R-theta-dep_O_2.png",
-            "caption": "Figure 5 from the paper"
-          },
-          {
-            "url": "https://arxiv.org/html/2510.26919v2/BRDF_all_with-R-theta-dep_E_2.png",
-            "caption": "Figure 6 from the paper"
-          },
-          {
-            "url": "https://arxiv.org/html/2510.26919v2/heatmap_BRDF_with-R-theta-dep_R_1_all-m_x_3_fixedAxis.png",
-            "caption": "Heatmaps of B ​ R ​ D ​ F d ​ u ​ s ​ t ( k , z ) BRDF_{dust}^{(k,z)} at θ s = − θ i = − θ B \\theta_{s}=-\\theta_{i}=-\\theta_{B} against Re ⁡ ( m ) \\mathrm{Re}(m) in the horizontal axis and Im ⁡ ( m ) \\mathrm{Im}(m) in the vertical axis, for ( k , z ) (k,z) indicated in the plot titles. All plots assume R = 1 R=1 and a distribution of particles with x = 3 x=3 and density f ⁡ ( x ) = 10 6 f(x)=10^{6} particles/m 2 . Plots in the same row share the same color scale, displayed on the right.",
-            "captionLatex": "Heatmaps of $BRDF_{dust}^{(k,z)}$ at $\\theta_{s}=-\\theta_{i}=-\\theta_{B}$ against $\\mathrm{Re}(m)$ in the horizontal axis and $\\mathrm{Im}(m)$ in the vertical axis, for $(k,z)$ indicated in the plot titles. All plots assume $R=1$ and a distribution of particles with $x=3$ and density $f(x)=10^{6}$ particles/m 2 . Plots in the same row share the same color scale, displayed on the right."
-          },
-          {
-            "url": "https://arxiv.org/html/2510.26919v2/heatmap_BRDF_with-R-theta-dep_R_1_all-m_x_300_fixedAxis.png",
-            "caption": "Same as Figure 5 but for x = 300 x=300 .",
-            "captionLatex": "Same as Figure 5 but for $x=300$ ."
+            "caption": "Figure 8 from the paper"
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2510.26919v2/figures/ET_beampipe_scheme_C.png",
@@ -1676,14 +1859,19 @@
             "caption": "Same as Fig. 3 , but for dynesty sampler."
           },
           {
+            "url": "https://arxiv.org/html/2604.20914v2/time_changeA.svg",
+            "caption": "Runtime comparison for varying prior ranges of the amplitude parameters, with A max A_{\\max} shown in units of 10 − 20 10^{-20} . For each A max A_{\\max} , three independent runs are performed for both the full-parameter sampling and FIREFLY. The speed-up factor is calculated as the ratio of the runtime averaged over the three runs.",
+            "captionLatex": "Runtime comparison for varying prior ranges of the amplitude parameters, with $A_{\\max}$ shown in units of $10^{-20}$ . For each $A_{\\max}$ , three independent runs are performed for both the full-parameter sampling and FIREFLY. The speed-up factor is calculated as the ratio of the runtime averaged over the three runs."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.20914v2/time_changemodes.svg",
+            "caption": "Runtime comparison for varying mode configurations. The dominant ( 2 , 2 , 0 ) (2,2,0) and ( 2 , 2 , 1 ) (2,2,1) modes are kept fixed, while the other two modes are replaced by different combinations of subdominant modes.",
+            "captionLatex": "Runtime comparison for varying mode configurations. The dominant $(2,2,0)$ and $(2,2,1)$ modes are kept fixed, while the other two modes are replaced by different combinations of subdominant modes."
+          },
+          {
             "url": "https://arxiv.org/html/2604.20914v2/corner_8modes_firefly_runs012_FM.png",
             "caption": "Posteriors for the eight-mode analysis with additional modes ( 2 , 1 , 0 ) (2,1,0) and ( 2 , 1 , 1 ) (2,1,1) , obtained with three independent runs of FIREFLY (plotted in different line styles). The blue lines represent the posterior obtained with the Fisher-matrix approximation.",
             "captionLatex": "Posteriors for the eight-mode analysis with additional modes $(2,1,0)$ and $(2,1,1)$ , obtained with three independent runs of FIREFLY (plotted in different line styles). The blue lines represent the posterior obtained with the Fisher-matrix approximation."
-          },
-          {
-            "url": "https://arxiv.org/html/2604.20914v2/noise_realizations_Mf_chif.png",
-            "caption": "Marginalized posteriors of the final mass M f M_{f} and spin χ f \\chi_{f} for 300 different noise realizations, obtained with FIREFLY in the eight-mode analysis. The orange lines represent the injected values.",
-            "captionLatex": "Marginalized posteriors of the final mass $M_{f}$ and spin $\\chi_{f}$ for 300 different noise realizations, obtained with FIREFLY in the eight-mode analysis. The orange lines represent the injected values."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2604.20914v2/figure1.png",
@@ -1734,5 +1922,7 @@
         "catchupDate": "2026-10-19"
       }
     ]
-  }
+  },
+  "figuresGeneratedAt": "2026-12-22T23:43:20.078Z",
+  "figuresVersion": 2
 }

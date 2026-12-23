@@ -4,12 +4,13 @@
   "source": "arxiv-catchup",
   "category": "astro-ph.IM",
   "date": "2026-11-16",
-  "generatedAt": "2026-11-16T07:51:21.873Z",
+  "generatedAt": "2026-12-23T00:09:55.554Z",
   "figuresStatus": "complete",
+  "figuresVersion": 2,
   "figureCounts": {
     "processed": 19,
     "total": 19,
-    "found": 18
+    "found": 19
   },
   "counts": {
     "new": 10,
@@ -176,6 +177,15 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2611.17385v1/scheme_hicobian.svg",
+            "caption": ": Spectral cosmic-web classification as a compact representation of nonlinear, nonlocal tracer bias. The evolving WebON matter-density field δ ⁡ ( 𝒙 , z ) \\delta(\\boldsymbol{x},z) feeds two parallel spectral branches: the inverse-Laplacian tidal level ( i = − 2 i=-2 , blue) and the density-curvature level ( i = 0 i=0 , orange). The corresponding traceless tensors yield the quadratic and cubic bias invariants s 2 , s 3 s^{2},s^{3} and μ 2 , μ 3 \\mu^{2},\\mu^{3} , respectively. Eigenvalue-threshold classification independently identifies knots (K), filaments (F), sheets (S) and voids (V) at each level. The unfilled 4 × 4 4\\times 4 grid represents the 16 joint environments E = ( E − 2 , E 0 ) E=(E_{-2},E_{0}) , with examples E K ​ K E_{KK} , E F ​ F E_{FF} , E S ​ S E_{SS} and E V ​ V E_{VV} ; all other class pairs are included. Within each environment, HICOBIAN models the conditional mean tracer count ⟨ N h ∣ δ , E ⟩ = F E ( δ ; 𝜽 E ) \\langle N_{h}\\mid\\delta,E\\rangle=F_{E}(\\delta;\\boldsymbol{\\theta}_{E}) . The distinct plotted curves are illustrative, not fitted responses. Stochastic sampling converts the conditional means into discrete tracer counts N h ​ ( 𝒙 ) N_{h}(\\boldsymbol{x}) . Levels i = 2 , 4 i=2,4 extend the hierarchy towards finer higher-derivative morphology.",
+            "captionLatex": ": Spectral cosmic-web classification as a compact representation of nonlinear, nonlocal tracer bias. The evolving WebON matter-density field $\\delta(\\boldsymbol{x},z)$ feeds two parallel spectral branches: the inverse-Laplacian tidal level ( $i=-2$ , blue) and the density-curvature level ( $i=0$ , orange). The corresponding traceless tensors yield the quadratic and cubic bias invariants $s^{2},s^{3}$ and $\\mu^{2},\\mu^{3}$ , respectively. Eigenvalue-threshold classification independently identifies knots (K), filaments (F), sheets (S) and voids (V) at each level. The unfilled $4\\times 4$ grid represents the 16 joint environments $E=(E_{-2},E_{0})$ , with examples $E_{KK}$ , $E_{FF}$ , $E_{SS}$ and $E_{VV}$ ; all other class pairs are included. Within each environment, HICOBIAN models the conditional mean tracer count $\\langle N_{h}\\mid\\delta,E\\rangle=F_{E}(\\delta;\\boldsymbol{\\theta}_{E})$ . The distinct plotted curves are illustrative, not fitted responses. Stochastic sampling converts the conditional means into discrete tracer counts $N_{h}(\\boldsymbol{x})$ . Levels $i=2,4$ extend the hierarchy towards finer higher-derivative morphology."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.17385v1/holi_workflow.svg",
+            "caption": ": Methodological structure of the HOLI mock framework. Solid arrows indicate the production workflow. WebON constructs the evolving, coarse-grained matter lightcone and its coherent velocity field. The spectral cosmic-web hierarchy supplies environmental information to HICOBIAN , which generates tracer number counts through an effective field-level bias model and stochastic sampling. Subgrid prescriptions assign tracer positions and velocities, including central and satellite populations where required. Survey selection then maps the intrinsic catalogue to an observed mock catalogue. Dashed arrows indicate validation of the matter backbone and calibration of the bias and subgrid components against high-fidelity references. The framework separates resolved matter evolution from the effective treatment of unresolved tracer physics and the application of observational selection."
+          },
+          {
             "url": "https://arxiv.org/html/2611.17385v1/webon_big.png",
             "caption": ": Slices through periodic volumes containing full-sky WebON lightcones with the observer at the centre, illustrating the construction described in Sec. 2 . Top: ALPT lightcone in a volume V = ( 10 ​ h − 1 ​ Gpc ) 3 V=(10\\,h^{-1}\\,\\mathrm{Gpc})^{3} , with cell size 5.56 ​ h − 1 ​ Mpc 5.56\\,h^{-1}~{\\rm Mpc} , as used for DESI mock generation. Bottom: eALPT lightcone in a volume V = ( 2.2 ​ h − 1 ​ Gpc ) 3 V=(2.2\\,h^{-1}\\,{\\rm Gpc})^{3} , with cell size ∼ 1.85 ​ h − 1 ​ Mpc \\sim 1.85\\,h^{-1}\\,{\\rm Mpc} . .",
             "captionLatex": ": Slices through periodic volumes containing full-sky WebON lightcones with the observer at the centre, illustrating the construction described in Sec. 2 . Top: ALPT lightcone in a volume $V=(10\\,h^{-1}\\,\\mathrm{Gpc})^{3}$ , with cell size $5.56\\,h^{-1}~{\\rm Mpc}$ , as used for DESI mock generation. Bottom: eALPT lightcone in a volume $V=(2.2\\,h^{-1}\\,{\\rm Gpc})^{3}$ , with cell size $\\sim 1.85\\,h^{-1}\\,{\\rm Mpc}$ . ."
@@ -189,10 +199,25 @@
             "url": "https://arxiv.org/html/2611.17385v1/twebdelta_big.png",
             "caption": ": Slices through the field underlying the density-curvature web ( i = 0 i=0 level of the spectral hierarchy), computed on the same two lightcone boxes and displayed in the same order as Fig. 3 . At this level the scalar kernel is − k 0 -k^{0} , so the curvature information enters through the Hessian of the resulting field. Compared with the potential-like field in Fig. 4 , this level retains more local density structure and supplies complementary information for environment-conditioned bias modelling.",
             "captionLatex": ": Slices through the field underlying the density-curvature web ( $i=0$ level of the spectral hierarchy), computed on the same two lightcone boxes and displayed in the same order as Fig. 3 . At this level the scalar kernel is $-k^{0}$ , so the curvature information enters through the Hessian of the resulting field. Compared with the potential-like field in Fig. 4 , this level retains more local density structure and supplies complementary information for environment-conditioned bias modelling."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.17385v1/angular_power_spectrum_multipanel_renorm.svg",
+            "caption": ": Internal angular-clustering consistency test for WebON . The plotted ratios compare the angular power spectra C ℓ C_{\\ell} of continuously evolving WebON lightcone shells with those of corresponding shells extracted from fixed-redshift WebON-JAX boxes. Both use the same ALPT gravity approximation, observer position, and radial selection. The shell centres are z = 0.1 , 0.5 , 1.0 , 1.5 , 2.0 , 2.5 , 3.0 , z=0.1,\\,0.5,\\,1.0,\\,1.5,\\,2.0,\\,2.5,\\,3.0, and 3.5 3.5 . In the upper panel, coloured solid (or coloured dashed/dash-dotted) curves denote the evolving lightcone spectra at the labelled redshifts, while black dotted curves denote their respective fixed-redshift references. The lower panel shows the corresponding ratio C ℓ , lc / C ℓ , ref C_{\\ell,\\mathrm{lc}}/C_{\\ell,\\mathrm{ref}} ; the dark- and light-grey bands mark ± 0.5 % \\pm 0.5\\% and ± 1 % \\pm 1\\% about unity, respectively. The plotted ratios show percent-level consistency, with a few multipoles approaching or marginally exceeding the ± 1 % \\pm 1\\% band. This establishes internal lightcone consistency; external matter and tracer accuracy benchmarks are given in Kitaura & Sinigaglia 2026 ( 46 ) and Coloma-Nadal et al. 2024 ( 43 ) , respectively.",
+            "captionLatex": ": Internal angular-clustering consistency test for WebON . The plotted ratios compare the angular power spectra $C_{\\ell}$ of continuously evolving WebON lightcone shells with those of corresponding shells extracted from fixed-redshift WebON-JAX boxes. Both use the same ALPT gravity approximation, observer position, and radial selection. The shell centres are $z=0.1,\\,0.5,\\,1.0,\\,1.5,\\,2.0,\\,2.5,\\,3.0,$ and $3.5$ . In the upper panel, coloured solid (or coloured dashed/dash-dotted) curves denote the evolving lightcone spectra at the labelled redshifts, while black dotted curves denote their respective fixed-redshift references. The lower panel shows the corresponding ratio $C_{\\ell,\\mathrm{lc}}/C_{\\ell,\\mathrm{ref}}$ ; the dark- and light-grey bands mark $\\pm 0.5\\%$ and $\\pm 1\\%$ about unity, respectively. The plotted ratios show percent-level consistency, with a few multipoles approaching or marginally exceeding the $\\pm 1\\%$ band. This establishes internal lightcone consistency; external matter and tracer accuracy benchmarks are given in Kitaura & Sinigaglia 2026 ( 46 ) and Coloma-Nadal et al. 2024 ( 43 ) , respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.17385v1/power_spectrum_ratio.svg",
+            "caption": ": Power-spectrum response to the Hahn–Paranjape relativistic position correction implemented in WebON . We show the ratio P DM ​ ( k ) / P DM GR ​ ( k ) P_{\\rm DM}(k)/P_{\\rm DM}^{\\rm GR}(k) for dark-matter fields evolved with the standard Newtonian displacement and with the additional GR screening displacement described in Sec. 2.3.1 . The correction is negligible on quasi-linear and nonlinear scales, where the ratio approaches unity, but becomes visible on the largest modes because the displacement correction is infrared-enhanced. The curves show z = 0 , 1 , 4 , 9 , 19 , 49 z=0,1,4,9,19,49 , and 99 99 . The increasingly pronounced departure below unity at high redshift corresponds to enhanced power in the corrected density field, consistent with the linear prediction [ 1 + ℓ − 2 ​ ( z ) / k 2 ] − 2 [1+\\ell^{-2}(z)/k^{2}]^{-2} derived in Sec. 4.3 . The approach to unity towards higher k k illustrates the decreasing importance of the correction on subhorizon scales. This is a test of the position transformation, rather than a screened-force evolution or a complete relativistic lightcone calculation.",
+            "captionLatex": ": Power-spectrum response to the Hahn–Paranjape relativistic position correction implemented in WebON . We show the ratio $P_{\\rm DM}(k)/P_{\\rm DM}^{\\rm GR}(k)$ for dark-matter fields evolved with the standard Newtonian displacement and with the additional GR screening displacement described in Sec. 2.3.1 . The correction is negligible on quasi-linear and nonlinear scales, where the ratio approaches unity, but becomes visible on the largest modes because the displacement correction is infrared-enhanced. The curves show $z=0,1,4,9,19,49$ , and $99$ . The increasingly pronounced departure below unity at high redshift corresponds to enhanced power in the corrected density field, consistent with the linear prediction $[1+\\ell^{-2}(z)/k^{2}]^{-2}$ derived in Sec. 4.3 . The approach to unity towards higher $k$ illustrates the decreasing importance of the correction on subhorizon scales. This is a test of the position transformation, rather than a screened-force evolution or a complete relativistic lightcone calculation."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.17385v1/dalal_probe_alpt.svg",
+            "caption": ": Recovery of the large-scale bias signature of local primordial non-Gaussianity using ALPT dark-matter fields. The test adopts a power-law tracer-bias prescription, ρ tr ∝ ( 1 + δ m ) α \\rho_{\\rm tr}\\propto(1+\\delta_{\\rm m})^{\\alpha} , with α = 2 \\alpha=2 , at z = 1.1 z=1.1 , using ten realisations in a periodic box of side length L = 2000 ​ h − 1 ​ Mpc L=2000\\,h^{-1}\\,{\\rm Mpc} on a 256 3 256^{3} mesh. Top: Scale-dependent bias difference, Δ ​ b ​ ( k ) = b ⁡ ( k , f NL ) − b ⁡ ( k , 0 ) \\Delta b(k)=b(k;f_{\\rm NL})-b(k;0) , for f NL = − 100 , − 50 , 50 f_{\\rm NL}=-100,-50,50 , and 100 100 . The measurements recover the characteristic Dalal et al. ( 51 ) Δ ​ b ​ ( k ) ∝ f NL ​ k − 2 \\Delta b(k)\\propto f_{\\rm NL}k^{-2} behaviour towards small wavenumbers, with positive and negative f NL f_{\\rm NL} producing an enhancement and suppression, respectively. Dashed curves show the corresponding A / k 2 A/k^{2} fits. Bottom: Fitted amplitude A A as a function of f NL f_{\\rm NL} , showing an approximately linear response. This fixed-redshift test isolates the leading PNG bias signature; its extension to evolving lightcones is discussed in Sec. 2.3.2 .",
+            "captionLatex": ": Recovery of the large-scale bias signature of local primordial non-Gaussianity using ALPT dark-matter fields. The test adopts a power-law tracer-bias prescription, $\\rho_{\\rm tr}\\propto(1+\\delta_{\\rm m})^{\\alpha}$ , with $\\alpha=2$ , at $z=1.1$ , using ten realisations in a periodic box of side length $L=2000\\,h^{-1}\\,{\\rm Mpc}$ on a $256^{3}$ mesh. Top: Scale-dependent bias difference, $\\Delta b(k)=b(k;f_{\\rm NL})-b(k;0)$ , for $f_{\\rm NL}=-100,-50,50$ , and $100$ . The measurements recover the characteristic Dalal et al. ( 51 ) $\\Delta b(k)\\propto f_{\\rm NL}k^{-2}$ behaviour towards small wavenumbers, with positive and negative $f_{\\rm NL}$ producing an enhancement and suppression, respectively. Dashed curves show the corresponding $A/k^{2}$ fits. Bottom: Fitted amplitude $A$ as a function of $f_{\\rm NL}$ , showing an approximately linear response. This fixed-redshift test isolates the leading PNG bias signature; its extension to evolving lightcones is discussed in Sec. 2.3.2 ."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.17385v1/webon_big.png",
-        "thumbnailAlt": ": Slices through periodic volumes containing full-sky WebON lightcones with the observer at the centre, illustrating the construction described in Sec. 2 . Top: ALPT lightcone in a volume V = ( 10 ​ h − 1 ​ Gpc ) 3 V=(10\\,h^{-1}\\,\\mathrm{Gpc})^{3} , with cell size 5.56 ​ h − 1 ​ Mpc 5.56\\,h^{-1}~{\\r",
+        "thumbnailUrl": "https://arxiv.org/html/2611.17385v1/scheme_hicobian.svg",
+        "thumbnailAlt": ": Spectral cosmic-web classification as a compact representation of nonlinear, nonlocal tracer bias. The evolving WebON matter-density field δ ⁡ ( 𝒙 , z ) \\delta(\\boldsymbol{x},z) feeds two parallel spectral branches: the inverse-Laplacian tidal level ( i = − 2 i=-2 , blue) and the density-curvatur",
         "catchupDate": "2026-11-16"
       },
       {
@@ -202,7 +227,7 @@
         "published": "2026-11-16T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2611.17832",
-        "htmlUrl": "https://arxiv.org/html/2611.17832v1",
+        "htmlUrl": "https://arxiv.org/html/2611.17832v3",
         "authors": [
           "Euclid Collaboration",
           "M. Kümmel",
@@ -310,44 +335,43 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2611.17832v1/figs/vis_exptime_TILE101837492.png",
+            "url": "https://arxiv.org/html/2611.17832v3/MER_DR1_Workflow_OU_converted.svg",
+            "caption": "Simplified workflow of the OU-MER pipeline. The pipeline is fed with a list of input products coming from OU-VIS (VIS band I E I_{\\scriptscriptstyle\\rm E} ), OU-NIR (NISP-P bands Y E Y_{\\scriptscriptstyle\\rm E} , J E J_{\\scriptscriptstyle\\rm E} , and H E H_{\\scriptscriptstyle\\rm E} ), and OU-EXT (external bands). The pipeline performs a mosaicing of input images and generates the source list from a combination of detection and optimal deblending procedures. The pipeline computes photometry and morphology measurements and collects all this information in a set of output catalogues. Those catalogues, together with the reference images, represent the output of the MER-PF pipeline and constitute one of the main inputs to OU-PHZ (photo- z z measurements), OU-SHE (shear measurements) and OU-SIR (spectroscopic z z measurements).",
+            "captionLatex": "Simplified workflow of the OU-MER pipeline. The pipeline is fed with a list of input products coming from OU-VIS (VIS band $I_{\\scriptscriptstyle\\rm E}$ ), OU-NIR (NISP-P bands $Y_{\\scriptscriptstyle\\rm E}$ , $J_{\\scriptscriptstyle\\rm E}$ , and $H_{\\scriptscriptstyle\\rm E}$ ), and OU-EXT (external bands). The pipeline performs a mosaicing of input images and generates the source list from a combination of detection and optimal deblending procedures. The pipeline computes photometry and morphology measurements and collects all this information in a set of output catalogues. Those catalogues, together with the reference images, represent the output of the MER-PF pipeline and constitute one of the main inputs to OU-PHZ (photo- $z$ measurements), OU-SHE (shear measurements) and OU-SIR (spectroscopic $z$ measurements)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.17832v3/tiling_DeepWide_red1_blue.svg",
+            "caption": "The pattern of the Wide (green) and Deep (blue) tiling at the EDF-F. Euclid DR1 contains both Deep and Wide tiling data of this area."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.17832v3/figs/vis_exptime_TILE101837492.png",
             "caption": "The VIS exposure time map for the EDF-N tile 101837492 computed from the layer file."
           },
           {
-            "url": "https://arxiv.org/html/2611.17832v1/astro_validation_EDFN_P064.png",
+            "url": "https://arxiv.org/html/2611.17832v3/MER_A_vs_FILLING_FACTOR_preDR1.svg",
+            "caption": "Distribution of the tile median asymmetry A A as a function of the tile filling factor in data covering EDF-S. Blue crosses represent the distribution in the Q1 release, while the red crosses show the distribution of the same data as processed for DR1, after the switch from global to local noise evaluation.",
+            "captionLatex": "Distribution of the tile median asymmetry $A$ as a function of the tile filling factor in data covering EDF-S. Blue crosses represent the distribution in the Q1 release, while the red crosses show the distribution of the same data as processed for DR1, after the switch from global to local noise evaluation."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.17832v3/astro_validation_EDFN_P064.png",
             "caption": "The astrometric offsets for all tiles in the EDF-N wide-like processing of patch 64"
           },
           {
-            "url": "https://arxiv.org/html/2611.17832v1/detection_validation_EDFN_P044.png",
+            "url": "https://arxiv.org/html/2611.17832v3/detection_validation_EDFN_P044.png",
             "caption": "The number of VIS and NIR detected objects for all tiles in the wide-like processing of the EDF-N patch 44."
           },
           {
-            "url": "https://arxiv.org/html/2611.17832v1/patch_64_POINT_LIKE_PROB_GAIA_FILLING_darkdiag.png",
+            "url": "https://arxiv.org/html/2611.17832v3/patch_64_POINT_LIKE_PROB_GAIA_FILLING_darkdiag.png",
             "caption": "The number of objects with a high point-like probability compared to the number of detections with a good match in the Gaia DR3 catalogue for each tile of EDF-N patch 64."
           },
           {
-            "url": "https://arxiv.org/html/2611.17832v1/VIS_PSF_vs_GAIA_corr_colorbar.png",
+            "url": "https://arxiv.org/html/2611.17832v3/VIS_PSF_vs_GAIA_corr_colorbar.png",
             "caption": "Median FWHM of the VIS propagated PSF compared to the median PSF of Gaia stars measured on the VIS MER mosaics for each tile of EDF-N patch 64. Dashed line represents the one-to-one relation and dotted lines ± 5 % \\pm 5\\% difference.",
             "captionLatex": "Median FWHM of the VIS propagated PSF compared to the median PSF of Gaia stars measured on the VIS MER mosaics for each tile of EDF-N patch 64. Dashed line represents the one-to-one relation and dotted lines $\\pm 5\\%$ difference."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.17832v1/depth_validation_EDFN_P064_2.png",
-            "caption": "The 5 ​ σ 5\\,\\sigma depth in the Euclid filters for all tiles in the EDF-N patch 64.",
-            "captionLatex": "The $5\\,\\sigma$ depth in the Euclid filters for all tiles in the EDF-N patch 64."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.17832v1/color_color_VISII.png",
-            "caption": "The difference between the Gaia G G -band magnitude and the MER VIS Kron magnitude as a function of the Gaia B ​ P − R ​ P BP-RP colour for a sample of 1.9 million Gaia stars in the EWS DR1 survey. All magnitudes are in the AB photometric system. The colour bar has been chosen to highlight low-density regions and outliers. The dashed white curve shows the result of applying a smoothed median fit to the data. As reported in Table 9 , the scatter along the curve has NMAD around 15 15 mmag in the vertical direction.",
-            "captionLatex": "The difference between the Gaia $G$ -band magnitude and the MER VIS Kron magnitude as a function of the Gaia $BP-RP$ colour for a sample of 1.9 million Gaia stars in the EWS DR1 survey. All magnitudes are in the AB photometric system. The colour bar has been chosen to highlight low-density regions and outliers. The dashed white curve shows the result of applying a smoothed median fit to the data. As reported in Table 9 , the scatter along the curve has NMAD around $15$ mmag in the vertical direction."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.17832v1/PAPER_ID001.png",
-            "caption": "Examples of wide objects without a counterpart in the deep catalogues. From left to right the columns show the 5 ′′ × 5 ′′ 5^{\\prime\\prime}\\times 5^{\\prime\\prime} large cutout images in wide VIS detection, wide NIR detection, wide segmentation, deep VIS detection and deep NIR detection. The crosshairs show the target object position on the wide cutouts and all detected objects on the deep cutouts. The first two rows show VIS ‘objects’ from diffraction spikes, rows 3 and 4 mismatches due to different deblending, rows 5 and 6 diffuse NIR detections, and rows 7 and 8 NIR detections created by unmasked bad pixels.",
-            "captionLatex": "Examples of wide objects without a counterpart in the deep catalogues. From left to right the columns show the $5^{\\prime\\prime}\\times 5^{\\prime\\prime}$ large cutout images in wide VIS detection, wide NIR detection, wide segmentation, deep VIS detection and deep NIR detection. The crosshairs show the target object position on the wide cutouts and all detected objects on the deep cutouts. The first two rows show VIS ‘objects’ from diffraction spikes, rows 3 and 4 mismatches due to different deblending, rows 5 and 6 diffuse NIR detections, and rows 7 and 8 NIR detections created by unmasked bad pixels."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.17832v1/figs/vis_exptime_TILE101837492.png",
-        "thumbnailAlt": "The VIS exposure time map for the EDF-N tile 101837492 computed from the layer file.",
+        "thumbnailUrl": "https://arxiv.org/html/2611.17832v3/MER_DR1_Workflow_OU_converted.svg",
+        "thumbnailAlt": "Simplified workflow of the OU-MER pipeline. The pipeline is fed with a list of input products coming from OU-VIS (VIS band I E I_{\\scriptscriptstyle\\rm E} ), OU-NIR (NISP-P bands Y E Y_{\\scriptscriptstyle\\rm E} , J E J_{\\scriptscriptstyle\\rm E} , and H E H_{\\scriptscriptstyle\\rm E} ), and OU-EXT (ex",
         "catchupDate": "2026-11-16"
       },
       {
@@ -474,6 +498,16 @@
             "caption": "Derived segmentation outputs overlayed on ten DR1 lens systems. The red cross marks the centre of the modelling region, the dashed circle marks the modelling region, and the blue crosses mark the conjugate points. These examples illustrate the performance of the automated procedure across a random subset of lens configurations, which may include more complex morphologies such as group scale systems with multiple sources or double-source-plane lenses."
           },
           {
+            "url": "https://arxiv.org/html/2611.17894v1/source_lens_ablation.svg",
+            "caption": "Distribution of Pearson r r , on the test set for three loss configurations on the source (left) and lens (right) channels. The x x -axis shows Pearson r r and the y y -axis shows the fraction of samples achieving at least that correlation. With L structure L_{\\text{structure}} (blue) using the structure-only term, L flux L_{\\text{flux}} (orange) using the flux-only term, and L total L_{\\text{total}} (green) using the combination of both.",
+            "captionLatex": "Distribution of Pearson $r$ , on the test set for three loss configurations on the source (left) and lens (right) channels. The $x$ -axis shows Pearson $r$ and the $y$ -axis shows the fraction of samples achieving at least that correlation. With $L_{\\text{structure}}$ (blue) using the structure-only term, $L_{\\text{flux}}$ (orange) using the flux-only term, and $L_{\\text{total}}$ (green) using the combination of both."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.17894v1/lam_pearson.svg",
+            "caption": "Pearson correlation r r between the predicted lens and source fluxes of AstroVink-TREX , and the lens and source light from the PyAutoLens models, evaluated on the DR1 test set for the source (left) and lens (right) channels. The x x -axis shows r r and the y y -axis the fraction of test samples reaching at least that value. The blue line is the median over the ten values of λ \\lambda and the shaded band the 16th–84th percentile across them. The green and red lines show the best and worst individual λ \\lambda runs.",
+            "captionLatex": "Pearson correlation $r$ between the predicted lens and source fluxes of AstroVink-TREX , and the lens and source light from the PyAutoLens models, evaluated on the DR1 test set for the source (left) and lens (right) channels. The $x$ -axis shows $r$ and the $y$ -axis the fraction of test samples reaching at least that value. The blue line is the median over the ten values of $\\lambda$ and the shaded band the 16th–84th percentile across them. The green and red lines show the best and worst individual $\\lambda$ runs."
+          },
+          {
             "url": "https://arxiv.org/html/2611.17894v1/manual_auto_mosaic.png",
             "caption": "Comparison of manually drawn contaminant masks and the automated segmentation from AstroVink-TREX for three strong lens systems. Each row shows one system, with the manually drawn mask on the left and the automated prediction on the right. The green outlines indicate the contaminant masks, while the right panels additionally show the predicted lens and source light, their binary outline of the predicted source, the estimated lens centre, conjugate points, and relevant modelling region. All panels use colour cutouts constructed from I E I_{\\scriptscriptstyle\\rm E} , Y E Y_{\\scriptscriptstyle\\rm E} , and J E J_{\\scriptscriptstyle\\rm E} with MTF scaling for visualisation.",
             "captionLatex": "Comparison of manually drawn contaminant masks and the automated segmentation from AstroVink-TREX for three strong lens systems. Each row shows one system, with the manually drawn mask on the left and the automated prediction on the right. The green outlines indicate the contaminant masks, while the right panels additionally show the predicted lens and source light, their binary outline of the predicted source, the estimated lens centre, conjugate points, and relevant modelling region. All panels use colour cutouts constructed from $I_{\\scriptscriptstyle\\rm E}$ , $Y_{\\scriptscriptstyle\\rm E}$ , and $J_{\\scriptscriptstyle\\rm E}$ with MTF scaling for visualisation."
@@ -492,11 +526,6 @@
             "url": "https://arxiv.org/html/2611.17894v1/threshold-comparison-mosaic.png",
             "caption": "Signal extraction for three lens systems. The left panels show the S/N histograms with fitted Gaussian noise models (orange curves) and adaptive FDR thresholds (dashed lines). The central panels show the observed I E I_{\\scriptscriptstyle\\rm E} flux. The right panels show the I E I_{\\scriptscriptstyle\\rm E} flux after applying the threshold, with the corresponding threshold value t t indicated in each panel. All images are displayed in gray-scale with an intensity scaling defined by v max v_{\\max} (99th percentile of the raw flux) and v min = 0 v_{\\min}=0 .",
             "captionLatex": "Signal extraction for three lens systems. The left panels show the S/N histograms with fitted Gaussian noise models (orange curves) and adaptive FDR thresholds (dashed lines). The central panels show the observed $I_{\\scriptscriptstyle\\rm E}$ flux. The right panels show the $I_{\\scriptscriptstyle\\rm E}$ flux after applying the threshold, with the corresponding threshold value $t$ indicated in each panel. All images are displayed in gray-scale with an intensity scaling defined by $v_{\\max}$ (99th percentile of the raw flux) and $v_{\\min}=0$ ."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.17894v1/model_output_to_modelling_products.png",
-            "caption": "Worked example showing how the outputs of AstroVink-TREX are converted into inputs for lens modelling. From the I E I_{\\scriptscriptstyle\\rm E} input image, the network predicts separate lens, source, and contaminant flux maps. The lens flux is used to determine the system centre, the source flux to determine the modelling radius and conjugate points, and the contaminant flux to construct the contaminant mask. These quantities are then combined into the inputs used to initialise the lens model.",
-            "captionLatex": "Worked example showing how the outputs of AstroVink-TREX are converted into inputs for lens modelling. From the $I_{\\scriptscriptstyle\\rm E}$ input image, the network predicts separate lens, source, and contaminant flux maps. The lens flux is used to determine the system centre, the source flux to determine the modelling radius and conjugate points, and the contaminant flux to construct the contaminant mask. These quantities are then combined into the inputs used to initialise the lens model."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2611.17894v1/training-example-grid.png",
@@ -519,6 +548,14 @@
           "astro-ph.IM"
         ],
         "figures": [
+          {
+            "url": "https://arxiv.org/html/2611.18154v1/Software_structure.svg",
+            "caption": "Overview of the individual steps in PyVesta. Particularly important functions are mentioned. Orderdef frames are not strictly necessary. If none are available, the master flat will be used instead. A rough overview of how long the key steps take can be found in Table 1 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18154v1/Order_tracing.svg",
+            "caption": "Order detection for the FEROS spectrograph. This spectrograph has both an image slicer and two independent optical fibers, which are imaged side by side on the detector. LEFT: Cross dispersion cut through the orderdef image at the central column. The signal is shown in blue, while the fit is displayed in orange. Both agree to a large extend. Each peak highlighted with an orange dot in this image defines the position of one diffraction order. RIGHT: Zoom into the left image. The centers of both components of the double Gaussian fit functions are shown as well as the center of the order. Both optical fibers of the spectrograph can be easily distinguished."
+          },
           {
             "url": "https://arxiv.org/html/2611.18154v1/Order_residuals.png",
             "caption": "Order tracing for FEROS. TOP: Excerpt of the orderdef frame of FEROS with the traced order positions. The paths of the fit centers and the paths of the order centers are shown. BOTTOM LEFT: Residuals between the fit and the measured values. All orders are plotted. The worst 1% of the residuals have been excluded. BOTTOM RIGHT: Histogram of the residuals and Gaussian fit."
@@ -546,8 +583,8 @@
             "caption": "Example of determining the final extraction weights. TOP LEFT: Example of a cross-dispersion distribution along one wavelength and the corresponding wavelength order shape for reference. It is clear that one of the pixels is affected by an error. BOTTOM LEFT: Weights W. The defective pixel was excluded from the weights. The pixels at the edges, which contribute less signal, have lower weights, too. RIGHT: Tilt weights as described in Sec. IV.2.2 and final weights. To calculate the final weights, the tilt weights are multiplied by W row by row. To ensure that the total flow is conserved despite the exclusion of a single pixel, the remaining pixels are weighted more heavily. Both images are on the same scale."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.18154v1/Order_residuals.png",
-        "thumbnailAlt": "Order tracing for FEROS. TOP: Excerpt of the orderdef frame of FEROS with the traced order positions. The paths of the fit centers and the paths of the order centers are shown. BOTTOM LEFT: Residuals between the fit and the measured values. All orders are plotted. The worst 1% of the residuals have ",
+        "thumbnailUrl": "https://arxiv.org/html/2611.18154v1/Software_structure.svg",
+        "thumbnailAlt": "Overview of the individual steps in PyVesta. Particularly important functions are mentioned. Orderdef frames are not strictly necessary. If none are available, the master flat will be used instead. A rough overview of how long the key steps take can be found in Table 1 .",
         "catchupDate": "2026-11-16"
       },
       {
@@ -582,8 +619,34 @@
             "captionLatex": "Heatmap of observed log-transformed photon count $y_{isp}=\\log c_{isp}$ (as defined in Equation ( 9 )) for source 2463 , for ten instruments and ten passbands. The color shades of cells are proportional to corresponding observed quantity $y_{isp}$ , while the missing values are denoted as ‘NA’."
           },
           {
-            "url": "https://arxiv.org/html/2611.18241v1/Timeplot_Ins2_Pass7.png",
-            "caption": "Boxplots of posterior samples of relative error estimates of effective areas plotted against the corresponding time of photon measurements (in decimal years since 2000). Panel (a) shows results for instrument MOS1 and passband 1.82–2.20 keV, while panel (b) corresponds to instrument MOS2 and passband 0.15–0.33 keV. Fitted linear and quadratic regression curves of the effective area relative error against photon collection time are also superimposed."
+            "url": "https://arxiv.org/html/2611.18241v1/boxplot_instrument_MOS1.svg",
+            "caption": "Boxplots of posterior samples of the effective area relative error B i ​ p B_{ip} for instrument MOS1 across all passbands, obtained from Model 1 in Definition 2 . The rectangle of each boxplot spans the inter-quartile range or IQR (50% posterior credible interval), while the whiskers denote 1.5 1.5 times the IQR of posterior estimates of B i ​ p B_{ip} in each passband. If the posterior estimates lie within ± \\pm 0.20, the relative error of estimated effective area are within 20 % 20\\% .",
+            "captionLatex": "Boxplots of posterior samples of the effective area relative error $B_{ip}$ for instrument MOS1 across all passbands, obtained from Model 1 in Definition 2 . The rectangle of each boxplot spans the inter-quartile range or IQR (50% posterior credible interval), while the whiskers denote $1.5$ times the IQR of posterior estimates of $B_{ip}$ in each passband. If the posterior estimates lie within $\\pm$ 0.20, the relative error of estimated effective area are within $20\\%$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18241v1/boxplots_sigma.svg",
+            "caption": "Boxplots of posterior sample of the model error variance, σ i 2 \\sigma_{i}^{2} , across ten instruments for four models. The vertical axis is plotted on a logarithmic scale.",
+            "captionLatex": "Boxplots of posterior sample of the model error variance, $\\sigma_{i}^{2}$ , across ten instruments for four models. The vertical axis is plotted on a logarithmic scale."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18241v1/boxplots_instrument_PN.svg",
+            "caption": "Boxplots of simulated posterior distributions of the relative error of effective area B i ​ p {B}_{ip} across ten passbands for instruments (a) PN and (b) ACIS.LEG , under four models. The horizontal axis denotes ten energy passbands. For each passband, boxplots of posterior distributions are plotted for four Models 1, 2, 3A-b and 3C-st. For the ACIS.LEG instrument, the posterior distributions of B i ​ p B_{ip} are missing in the lowest passband (0.15-0.33 keV), since there are no observation available for this particular instrument-passband combination. The parameter estimates are within the tolerance boundary of ± \\pm 0.20.",
+            "captionLatex": "Boxplots of simulated posterior distributions of the relative error of effective area ${B}_{ip}$ across ten passbands for instruments (a) PN and (b) ACIS.LEG , under four models. The horizontal axis denotes ten energy passbands. For each passband, boxplots of posterior distributions are plotted for four Models 1, 2, 3A-b and 3C-st. For the ACIS.LEG instrument, the posterior distributions of $B_{ip}$ are missing in the lowest passband (0.15-0.33 keV), since there are no observation available for this particular instrument-passband combination. The parameter estimates are within the tolerance boundary of $\\pm$ 0.20."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18241v1/boxplots_source_1703.svg",
+            "caption": "Boxplots of simulated posterior distributions of the log-flux, G s ​ p G_{sp} , across ten passbands for two sources (a) 1703 and (b) 4924A , and four models.",
+            "captionLatex": "Boxplots of simulated posterior distributions of the log-flux, $G_{sp}$ , across ten passbands for two sources (a) 1703 and (b) 4924A , and four models."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18241v1/Targetplot_flux95CI.svg",
+            "caption": "Posterior summaries of the log-flux parameter G s ​ p G_{sp} across passbands ordered by increasing energy level. For each source, the posterior mean and the lower and upper bounds of the 95% credible interval are connected across passbands. The lines are colored according to the AGN target from which the source originates. Sources associated with the same target exhibit similar, approximately parallel log-flux profiles across energy passbands, with increasing or decreasing trends depending on the target. The legend contains, in parentheses, the number of sources associated with each target.",
+            "captionLatex": "Posterior summaries of the log-flux parameter $G_{sp}$ across passbands ordered by increasing energy level. For each source, the posterior mean and the lower and upper bounds of the 95% credible interval are connected across passbands. The lines are colored according to the AGN target from which the source originates. Sources associated with the same target exhibit similar, approximately parallel log-flux profiles across energy passbands, with increasing or decreasing trends depending on the target. The legend contains, in parentheses, the number of sources associated with each target."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18241v1/density_plot_a.svg",
+            "caption": "Posterior density estimates of the hyperparameters in the prior for log-flux G s ​ p {G}_{sp} under the three variants of Model 3C. Panel (a) shows the posterior densities of the hyperparameter a a . In Models 3C-s and 3C-st, a a varies by source s s , denoted by a s a_{s} ; whereas in Model 3C-b a a is common across all sources. For Models 3C-s and 3C-st, the bold lines represent the mixture density across the source-specific components. The thin lines show selected individual posterior densities of a s a_{s} for several sources. Panels (b) and (c) show the posterior densities of the hyperparameters b b and c c , respectively. In Model 3C-st these parameters vary by target t t , denoted by b t b_{t} and c t c_{t} ; while in Models 3C-b and 3C-s they are common across targets. Allowing a s a_{s} to vary by source substantially increases the spread of the posterior relative to the shared model, reflecting greater source-level variability. This behavior is largely unaffected by whether b b and c c are estimated separately for each target. In contrast, the posterior distributions of b b and c c are nearly identical in Models 3C-b and 3C-s, but differ markedly when b t b_{t} and c t c_{t} are estimated separately for each target in Model 3C-st.",
+            "captionLatex": "Posterior density estimates of the hyperparameters in the prior for log-flux ${G}_{sp}$ under the three variants of Model 3C. Panel (a) shows the posterior densities of the hyperparameter $a$ . In Models 3C-s and 3C-st, $a$ varies by source $s$ , denoted by $a_{s}$ ; whereas in Model 3C-b $a$ is common across all sources. For Models 3C-s and 3C-st, the bold lines represent the mixture density across the source-specific components. The thin lines show selected individual posterior densities of $a_{s}$ for several sources. Panels (b) and (c) show the posterior densities of the hyperparameters $b$ and $c$ , respectively. In Model 3C-st these parameters vary by target $t$ , denoted by $b_{t}$ and $c_{t}$ ; while in Models 3C-b and 3C-s they are common across targets. Allowing $a_{s}$ to vary by source substantially increases the spread of the posterior relative to the shared model, reflecting greater source-level variability. This behavior is largely unaffected by whether $b$ and $c$ are estimated separately for each target. In contrast, the posterior distributions of $b$ and $c$ are nearly identical in Models 3C-b and 3C-s, but differ markedly when $b_{t}$ and $c_{t}$ are estimated separately for each target in Model 3C-st."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2611.18241v1/heatmap_tau.png",
@@ -608,13 +671,48 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2611.18281v1/bihalofit_term_decomposition.svg",
+            "caption": "The 1 1 -halo ( B 1 ​ h B_{1\\rm{h}} ) and 3 3 -halo ( B 3 ​ h B_{3\\rm{h}} ) terms of the BiHalofit fitting formula, for equilateral triangles at z = 0 z=0 . The tree level bispectrum ( B tree B_{\\rm{tree}} ) is shown for comparison. The cosmological parameters are set to: Ω cb = 0.3156 \\Omega_{\\rm cb}=0.3156 , Ω b = 0.0492 \\Omega_{\\rm b}=0.0492 , h = 0.6727 h=0.6727 , n s = 0.9645 n_{s}=0.9645 , σ 8 = 0.831 \\sigma_{8}=0.831 , M ν = 0.00 ​ eV M_{\\nu}=0.00\\ \\rm{eV} , w 0 = − 1 w_{0}=-1 and w a = 0 w_{a}=0 . The linear power spectrum is generated using baccoemu .",
+            "captionLatex": "The $1$ -halo ( $B_{1\\rm{h}}$ ) and $3$ -halo ( $B_{3\\rm{h}}$ ) terms of the BiHalofit fitting formula, for equilateral triangles at $z=0$ . The tree level bispectrum ( $B_{\\rm{tree}}$ ) is shown for comparison. The cosmological parameters are set to: $\\Omega_{\\rm cb}=0.3156$ , $\\Omega_{\\rm b}=0.0492$ , $h=0.6727$ , $n_{s}=0.9645$ , $\\sigma_{8}=0.831$ , $M_{\\nu}=0.00\\ \\rm{eV}$ , $w_{0}=-1$ and $w_{a}=0$ . The linear power spectrum is generated using baccoemu ."
+          },
+          {
             "url": "https://arxiv.org/html/2611.18281v1/bihalofit_map3_grid_choice.png",
             "caption": "The ⟨ M ap 3 ⟩ \\langle M_{\\rm ap}^{3}\\rangle integrand in the ( ℓ 1 , ℓ 2 ) (\\ell_{1},\\ell_{2}) plane, with the bispectrum set to unity and φ \\varphi integrated out on a fine uniform grid, for an equilateral, a scalene and a squeezed aperture triplet (left to right). Quadrature nodes are overlaid in cyan: sampled on ℓ 1 \\ell_{1} and ℓ 2 \\ell_{2} independently (top) and on ℓ 1 \\ell_{1} and the ratio ρ = ℓ 2 / ℓ 1 \\rho=\\ell_{2}/\\ell_{1} (bottom).",
             "captionLatex": "The $\\langle M_{\\rm ap}^{3}\\rangle$ integrand in the $(\\ell_{1},\\ell_{2})$ plane, with the bispectrum set to unity and $\\varphi$ integrated out on a fine uniform grid, for an equilateral, a scalene and a squeezed aperture triplet (left to right). Quadrature nodes are overlaid in cyan: sampled on $\\ell_{1}$ and $\\ell_{2}$ independently (top) and on $\\ell_{1}$ and the ratio $\\rho=\\ell_{2}/\\ell_{1}$ (bottom)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18281v1/bihalofit_matter_consistency.svg",
+            "caption": "Mean (solid) and maximum (dashed) fractional differences between independent implementations and bihalofit-JAX against k max = max ⁡ ( k 1 , k 2 , k 3 ) k_{\\rm max}=\\max(k_{1},k_{2},k_{3}) . This is shown for an average over the 1000 1000 cosmologies of the benchmark set and the triangles in each k max k_{\\rm max} bin, at four redshifts ( z ∈ { 0 , 0.5 , 1 , 1.5 } z\\in\\{0,0.5,1,1.5\\} ), for the syren-new linear power spectrum.",
+            "captionLatex": "Mean (solid) and maximum (dashed) fractional differences between independent implementations and bihalofit-JAX against $k_{\\rm max}=\\max(k_{1},k_{2},k_{3})$ . This is shown for an average over the $1000$ cosmologies of the benchmark set and the triangles in each $k_{\\rm max}$ bin, at four redshifts ( $z\\in\\{0,0.5,1,1.5\\}$ ), for the syren-new linear power spectrum."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18281v1/bihalofit_projected_consistency.svg",
+            "caption": "Mean (solid) and maximum (dashed) fractional differences compared to bihalofit-JAX (at float64 ) for the lensing bispectrum B γ B_{\\gamma} against ℓ max = max ⁡ ( ℓ 1 , ℓ 2 , ℓ 3 ) \\ell_{\\rm max}=\\max(\\ell_{1},\\ell_{2},\\ell_{3}) (left, in 12 12 logarithmic bins of the 9,799 9{,}799 triangles) and for ⟨ M ap 3 ⟩ \\langle M_{\\rm ap}^{3}\\rangle against the largest aperture of the triplet (right, for 84 84 triplets). This is calculated over the 30 30 cosmologies of Section 4.1.2 , at the drawn w 0 w_{0} except for the CPU build of threepoint , which is at w 0 = − 1 w_{0}=-1 .",
+            "captionLatex": "Mean (solid) and maximum (dashed) fractional differences compared to bihalofit-JAX (at float64 ) for the lensing bispectrum $B_{\\gamma}$ against $\\ell_{\\rm max}=\\max(\\ell_{1},\\ell_{2},\\ell_{3})$ (left, in $12$ logarithmic bins of the $9{,}799$ triangles) and for $\\langle M_{\\rm ap}^{3}\\rangle$ against the largest aperture of the triplet (right, for $84$ triplets). This is calculated over the $30$ cosmologies of Section 4.1.2 , at the drawn $w_{0}$ except for the CPU build of threepoint , which is at $w_{0}=-1$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18281v1/bkappa_phase2_triangle_final.svg",
+            "caption": "Posterior constraints on ( Ω m , S 8 ) (\\Omega_{\\rm m},S_{8}) , with S 8 = σ 8 ​ ( Ω m / 0.3 ) 0.5 S_{8}=\\sigma_{8}(\\Omega_{\\rm m}/0.3)^{0.5} , recovered from the mock lensing bispectrum data vector with h h and n s n_{s} fixed. bihalofit-JAX with NUTS is shown in grey, bihalofit-JAX with emcee in red, T20 with emcee in dark green, and the Fisher forecast is shown in blue. The dotted lines mark the injected cosmology. All four agree and recover the injected cosmology to better than 0.1 ​ σ 0.1\\sigma .",
+            "captionLatex": "Posterior constraints on $(\\Omega_{\\rm m},S_{8})$ , with $S_{8}=\\sigma_{8}(\\Omega_{\\rm m}/0.3)^{0.5}$ , recovered from the mock lensing bispectrum data vector with $h$ and $n_{s}$ fixed. bihalofit-JAX with NUTS is shown in grey, bihalofit-JAX with emcee in red, T20 with emcee in dark green, and the Fisher forecast is shown in blue. The dotted lines mark the injected cosmology. All four agree and recover the injected cosmology to better than $0.1\\sigma$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18281v1/bihalofit_bdelta_NR_klin_convergence.svg",
+            "caption": "Relative error of the Bihalofit matter bispectrum against Newton iteration count N R N_{R} (left) and linear power spectrum grid density N k N_{k} (right). Solid lines with markers are the mean and dashed lines the maximum over the input cosmologies, triangles and redshifts.",
+            "captionLatex": "Relative error of the Bihalofit matter bispectrum against Newton iteration count $N_{R}$ (left) and linear power spectrum grid density $N_{k}$ (right). Solid lines with markers are the mean and dashed lines the maximum over the input cosmologies, triangles and redshifts."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18281v1/bihalofit_bkappa_nchi_convergence_lhc.svg",
+            "caption": "The error in the projected bispectrum B i ​ j ​ k ​ ( ℓ 1 , ℓ 2 , ℓ 3 ) B_{ijk}(\\ell_{1},\\ell_{2},\\ell_{3}) for a given number of GL nodes, N χ N_{\\chi} , used in the numerical evaluation of the integral in Eq. ( 14 ), in float64 (left) and float32 (right). We denote for brevity: M for lensing, N for counts, I for intrinsic alignment, K for CMB lensing, one letter per leg. We use the syren-new linear power spectrum. Lines show the mean over the 200 200 -point Latin Hypercube of cosmologies, redshift distributions and triangles, (details elucidated in the text). The black line is the maximum over all combinations, cosmologies and triangles, the dotted line marks 0.1 % 0.1\\% and the dash-dotted line the default N χ = 160 N_{\\chi}=160 .",
+            "captionLatex": "The error in the projected bispectrum $B_{ijk}(\\ell_{1},\\ell_{2},\\ell_{3})$ for a given number of GL nodes, $N_{\\chi}$ , used in the numerical evaluation of the integral in Eq. ( 14 ), in float64 (left) and float32 (right). We denote for brevity: M for lensing, N for counts, I for intrinsic alignment, K for CMB lensing, one letter per leg. We use the syren-new linear power spectrum. Lines show the mean over the $200$ -point Latin Hypercube of cosmologies, redshift distributions and triangles, (details elucidated in the text). The black line is the maximum over all combinations, cosmologies and triangles, the dotted line marks $0.1\\%$ and the dash-dotted line the default $N_{\\chi}=160$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18281v1/bihalofit_map3_convergence.svg",
+            "caption": "Convergence of the ⟨ M ap 3 ⟩ \\langle M_{\\rm ap}^{3}\\rangle quadrature in N ℓ N_{\\ell} (left), N ρ N_{\\rho} (centre; 2 ​ N ρ 2N_{\\rho} nodes) and N φ N_{\\varphi} (right). Each axis is varied with the other two at their defaults and compared with a float64 reference finer on that axis only, using the syren-new linear power spectrum. Blue: float64 ; orange: float32 . Solid lines: mean over triplets, cosmologies and source distributions; dotted: maximum; dashed: 0.1 % 0.1\\% .",
+            "captionLatex": "Convergence of the $\\langle M_{\\rm ap}^{3}\\rangle$ quadrature in $N_{\\ell}$ (left), $N_{\\rho}$ (centre; $2N_{\\rho}$ nodes) and $N_{\\varphi}$ (right). Each axis is varied with the other two at their defaults and compared with a float64 reference finer on that axis only, using the syren-new linear power spectrum. Blue: float64 ; orange: float32 . Solid lines: mean over triplets, cosmologies and source distributions; dotted: maximum; dashed: $0.1\\%$ ."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.18281v1/bihalofit_map3_grid_choice.png",
-        "thumbnailAlt": "The ⟨ M ap 3 ⟩ \\langle M_{\\rm ap}^{3}\\rangle integrand in the ( ℓ 1 , ℓ 2 ) (\\ell_{1},\\ell_{2}) plane, with the bispectrum set to unity and φ \\varphi integrated out on a fine uniform grid, for an equilateral, a scalene and a squeezed aperture triplet (left to right). Quadrature nodes are overlaid in",
+        "thumbnailUrl": "https://arxiv.org/html/2611.18281v1/bihalofit_term_decomposition.svg",
+        "thumbnailAlt": "The 1 1 -halo ( B 1 ​ h B_{1\\rm{h}} ) and 3 3 -halo ( B 3 ​ h B_{3\\rm{h}} ) terms of the BiHalofit fitting formula, for equilateral triangles at z = 0 z=0 . The tree level bispectrum ( B tree B_{\\rm{tree}} ) is shown for comparison. The cosmological parameters are set to: Ω cb = 0.3156 \\Omega_{\\rm c",
         "catchupDate": "2026-11-16"
       },
       {
@@ -705,11 +803,11 @@
       {
         "absId": "2611.17344",
         "title": "Rank-One Ultralight Dark Matter Response in a Full-Tensor Gravity Gradiometer",
-        "summary": "A full-tensor superconducting gravity gradiometer whose four test masses carry two compositions in a $2+2$ pattern acquires a composition-dependent channel for dilaton-coupled ultralight dark matter. The reconstructed response is the rank-one tensor $\\K=\\gv_\\phi(t)\\otimes\\qv$, with the axis of $\\qv$ fixed in advance by the material assignment, and obeys the parameter-free null condition $\\K(\\mathbf{I}-\\Pq)=0$, which no gravity gradient or platform rotation alone can satisfy; it vanishes for a single composition. For copper and lead, the sensitivity reaches $d_{\\hat m}-d_g\\simeq3.4\\times10^{-8}$, and $4.9\\times10^{-10}$ with upgraded accelerometers.",
+        "summary": "We show that a tetrahedral superconducting gravity gradiometer acquires a composition-dependent response to dilaton-coupled ultralight dark matter (ULDM) when its four test masses are assigned two materials in a $2+2$ pattern. With a single composition the response vanishes. In the common-gradient limit the reconstructed response factorizes as $\\K_{\\ULDM}(t)=\\gv_\\phi(t)\\otimes\\qv$, where the material assignment fixes the axis of $\\qv$ and the scalar-field gradient carries the time dependence. The response therefore obeys $\\K_{\\ULDM}(\\mathbf{I}-\\Pq)=0$ at every instant, even for a stochastic halo field, where $\\Pq$ is the projector onto the direction of $\\qv$. This condition gives six parameter-free constraints on the nine reconstructed tensor components, and a nonzero gravity gradient in vacuum cannot satisfy it.",
         "published": "2026-11-16T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2611.17344",
-        "htmlUrl": "https://arxiv.org/html/2611.17344v1",
+        "htmlUrl": "https://arxiv.org/html/2611.17344v2",
         "authors": [
           "John J. Oh",
           "Ho Jung Paik"
@@ -722,27 +820,18 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2611.17344v1/fig1_tetrahedron.png",
-            "caption": "A 2 + 2 2+2 composition assignment on the regular tetrahedron of Eq. ( 6 ), copper on { 𝐫 1 , 𝐫 3 } \\{\\mathbf{r}_{1},\\mathbf{r}_{3}\\} and lead on { 𝐫 2 , 𝐫 4 } \\{\\mathbf{r}_{2},\\mathbf{r}_{4}\\} , which puts 𝐪 \\mathbf{q} along 𝒙 ^ \\hat{\\bm{x}} ; the other two splits select 𝒚 ^ \\hat{\\bm{y}} and 𝒛 ^ \\hat{\\bm{z}} and are equivalent to it.",
-            "captionLatex": "A $2+2$ composition assignment on the regular tetrahedron of Eq. ( 6 ), copper on $\\{\\mathbf{r}_{1},\\mathbf{r}_{3}\\}$ and lead on $\\{\\mathbf{r}_{2},\\mathbf{r}_{4}\\}$ , which puts $\\mathbf{q}$ along $\\hat{\\bm{x}}$ ; the other two splits select $\\hat{\\bm{y}}$ and $\\hat{\\bm{z}}$ and are equivalent to it."
+            "url": "https://arxiv.org/html/2611.17344v2/fig1_tetrahedron.png",
+            "caption": ": A 2 + 2 2+2 composition assignment on the regular tetrahedron of Eq. ( 8 ), material A A on { 𝐫 1 , 𝐫 3 } \\{\\mathbf{r}_{1},\\mathbf{r}_{3}\\} and material B B on { 𝐫 2 , 𝐫 4 } \\{\\mathbf{r}_{2},\\mathbf{r}_{4}\\} , which puts 𝐪 \\mathbf{q} along 𝒙 ^ \\hat{\\bm{x}} ; the other two splits select 𝒚 ^ \\hat{\\bm{y}} and 𝒛 ^ \\hat{\\bm{z}} and are equivalent to it.",
+            "captionLatex": ": A $2+2$ composition assignment on the regular tetrahedron of Eq. ( 8 ), material $A$ on $\\{\\mathbf{r}_{1},\\mathbf{r}_{3}\\}$ and material $B$ on $\\{\\mathbf{r}_{2},\\mathbf{r}_{4}\\}$ , which puts $\\mathbf{q}$ along $\\hat{\\bm{x}}$ ; the other two splits select $\\hat{\\bm{y}}$ and $\\hat{\\bm{z}}$ and are equivalent to it."
           },
           {
-            "url": "https://arxiv.org/html/2611.17344v1/fig2_mechanical_design.png",
-            "caption": "The assignment of Fig. 1 on the mSOGRO mechanical design; only the choice of TM material changes. The whole platform hangs as a pendulum, which isolates it from the angular motion of the ground."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.17344v1/fig3_channels.png",
-            "caption": "Occupation of the nine tensor components. (a) Gravity fills the symmetric part and platform rotation the antisymmetric part; with all three rows read, the symmetric and antisymmetric combinations of the x ​ z xz and y ​ z yz pairs separate the gradient from the tilt, as the x ​ y xy pair already does for the yaw. (b) The dark-matter response is 𝐠 ϕ ⊗ 𝐪 \\mathbf{g}_{\\phi}\\otimes\\mathbf{q} . For the assignment of Fig. 1 , which puts 𝐪 \\mathbf{q} along 𝒙 ^ \\hat{\\bm{x}} , only the first column survives; the tensor annihilates every direction orthogonal to 𝐪 \\mathbf{q} , whatever the direction of the gradient. The other two splits put 𝐪 \\mathbf{q} along 𝒚 ^ \\hat{\\bm{y}} and 𝒛 ^ \\hat{\\bm{z}} and fill the second and third columns instead.",
-            "captionLatex": "Occupation of the nine tensor components. (a) Gravity fills the symmetric part and platform rotation the antisymmetric part; with all three rows read, the symmetric and antisymmetric combinations of the $xz$ and $yz$ pairs separate the gradient from the tilt, as the $xy$ pair already does for the yaw. (b) The dark-matter response is $\\mathbf{g}_{\\phi}\\otimes\\mathbf{q}$ . For the assignment of Fig. 1 , which puts $\\mathbf{q}$ along $\\hat{\\bm{x}}$ , only the first column survives; the tensor annihilates every direction orthogonal to $\\mathbf{q}$ , whatever the direction of the gradient. The other two splits put $\\mathbf{q}$ along $\\hat{\\bm{y}}$ and $\\hat{\\bm{z}}$ and fill the second and third columns instead."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.17344v1/fig_uldm_sensitivity.png",
-            "caption": "Instrument-noise-limited characteristic sensitivity in d m ^ − d g d_{\\hat{m}}-d_{g} versus ULDM mass, for the copper–lead pair in the 2 + 2 2+2 assignment. The shaded region is excluded by static tests of the universality of free fall [ 26 , 25 , 27 ] . The tinted band is the mass window of Eq. ( 2 ), beyond which the curves are continued only to show where they meet the static bound; the dotted line gives the onset of the interferometer dilaton searches [ 12 ] , which constrain photon and electron couplings, not the combination plotted here. Construction, parameters and caveats are given in the End Matter.",
-            "captionLatex": "Instrument-noise-limited characteristic sensitivity in $d_{\\hat{m}}-d_{g}$ versus ULDM mass, for the copper–lead pair in the $2+2$ assignment. The shaded region is excluded by static tests of the universality of free fall [ 26 , 25 , 27 ] . The tinted band is the mass window of Eq. ( 2 ), beyond which the curves are continued only to show where they meet the static bound; the dotted line gives the onset of the interferometer dilaton searches [ 12 ] , which constrain photon and electron couplings, not the combination plotted here. Construction, parameters and caveats are given in the End Matter."
+            "url": "https://arxiv.org/html/2611.17344v2/fig2_channels.png",
+            "caption": ": Occupation of the nine tensor components for the assignment of Fig. 1 , which puts 𝐪 \\mathbf{q} along 𝒙 ^ \\hat{\\bm{x}} . Gravity fills the symmetric part and platform rotation the antisymmetric part; with all three rows read, the symmetric and antisymmetric combinations of the x ​ z xz and y ​ z yz pairs separate the gradient from the tilt, as the x ​ y xy pair already does for the yaw. The dark-matter response 𝐠 ϕ ⊗ 𝐪 \\mathbf{g}_{\\phi}\\otimes\\mathbf{q} adds to the first column alone; the tensor annihilates every direction orthogonal to 𝐪 \\mathbf{q} , whatever the direction of the gradient. The other two splits put 𝐪 \\mathbf{q} along 𝒚 ^ \\hat{\\bm{y}} and 𝒛 ^ \\hat{\\bm{z}} and fill the second and third columns instead.",
+            "captionLatex": ": Occupation of the nine tensor components for the assignment of Fig. 1 , which puts $\\mathbf{q}$ along $\\hat{\\bm{x}}$ . Gravity fills the symmetric part and platform rotation the antisymmetric part; with all three rows read, the symmetric and antisymmetric combinations of the $xz$ and $yz$ pairs separate the gradient from the tilt, as the $xy$ pair already does for the yaw. The dark-matter response $\\mathbf{g}_{\\phi}\\otimes\\mathbf{q}$ adds to the first column alone; the tensor annihilates every direction orthogonal to $\\mathbf{q}$ , whatever the direction of the gradient. The other two splits put $\\mathbf{q}$ along $\\hat{\\bm{y}}$ and $\\hat{\\bm{z}}$ and fill the second and third columns instead."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.17344v1/fig1_tetrahedron.png",
-        "thumbnailAlt": "A 2 + 2 2+2 composition assignment on the regular tetrahedron of Eq. ( 6 ), copper on { 𝐫 1 , 𝐫 3 } \\{\\mathbf{r}_{1},\\mathbf{r}_{3}\\} and lead on { 𝐫 2 , 𝐫 4 } \\{\\mathbf{r}_{2},\\mathbf{r}_{4}\\} , which puts 𝐪 \\mathbf{q} along 𝒙 ^ \\hat{\\bm{x}} ; the other two splits select 𝒚 ^ \\hat{\\bm{y}} and",
+        "thumbnailUrl": "https://arxiv.org/html/2611.17344v2/fig1_tetrahedron.png",
+        "thumbnailAlt": ": A 2 + 2 2+2 composition assignment on the regular tetrahedron of Eq. ( 8 ), material A A on { 𝐫 1 , 𝐫 3 } \\{\\mathbf{r}_{1},\\mathbf{r}_{3}\\} and material B B on { 𝐫 2 , 𝐫 4 } \\{\\mathbf{r}_{2},\\mathbf{r}_{4}\\} , which puts 𝐪 \\mathbf{q} along 𝒙 ^ \\hat{\\bm{x}} ; the other two splits select 𝒚 ^ ",
         "catchupDate": "2026-11-16"
       },
       {
@@ -760,7 +849,8 @@
         "categories": [
           "astro-ph.IM",
           "gr-qc",
-          "hep-ex"
+          "hep-ex",
+          "hep-ph"
         ],
         "figures": [
           {
@@ -1011,6 +1101,11 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2611.18487v1/Catalog-Scatter.svg",
+            "caption": ": Cluster M 500 ​ c M_{500c} versus redshift z z distribution for the selected sample. Black and grey points denote The300 simulated clusters at their exact simulation redshifts and with an applied uniform random perturbation ( δ ​ z ∼ 𝒰 ⁡ ( − 0.015 , 0.015 ) \\delta z\\sim\\mathcal{U}(-0.015,0.015) ), respectively. Red points and annotations indicate observed CLASH clusters, labeled by their IDs from Table 1 . The marginal histograms display the projected z z ( x x -axis) and M 500 ​ c M_{500c} ( y y -axis) distributions for both The300 (grey) and CLASH (red) samples.",
+            "captionLatex": ": Cluster $M_{500c}$ versus redshift $z$ distribution for the selected sample. Black and grey points denote The300 simulated clusters at their exact simulation redshifts and with an applied uniform random perturbation ( $\\delta z\\sim\\mathcal{U}(-0.015,0.015)$ ), respectively. Red points and annotations indicate observed CLASH clusters, labeled by their IDs from Table 1 . The marginal histograms display the projected $z$ ( $x$ -axis) and $M_{500c}$ ( $y$ -axis) distributions for both The300 (grey) and CLASH (red) samples."
+          },
+          {
             "url": "https://arxiv.org/html/2611.18487v1/Test-Mass-Luminosity-300.png",
             "caption": ": Mass and mock HST luminosity maps of an example cluster from The300 simulation. Top left: Projected total mass distribution ( log 10 ⁡ M ⊙ \\log_{10}M_{\\odot} ). Remaining panels: Mock HST optical luminosity maps across the F606W, F625W, F775W, F814W, and F850LP filters on a shared logarithmic scale. All panels share the same field of view, line of sight, and corresponding color bar scales.",
             "captionLatex": ": Mass and mock HST luminosity maps of an example cluster from The300 simulation. Top left: Projected total mass distribution ( $\\log_{10}M_{\\odot}$ ). Remaining panels: Mock HST optical luminosity maps across the F606W, F625W, F775W, F814W, and F850LP filters on a shared logarithmic scale. All panels share the same field of view, line of sight, and corresponding color bar scales."
@@ -1036,22 +1131,18 @@
             "captionLatex": ": Performance of different U-Net models in predicting projected total mass maps for a representative cluster from the simulation test set. Top panel shows the reconstructed maps, and lower panel shows the corresponding relative error residual maps, defined as $(\\Sigma_{\\text{2D, pred}}-\\Sigma_{\\text{2D, true}})/\\Sigma_{\\text{2D, true}}$ ."
           },
           {
+            "url": "https://arxiv.org/html/2611.18487v1/Unet-Models-Radial-Profile-Test.svg",
+            "caption": ": Comparison of ground truth and predicted mass maps from different U-Net models over the test dataset. The upper panels show surface mass density radial profiles, whereas, the lower panels show power spectra estimated from the mass maps. Solid lines represent the test set medians, and shaded regions show the 16 th ​ – ​ 84 th 16^{\\rm th}\\text{--}84^{\\rm th} percentile range; each subplot compares an individual U-Net architecture against the ground truth. Vertical black dotted lines indicate the spatial resolution of The300 simulations ( ≈ 6.5 \\approx 6.5 kpc, top) and the Nyquist limit of the 128 × 128 128\\times 128 pixel mass maps ( k ≈ 0.8 ​ kpc − 1 k\\approx 0.8\\penalty\\ \\text{kpc}^{-1} or λ ≈ 7.85 \\lambda\\approx 7.85 kpc, bottom).",
+            "captionLatex": ": Comparison of ground truth and predicted mass maps from different U-Net models over the test dataset. The upper panels show surface mass density radial profiles, whereas, the lower panels show power spectra estimated from the mass maps. Solid lines represent the test set medians, and shaded regions show the $16^{\\rm th}\\text{--}84^{\\rm th}$ percentile range; each subplot compares an individual U-Net architecture against the ground truth. Vertical black dotted lines indicate the spatial resolution of The300 simulations ( $\\approx 6.5$ kpc, top) and the Nyquist limit of the $128\\times 128$ pixel mass maps ( $k\\approx 0.8\\penalty\\ \\text{kpc}^{-1}$ or $\\lambda\\approx 7.85$ kpc, bottom)."
+          },
+          {
             "url": "https://arxiv.org/html/2611.18487v1/Predictions-Overall-Data.png",
             "caption": ": Overall performance of the U-Net models in reconstructing total matter distributions. The top panel compares the predicted total projected mass from different U-Net models against the ground truth across the entire simulation test set; red dotted lines denote the ideal 1:1 relation, and blue contours show the kernel density estimation. The bottom panel displays the pixel-wise relative error distribution between predictions and true values for all test set maps, with the legend indicating the mean error and ± 1 ​ σ \\pm 1\\sigma standard deviation for each architecture.",
             "captionLatex": ": Overall performance of the U-Net models in reconstructing total matter distributions. The top panel compares the predicted total projected mass from different U-Net models against the ground truth across the entire simulation test set; red dotted lines denote the ideal 1:1 relation, and blue contours show the kernel density estimation. The bottom panel displays the pixel-wise relative error distribution between predictions and true values for all test set maps, with the legend indicating the mean error and $\\pm 1\\sigma$ standard deviation for each architecture."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.18487v1/macs0416-results.png",
-            "caption": ": Two example CLASH clusters HST images, the lensing and the multi-encoder U-Net model predicted total mass maps. The CLASH clusters MACS J0416 − - 2403 (top, unrelaxed) and RXJ 2248.7 − - 4431 (bottom, relaxed). For each cluster, the left column shows the HST observation, while the right column displays the projected total mass maps derived from lensing analysis (upper row) and by the multi-encoder U-Net model (lower row).",
-            "captionLatex": ": Two example CLASH clusters HST images, the lensing and the multi-encoder U-Net model predicted total mass maps. The CLASH clusters MACS J0416 $-$ 2403 (top, unrelaxed) and RXJ 2248.7 $-$ 4431 (bottom, relaxed). For each cluster, the left column shows the HST observation, while the right column displays the projected total mass maps derived from lensing analysis (upper row) and by the multi-encoder U-Net model (lower row)."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.18487v1/Test-Mass-Luminosity-TNG.png",
-            "caption": ": Cross-simulation generalization to TNG clusters. Example reconstruction for a TNG cluster omitted from the training phase. The top panel displays the true projected mass distribution alongside the corresponding mock HST luminosity maps across multiple filters. The middle panel shows the projected mass maps predicted by U-Net models trained exclusively on The300 simulations, and the bottom panel displays the corresponding pixel-wise relative error residuals. All subplots share an identical field of view."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.18487v1/Test-Mass-Luminosity-300.png",
-        "thumbnailAlt": ": Mass and mock HST luminosity maps of an example cluster from The300 simulation. Top left: Projected total mass distribution ( log 10 ⁡ M ⊙ \\log_{10}M_{\\odot} ). Remaining panels: Mock HST optical luminosity maps across the F606W, F625W, F775W, F814W, and F850LP filters on a shared logarithmic scal",
+        "thumbnailUrl": "https://arxiv.org/html/2611.18487v1/Catalog-Scatter.svg",
+        "thumbnailAlt": ": Cluster M 500 ​ c M_{500c} versus redshift z z distribution for the selected sample. Black and grey points denote The300 simulated clusters at their exact simulation redshifts and with an applied uniform random perturbation ( δ ​ z ∼ 𝒰 ⁡ ( − 0.015 , 0.015 ) \\delta z\\sim\\mathcal{U}(-0.015,0.015) )",
         "catchupDate": "2026-11-16"
       },
       {
@@ -1111,8 +1202,25 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2611.18528v1/fig01_meshes.svg",
+            "caption": "Mesh families and the cells used for interpolation. (a) Triangular mesh. (b) Mixed triangular–quadrilateral mesh. (c) HEALPix pixels (dashed) and the dual mesh on their centres (solid). In (a)–(c), the star is a particle and the open circle its nearest node. The dark cell is the cell that contains the particle, with the sub-areas that give the weights of its vertices. The light cells are the cells around the nearest node, with their centroids. (d) Fixed depth levels with a floor depth per node (left) and sigma layers (right). Open circles are the layer interfaces, crosses the layer mid-depths and the star a particle."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18528v1/fig02_step.svg",
+            "caption": "One time step for an active particle: the six steps in order, the bracket over steps 1–3, the optional stochastic update (dashed box) and the return to the next step (dashed loop)."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18528v1/fig03_agent.svg",
+            "caption": "Schematic of how a coding agent works with KELP. The agent (left) reads the documentation (top) and the seven skills. It writes the configuration, which is checked before the engine runs and writes the output (middle). The test suite (bottom) checks that the engine gives the same trajectories on every execution path. Solid arrows carry what one part gives the next, and dashed arrows return information to the agent."
+          },
+          {
             "url": "https://arxiv.org/html/2611.18528v1/ver_eddy_meshes.png",
             "caption": "Trajectory error in a steady eddy on test meshes with a mean node spacing of 1 km, and cell shapes of test and model meshes. (a)–(d) Close-ups, 6 km wide and 4.5 km high, of four test meshes: good triangles (a), distorted triangles (b), distorted quadrilaterals (c) and the distorted mixed mesh (d). Triangles are light grey and quadrilaterals light sand, and the dashed line is the 20-km circle. (e) The eddy: speed (colour), the ten release circles (dotted) and exact paths over the first 12 h (black). The red box marks the window of (a)–(d), and the red circle the release circle of (f)–(h). (f)–(h) Positions after 30 days of four particles released on the 20-km circle, on the meshes of (a), (b) and (c): exact (open circles) and computed with each scheme (colour). Circles mark the schemes that follow the particle across cell edges (edge walk). Squares mark the plane fit over the cells around the nearest node (two-ring search). Crosses mark the last positions of lost particles, and insets enlarge one particle. (i) Median error of all 720 particles after 30 days against node spacing on the good (solid) and distorted (dashed) triangles. The dotted line has slope 2. (j) Percentage of cells whose edge ratio (longest edge divided by shortest) exceeds a given value, for the test meshes of (a)–(d) (grey) and four model meshes (purple): FESOM2 CORE2, FESOM2 NG5, FESOM-C southern North Sea and FESOM-C German Bight with wind farms. The step of (a) at 0.5 % comes from half-size cells along two edges of the test domain."
+          },
+          {
+            "url": "https://arxiv.org/html/2611.18528v1/order_cap.svg",
+            "caption": "Position error after 8 h versus (a) the integration step h h at Δ ​ T = 1 \\Delta T=1 h, with Δ ​ T / h \\Delta T/h on the upper axis, and (b) the snapshot interval Δ ​ T \\Delta T at h = 56.25 h=56.25 s. Dashed lines show linear reconstruction and solid lines PCHIP. Open circles mark RK2 and filled squares RK4. Grey bands mark the runs with h = 56.25 h=56.25 s and Δ ​ T = 1 \\Delta T=1 h, shown in both panels. Dotted lines give the slopes h 2 h^{2} , Δ ​ T 2 \\Delta T^{2} and Δ ​ T 4 \\Delta T^{4} .",
+            "captionLatex": "Position error after 8 h versus (a) the integration step $h$ at $\\Delta T=1$ h, with $\\Delta T/h$ on the upper axis, and (b) the snapshot interval $\\Delta T$ at $h=56.25$ s. Dashed lines show linear reconstruction and solid lines PCHIP. Open circles mark RK2 and filled squares RK4. Grey bands mark the runs with $h=56.25$ s and $\\Delta T=1$ h, shown in both panels. Dotted lines give the slopes $h^{2}$ , $\\Delta T^{2}$ and $\\Delta T^{4}$ ."
           },
           {
             "url": "https://arxiv.org/html/2611.18528v1/ver_wf_maps.png",
@@ -1125,18 +1233,13 @@
             "captionLatex": "Particle distribution one year after release, computed with (a) KELP and (b) Parcels v4. Particles were released in the area outlined in black. Colours give the fraction of released particles per $50\\times 50$ km cell of an equal-area projection."
           },
           {
-            "url": "https://arxiv.org/html/2611.18528v1/bg_presence_all_decades_all_anom.png",
-            "caption": "Particle distribution ten years after release: difference between the cohort of one decade (columns) and the mean of the four decades, for releases at 50–100 m and 250–500 m (rows). Values are fractions of the cohort per 2 ∘ × 1 ∘ 2^{\\circ}\\times 1^{\\circ} bin. The 1980s column, for example, shows positions in 1990–1999. Orange bins hold more particles than the mean, blue bins fewer. The colour scale is logarithmic in both directions and linear between − 10 − 5 -10^{-5} and 10 − 5 10^{-5} . Bins empty in the decade and in the mean are not coloured. Below each panel: the fraction still active north of 50 ∘ 50^{\\circ} N and the fractions inside the dashed boxes (Fram: Fram Strait, CAA: Canadian Arctic Archipelago and Baffin Bay). The solid box marks the release region. Polar stereographic projection north of 66 ∘ 66^{\\circ} N.",
-            "captionLatex": "Particle distribution ten years after release: difference between the cohort of one decade (columns) and the mean of the four decades, for releases at 50–100 m and 250–500 m (rows). Values are fractions of the cohort per $2^{\\circ}\\times 1^{\\circ}$ bin. The 1980s column, for example, shows positions in 1990–1999. Orange bins hold more particles than the mean, blue bins fewer. The colour scale is logarithmic in both directions and linear between $-10^{-5}$ and $10^{-5}$ . Bins empty in the decade and in the mean are not coloured. Below each panel: the fraction still active north of $50^{\\circ}$ N and the fractions inside the dashed boxes (Fram: Fram Strait, CAA: Canadian Arctic Archipelago and Baffin Bay). The solid box marks the release region. Polar stereographic projection north of $66^{\\circ}$ N."
-          },
-          {
-            "url": "https://arxiv.org/html/2611.18528v1/bg_tracks_1980s_all_deep_upper_night_two_insets_pair_1to10.png",
-            "caption": "Ten-year trajectories of particles released in the 1980s at (a) 250–500 m and (b) 50–100 m depth. Every tenth particle of the 40 releases is drawn, from release to ten years later. Colour gives the depth relative to the release depth (blue: shallower, red: deeper, range ± 200 \\pm 200 m). Insets enlarge the region from the Canadian Arctic Archipelago to east Greenland. The red box marks the release region, and dashed boxes mark the Fram Strait gateway and the Canadian Arctic Archipelago and Baffin Bay gateway, which here extends south to 63 ∘ N (66 ∘ N in Fig. 10 ). Polar stereographic projections.",
-            "captionLatex": "Ten-year trajectories of particles released in the 1980s at (a) 250–500 m and (b) 50–100 m depth. Every tenth particle of the 40 releases is drawn, from release to ten years later. Colour gives the depth relative to the release depth (blue: shallower, red: deeper, range $\\pm 200$ m). Insets enlarge the region from the Canadian Arctic Archipelago to east Greenland. The red box marks the release region, and dashed boxes mark the Fram Strait gateway and the Canadian Arctic Archipelago and Baffin Bay gateway, which here extends south to 63 ∘ N (66 ∘ N in Fig. 10 ). Polar stereographic projections."
+            "url": "https://arxiv.org/html/2611.18528v1/e1_separation.svg",
+            "caption": "Separation between HEALPix and model-mesh trajectories for the surface release. (a) Median separation versus time for zooms 6–8, with the interquartile range shaded. Grey dashed: median change of the separation vector of model-mesh pairs released 10 km apart, | 𝐫 ⁡ ( t ) − 𝐫 0 | |\\mathbf{r}(t)-\\mathbf{r}_{0}| . Red dotted: RK4 with PCHIP versus RK2 with linear reconstruction on the model mesh. (b) Median separation versus ℓ pix \\ell_{\\mathrm{pix}} at four times after release. The grey dashed line has slope 2.",
+            "captionLatex": "Separation between HEALPix and model-mesh trajectories for the surface release. (a) Median separation versus time for zooms 6–8, with the interquartile range shaded. Grey dashed: median change of the separation vector of model-mesh pairs released 10 km apart, $|\\mathbf{r}(t)-\\mathbf{r}_{0}|$ . Red dotted: RK4 with PCHIP versus RK2 with linear reconstruction on the model mesh. (b) Median separation versus $\\ell_{\\mathrm{pix}}$ at four times after release. The grey dashed line has slope 2."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2611.18528v1/ver_eddy_meshes.png",
-        "thumbnailAlt": "Trajectory error in a steady eddy on test meshes with a mean node spacing of 1 km, and cell shapes of test and model meshes. (a)–(d) Close-ups, 6 km wide and 4.5 km high, of four test meshes: good triangles (a), distorted triangles (b), distorted quadrilaterals (c) and the distorted mixed mesh (d). ",
+        "thumbnailUrl": "https://arxiv.org/html/2611.18528v1/fig01_meshes.svg",
+        "thumbnailAlt": "Mesh families and the cells used for interpolation. (a) Triangular mesh. (b) Mixed triangular–quadrilateral mesh. (c) HEALPix pixels (dashed) and the dual mesh on their centres (solid). In (a)–(c), the star is a particle and the open circle its nearest node. The dark cell is the cell that contains t",
         "catchupDate": "2026-11-16"
       }
     ],
@@ -1165,6 +1268,45 @@
           "astro-ph.IM",
           "hep-ex"
         ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2605.28332v4/dataset_snr_distr.svg",
+            "caption": ": Distribution of log 10 ⁡ ( SNR ) \\log_{10}(\\mathrm{SNR}) for the signal and background samples used in the present study, computed with the proxy defined in Eq. 2.1 . The figure is intended to show that the benchmark is concentrated strongly in the weak-signal regime relevant for the denoiser-assisted trigger.",
+            "captionLatex": ": Distribution of $\\log_{10}(\\mathrm{SNR})$ for the signal and background samples used in the present study, computed with the proxy defined in Eq. 2.1 . The figure is intended to show that the benchmark is concentrated strongly in the weak-signal regime relevant for the denoiser-assisted trigger."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.28332v4/trace10534_noise.svg",
+            "caption": ": A denoised background (pure noise) trace. The blue curve shows the raw input trace, and the orange curve shows the denoised output. Since a background trace contains no simulated air-shower pulse, the target output is zero amplitude; the example illustrates that the denoiser suppresses the noise-only input without producing a signal-like pulse."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.28332v4/trace25364.svg",
+            "caption": ": An example of a denoised signal trace. It can be seen that the signal is properly denoised with successful suppression of noise."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.28332v4/roc_denoiser.svg",
+            "caption": ": ROC curve of the denoiser-only branch compared with the peak-envelope threshold applied to the raw trace. Applying the same threshold after denoising increases the AUC from 0.63 to 0.98. The evaluation uses all signal and background traces from Validation Dataset 1, whose signal-strength distribution is shown in Fig. 1 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.28332v4/roc_classifier.svg",
+            "caption": ": ROC curve of the classifier-only branch. The HGQ/ Keras classifier reaches an AUC of 0.984 and maintains signal efficiency at lower false-positive rates than the classical threshold trigger."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.28332v4/roc_hybrid_fused.svg",
+            "caption": ": ROC curve of the full denoiser–classifier chain (hybrid trigger) compared with the peak-envelope threshold applied to the raw trace, shown in blue. The HGQ/ Keras branch reaches an AUC of 0.986 and gives a TPR of about 0.41 at FPR low = 10 − 4 {}_{\\mathrm{low}}=10^{-4} . The hls4ml export closely follows the HGQ/ Keras curve, with an AUC of 0.987 and a slightly lower TPR of about 0.39 at FPR low = 10 − 4 {}_{\\mathrm{low}}=10^{-4} .",
+            "captionLatex": ": ROC curve of the full denoiser–classifier chain (hybrid trigger) compared with the peak-envelope threshold applied to the raw trace, shown in blue. The HGQ/ Keras branch reaches an AUC of 0.986 and gives a TPR of about 0.41 at FPR ${}_{\\mathrm{low}}=10^{-4}$ . The hls4ml export closely follows the HGQ/ Keras curve, with an AUC of 0.987 and a slightly lower TPR of about 0.39 at FPR ${}_{\\mathrm{low}}=10^{-4}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.28332v4/hybrid_turn_on_fpr_1e-2.svg",
+            "caption": ": Signal efficiency as a function of the SNR proxy for the hybrid trigger at the nominal operating point FPR nom = 10 − 2 {}_{\\mathrm{nom}}=10^{-2} , evaluated on the signal traces of Validation Dataset 1. The signal-to-noise conditions are characterised using the detector-level proxy ρ = log 10 ⁡ ( SNR ) \\rho=\\log_{10}(\\mathrm{SNR}) defined in Eq. 2.1 . Vertical bars show 68% Clopper–Pearson intervals, and horizontal bars indicate the bin widths.",
+            "captionLatex": ": Signal efficiency as a function of the SNR proxy for the hybrid trigger at the nominal operating point FPR ${}_{\\mathrm{nom}}=10^{-2}$ , evaluated on the signal traces of Validation Dataset 1. The signal-to-noise conditions are characterised using the detector-level proxy $\\rho=\\log_{10}(\\mathrm{SNR})$ defined in Eq. 2.1 . Vertical bars show 68% Clopper–Pearson intervals, and horizontal bars indicate the bin widths."
+          },
+          {
+            "url": "https://arxiv.org/html/2605.28332v4/denoiser_hw_sw_cor995.svg",
+            "caption": ": Event-level RTL validation of the denoiser output for a representative trace. The hls4ml reference and RTL waveform agree with a correlation coefficient of 99.5% for the example shown; the lower panel shows the residual between the RTL and hls4ml outputs."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2605.28332v4/dataset_snr_distr.svg",
+        "thumbnailAlt": ": Distribution of log 10 ⁡ ( SNR ) \\log_{10}(\\mathrm{SNR}) for the signal and background samples used in the present study, computed with the proxy defined in Eq. 2.1 . The figure is intended to show that the benchmark is concentrated strongly in the weak-signal regime relevant for the denoiser-assi",
         "catchupDate": "2026-11-16"
       },
       {
@@ -1192,9 +1334,38 @@
             "caption": ": Pure petal mode in the spatial and frequency domains. (a) Spatial representation of a pure petal mode. (b) Corresponding power spectrum, computed via fast Fourier transform, highlighting the broadband nature of the discontinuity."
           },
           {
+            "url": "https://arxiv.org/html/2610.40184v2/slide2_correlation.svg",
+            "caption": ": Modal correlation problem. One-dimensional pupil cross-section demonstrating the ambiguity between continuous and discontinuous aberrations. (a) Continuous tilt generates a mean height difference over the right segment, defined as mean segment phase. (b) Pure phase step (segment piston) superimposed on the tilt."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40184v2/washboard_diagram.svg",
+            "caption": ": Steady-state equilibria of the petal update (Eq. 10 ) for a physical step Δ ​ P = 600 \\Delta P=600 nm ( 3 ​ λ W ​ F ​ S / 4 3\\lambda_{WFS}/4 ) at 0.8 ′′ 0.8^{\\prime\\prime} seeing ( g eff = 0.2285 g_{\\mathrm{eff}}=0.2285 , λ W ​ F ​ S = 800 \\lambda_{WFS}=800 nm). (a) Sensor restoring term R ⁡ ( Δ ​ P − p ) = R max ​ sin ⁡ [ 2 ​ π ​ ( Δ ​ P − p ) / λ W ​ F ​ S ] R(\\Delta P-p)=R_{\\mathrm{max}}\\sin[2\\pi(\\Delta P-p)/\\lambda_{WFS}] , with R max = g eff ​ λ W ​ F ​ S / 2 ​ π R_{\\mathrm{max}}=g_{\\mathrm{eff}}\\lambda_{WFS}/2\\pi (black; dashed lines at ± R max \\pm R_{\\mathrm{max}} ), periodic in λ W ​ F ​ S \\lambda_{WFS} (double arrow). The leak is drawn as the drain g ​ p g\\,p subtracted at each frame for g = 0 g=0 (classical), g = 0.05 g=0.05 (nominal), and g = 0.15 g=0.15 ; the equilibria (zero net update) are its crossings with the sensor term, which are stable where the sensor term crosses the drain from above. The vertical gap between the two curves is the net update, and the shading shows its sign for the nominal gain (light blue: p p increases; grey: p p decreases). The dash-dotted line g ∗ ​ p g^{*}p , with g ∗ = g eff / π g^{*}=g_{\\mathrm{eff}}/\\pi , passes through the sensor maximum at p = λ W ​ F ​ S / 2 p=\\lambda_{WFS}/2 ; above g ∗ g^{*} no command beyond half a fringe can be sustained. (b) Corresponding washboard potential V ⁡ ( p ) V(p) (Eq. 11 ; from bottom to top g = 0 g=0 , 0.05 0.05 , 0.15 0.15 , curves offset vertically). Stable equilibria are valleys, unstable ones are hills, and arrows show the direction of the update between them. Without a leak all fringe wells are equally deep; the leak acts as a spring anchored at p = 0 p=0 , raising the distant wells until they disappear. At the nominal g = 0.05 g=0.05 , two stable states coexist ( p ≈ 480 p\\approx 480 nm and p ≈ − 165 p\\approx-165 nm); a step applied with the command at p = 0 p=0 (square) falls in the basin of attraction of the wrapped state, as observed in Fig. 9 . In the limit η p → 0 \\eta_{p}",
+            "captionLatex": ": Steady-state equilibria of the petal update (Eq. 10 ) for a physical step $\\Delta P=600$ nm ( $3\\lambda_{WFS}/4$ ) at $0.8^{\\prime\\prime}$ seeing ( $g_{\\mathrm{eff}}=0.2285$ , $\\lambda_{WFS}=800$ nm). (a) Sensor restoring term $R(\\Delta P-p)=R_{\\mathrm{max}}\\sin[2\\pi(\\Delta P-p)/\\lambda_{WFS}]$ , with $R_{\\mathrm{max}}=g_{\\mathrm{eff}}\\lambda_{WFS}/2\\pi$ (black; dashed lines at $\\pm R_{\\mathrm{max}}$ ), periodic in $\\lambda_{WFS}$ (double arrow). The leak is drawn as the drain $g\\,p$ subtracted at each frame for $g=0$ (classical), $g=0.05$ (nominal), and $g=0.15$ ; the equilibria (zero net update) are its crossings with the sensor term, which are stable where the sensor term crosses the drain from above. The vertical gap between the two curves is the net update, and the shading shows its sign for the nominal gain (light blue: $p$ increases; grey: $p$ decreases). The dash-dotted line $g^{*}p$ , with $g^{*}=g_{\\mathrm{eff}}/\\pi$ , passes through the sensor maximum at $p=\\lambda_{WFS}/2$ ; above $g^{*}$ no command beyond half a fringe can be sustained. (b) Corresponding washboard potential $V(p)$ (Eq. 11 ; from bottom to top $g=0$ , $0.05$ , $0.15$ , curves offset vertically). Stable equilibria are valleys, unstable ones are hills, and arrows show the direction of the update between them. Without a leak all fringe wells are equally deep; the leak acts as a spring anchored at $p=0$ , raising the distant wells until they disappear. At the nominal $g=0.05$ , two stable states coexist ( $p\\approx 480$ nm and $p\\approx-165$ nm); a step applied with the command at $p=0$ (square) falls in the basin of attraction of the wrapped state, as observed in Fig. 9 . In the limit $\\eta_{p}\\to 0$ the washboard flattens: $V(p)$ reduces to a flat line for $g=0$ (the neutral random walk of Eq. 4 ) and to the single well $\\frac{1}{2}gp^{2}$ for $g>0$ , which keeps the loop bounded but retains no physical step."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40184v2/mmse_petal_estimation_input_residual_hist.svg",
+            "caption": ": Static estimation performance. The x-axis shows the differential piston Δ ​ P i = a i − a ref \\Delta P_{i}=a_{i}-a_{\\text{ref}} in nanometers. The plot compares the input Δ ​ P \\Delta P distribution (blue) and the estimation error after MMSE subspace extraction (orange) over independent phase screens. The input mixture contains turbulence, random petals, and ELT M1/M2 wind-shake, demonstrating the estimator robustness to non-Kolmogorov low-order disturbances.",
+            "captionLatex": ": Static estimation performance. The x-axis shows the differential piston $\\Delta P_{i}=a_{i}-a_{\\text{ref}}$ in nanometers. The plot compares the input $\\Delta P$ distribution (blue) and the estimation error after MMSE subspace extraction (orange) over independent phase screens. The input mixture contains turbulence, random petals, and ELT M1/M2 wind-shake, demonstrating the estimator robustness to non-Kolmogorov low-order disturbances."
+          },
+          {
             "url": "https://arxiv.org/html/2610.40184v2/case_p50_r393_panels.png",
             "caption": ": MMSE subspace extraction for a single static realization. (a) Accumulated total wavefront. (b) Injected ground-truth differential piston. (c) MMSE-estimated differential piston. (d) Estimation error. The RMS error for this specific realization is 157.4 ​ nm 157.4\\,\\mathrm{nm} .",
             "captionLatex": ": MMSE subspace extraction for a single static realization. (a) Accumulated total wavefront. (b) Injected ground-truth differential piston. (c) MMSE-estimated differential piston. (d) Estimation error. The RMS error for this specific realization is $157.4\\,\\mathrm{nm}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40184v2/C3_BC22_reproduction.svg",
+            "caption": ": Closed-loop temporal stabilization and phase wrapping analysis. (a) Mean fringe-jump rate over 29 seconds. The EAC does not actively control petal modes, so its transitions reflect atmospheric wandering rather than actual control lock-ins. (b) Science-band petal error σ P ​ ( λ s ​ c ​ i = 2200 ​ nm ) \\sigma_{P}(\\lambda_{sci}=2200\\penalty\\ \\mathrm{nm}) . The MMSE soft-limiter significantly outperforms the classical integrator under severe turbulence without incurring the steady-state performance penalty of the EAC. (c) Fraction of seeds permanently locked in the correct fringe basin for the classical integrator at good seeing (evaluated over five independent atmospheric and noise realizations).",
+            "captionLatex": ": Closed-loop temporal stabilization and phase wrapping analysis. (a) Mean fringe-jump rate over 29 seconds. The EAC does not actively control petal modes, so its transitions reflect atmospheric wandering rather than actual control lock-ins. (b) Science-band petal error $\\sigma_{P}(\\lambda_{sci}=2200\\penalty\\ \\mathrm{nm})$ . The MMSE soft-limiter significantly outperforms the classical integrator under severe turbulence without incurring the steady-state performance penalty of the EAC. (c) Fraction of seeds permanently locked in the correct fringe basin for the classical integrator at good seeing (evaluated over five independent atmospheric and noise realizations)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40184v2/C2_g_scan.svg",
+            "caption": ": Parametric scan of the soft-limiter leakage gain g g . (a) K-band SR. (b) Petal residual RMS ( ‖ Δ ​ P ‖ / 5 \\|\\Delta P\\|/\\sqrt{5} ). Open rings indicate the nominal operating point selected for each seeing condition. The shaded band in (b) represents the theoretical threshold range g ≲ g eff / π g\\lesssim g_{\\mathrm{eff}}/\\pi plotted for 0.6 ′′ 0.6^{\\prime\\prime} and 0.8 ′′ 0.8^{\\prime\\prime} seeing (where the retention condition is satisfied), while the vertical dotted lines mark the nominal retention threshold, g ∗ = g eff / π g^{*}=g_{\\mathrm{eff}}/\\pi , for each corresponding seeing, and the horizontal line marks the capture-range limit λ W ​ F ​ S / 4 = 200 ​ nm \\lambda_{WFS}/4=200\\,\\mathrm{nm} , beyond which the sinusoidal sensor response is no longer monotonic. Crossing this line while descending in g g marks the onset of the divergence described in the text; the rise of all curves as g → 1 g\\to 1 has a different origin, and the loop no longer accumulates any petal correction at all. The optimum is strongly asymmetric. Underestimating g g under severe turbulence leads to a large loss of Strehl.",
+            "captionLatex": ": Parametric scan of the soft-limiter leakage gain $g$ . (a) K-band SR. (b) Petal residual RMS ( $\\|\\Delta P\\|/\\sqrt{5}$ ). Open rings indicate the nominal operating point selected for each seeing condition. The shaded band in (b) represents the theoretical threshold range $g\\lesssim g_{\\mathrm{eff}}/\\pi$ plotted for $0.6^{\\prime\\prime}$ and $0.8^{\\prime\\prime}$ seeing (where the retention condition is satisfied), while the vertical dotted lines mark the nominal retention threshold, $g^{*}=g_{\\mathrm{eff}}/\\pi$ , for each corresponding seeing, and the horizontal line marks the capture-range limit $\\lambda_{WFS}/4=200\\,\\mathrm{nm}$ , beyond which the sinusoidal sensor response is no longer monotonic. Crossing this line while descending in $g$ marks the onset of the divergence described in the text; the rise of all curves as $g\\to 1$ has a different origin, and the loop no longer accumulates any petal correction at all. The optimum is strongly asymmetric. Underestimating $g$ under severe turbulence leads to a large loss of Strehl."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.40184v2/C1_200nm_trace.svg",
+            "caption": ": Dynamic response to a 200 nm peak-to-peak square wave injected on two noncontiguous petals at 0.8 ′′ 0.8^{\\prime\\prime} seeing ( g = 0.05 g=0.05 ). Left: Temporal history of the five differential petal modes, which faithfully track the injected perturbation. Because the step level is well below the ambiguity threshold, λ W ​ F ​ S / 2 = 400 \\lambda_{WFS}/2=400 nm, no phase wrapping occurs. Right: Corresponding K-band SR computed from the total residual phase including the injected disturbance, which remains stable at ∼ 85 % \\sim 85\\% .",
+            "captionLatex": ": Dynamic response to a 200 nm peak-to-peak square wave injected on two noncontiguous petals at $0.8^{\\prime\\prime}$ seeing ( $g=0.05$ ). Left: Temporal history of the five differential petal modes, which faithfully track the injected perturbation. Because the step level is well below the ambiguity threshold, $\\lambda_{WFS}/2=400$ nm, no phase wrapping occurs. Right: Corresponding K-band SR computed from the total residual phase including the injected disturbance, which remains stable at $\\sim 85\\%$ ."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.40184v2/slide1_petal_fft.png",

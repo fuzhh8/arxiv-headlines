@@ -4,12 +4,13 @@
   "source": "arxiv-catchup",
   "category": "astro-ph.IM",
   "date": "2026-10-05",
-  "generatedAt": "2026-10-05T06:49:27.590Z",
+  "generatedAt": "2026-12-23T00:00:03.800Z",
   "figuresStatus": "complete",
+  "figuresVersion": 2,
   "figureCounts": {
-    "processed": 18,
-    "total": 18,
-    "found": 14
+    "processed": 17,
+    "total": 17,
+    "found": 16
   },
   "counts": {
     "new": 7,
@@ -72,7 +73,7 @@
         "published": "2026-10-05T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.02301",
-        "htmlUrl": "https://arxiv.org/html/2610.02301v1",
+        "htmlUrl": "https://arxiv.org/html/2610.02301v2",
         "authors": [
           "Hoang Viet Tran",
           "Guillaume Patanchon",
@@ -85,30 +86,46 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.02301v1/patches_config.png",
+            "url": "https://arxiv.org/html/2610.02301v2/phi_theta_comparison.svg",
+            "caption": "The SMICA ϕ q ​ ( θ ) \\phi_{q}(\\theta) goodness-of-fit applied on LiteBIRD-like data with a single realization of CMB, noise and foregrounds d1s1 (left) and d10s5 (right). The values are shown for each multipole bins and for models with an increasing number of foreground components. In both cases, increasing the model from two to three components results in a substantial improvement in the goodness of fit, while adding a fourth or fifth component provides small improvements, primarily in the first bin.",
+            "captionLatex": "The SMICA $\\phi_{q}(\\theta)$ goodness-of-fit applied on LiteBIRD-like data with a single realization of CMB, noise and foregrounds d1s1 (left) and d10s5 (right). The values are shown for each multipole bins and for models with an increasing number of foreground components. In both cases, increasing the model from two to three components results in a substantial improvement in the goodness of fit, while adding a fourth or fifth component provides small improvements, primarily in the first bin."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02301v2/svd_cmb_in_nuisance.svg",
+            "caption": "Results of performing a singular value decomposition on the whitened covariance 𝐑 ~ 𝐘 \\mathbf{\\tilde{R}_{Y}} . The curves have an offset of 1, and the plot is on a log scale to highlight the values that are much more significant than one. The dashed black line highlights the magnitude-1 singular values; modes lying close to this line have power equivalent to the CMB + noise. The computed singular values form exactly 2 components for d0s0 and 3 strong plus 1 weak component for the two more complex models d1s1 and d10s5 .",
+            "captionLatex": "Results of performing a singular value decomposition on the whitened covariance $\\mathbf{\\tilde{R}_{Y}}$ . The curves have an offset of 1, and the plot is on a log scale to highlight the values that are much more significant than one. The dashed black line highlights the magnitude-1 singular values; modes lying close to this line have power equivalent to the CMB + noise. The computed singular values form exactly 2 components for d0s0 and 3 strong plus 1 weak component for the two more complex models d1s1 and d10s5 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02301v2/patches_config.png",
             "caption": "An example patch in use for covariance estimation of the HEALPix (left) and modified-HEALPix (right) of N side = 2 N_{\\rm side}=2 pipeline. The modified-HEALPix patch is simply the original super-pixel extended uniformly to cover an area of 2 % 2\\% of the sky after subtracting itself.",
             "captionLatex": "An example patch in use for covariance estimation of the HEALPix (left) and modified-HEALPix (right) of $N_{\\rm side}=2$ pipeline. The modified-HEALPix patch is simply the original super-pixel extended uniformly to cover an area of $2\\%$ of the sky after subtracting itself."
           },
           {
-            "url": "https://arxiv.org/html/2610.02301v1/figures/flowchart.png",
+            "url": "https://arxiv.org/html/2610.02301v2/figures/flowchart.png",
             "caption": "Overall pipeline for a B-mode optimized SMICA-based component separation"
           },
           {
-            "url": "https://arxiv.org/html/2610.02301v1/d1s1_comps_resmap.png",
+            "url": "https://arxiv.org/html/2610.02301v2/d1s1_comps_mask_40_anafast.svg",
+            "caption": "Results of the SMICA with extra components approach. Left: Residual after component separation, separated into systematic and statistical, overplotted for reference with the lensing B-mode and the primordial B-mode with r ∈ [ 10 − 3 , 10 − 2 ] r\\in[10^{-3},10^{-2}] . Right: The average posterior of the tensor-to-scalar ratio when the residuals are propagated into the likelihood. The constraints r bias r_{\\rm bias} , | r bias − r lower | |r_{\\rm bias}-r_{\\rm lower}| and | r bias − r upper | |r_{\\rm bias}-r_{\\rm upper}| are reported. r 68 ​ ( from ​ 0 ) r_{\\rm 68\\,(from\\,0)} is given only when r true = 0 r_{\\rm true}=0 lies within 1 ​ σ 1\\sigma of r bias r_{\\rm bias} . The upper row represents the results for d1s1 while the lower is for d10s5 .",
+            "captionLatex": "Results of the SMICA with extra components approach. Left: Residual after component separation, separated into systematic and statistical, overplotted for reference with the lensing B-mode and the primordial B-mode with $r\\in[10^{-3},10^{-2}]$ . Right: The average posterior of the tensor-to-scalar ratio when the residuals are propagated into the likelihood. The constraints $r_{\\rm bias}$ , $|r_{\\rm bias}-r_{\\rm lower}|$ and $|r_{\\rm bias}-r_{\\rm upper}|$ are reported. $r_{\\rm 68\\,(from\\,0)}$ is given only when $r_{\\rm true}=0$ lies within $1\\sigma$ of $r_{\\rm bias}$ . The upper row represents the results for d1s1 while the lower is for d10s5 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02301v2/d1s1_comps_resmap.png",
             "caption": "The systematic residual in pixel space for SMICA with 2, 3, 4 and 5 foreground components. The first set of 4 maps is for d1s1 and the second set is for d10s5 . A Planck GAL60 mask was applied to each of the maps to highlight the region where component separation is performed."
           },
           {
-            "url": "https://arxiv.org/html/2610.02301v1/d1s1_patches_resmap.png",
-            "caption": "Systematic residual in pixel space for the different configuration of the pipeline. First set of 5 plots is for d1s1 model while the second is for d10s5 . Planck GAL60 is overlayed on each of the maps to highlight the region where component separation is effectively performed."
+            "url": "https://arxiv.org/html/2610.02301v2/d1s1_mixmat_all_configurations.svg",
+            "caption": "Realization-averaged columns of the best-fit SMICA mixing matrices for the d1s1 (left) and d10s5 (right) foreground models, for N d = 2 , 3 , 4 , 5 N_{\\rm d}=2,3,4,5 components. The first two components satisfy the constraints of Eq. ( 37 ); the remaining, unconstrained components are not uniquely identified by the fit and are sorted by decreasing amplitude before averaging. Each column is scaled by ∑ b n b ​ C b i ​ i \\sqrt{\\sum_{b}n_{b}C_{b}^{ii}} to reflect its relative contribution to the total foreground power. For N d = 2 N_{\\rm d}=2 , the SED from the PySM3 dust and synchrotron templates (dashed, shaded by the spatial std. of β \\beta and T d T_{\\rm d} ) is shown for comparison. Circles/crosses mark positive/negative mean coefficients; error bars show the standard deviations across realizations.",
+            "captionLatex": "Realization-averaged columns of the best-fit SMICA mixing matrices for the d1s1 (left) and d10s5 (right) foreground models, for $N_{\\rm d}=2,3,4,5$ components. The first two components satisfy the constraints of Eq. ( 37 ); the remaining, unconstrained components are not uniquely identified by the fit and are sorted by decreasing amplitude before averaging. Each column is scaled by $\\sqrt{\\sum_{b}n_{b}C_{b}^{ii}}$ to reflect its relative contribution to the total foreground power. For $N_{\\rm d}=2$ , the SED from the PySM3 dust and synchrotron templates (dashed, shaded by the spatial std. of $\\beta$ and $T_{\\rm d}$ ) is shown for comparison. Circles/crosses mark positive/negative mean coefficients; error bars show the standard deviations across realizations."
           },
           {
-            "url": "https://arxiv.org/html/2610.02301v1/d1s1_masks.png",
-            "caption": "Comparison of the unmasked systematic residual with the Planck GAL40 and ideal masks for d1s1 full-sky (first row), d1s1 modified-HEALPix patches N side = 2 N_{\\rm side}=2 (second row), d10s5 full-sky (third row), and d10s5 modified-HEALPix patches N side = 2 N_{\\rm side}=2 (fourth row).",
-            "captionLatex": "Comparison of the unmasked systematic residual with the Planck GAL40 and ideal masks for d1s1 full-sky (first row), d1s1 modified-HEALPix patches $N_{\\rm side}=2$ (second row), d10s5 full-sky (third row), and d10s5 modified-HEALPix patches $N_{\\rm side}=2$ (fourth row)."
+            "url": "https://arxiv.org/html/2610.02301v2/ilc_bias.svg",
+            "caption": "The arising ILC-bias in the SMICA on subset approach, demonstrated using results on the simple d0s0 model. Left: The mean and variance over realizations of the ILC-bias signal C ℓ ILC − bias C_{\\ell}^{\\rm ILC-bias} are normalized to the lensing B-mode for 3 cases, full-sky, HEALPix and modified-HEALPix of N side = 2 N_{\\rm side}=2 . Right: The average posterior on r r induced by the ILC-bias for each of the cases.",
+            "captionLatex": "The arising ILC-bias in the SMICA on subset approach, demonstrated using results on the simple d0s0 model. Left: The mean and variance over realizations of the ILC-bias signal $C_{\\ell}^{\\rm ILC-bias}$ are normalized to the lensing B-mode for 3 cases, full-sky, HEALPix and modified-HEALPix of $N_{\\rm side}=2$ . Right: The average posterior on $r$ induced by the ILC-bias for each of the cases."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.02301v1/patches_config.png",
-        "thumbnailAlt": "An example patch in use for covariance estimation of the HEALPix (left) and modified-HEALPix (right) of N side = 2 N_{\\rm side}=2 pipeline. The modified-HEALPix patch is simply the original super-pixel extended uniformly to cover an area of 2 % 2\\% of the sky after subtracting itself.",
+        "thumbnailUrl": "https://arxiv.org/html/2610.02301v2/phi_theta_comparison.svg",
+        "thumbnailAlt": "The SMICA ϕ q ​ ( θ ) \\phi_{q}(\\theta) goodness-of-fit applied on LiteBIRD-like data with a single realization of CMB, noise and foregrounds d1s1 (left) and d10s5 (right). The values are shown for each multipole bins and for models with an increasing number of foreground components. In both cases, i",
         "catchupDate": "2026-10-05"
       },
       {
@@ -132,6 +149,21 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2610.02448v1/waveform_timeseries_larger.svg",
+            "caption": "(Top panel) The aligned-spin case with the IMRPhenomD waveform model showing inspiral, merger and ringdown phase. (Bottom panel) Eccentric case with the TaylorF2Ecc inspiral waveform. Demonstrating the case for an inspiraling binary neutron star (BNS) signal with e = 0 e=0 and e = 0.15 e=0.15 to show that eccentric imprint is a slow phase drift rather than a merger feature.",
+            "captionLatex": "(Top panel) The aligned-spin case with the IMRPhenomD waveform model showing inspiral, merger and ringdown phase. (Bottom panel) Eccentric case with the TaylorF2Ecc inspiral waveform. Demonstrating the case for an inspiraling binary neutron star (BNS) signal with $e=0$ and $e=0.15$ to show that eccentric imprint is a slow phase drift rather than a merger feature."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02448v1/flow_diagnostic_eccentric5D_v1_scatter8Sep_b_latent.svg",
+            "caption": "Left: Distance preservation evaluated on the eccentric 5D space on test pairs generated independently of the training set, showing proper distance against the Euclidean distance in the flow’s latent space. The black dashed diagonal marks exact isometry. Right: Transformation of fixed proper distance mismatch shells into the flow’s latent space for the 3D aligned-spin parameter space. Points lying at a fixed proper distance r target r_{\\rm target} from each anchor point become approximately spherical, illustrating the approximate isometry of the learned representation.",
+            "captionLatex": "Left: Distance preservation evaluated on the eccentric 5D space on test pairs generated independently of the training set, showing proper distance against the Euclidean distance in the flow’s latent space. The black dashed diagonal marks exact isometry. Right: Transformation of fixed proper distance mismatch shells into the flow’s latent space for the 3D aligned-spin parameter space. Points lying at a fixed proper distance $r_{\\rm target}$ from each anchor point become approximately spherical, illustrating the approximate isometry of the learned representation."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02448v1/ff_cdf_isobank_vs_mbank.svg",
+            "caption": "Cumulative distribution of fitting factors for 10 4 10^{4} injections per parameter space, recovered with isobank (solid) and mbank (dashed) banks in the 3D aligned-spin (orange) and 5D eccentric (blue) spaces, using the O3 PSD. The red dotted line marks FF = 0.97 \\mathrm{FF}=0.97 ; the height of each curve there is the fraction of missed injections. The legend gives each bank’s size (templates) and coverage ( % \\% ). Curves that stay low until close to FF = 1 \\mathrm{FF}=1 indicate good coverage, whereas long tails towards low FF reveal regions where the bank matches signals poorly.",
+            "captionLatex": "Cumulative distribution of fitting factors for $10^{4}$ injections per parameter space, recovered with isobank (solid) and mbank (dashed) banks in the 3D aligned-spin (orange) and 5D eccentric (blue) spaces, using the O3 PSD. The red dotted line marks $\\mathrm{FF}=0.97$ ; the height of each curve there is the fraction of missed injections. The legend gives each bank’s size (templates) and coverage ( $\\%$ ). Curves that stay low until close to $\\mathrm{FF}=1$ indicate good coverage, whereas long tails towards low FF reveal regions where the bank matches signals poorly."
+          },
+          {
             "url": "https://arxiv.org/html/2610.02448v1/bank_map_aligned3D.png",
             "caption": "Projections of the 3D aligned-spin template bank ( 23,810 23{,}810 templates, all shown) onto pairs of parameters. Template density is highest at low total mass and large mass ratio.",
             "captionLatex": "Projections of the 3D aligned-spin template bank ( $23{,}810$ templates, all shown) onto pairs of parameters. Template density is highest at low total mass and large mass ratio."
@@ -147,8 +179,8 @@
             "captionLatex": "Individual pairs $(\\theta_{1},\\theta_{2})$ shown as points: the true waveform match $\\mathcal{M}(\\theta_{1},\\theta_{2})$ against their Euclidean distance in the flow’s latent space, $|z(\\theta_{1})-z(\\theta_{2})|$ . Solid lines with markers are means in 25 equal-width bins. The horizontal dotted line marks the minimal match $1-\\mu=0.97$ ; the vertical dashed lines mark each space’s calibrated placement radius $r_{\\rm target}$ (0.157 eccentric, 0.171 aligned-spin), the radius at which the mean mismatch equals $\\mu=0.03$ and at which templates are packed in the latent space."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.02448v1/bank_map_aligned3D.png",
-        "thumbnailAlt": "Projections of the 3D aligned-spin template bank ( 23,810 23{,}810 templates, all shown) onto pairs of parameters. Template density is highest at low total mass and large mass ratio.",
+        "thumbnailUrl": "https://arxiv.org/html/2610.02448v1/waveform_timeseries_larger.svg",
+        "thumbnailAlt": "(Top panel) The aligned-spin case with the IMRPhenomD waveform model showing inspiral, merger and ringdown phase. (Bottom panel) Eccentric case with the TaylorF2Ecc inspiral waveform. Demonstrating the case for an inspiraling binary neutron star (BNS) signal with e = 0 e=0 and e = 0.15 e=0.15 to sho",
         "catchupDate": "2026-10-05"
       },
       {
@@ -175,6 +207,15 @@
             "caption": "Cross-survey representation audit. (a) The same object can have different survey representations. (b) Models differ in transfer precision and failure cases. (c) Adaptive conformal prediction tests whether source embeddings anticipate transfer difficulty. (d) Matched examples distinguish adaptive rescues from silent failures."
           },
           {
+            "url": "https://arxiv.org/html/2610.02613v1/translation_residual_family_summary_v3.svg",
+            "caption": "Cross-survey translation residuals by representation family. The vertical ranges span model sizes. Lower is better; comparisons are within survey pairs."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02613v1/conformal_radius_jwst_hsc.svg",
+            "caption": "Conformal radius required at 80 % 80\\% , 90 % 90\\% , and 95 % 95\\% target coverage for HSC → \\rightarrow JWST translation. Error bars show ± 1 \\pm 1 standard deviation across three calibration/test reshuffles. Smaller regions at the same coverage indicate more precise cross-survey transfer.",
+            "captionLatex": "Conformal radius required at $80\\%$ , $90\\%$ , and $95\\%$ target coverage for HSC $\\rightarrow$ JWST translation. Error bars show $\\pm 1$ standard deviation across three calibration/test reshuffles. Smaller regions at the same coverage indicate more precise cross-survey transfer."
+          },
+          {
             "url": "https://arxiv.org/html/2610.02613v1/failure_overlap_jaccard_jwst_hsc_90.png",
             "caption": "Pairwise Jaccard overlap of uncovered-object sets for HSC → \\rightarrow JWST at 90 % 90\\% target coverage with ridge regression translator. J = 1 J=1 denotes identical failure sets and J = 0 J=0 disjoint sets. Models within the same representation family tend to fail on more similar objects than models from different families.",
             "captionLatex": "Pairwise Jaccard overlap of uncovered-object sets for HSC $\\rightarrow$ JWST at $90\\%$ target coverage with ridge regression translator. $J=1$ denotes identical failure sets and $J=0$ disjoint sets. Models within the same representation family tend to fail on more similar objects than models from different families."
@@ -185,6 +226,11 @@
             "captionLatex": "True translation residual versus predicted cross-survey difficulty at $90\\%$ target coverage using the ridge difficulty model. Difficulty is standardized separately for each backbone; $\\rho$ is the Spearman correlation and dashed lines show linear trends. Legacy $\\rightarrow$ HSC contains a consistent warning signal, HSC $\\rightarrow$ JWST is backbone-dependent, and SDSS $\\rightarrow$ HSC provides little usable advance warning."
           },
           {
+            "url": "https://arxiv.org/html/2610.02613v1/mean_empirical_coverage_translator_grid.svg",
+            "caption": "Empirical test coverage of the global conformal regions at target coverages of 80 % 80\\% , 90 % 90\\% , and 95 % 95\\% . Coverage remains close to nominal for all three survey pairs.",
+            "captionLatex": "Empirical test coverage of the global conformal regions at target coverages of $80\\%$ , $90\\%$ , and $95\\%$ . Coverage remains close to nominal for all three survey pairs."
+          },
+          {
             "url": "https://arxiv.org/html/2610.02613v1/conformal_radius_ridge_survey_collage.png",
             "caption": "Conformal radius required at 80 % 80\\% , 90 % 90\\% , and 95 % 95\\% target coverage for all three survey-pairs using ridge regression translator. Error bars show ± 1 \\pm 1 standard deviation across three calibration/test reshuffles. Smaller regions at the same coverage indicate more precise cross-survey transfer.",
             "captionLatex": "Conformal radius required at $80\\%$ , $90\\%$ , and $95\\%$ target coverage for all three survey-pairs using ridge regression translator. Error bars show $\\pm 1$ standard deviation across three calibration/test reshuffles. Smaller regions at the same coverage indicate more precise cross-survey transfer."
@@ -193,21 +239,6 @@
             "url": "https://arxiv.org/html/2610.02613v1/conformal_radius_knn_survey_collage.png",
             "caption": "Conformal radius required at 80 % 80\\% , 90 % 90\\% , and 95 % 95\\% target coverage for all three survey-pairs using k k -nearest-neighbor translator. Error bars show ± 1 \\pm 1 standard deviation across three calibration/test reshuffles. Smaller regions at the same coverage indicate more precise cross-survey transfer.",
             "captionLatex": "Conformal radius required at $80\\%$ , $90\\%$ , and $95\\%$ target coverage for all three survey-pairs using $k$ -nearest-neighbor translator. Error bars show $\\pm 1$ standard deviation across three calibration/test reshuffles. Smaller regions at the same coverage indicate more precise cross-survey transfer."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.02613v1/conformal_radius_svr_survey_collage.png",
-            "caption": "Conformal radius required at 80 % 80\\% , 90 % 90\\% , and 95 % 95\\% target coverage for all three survey-pairs using radial basis function (RBF) support-vector regression translator. Error bars show ± 1 \\pm 1 standard deviation across three calibration/test reshuffles. Smaller regions at the same coverage indicate more precise cross-survey transfer.",
-            "captionLatex": "Conformal radius required at $80\\%$ , $90\\%$ , and $95\\%$ target coverage for all three survey-pairs using radial basis function (RBF) support-vector regression translator. Error bars show $\\pm 1$ standard deviation across three calibration/test reshuffles. Smaller regions at the same coverage indicate more precise cross-survey transfer."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.02613v1/failure_overlap_jaccard_legacysurvey_hsc_90.png",
-            "caption": "Pairwise Jaccard overlap of uncovered-object sets at 90 % 90\\% target coverage for the two additional survey pairs. Higher values indicate that two representations fail on a larger fraction of the same objects.",
-            "captionLatex": "Pairwise Jaccard overlap of uncovered-object sets at $90\\%$ target coverage for the two additional survey pairs. Higher values indicate that two representations fail on a larger fraction of the same objects."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.02613v1/jaccard_svr_knn_survey_grid_90_new.png",
-            "caption": "Pairwise Jaccard indices between uncovered-object sets at 90 % 90\\% target coverage for HSC → \\rightarrow JWST (top), Legacy Survey → \\rightarrow HSC (middle), and SDSS → \\rightarrow HSC (bottom), using support vector regression (left) and k k -nearest-neighbor regression (right). Each cell reports the mean across three calibration/test reshuffles. Higher values indicate greater similarity between the corresponding failure sets.",
-            "captionLatex": "Pairwise Jaccard indices between uncovered-object sets at $90\\%$ target coverage for HSC $\\rightarrow$ JWST (top), Legacy Survey $\\rightarrow$ HSC (middle), and SDSS $\\rightarrow$ HSC (bottom), using support vector regression (left) and $k$ -nearest-neighbor regression (right). Each cell reports the mean across three calibration/test reshuffles. Higher values indicate greater similarity between the corresponding failure sets."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.02613v1/Figures/Conformal_Figure.png",
@@ -328,6 +359,25 @@
           "astro-ph.IM",
           "gr-qc"
         ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.02291v1/j1359_reconstruction.svg",
+            "caption": "J1359-6038 phase residuals and reconstructions. Solid curves show posterior means and shaded bands one standard deviation. Thin curves show conditional means at fitted parameters for x s = 0.01 x_{s}=0.01 , 0.05 0.05 and 0.10 0.10 . Error bars show projected timing uncertainties before the additional fitted noise rescaling. The lower panel predicts the unobserved superfluid phase.",
+            "captionLatex": "J1359-6038 phase residuals and reconstructions. Solid curves show posterior means and shaded bands one standard deviation. Thin curves show conditional means at fitted parameters for $x_{s}=0.01$ , $0.05$ and $0.10$ . Error bars show projected timing uncertainties before the additional fitted noise rescaling. The lower panel predicts the unobserved superfluid phase."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02291v1/b1937_reconstruction.svg",
+            "caption": "B1937+21 phase reconstructions using the released DMX correction. The upper panel shows posterior means and one standard deviation for both models; the bands are narrow at this scale. Error bars show projected, calibrated timing uncertainties before the additional fitted noise rescaling. The lower panel shows conditional superfluid means at fitted parameters for x s = 0.01 x_{s}=0.01 , 0.05 0.05 and 0.10 0.10 .",
+            "captionLatex": "B1937+21 phase reconstructions using the released DMX correction. The upper panel shows posterior means and one standard deviation for both models; the bands are narrow at this scale. Error bars show projected, calibrated timing uncertainties before the additional fitted noise rescaling. The lower panel shows conditional superfluid means at fitted parameters for $x_{s}=0.01$ , $0.05$ and $0.10$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02291v1/vela_reconstruction.svg",
+            "caption": "Vela phase reconstructions before the glitch. Solid curves show posterior means and shaded bands one standard deviation. Dashed curves show conditional means at fitted parameters with x s = 0.016 x_{s}=0.016 , a reference motivated by glitch activity under the assumed reservoir model. Error bars show projected timing uncertainties before the additional fitted noise rescaling. The lower panel predicts the superfluid phase; its inset resolves the minimal model.",
+            "captionLatex": "Vela phase reconstructions before the glitch. Solid curves show posterior means and shaded bands one standard deviation. Dashed curves show conditional means at fitted parameters with $x_{s}=0.016$ , a reference motivated by glitch activity under the assumed reservoir model. Error bars show projected timing uncertainties before the additional fitted noise rescaling. The lower panel predicts the superfluid phase; its inset resolves the minimal model."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.02291v1/j1359_reconstruction.svg",
+        "thumbnailAlt": "J1359-6038 phase residuals and reconstructions. Solid curves show posterior means and shaded bands one standard deviation. Thin curves show conditional means at fitted parameters for x s = 0.01 x_{s}=0.01 , 0.05 0.05 and 0.10 0.10 . Error bars show projected timing uncertainties before the additiona",
         "catchupDate": "2026-10-05"
       },
       {
@@ -365,9 +415,24 @@
             "captionLatex": "Illustration of the subhalo mass thresholds for an example lens. Left: expected lensed image, with the dashed circle marking the aperture of radius $2\\theta_{\\rm E,eff}$ . Middle: trial subhalo positions satisfying $q_{\\mathrm{F}}\\geq 10$ at $M_{\\rm best}$ (red), $M_{10}$ (dark blue), and $M_{50}$ (light blue). Right: sensitive aperture fraction as a function of subhalo mass. The coloured markers indicate the mass at which the first trial position becomes detectable (red) and the masses at which sensitivity reaches 10% and 50% of the aperture (dark and light blue, respectively)."
           },
           {
+            "url": "https://arxiv.org/html/2610.02315v1/ensemble_mass_reach.svg",
+            "caption": "Cumulative distributions of the three subhalo mass thresholds for the 965 surviving lens systems. From left to right, the panels show M best M_{\\rm best} , M 10 M_{10} , and M 50 M_{50} . The black curves represent the full ensemble, while the coloured curves show systems grouped by source template. Each curve gives the fraction of systems whose threshold lies at or below a given mass. The dotted vertical line marks the upper sampled mass, 10 9.5 ​ M ⊙ 10^{9.5}M_{\\odot} , where the mass search stops. Systems whose thresholds are not reached within the sampled range remain in the denominators, so the curves end below 100%.",
+            "captionLatex": "Cumulative distributions of the three subhalo mass thresholds for the 965 surviving lens systems. From left to right, the panels show $M_{\\rm best}$ , $M_{10}$ , and $M_{50}$ . The black curves represent the full ensemble, while the coloured curves show systems grouped by source template. Each curve gives the fraction of systems whose threshold lies at or below a given mass. The dotted vertical line marks the upper sampled mass, $10^{9.5}M_{\\odot}$ , where the mass search stops. Systems whose thresholds are not reached within the sampled range remain in the denominators, so the curves end below 100%."
+          },
+          {
             "url": "https://arxiv.org/html/2610.02315v1/selection_rank_mass_reach.png",
             "caption": "Subhalo mass thresholds as a function of pre-detection selection rank by ℛ \\mathcal{R} for the 965-system ensemble. From left to right, the panels show M best M_{\\rm best} , M 10 M_{10} , and M 50 M_{50} . Each point represents one system, with rank 1 corresponding to the highest ℛ \\mathcal{R} score, shown on a logarithmic axis. Diamonds mark the highest-ranked system, while stars identify the system with the lowest mass threshold in each panel. The dotted horizontal line marks the upper sampled mass, 10 9.5 ​ M ⊙ 10^{9.5}M_{\\odot} . Upward triangles indicate systems that do not reach the corresponding sensitivity threshold within the sampled mass range.",
             "captionLatex": "Subhalo mass thresholds as a function of pre-detection selection rank by $\\mathcal{R}$ for the 965-system ensemble. From left to right, the panels show $M_{\\rm best}$ , $M_{10}$ , and $M_{50}$ . Each point represents one system, with rank 1 corresponding to the highest $\\mathcal{R}$ score, shown on a logarithmic axis. Diamonds mark the highest-ranked system, while stars identify the system with the lowest mass threshold in each panel. The dotted horizontal line marks the upper sampled mass, $10^{9.5}M_{\\odot}$ . Upward triangles indicate systems that do not reach the corresponding sensitivity threshold within the sampled mass range."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02315v1/asimov_validation.svg",
+            "caption": "Comparison of the Fisher statistic q F q_{\\mathrm{F}} with the non-linear likelihood-ratio statistic q fit q_{\\mathrm{fit}} for Asimov injections in 143 lens systems. Blue points show the 50 highest-ranked systems, while grey points show the 93 validation systems outside this selection. Each system is evaluated at the upper test mass described in Section 3.3 ; systems without a Fisher threshold crossing are tested at 10 9.5 ​ M ⊙ 10^{9.5}M_{\\odot} . The dotted line marks equality, the dashed lines mark the detection threshold of q = 10 q=10 , and the shaded region indicates detections by both methods at q ≥ 10 q\\geq 10 . The reported R 2 R^{2} is the coefficient of determination of a linear fit to the top-50 points.",
+            "captionLatex": "Comparison of the Fisher statistic $q_{\\mathrm{F}}$ with the non-linear likelihood-ratio statistic $q_{\\mathrm{fit}}$ for Asimov injections in 143 lens systems. Blue points show the 50 highest-ranked systems, while grey points show the 93 validation systems outside this selection. Each system is evaluated at the upper test mass described in Section 3.3 ; systems without a Fisher threshold crossing are tested at $10^{9.5}M_{\\odot}$ . The dotted line marks equality, the dashed lines mark the detection threshold of $q=10$ , and the shaded region indicates detections by both methods at $q\\geq 10$ . The reported $R^{2}$ is the coefficient of determination of a linear fit to the top-50 points."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02315v1/psf_optical_quality.svg",
+            "caption": "Effect of PSF degradation on the Fisher mass thresholds for the 12 systems ranked highest by the pre-detection score ℛ \\mathcal{R} . From left to right, the panels show M best M_{\\rm best} , M 10 M_{10} , and M 50 M_{50} as functions of RMS wavefront error. The same wavefront pattern is scaled to 0, 20, 35, 50, and 65 nm RMS. Thin grey curves show individual systems, while the thick coloured curves show the sample medians. The dotted vertical lines mark the 35-nm reference wavefront error adopted for the results in Section 4 .",
+            "captionLatex": "Effect of PSF degradation on the Fisher mass thresholds for the 12 systems ranked highest by the pre-detection score $\\mathcal{R}$ . From left to right, the panels show $M_{\\rm best}$ , $M_{10}$ , and $M_{50}$ as functions of RMS wavefront error. The same wavefront pattern is scaled to 0, 20, 35, 50, and 65 nm RMS. Thin grey curves show individual systems, while the thick coloured curves show the sample medians. The dotted vertical lines mark the 35-nm reference wavefront error adopted for the results in Section 4 ."
           },
           {
             "url": "https://arxiv.org/html/2610.02315v1/psf_mismodeling_regions.png",
@@ -398,6 +463,25 @@
           "astro-ph.IM",
           "math.NA"
         ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.02395v1/partition.svg",
+            "caption": "FlashSinkhorn 2 overview ( Algorithm 1 ), drawn with B = 4 B{=}4 . Panel (a) is the Morton order both stages share. Panels (b)–(d) are the coarse stage ( Section 3.1 ) and panels (e)–(g) the fine stage ( Section 3.2 ). Red outlines trace source block I4. Yellow and green mark candidate and admitted tiles. Purple denotes on-chip work, and hatched grey denotes HBM storage.",
+            "captionLatex": "FlashSinkhorn 2 overview ( Algorithm 1 ), drawn with $B{=}4$ . Panel (a) is the Morton order both stages share. Panels (b)–(d) are the coarse stage ( Section 3.1 ) and panels (e)–(g) the fine stage ( Section 3.2 ). Red outlines trace source block I4. Yellow and green mark candidate and admitted tiles. Purple denotes on-chip work, and hatched grey denotes HBM storage."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02395v1/benchmarks.svg",
+            "caption": "FS2 vs GeomLoss (GL). (a–d) Time of a complete solve on 26 problems: n n from 2 19 2^{19} to 2 23 2^{23} (a,c) and ε \\varepsilon from 0.001 to 0.02 at n = 2 22 n{=}2^{22} (b,d). A cross marks a GL return with residual R > τ = 0.005 R>\\tau{=}0.005 . (e) Peak GPU memory allocated by PyTorch. (f) On clustered n = 2 22 n{=}2^{22} , the time at which each new best full residual R R is reached, for FS2’s potentials along the solve and for GL’s native returns. The residual decreases to the right. The dotted line marks τ \\tau and the arrow marks the first fine update. (g,h) Change in the grouped objective U U over twenty optimization steps at n = 2 21 n{=}2^{21} , against cumulative end-to-end (E2E) time, including compilation and autotuning.",
+            "captionLatex": "FS2 vs GeomLoss (GL). (a–d) Time of a complete solve on 26 problems: $n$ from $2^{19}$ to $2^{23}$ (a,c) and $\\varepsilon$ from 0.001 to 0.02 at $n{=}2^{22}$ (b,d). A cross marks a GL return with residual $R>\\tau{=}0.005$ . (e) Peak GPU memory allocated by PyTorch. (f) On clustered $n{=}2^{22}$ , the time at which each new best full residual $R$ is reached, for FS2’s potentials along the solve and for GL’s native returns. The residual decreases to the right. The dotted line marks $\\tau$ and the arrow marks the first fine update. (g,h) Change in the grouped objective $U$ over twenty optimization steps at $n{=}2^{21}$ , against cumulative end-to-end (E2E) time, including compilation and autotuning."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02395v1/quijote_scaling.svg",
+            "caption": "FS2 on Quijote. (a) Time of a complete warm call of FS2 at τ = 0.05 \\tau{=}0.05 . The cross marks GL’s instrumented call at 2 24 2^{24} . (b) Peak GPU memory allocated by PyTorch, and the selected block size B B . (c) Best sampled residual versus time. Diamonds mark the first fine update and dotted lines the targets. (d) Key results. Orange marks a return with residual above τ \\tau , and RMSE is the displacement error of the 2 27 2^{27} solution at τ = 0.01 \\tau{=}0.01 and of a zero-displacement predictor.",
+            "captionLatex": "FS2 on Quijote. (a) Time of a complete warm call of FS2 at $\\tau{=}0.05$ . The cross marks GL’s instrumented call at $2^{24}$ . (b) Peak GPU memory allocated by PyTorch, and the selected block size $B$ . (c) Best sampled residual versus time. Diamonds mark the first fine update and dotted lines the targets. (d) Key results. Orange marks a return with residual above $\\tau$ , and RMSE is the displacement error of the $2^{27}$ solution at $\\tau{=}0.01$ and of a zero-displacement predictor."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.02395v1/partition.svg",
+        "thumbnailAlt": "FlashSinkhorn 2 overview ( Algorithm 1 ), drawn with B = 4 B{=}4 . Panel (a) is the Morton order both stages share. Panels (b)–(d) are the coarse stage ( Section 3.1 ) and panels (e)–(g) the fine stage ( Section 3.2 ). Red outlines trace source block I4. Yellow and green mark candidate and admitted ",
         "catchupDate": "2026-10-05"
       },
       {
@@ -507,13 +591,12 @@
             "captionLatex": "ARPS recovery for injected planets for four input parameters of simulated single-quarter PLATO lightcurves. The green histograms represent lightcurves where ARPS successfully recovered the injected planetary period after false alarm removals (Figure 5 -right). The green histograms represent the full sample. From upper left to bottom right, the properties are: star brightness in $P$ magnitude, and star radius in R ⊙ , simulated orbital period in days, simulated planet radius in R ⊕ ."
           },
           {
-            "url": "https://arxiv.org/html/2610.02629v1/OxPad-corrections.png",
-            "caption": "Heuristic cleaning of ARPS TCF periodogram best peaks for 2-year simulations. Fig. 4 gives further detail regarding the plots."
+            "url": "https://arxiv.org/html/2610.02629v1/1Q-TPR_heatmap.svg",
+            "caption": "Heat map for one-quarter PLATO planet recovery using ARPS methodology as a function of orbital period in days (columns) and planet radius in R ⊕ (rows). The value in each radius-period cell gives the percentage of simulated planets recovered based on the heuristic cleaning shown in Fig. 5 . The 90% confidence interval of percentages, based on the binomial distribution and dependent on the number of simulations in each bin, is given in parentheses. Bin colors reflect the gradient in sensitivity as indicated by the color bar at right. An uncolored cell with dash indicates too few simulations are available so the confidence interval exceeds 50%."
           },
           {
-            "url": "https://arxiv.org/html/2610.02629v1/OxPad-2yr-Habit-Periods.png",
-            "caption": "Recovered periods v ​ s . vs. simulated periods (in days) for ARPS analysis of 2-year PLATO simulations including both inner and outer simulations. Left: Full samples from the ARPS processing. Right: After removal of likely false alarms (red points in Fig. 9 ). Fig. 5 provides detail.",
-            "captionLatex": "Recovered periods $vs.$ simulated periods (in days) for ARPS analysis of 2-year PLATO simulations including both inner and outer simulations. Left: Full samples from the ARPS processing. Right: After removal of likely false alarms (red points in Fig. 9 ). Fig. 5 provides detail."
+            "url": "https://arxiv.org/html/2610.02629v1/1Q-PPV_heatmap.svg",
+            "caption": "Heat map for the reliability of vetted one-quarter PLATO planet using ARPS methodology. Each radius-period cell shows the positive predictive value (equation 2) percentage with 90% confidence interval. Fig. 7 gives further details."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.02629v1/input_star_properties.png",
@@ -527,7 +610,7 @@
         "published": "2026-10-05T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.02956",
-        "htmlUrl": "https://arxiv.org/html/2610.02956v1",
+        "htmlUrl": "https://arxiv.org/html/2610.02956v2",
         "authors": [
           "T. Merle",
           "P. F. L. Maxted",
@@ -562,24 +645,34 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.02956v1/astero1.png",
+            "url": "https://arxiv.org/html/2610.02956v2/astero1.png",
             "caption": "Comparison of the global asteroseismic frequencies at maximum power from scaling relations for stars in the Plato benchmark star database to published estimates from various catalogues, colour-coded by metallicity. Open symbols have no metallicity. Symbol size is proportional to radius. Stars with a standard error larger than 0.1 for log ⁡ g \\log{g} were excluded from the figure.",
             "captionLatex": "Comparison of the global asteroseismic frequencies at maximum power from scaling relations for stars in the Plato benchmark star database to published estimates from various catalogues, colour-coded by metallicity. Open symbols have no metallicity. Symbol size is proportional to radius. Stars with a standard error larger than 0.1 for $\\log{g}$ were excluded from the figure."
           },
           {
-            "url": "https://arxiv.org/html/2610.02956v1/skymap_gal.png",
+            "url": "https://arxiv.org/html/2610.02956v2/magnitude_histograms.svg",
+            "caption": "Distribution of Gaia G G magnitudes for different samples of the Plato benchmark stars catalogue. Magnitudes lower than 3 are in V V band.",
+            "captionLatex": "Distribution of Gaia $G$ magnitudes for different samples of the Plato benchmark stars catalogue. Magnitudes lower than 3 are in $V$ band."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02956v2/skymap_gal.png",
             "caption": "Sky map of the Plato benchmark stars in Galactic coordinates. Different symbols indicate benchmark quality samples as defined in the text (Sect. 5.3 ). Symbol size increases with apparent brightness."
           },
           {
-            "url": "https://arxiv.org/html/2610.02956v1/hrd_kiel_combined.png",
+            "url": "https://arxiv.org/html/2610.02956v2/hrd_kiel_combined.png",
             "caption": "Hertzsprung-Russell (top) and Kiel (bottom) diagrams. Custom symbols distinguish the benchmark quality: large red-bordered stars ( gold ), medium filled triangles ( silver ), small filled circles ( bronze ), and tiny open squares for the remaining stars. They are colour-coded by metallicity. Empty symbols means that no metallicity values are present in the database."
           },
           {
-            "url": "https://arxiv.org/html/2610.02956v1/mlr_combined.png",
+            "url": "https://arxiv.org/html/2610.02956v2/mlr_combined.png",
             "caption": "Mass-luminosity (top) and mass-radius (bottom) relations. Symbols as in Fig. 4 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.02956v2/histo_combined.svg",
+            "caption": "Histograms of stellar properties ( M M , R R , L L , τ \\tau , T eff T_{\\mathrm{eff}} , log ⁡ g \\log{g} ) color-coded by benchmark level (B1: red, B2: green, B3: gray). The overall black histogram displays the total distribution of compiled values, including stars without an assigned benchmark tier.",
+            "captionLatex": "Histograms of stellar properties ( $M$ , $R$ , $L$ , $\\tau$ , $T_{\\mathrm{eff}}$ , $\\log{g}$ ) color-coded by benchmark level (B1: red, B2: green, B3: gray). The overall black histogram displays the total distribution of compiled values, including stars without an assigned benchmark tier."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.02956v1/astero1.png",
+        "thumbnailUrl": "https://arxiv.org/html/2610.02956v2/astero1.png",
         "thumbnailAlt": "Comparison of the global asteroseismic frequencies at maximum power from scaling relations for stars in the Plato benchmark star database to published estimates from various catalogues, colour-coded by metallicity. Open symbols have no metallicity. Symbol size is proportional to radius. Stars with a",
         "catchupDate": "2026-10-05"
       },
@@ -601,6 +694,39 @@
           "astro-ph.CO",
           "astro-ph.IM"
         ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.03466v1/ir_filters_v2.svg",
+            "caption": "The IR filters Ξ 0 ​ ( q ) \\Xi_{0}(q) and Ξ 2 ​ ( q ) \\Xi_{2}(q) (left) with the asymptotes Ξ n ∞ = lim q → ∞ Ξ n ​ ( q ) \\Xi^{\\infty}_{n}=\\lim_{q\\to\\infty}\\Xi_{n}(q) and the rescaled filters Ξ 0 ​ ( q ) / q 2 \\Xi_{0}(q)/q^{2} and Ξ 2 ​ ( q ) / q 2 \\Xi_{2}(q)/q^{2} (right) with the asymptotes Ξ n ( 2 ) = lim q → 0 Ξ n ​ ( q ) / q 2 \\Xi^{(2)}_{n}=\\lim_{q\\to 0}\\Xi_{n}(q)/q^{2} . The plots were produced using Λ IR = 0.12 ​ h ​ Mpc − 1 \\Lambda_{\\textrm{IR}}=0.12\\,h\\textrm{Mpc}^{-1} and the Planck-like Λ \\Lambda CDM cosmology described in Section 4 .",
+            "captionLatex": "The IR filters $\\Xi_{0}(q)$ and $\\Xi_{2}(q)$ (left) with the asymptotes $\\Xi^{\\infty}_{n}=\\lim_{q\\to\\infty}\\Xi_{n}(q)$ and the rescaled filters $\\Xi_{0}(q)/q^{2}$ and $\\Xi_{2}(q)/q^{2}$ (right) with the asymptotes $\\Xi^{(2)}_{n}=\\lim_{q\\to 0}\\Xi_{n}(q)/q^{2}$ . The plots were produced using $\\Lambda_{\\textrm{IR}}=0.12\\,h\\textrm{Mpc}^{-1}$ and the Planck-like $\\Lambda$ CDM cosmology described in Section 4 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.03466v1/ir_k0_0_v3.svg",
+            "caption": "Comparison of the perturbed with the full, exact, K 0 ​ ( k → , q → ) ​ j α ​ ( k ​ q ) K_{0}\\big(\\vec{k},\\vec{q}\\big)j_{\\alpha}(kq) for α = 0 , 2 , 4 \\alpha=0,2,4 in the worst-case scenario: k ^ ⋅ s ^ = 0 \\hat{k}\\cdot\\hat{s}=0 and k ^ ⋅ q ^ = 0 \\hat{k}\\cdot\\hat{q}=0 . We consider the cases k = 0.3 ​ h ​ Mpc − 1 k=0.3\\,h\\textrm{Mpc}^{-1} and k = 1 ​ h ​ Mpc − 1 k=1\\,h\\textrm{Mpc}^{-1} for a Planck-like Λ \\Lambda CDM cosmology at z = 0 z=0 (cf. Section 4 ). The perturbed K 0 K_{0} in eq. ( 54 ) has its second exponential expanded to N 0 = 5 N_{0}=5 and its third exponential expanded to N 2 = 6 N_{2}=6 .",
+            "captionLatex": "Comparison of the perturbed with the full, exact, $K_{0}\\big(\\vec{k},\\vec{q}\\big)j_{\\alpha}(kq)$ for $\\alpha=0,2,4$ in the worst-case scenario: $\\hat{k}\\cdot\\hat{s}=0$ and $\\hat{k}\\cdot\\hat{q}=0$ . We consider the cases $k=0.3\\,h\\textrm{Mpc}^{-1}$ and $k=1\\,h\\textrm{Mpc}^{-1}$ for a Planck-like $\\Lambda$ CDM cosmology at $z=0$ (cf. Section 4 ). The perturbed $K_{0}$ in eq. ( 54 ) has its second exponential expanded to $N_{0}=5$ and its third exponential expanded to $N_{2}=6$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.03466v1/ir_resum_0_v2.svg",
+            "caption": "The IR resummed power spectrum P IR ℓ ​ ( k ) P^{\\ell}_{\\textrm{IR}}(k) with ℓ = 0 , 2 , 4 \\ell=0,2,4 in a Λ \\Lambda CDM cosmology at z = 0 z=0 with Planck best-fit values and Λ IR = 0.12 ​ h / Mpc \\Lambda_{\\textrm{IR}}=0.12\\,h/\\textrm{Mpc} . The grey zones in the zoomed-in regions show the transition between the direct and asymptotic methods.",
+            "captionLatex": "The IR resummed power spectrum $P^{\\ell}_{\\textrm{IR}}(k)$ with $\\ell=0,2,4$ in a $\\Lambda$ CDM cosmology at $z=0$ with Planck best-fit values and $\\Lambda_{\\textrm{IR}}=0.12\\,h/\\textrm{Mpc}$ . The grey zones in the zoomed-in regions show the transition between the direct and asymptotic methods."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.03466v1/runtime_v2.svg",
+            "caption": "Execution times of popular codes with CLASS as the baseline: velocileptors , PyBird , and CLASS-PT , in comparison with neckar . The computation time of neckar only takes the setup and evaluation phases into account, and is further split into its most important contributions. We evaluate all codes on a grid of size N f = 128 N_{f}=128 from k f , min = 10 − 3 ​ h ​ Mpc − 1 k_{f,\\min}=10^{-3}\\,h\\textrm{Mpc}^{-1} to k f , max = 0.2 ​ h ​ Mpc − 1 k_{f,\\max}=0.2\\,h\\textrm{Mpc}^{-1} . This figure makes it clear that the bottleneck is now the CLASS runs.",
+            "captionLatex": "Execution times of popular codes with CLASS as the baseline: velocileptors , PyBird , and CLASS-PT , in comparison with neckar . The computation time of neckar only takes the setup and evaluation phases into account, and is further split into its most important contributions. We evaluate all codes on a grid of size $N_{f}=128$ from $k_{f,\\min}=10^{-3}\\,h\\textrm{Mpc}^{-1}$ to $k_{f,\\max}=0.2\\,h\\textrm{Mpc}^{-1}$ . This figure makes it clear that the bottleneck is now the CLASS runs."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.03466v1/comp_pybird_without_ir_v3.svg",
+            "caption": "Comparison of P ℓ ​ ( k ) P^{\\ell}(k) (top) and ξ ℓ ​ ( q ) \\xi^{\\ell}(q) (bottom) of neckar and PyBird without IR resummation for our fiducial cosmology (see text). Each plot also shows the relative difference between the results of the two codes. For the correlation function residual plots we choose the scale to highlight the differences around the BAO peak.",
+            "captionLatex": "Comparison of $P^{\\ell}(k)$ (top) and $\\xi^{\\ell}(q)$ (bottom) of neckar and PyBird without IR resummation for our fiducial cosmology (see text). Each plot also shows the relative difference between the results of the two codes. For the correlation function residual plots we choose the scale to highlight the differences around the BAO peak."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.03466v1/comp_pybird_with_ir_v3.svg",
+            "caption": "Same as figure 5 but now including the IR resummation."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.03466v1/ir_filters_v2.svg",
+        "thumbnailAlt": "The IR filters Ξ 0 ​ ( q ) \\Xi_{0}(q) and Ξ 2 ​ ( q ) \\Xi_{2}(q) (left) with the asymptotes Ξ n ∞ = lim q → ∞ Ξ n ​ ( q ) \\Xi^{\\infty}_{n}=\\lim_{q\\to\\infty}\\Xi_{n}(q) and the rescaled filters Ξ 0 ​ ( q ) / q 2 \\Xi_{0}(q)/q^{2} and Ξ 2 ​ ( q ) / q 2 \\Xi_{2}(q)/q^{2} (right) with the asymptotes Ξ n ( ",
         "catchupDate": "2026-10-05"
       }
     ],
@@ -674,8 +800,8 @@
             "caption": ": Transmission curves of the three CATCH channels, obtained by multiplying the filter and dichroic mirror transmissions."
           },
           {
-            "url": "https://arxiv.org/html/2604.24272v2/ms2026-0029fig9.png",
-            "caption": ": Workflow of the C-GFT automatic follow-up response."
+            "url": "https://arxiv.org/html/2604.24272v2/ms2026-0029fig8.svg",
+            "caption": ": Schematic diagram of the CATCH control network architecture."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2604.24272v2/ms2026-0029fig1.png",
@@ -714,7 +840,7 @@
         "published": "2026-10-05T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2603.09386",
-        "htmlUrl": "https://arxiv.org/html/2603.09386v2",
+        "htmlUrl": null,
         "authors": [
           "Lorenzo Mobilia",
           "Tito Dal Canton",
@@ -724,6 +850,7 @@
           "gr-qc",
           "astro-ph.IM"
         ],
+        "catchupDate": "2026-10-05",
         "figures": [
           {
             "url": "https://arxiv.org/html/2603.09386v2/combined_TTmap_qscan.png",
@@ -765,8 +892,7 @@
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2603.09386v2/combined_TTmap_qscan.png",
-        "thumbnailAlt": ": Examples of the TT-SNR-Map (top) obtained by piling up the ρ ⁡ ( t ) \\rho(t) after the normalization procedure along with its spectrogram representation (bottom). The left panel shows Gaussian noise only, the centre panel an injected signal, and the right panel a signal with a superimposed glitch.",
-        "catchupDate": "2026-10-05"
+        "thumbnailAlt": ": Examples of the TT-SNR-Map (top) obtained by piling up the ρ ⁡ ( t ) \\rho(t) after the normalization procedure along with its spectrogram representation (bottom). The left panel shows Gaussian noise only, the centre panel an injected signal, and the right panel a signal with a superimposed glitch."
       },
       {
         "absId": "2608.11440",
@@ -775,7 +901,7 @@
         "published": "2026-10-05T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2608.11440",
-        "htmlUrl": "https://arxiv.org/html/2608.11440v2",
+        "htmlUrl": "https://arxiv.org/html/2608.11440v3",
         "authors": [
           "Tabetha S. Boyajian",
           "Ashley A. Elliott",
@@ -796,33 +922,43 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2608.11440v2/Plots/HD1461_LDfit.jpg",
+            "url": "https://arxiv.org/html/2608.11440v3/HR_diagram_log10_sidezoom.svg",
+            "caption": "Empirical H–R diagram showing our sample (blue circles) together with stars having precise angular-diameter measurements (gray circles; data source: https://www.chara.gsu.edu/science-highlights/stellar-diameters ). Arrows identify the two post-main-sequence subgiants, HD 190228 and HD 202568, discussed in §4. The right panel enlarges the boxed region of the H–R diagram; error bars on the blue points show the 1 σ \\sigma uncertainties in the measured temperature and luminosity.",
+            "captionLatex": "Empirical H–R diagram showing our sample (blue circles) together with stars having precise angular-diameter measurements (gray circles; data source: https://www.chara.gsu.edu/science-highlights/stellar-diameters ). Arrows identify the two post-main-sequence subgiants, HD 190228 and HD 202568, discussed in §4. The right panel enlarges the boxed region of the H–R diagram; error bars on the blue points show the 1 $\\sigma$ uncertainties in the measured temperature and luminosity."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.11440v3/mass_age_offsets.svg",
+            "caption": "Mass (blue circles, left axis) and age (red triangles, right axis) fractional offsets between stellar model grids as a function of mean model mass (Table 3 ). The shaded region marks stars with mean mass Mass ¯ < 0.8 \\overline{\\rm{Mass}}<0.8 M ⊙ , where stellar evolutionary models are relatively insensitive to age. Solid and dashed lines show robust linear fits to the mass and age offsets, respectively, computed using only stars with mean mass Mass ¯ > 0.8 \\overline{\\rm{Mass}}>0.8 M ⊙ .",
+            "captionLatex": "Mass (blue circles, left axis) and age (red triangles, right axis) fractional offsets between stellar model grids as a function of mean model mass (Table 3 ). The shaded region marks stars with mean mass $\\overline{\\rm{Mass}} ⊙ , where stellar evolutionary models are relatively insensitive to age. Solid and dashed lines show robust linear fits to the mass and age offsets, respectively, computed using only stars with mean mass $\\overline{\\rm{Mass}}>0.8$ M ⊙ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.11440v3/Plots/HD1461_LDfit.jpg",
             "caption": "Each panel plots the calibrated interferometric squared visibility V 2 V^{2} as a function of spatial frequency (baseline over wavelength). Light blue marks indicate actual measurements, while dark blue marks are binned data. The black dashed curve represents the angular diameter fit for each star, which is also printed at the bottom left of each panel. Residuals to the fit are shown in the lower portion of each plot.",
             "captionLatex": "Each panel plots the calibrated interferometric squared visibility $V^{2}$ as a function of spatial frequency (baseline over wavelength). Light blue marks indicate actual measurements, while dark blue marks are binned data. The black dashed curve represents the angular diameter fit for each star, which is also printed at the bottom left of each panel. Residuals to the fit are shown in the lower portion of each plot."
           },
           {
-            "url": "https://arxiv.org/html/2608.11440v2/Plots/HD22879_LDfit.jpg",
+            "url": "https://arxiv.org/html/2608.11440v3/Plots/HD22879_LDfit.jpg",
             "caption": "Each panel plots the calibrated interferometric squared visibility V 2 V^{2} as a function of spatial frequency (baseline over wavelength). Light blue marks indicate actual measurements, while dark blue marks are binned data. The black dashed curve represents the angular diameter fit for each star, which is also printed at the bottom left of each panel. Residuals to the fit are shown in the lower portion of each plot.",
             "captionLatex": "Each panel plots the calibrated interferometric squared visibility $V^{2}$ as a function of spatial frequency (baseline over wavelength). Light blue marks indicate actual measurements, while dark blue marks are binned data. The black dashed curve represents the angular diameter fit for each star, which is also printed at the bottom left of each panel. Residuals to the fit are shown in the lower portion of each plot."
           },
           {
-            "url": "https://arxiv.org/html/2608.11440v2/Plots/HD127334_LDfit.jpg",
+            "url": "https://arxiv.org/html/2608.11440v3/Plots/HD127334_LDfit.jpg",
             "caption": "Each panel plots the calibrated interferometric squared visibility V 2 V^{2} as a function of spatial frequency (baseline over wavelength). Light blue marks indicate actual measurements, while dark blue marks are binned data. The black dashed curve represents the angular diameter fit for each star, which is also printed at the bottom left of each panel. Residuals to the fit are shown in the lower portion of each plot.",
             "captionLatex": "Each panel plots the calibrated interferometric squared visibility $V^{2}$ as a function of spatial frequency (baseline over wavelength). Light blue marks indicate actual measurements, while dark blue marks are binned data. The black dashed curve represents the angular diameter fit for each star, which is also printed at the bottom left of each panel. Residuals to the fit are shown in the lower portion of each plot."
           },
           {
-            "url": "https://arxiv.org/html/2608.11440v2/Plots/HD184499_LDfit.jpg",
+            "url": "https://arxiv.org/html/2608.11440v3/Plots/HD184499_LDfit.jpg",
             "caption": "Each panel plots the calibrated interferometric squared visibility V 2 V^{2} as a function of spatial frequency (baseline over wavelength). Light blue marks indicate actual measurements, while dark blue marks are binned data. The black dashed curve represents the angular diameter fit for each star, which is also printed at the bottom left of each panel. Residuals to the fit are shown in the lower portion of each plot.",
             "captionLatex": "Each panel plots the calibrated interferometric squared visibility $V^{2}$ as a function of spatial frequency (baseline over wavelength). Light blue marks indicate actual measurements, while dark blue marks are binned data. The black dashed curve represents the angular diameter fit for each star, which is also printed at the bottom left of each panel. Residuals to the fit are shown in the lower portion of each plot."
           },
           {
-            "url": "https://arxiv.org/html/2608.11440v2/Plots/HD202568_LDfit.jpg",
+            "url": "https://arxiv.org/html/2608.11440v3/Plots/HD202568_LDfit.jpg",
             "caption": "Each panel plots the calibrated interferometric squared visibility V 2 V^{2} as a function of spatial frequency (baseline over wavelength). Light blue marks indicate actual measurements, while dark blue marks are binned data. The black dashed curve represents the angular diameter fit for each star, which is also printed at the bottom left of each panel. Residuals to the fit are shown in the lower portion of each plot.",
             "captionLatex": "Each panel plots the calibrated interferometric squared visibility $V^{2}$ as a function of spatial frequency (baseline over wavelength). Light blue marks indicate actual measurements, while dark blue marks are binned data. The black dashed curve represents the angular diameter fit for each star, which is also printed at the bottom left of each panel. Residuals to the fit are shown in the lower portion of each plot."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2608.11440v2/Plots/HD1461_LDfit.jpg",
-        "thumbnailAlt": "Each panel plots the calibrated interferometric squared visibility V 2 V^{2} as a function of spatial frequency (baseline over wavelength). Light blue marks indicate actual measurements, while dark blue marks are binned data. The black dashed curve represents the angular diameter fit for each star, ",
+        "thumbnailUrl": "https://arxiv.org/html/2608.11440v3/HR_diagram_log10_sidezoom.svg",
+        "thumbnailAlt": "Empirical H–R diagram showing our sample (blue circles) together with stars having precise angular-diameter measurements (gray circles; data source: https://www.chara.gsu.edu/science-highlights/stellar-diameters ). Arrows identify the two post-main-sequence subgiants, HD 190228 and HD 202568, discus",
         "catchupDate": "2026-10-05"
       }
     ]

@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 25,
     "total": 25,
-    "found": 23
+    "found": 24
   },
   "counts": {
     "new": 10,
@@ -69,8 +69,26 @@
             "caption": "The dynamic spectrum of a Crab giant pulse detected by CHIME/FRB in the far sidelobe on 2025 July 05, shown for beamformed intensity (left) and baseband (right) data. Channels with constant values have been masked for RFI. Many fewer channels were masked for the baseband data than for the intensity data, as the baseband data are beamformed directly towards the Crab pulsar while the intensity data are beamformed in the primary beam of CHIME. We subtracted the median for each channel and divided by the standard deviation for both figures. The intensity data are “notched” by the FFT-formed beam response in the far sidelobes; this structure is not intrinsic to the pulse, and it is corrected in the baseband data. Much of this structure is hidden by the RFI masking in the intensity panel. Note that the two panels have different time spans: the intensity data cover 90 ms and the baseband data cover 9 ms."
           },
           {
+            "url": "https://arxiv.org/html/2609.21074v1/holography_comparison.svg",
+            "caption": "The holography beam model for Cygnus A (left) and Taurus A (right). The beam models are normalized to Cygnus A at transit, as is conventional for CHIME beam models. Here, we provide the band-averaged response and also the response in 50 MHz bins. We omit 700–800 MHz because these frequencies are largely contaminated by RFI; some residual RFI may also affect the highest-frequency bin at large hour angles."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21074v1/compare_spectra.svg",
+            "caption": "Left: the CHIME bandpass measured from baseband data beamformed to the position of Cygnus A while it was in the sidelobe. Overlaid is the bandpass beamformed to a position offset by 4 ∘ 4^{\\circ} in declination from Cygnus A. The 30 MHz ripples of the two spectra are not aligned because of the declination offset. Each spectrum is normalized by its maximum absolute value before RFI masking, so that all values lie between − 1 -1 and 1. Right: the same Cygnus A bandpass, with the dotted line showing it after the 30 MHz ripple and all of its harmonics have been masked in the Fourier domain. While low-amplitude fluctuations remain, they are no longer a cause of division-by-small-number instability.",
+            "captionLatex": "Left: the CHIME bandpass measured from baseband data beamformed to the position of Cygnus A while it was in the sidelobe. Overlaid is the bandpass beamformed to a position offset by $4^{\\circ}$ in declination from Cygnus A. The 30 MHz ripples of the two spectra are not aligned because of the declination offset. Each spectrum is normalized by its maximum absolute value before RFI masking, so that all values lie between $-1$ and 1. Right: the same Cygnus A bandpass, with the dotted line showing it after the 30 MHz ripple and all of its harmonics have been masked in the Fourier domain. While low-amplitude fluctuations remain, they are no longer a cause of division-by-small-number instability."
+          },
+          {
             "url": "https://arxiv.org/html/2609.21074v1/cascade_1128065557_norescale_flux_calibrated_all_beams.png",
             "caption": "An example diagnostic plot of a calibrated burst emitted by PSR B0531+21. Intensity data at 0.983 ms time resolution were used to generate this figure. The left panels show the dynamic spectrum of the burst with known RFI and low-sensitivity channels masked. The middle panels show the dedispersed and frequency-averaged time series. The right panels show the modeled beam response, i.e., the correction applied in Equation 3 . Each row corresponds to one detection beam, given in the panel titles. The final row shows the frequency-spliced combination of all the beams, which improves the burst S/N. The overall title states whether the flux density calibration is a lower limit."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21074v1/HA_vs_steady_source.svg",
+            "caption": "The band-averaged flux density values of Cygnus A and Taurus A. This was derived by beamforming the baseband data on and off-source. The dashed lines show the respective catalog flux densities in the CHIME frequency band. There is a gap between ∼ \\sim 0–13 ∘ in Cygnus A because of a secondary bright source that transits at that time, biasing flux calibration results. Gaps in the Taurus A hour angle range are due to a lack of usable baseband data.",
+            "captionLatex": "The band-averaged flux density values of Cygnus A and Taurus A. This was derived by beamforming the baseband data on and off-source. The dashed lines show the respective catalog flux densities in the CHIME frequency band. There is a gap between $\\sim$ 0–13 ∘ in Cygnus A because of a secondary bright source that transits at that time, biasing flux calibration results. Gaps in the Taurus A hour angle range are due to a lack of usable baseband data."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21074v1/fluence_ratio_vs_ha.svg",
+            "caption": "The ratio of the fluence of Crab pulsar pulses calibrated using baseband data to that calibrated using intensity data, as a function of hour angle."
           },
           {
             "url": "https://arxiv.org/html/2609.21074v1/mean_calibrated_flux_below_1000MHz.png",
@@ -234,6 +252,23 @@
           {
             "url": "https://arxiv.org/html/2609.21473v1/bb_dewar.png",
             "caption": "Fig. 2 : A cold blackbody installed in the 4 K region of the cryostat, facing the horn array with a metal mesh filter placed between them. The blackbody is mounted on a holder plate suspended by an aluminum rod, with a 6N Cu heat strap attached to the holder plate. Note that, although a detector array was coupled to the horn array, it was not read out during this measurement, which was performed to evaluate the thermal influence of the blackbody on the horn array temperature."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21473v1/bb_heatstep.svg",
+            "caption": "Fig. 3 : Time response of the cold blackbody under stepwise heating. From top to bottom: heater control voltage, cold blackbody temperature, thermal bath temperature, and horn array temperature. (The minimum in the cold blackbody temperature trace at 0.8 V originates from a digital-to-analog converter (DAC) offset of 0.8 V.)"
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21473v1/tau.svg",
+            "caption": "Fig. 4 : Extracted thermal parameters of the cold blackbody. From top to bottom: cold blackbody temperature rise, thermal time constant, thermal conductance, and heat capacity."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21473v1/bb_heatpulse.svg",
+            "caption": "Fig. 5 : Time response to heater pulse excitation with durations of 90, 120, 180, and 240 s. From top to bottom: applied voltage, cold blackbody temperature, and horn array temperature."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21473v1/bb_tod_zoom_2.38804GHz_shifted_250.svg",
+            "caption": "Fig. 6 : Simultaneous measurement of MKID response and cold blackbody temperature. Top: Heating response observed in the MKID phase signal, showing a sharp rise and temperature-dependent variations in the decay. Bottom: Temporal variation of the cold blackbody temperature T BB T_{\\mathrm{BB}} acquired at the same time. The three pulse inputs cause stepwise temperature increases, which correspond to features seen in the MKID response.",
+            "captionLatex": "Fig. 6 : Simultaneous measurement of MKID response and cold blackbody temperature. Top: Heating response observed in the MKID phase signal, showing a sharp rise and temperature-dependent variations in the decay. Bottom: Temporal variation of the cold blackbody temperature $T_{\\mathrm{BB}}$ acquired at the same time. The three pulse inputs cause stepwise temperature increases, which correspond to features seen in the MKID response."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2609.21473v1/bb_holder.png",
@@ -408,6 +443,15 @@
             "caption": "(a)"
           },
           {
+            "url": "https://arxiv.org/html/2609.21660v1/UNet.svg",
+            "caption": ": Construction of the U-Net model. The input and output size of the network is ( 96 × 96 × 1 96\\times 96\\times 1 ), as well as the output. Every kernel in the convolutional layer and deconvolutional layer has a size of 3 × 3 3\\times 3 . The kernel size in the pooling layer and up-pooling layer is 2 × 2 2\\times 2 . The network ends with a global average pooling layer.",
+            "captionLatex": ": Construction of the U-Net model. The input and output size of the network is ( $96\\times 96\\times 1$ ), as well as the output. Every kernel in the convolutional layer and deconvolutional layer has a size of $3\\times 3$ . The kernel size in the pooling layer and up-pooling layer is $2\\times 2$ . The network ends with a global average pooling layer."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21660v1/newprocess.svg",
+            "caption": ": Full training process map. The yellow rectangles represent the data sources from either the simulation algorithm or real observations. The green rectangles represent the dataset, while the red rectangles represent the CNN models."
+          },
+          {
             "url": "https://arxiv.org/html/2609.21660v1/u_pred_simu.png",
             "caption": ": U-Net testing results on Test_sim . Each row represents a set of prediction results, with the top four rows representing lenses and the bottom four rows representing non-lenses. First column: r r -band image for the whole lens system or non-lens system. Second column: U-Net output. Third column: Residual of the previous two images. The white numbers signify the P ResNet P_{\\textrm{ResNet}} (Sect. 3.1 ). Fourth column: Simulated arc from the full lens system or background noise in non-lenses cases.",
             "captionLatex": ": U-Net testing results on Test_sim . Each row represents a set of prediction results, with the top four rows representing lenses and the bottom four rows representing non-lenses. First column: $r$ -band image for the whole lens system or non-lens system. Second column: U-Net output. Third column: Residual of the previous two images. The white numbers signify the $P_{\\textrm{ResNet}}$ (Sect. 3.1 ). Fourth column: Simulated arc from the full lens system or background noise in non-lenses cases."
@@ -418,26 +462,17 @@
             "captionLatex": ": U-Net predictions on Test_real . Additional cases are shown in Fig. 13 . These are a few examples of Test_real predictions. Left: Lens results. Right: Non-lens results. For each subgraph, the left column shows the original figure; the middle column shows the UNet output videlicet the central galaxy without noise; and the right column shows the residual of the first two, the lens arc or the background noise. Their image sizes are all $96\\times 96$ pixels. The number is the probability given by the ResNet ( $P_{\\textrm{ResNet}}$ )."
           },
           {
-            "url": "https://arxiv.org/html/2609.21660v1/KIDS_34.2_-29.2_33.76678_-28.713514.png",
-            "caption": ": Representative samples of high-probability candidates ( P ResNet > 0.6 P_{\\mathrm{ResNet}}>0.6 ) separated by their human classification. Top to bottom: Class A, class B, class C, and discarded FPs. Each example is presented as a four-panel, 2 × 2 2\\times 2 mosaic layout. (1) Upper-left: g g , r r , and i i color-composite image of the system. (2) Upper-right: Original KiDS r r -band observation. (3) Lower-left: Foreground galaxy model predicted by U-Net (in r r -band). (4) Lower-right: Final residual image after subtracting the U-Net model from the original r r -band data. Note that with the exception of the color-composite image (upper-left), all other panels display data derived exclusively from the r r -band.",
-            "captionLatex": ": Representative samples of high-probability candidates ( $P_{\\mathrm{ResNet}}>0.6$ ) separated by their human classification. Top to bottom: Class A, class B, class C, and discarded FPs. Each example is presented as a four-panel, $2\\times 2$ mosaic layout. (1) Upper-left: $g$ , $r$ , and $i$ color-composite image of the system. (2) Upper-right: Original KiDS $r$ -band observation. (3) Lower-left: Foreground galaxy model predicted by U-Net (in $r$ -band). (4) Lower-right: Final residual image after subtracting the U-Net model from the original $r$ -band data. Note that with the exception of the color-composite image (upper-left), all other panels display data derived exclusively from the $r$ -band."
+            "url": "https://arxiv.org/html/2609.21660v1/prob_simu_log.svg",
+            "caption": ": ResNet testing results. Left panel: Probability distribution on Test_sim . Middle panel: Probability distribution on Test_real . Right panel: ROC curve of Test_sim and Test_real with several probability threshold points labeled."
           },
           {
-            "url": "https://arxiv.org/html/2609.21660v1/result_1.png",
-            "caption": ": Subset of candidates successfully matched with the Master Lens Database. The remaining candidates are shown in Fig. 14 . Each subplot displays the color image on the left and the corresponding r r -band residual image on the right. The white text in the upper-left corner indicates the classification grade assigned in this work. When present, the green text in the lower-left corner gives the visual scoring grade from the previous study, as described in Sect. 5.2 .",
-            "captionLatex": ": Subset of candidates successfully matched with the Master Lens Database. The remaining candidates are shown in Fig. 14 . Each subplot displays the color image on the left and the corresponding $r$ -band residual image on the right. The white text in the upper-left corner indicates the classification grade assigned in this work. When present, the green text in the lower-left corner gives the visual scoring grade from the previous study, as described in Sect. 5.2 ."
+            "url": "https://arxiv.org/html/2609.21660v1/bs.svg",
+            "caption": ": Bootstrapping test results on Test_real positive data. We randomly selected 5,000 groups with replacement and set the statistical range to 0.15 % − 99.85 % 0.15\\%-99.85\\% .",
+            "captionLatex": ": Bootstrapping test results on Test_real positive data. We randomly selected 5,000 groups with replacement and set the statistical range to $0.15\\%-99.85\\%$ ."
           },
           {
-            "url": "https://arxiv.org/html/2609.21660v1/u_pred_real_positives_apd.png",
-            "caption": ": Continuation of Fig. 5 ."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.21660v1/result_2.png",
-            "caption": ": Continuation of Fig. 10 ."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.21660v1/result_3.png",
-            "caption": "Fig. A.2:(Continued)"
+            "url": "https://arxiv.org/html/2609.21660v1/prob_pred.svg",
+            "caption": ": Predictive data probability distribution. This figure shows the probability distribution on predictive data. The total number of the predictive data points is 638,398."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2609.21660v1/9_sys.png",
@@ -464,41 +499,40 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2609.21694v1/data_spectra.svg",
+            "caption": ": Selected example spectra of the SDSS dataset with the highest S/N of the respective class."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21694v1/data_entropy.svg",
+            "caption": ": S/N distribution of each class for training and validation sets (bottom). Galactic (blue) and extragalactic (red) targets dominate the low- and high-noise regimes, respectively. Expected random-guessing accuracy based on the class ratio (top). For low S/N, the labels become easier to predict."
+          },
+          {
             "url": "https://arxiv.org/html/2609.21694v1/diri_coarse_simplex_broad.png",
-            "caption": "Figure 1 from the paper"
+            "caption": "Figure 3 from the paper"
           },
           {
             "url": "https://arxiv.org/html/2609.21694v1/diri_coarse_simplex_boundary.png",
-            "caption": "Figure 2 from the paper"
+            "caption": "Figure 4 from the paper"
           },
           {
             "url": "https://arxiv.org/html/2609.21694v1/diri_coarse_simplex_corner.png",
-            "caption": "Figure 3 from the paper"
+            "caption": "Figure 5 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21694v1/overview3.svg",
+            "caption": ": Overview scheme for this study. The arrows indicate flow of data."
           },
           {
             "url": "https://arxiv.org/html/2609.21694v1/cnn.png",
             "caption": ": Baseline CNN architecture, underlying all models. The hatched layers are enabled depending on the concrete model. The last block uses adaptive pooling to make the model compatible with different input spectra sizes."
           },
           {
-            "url": "https://arxiv.org/html/2609.21694v1/mcd_confusion.png",
-            "caption": ": Confusion matrix for a Monte Carlo dropout model on the SDSS dataset. The class names were abbreviated. The colours indicate percentages. The black lines separate the classes of different 4MOST coarse labels: star, quasar, galaxy. The percentages may not sum to exactly 100% due to rounding."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.21694v1/mcd_confusion_spectra.png",
-            "caption": ": Examples for some of the most common confusion pairs on the SDSS dataset. Left: Two highest S/N spectra. The label format is ( actual → prediction \\text{actual}\\rightarrow\\text{prediction} ). Right: 100 samples from the MCD predictive posterior, where all other classes were marginalized into ‘other’. The crosses show the expectation values.",
-            "captionLatex": ": Examples for some of the most common confusion pairs on the SDSS dataset. Left: Two highest S/N spectra. The label format is ( $\\text{actual}\\rightarrow\\text{prediction}$ ). Right: 100 samples from the MCD predictive posterior, where all other classes were marginalized into ‘other’. The crosses show the expectation values."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.21694v1/x1.png",
-            "caption": ": Class confusion of the MCD model for the 4MOST mock dataset, as in Fig. 7 . The black lines separate blocks of extragalactic and galactic classes."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.21694v1/mcd_confusion_snr.png",
-            "caption": "Figure 8 from the paper"
+            "url": "https://arxiv.org/html/2609.21694v1/mcd_grid2_acc.svg",
+            "caption": ": Influence of the hyperparameters dropout rate and Adam weight decay on MCD accuracy (SDSS dataset)."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.21694v1/diri_coarse_simplex_broad.png",
-        "thumbnailAlt": "Figure 1 from the paper",
+        "thumbnailUrl": "https://arxiv.org/html/2609.21694v1/data_spectra.svg",
+        "thumbnailAlt": ": Selected example spectra of the SDSS dataset with the highest S/N of the respective class.",
         "catchupDate": "2026-09-21"
       },
       {
@@ -533,39 +567,39 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2609.22029v1/HermesLayout.png",
+            "url": "https://arxiv.org/html/2609.22029v2/HermesLayout.png",
             "caption": ": Optical layout of the HERMES spectrograph ( Raskin et al., 2011 ) ."
           },
           {
-            "url": "https://arxiv.org/html/2609.22029v1/Figures/hermes_temp_inst_daily.png",
-            "caption": ": Plot to illustrate the temperature control of the inner room of HERMES. The spikes seen are due to entering the outer room by telescope staff."
+            "url": "https://arxiv.org/html/2609.22029v2/Figures/hermes_temp_inst_daily.png",
+            "caption": ": Plot illustrating the temperature control of the inner room of HERMES. The spikes in the plot are due to staff entering the outer room."
           },
           {
-            "url": "https://arxiv.org/html/2609.22029v1/Reduction.png",
+            "url": "https://arxiv.org/html/2609.22029v2/Reduction.png",
             "caption": ": Pictogram of the different steps in the pipeline."
           },
           {
-            "url": "https://arxiv.org/html/2609.22029v1/Figures/flatfieldcorrection.png",
-            "caption": ": The red line shows the dataproduct of a HERMES spectrum of HR4049 after blaze correction. The general trend is determined by the flat-field procedure with red blocking filters on the high-intensity flatfield-lamp. The blue line gives the final 1D product with the low frequency correction of the steep gradients."
+            "url": "https://arxiv.org/html/2609.22029v2/Figures/flatfieldcorrection.png",
+            "caption": ": Red line shows the data product of a HERMES spectrum of HR4049 after blaze correction. The general trend is determined by the flat-field procedure with red blocking filters on the high-intensity flat-field lamp. The blue line gives the final 1D product with the low frequency correction of the steep gradients."
           },
           {
-            "url": "https://arxiv.org/html/2609.22029v1/Figures/CCDgradedAR.jpg",
-            "caption": ": Extracted order number 45 of a flat-field exposure of the science CCD (green) and the engineering device (blue). The suppression of the fringes induced by the graded coating is clear."
+            "url": "https://arxiv.org/html/2609.22029v2/Figures/CCDgradedAR.jpg",
+            "caption": ": Extracted order number 45 of a flat-field exposure of the science CCD (green) and the engineering device (blue). The suppression of the fringes induced by the graded coating is clealy visible."
           },
           {
-            "url": "https://arxiv.org/html/2609.22029v1/Figures/NewFibreLink.png",
-            "caption": ": Light injection in the optical fibres before and after the upgrade. Top: old fibre link with the telescope pupil imaged on the fibre by a micro lens; Bottom: in the new fibre link, a 3-lens system injects the image of the star in the fibre (scale 1:50 compared to top view)."
+            "url": "https://arxiv.org/html/2609.22029v2/Figures/NewFibreLink.png",
+            "caption": ": Light injection in the optical fibres before and after the upgrade. Top: Old fibre link with the telescope pupil imaged on the fibre by a micro lens. Bottom: New fibre link where a three-lens system injects the image of the star in the fibre (scale 1:50 compared to top view)."
           },
           {
-            "url": "https://arxiv.org/html/2609.22029v1/Figures/Resolution_HermesArchivePaper.png",
-            "caption": ": Spectral resolution before (small markers) and after (large markers) the fibre link upgrade. The spectral orders are grouped per corresponding wavelength (blue squares, green triangles, red circles). The X-axis coinsides with the dispersion direction on the CCD."
+            "url": "https://arxiv.org/html/2609.22029v2/Figures/Resolution_HermesArchivePaper.png",
+            "caption": ": Spectral resolution before (small markers) and after (large markers) the fibre link upgrade. The spectral orders are grouped per corresponding wavelength (blue squares, green triangles, red circles). The X-axis coincides with the dispersion direction on the CCD."
           },
           {
-            "url": "https://arxiv.org/html/2609.22029v1/Figures/Efficiencies.png",
+            "url": "https://arxiv.org/html/2609.22029v2/Figures/Efficiencies.png",
             "caption": ": Distribution of the exposure level in electrons of all standard star measurements in B, V and R-bands (top right : V-band blow up of 1 year of observations). Flux levels are scaled to 0 th magnitude 1 s exposures and corrected for standard atmospheric extinction. The dashed line shows the Exposure time calculator flux under nominal conditions. The efficiency values in the right-hand y-scale are referenced to the total number of photons entering the telescope aperture."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.22029v1/HermesLayout.png",
+        "thumbnailUrl": "https://arxiv.org/html/2609.22029v2/HermesLayout.png",
         "thumbnailAlt": ": Optical layout of the HERMES spectrograph ( Raskin et al., 2011 ) .",
         "catchupDate": "2026-09-21"
       }
@@ -613,6 +647,10 @@
           {
             "url": "https://arxiv.org/html/2609.20907v1/Z107_pl1_2.png",
             "caption": "Example of a plate from the MIT collection of Zeeman spectra of zirconium. The central, zero field track was used to derive improved wavelengths for Zr I and Zr II."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20907v1/Zr_residuals.svg",
+            "caption": "Residuals from a fifth-order fit of 19 wavelengths measured on a zirconium plate from the MIT collection to those of Lawler et al. (2022) ."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2609.20907v1/plate_with_flaking_emulsion.png",
@@ -705,7 +743,51 @@
           "astro-ph.GA",
           "astro-ph.IM"
         ],
-        "catchupDate": "2026-09-21"
+        "catchupDate": "2026-09-21",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2609.20941v2/vNkicks.svg",
+            "caption": "Top : Best-fitting cumulative root-mean-square kick velocities, v rms v_{\\mathrm{rms}} , as a function of the number of kicks, N kicks N_{\\mathrm{kicks}} , for a single kick, unidirectional kick, and random kicks in two and three dimensions. We fit v rms v_{\\mathrm{rms}} to the separation data of El-Badry and Rix (2018) , abbreviated as ER18, for each kick model and N kicks N_{\\mathrm{kicks}} . We also show the v rms v_{\\mathrm{rms}} result from the ER18 model, where there is a single kick accompanied by adiabatic mass loss. Bottom : The corresponding root-mean-square velocity change per kick, v rms / N kicks v_{\\mathrm{rms}}/N_{\\mathrm{kicks}} for coherent recoil in d = 1 d=1 and v rms / N kicks v_{\\mathrm{rms}}/\\sqrt{N_{\\mathrm{kicks}}} for the random-kick models in d = 2 , 3 d=2,3 . At large N kicks N_{\\mathrm{kicks}} , these relations produce the scalings N kicks − 1 N_{\\mathrm{kicks}}^{-1} and N kicks − 1 / 2 N_{\\mathrm{kicks}}^{-1/2} , respectively.",
+            "captionLatex": "Top : Best-fitting cumulative root-mean-square kick velocities, $v_{\\mathrm{rms}}$ , as a function of the number of kicks, $N_{\\mathrm{kicks}}$ , for a single kick, unidirectional kick, and random kicks in two and three dimensions. We fit $v_{\\mathrm{rms}}$ to the separation data of El-Badry and Rix (2018) , abbreviated as ER18, for each kick model and $N_{\\mathrm{kicks}}$ . We also show the $v_{\\mathrm{rms}}$ result from the ER18 model, where there is a single kick accompanied by adiabatic mass loss. Bottom : The corresponding root-mean-square velocity change per kick, $v_{\\mathrm{rms}}/N_{\\mathrm{kicks}}$ for coherent recoil in $d=1$ and $v_{\\mathrm{rms}}/\\sqrt{N_{\\mathrm{kicks}}}$ for the random-kick models in $d=2,3$ . At large $N_{\\mathrm{kicks}}$ , these relations produce the scalings $N_{\\mathrm{kicks}}^{-1}$ and $N_{\\mathrm{kicks}}^{-1/2}$ , respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20941v2/sobs_dist.svg",
+            "caption": "Both panels show the observed separation ( s obs s_{\\mathrm{obs}} ) distribution for WD–MS binaries ( top ) and WD–WD binaries ( bottom ). The dashed line shows the observational data from El-Badry and Rix (2018) , denoted as ER18. The various colors show the mock observed data from binary population synthesis models with different kick types and numbers of kicks. We have applied the completeness correction (Appendix A.3 ) to directly compare simulations to observations. We find that any kick type and number of kicks can fit the observed distribution well.",
+            "captionLatex": "Both panels show the observed separation ( $s_{\\mathrm{obs}}$ ) distribution for WD–MS binaries ( top ) and WD–WD binaries ( bottom ). The dashed line shows the observational data from El-Badry and Rix (2018) , denoted as ER18. The various colors show the mock observed data from binary population synthesis models with different kick types and numbers of kicks. We have applied the completeness correction (Appendix A.3 ) to directly compare simulations to observations. We find that any kick type and number of kicks can fit the observed distribution well."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20941v2/strue_dist.svg",
+            "caption": "Both panels show the binary intrinsic separation, s s , distribution for WD–MS binaries ( top ) and WD–WD binaries ( bottom ). The shaded region shows the broken power-law fit from El-Badry and Rix (2018, denoted as ER18 in the legend) , which is a model itself. The other curves show the intrinsic separation of binaries from our binary population synthesis model, with various kick types and number of kicks. We find that our binary population synthesis model for d = 2 , 3 d=2,3 recovers the power-law break.",
+            "captionLatex": "Both panels show the binary intrinsic separation, $s$ , distribution for WD–MS binaries ( top ) and WD–WD binaries ( bottom ). The shaded region shows the broken power-law fit from El-Badry and Rix (2018, denoted as ER18 in the legend) , which is a model itself. The other curves show the intrinsic separation of binaries from our binary population synthesis model, with various kick types and number of kicks. We find that our binary population synthesis model for $d=2,3$ recovers the power-law break."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20941v2/ecc_chi2_Nkicks.svg",
+            "caption": "Reduced χ 2 \\chi^{2} comparing the three simulated eccentricity indices with the observational constraints of Hwang and Zakamska (2025) , as a function of the number of kicks and the kick model. Colors distinguish the kick models. The single impulsive and unidirectional kick models give poorer overall agreement than the random-kick models. The single impulsive kick and unidirectional kick models cannot reproduce the observed eccentricity distributions of WD–MS and WD–WD wide binaries. We follow Hwang and Zakamska (2025) in how we are reporting the uncertainty bars in α \\alpha . Here, the uncertainty bars represent the sensitivity of α \\alpha to the maximum eccentricity truncation, e max e_{\\mathrm{max}} . These are not the statistical or simulation uncertainties.",
+            "captionLatex": "Reduced $\\chi^{2}$ comparing the three simulated eccentricity indices with the observational constraints of Hwang and Zakamska (2025) , as a function of the number of kicks and the kick model. Colors distinguish the kick models. The single impulsive and unidirectional kick models give poorer overall agreement than the random-kick models. The single impulsive kick and unidirectional kick models cannot reproduce the observed eccentricity distributions of WD–MS and WD–WD wide binaries. We follow Hwang and Zakamska (2025) in how we are reporting the uncertainty bars in $\\alpha$ . Here, the uncertainty bars represent the sensitivity of $\\alpha$ to the maximum eccentricity truncation, $e_{\\mathrm{max}}$ . These are not the statistical or simulation uncertainties."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20941v2/alpha_Nkicks.svg",
+            "caption": "Best-fitting eccentricity power-law indices, α \\alpha in P ⁡ ( e ) ∝ e α P(e)\\propto e^{\\alpha} , as a function of the number of kicks. Each panel corresponds to a kick model. Colors differentiate the three combinations of binary type and projected-separation bin. Shaded regions show the observational constraints of Hwang and Zakamska (2025) , abbreviated as HZ25 in the legend. Points show the median simulated index across four upper eccentricity cutoffs, and bars span the corresponding 16th to 84th percentiles, quantifying sensitivity to e max e_{\\mathrm{max}} .",
+            "captionLatex": "Best-fitting eccentricity power-law indices, $\\alpha$ in $P(e)\\propto e^{\\alpha}$ , as a function of the number of kicks. Each panel corresponds to a kick model. Colors differentiate the three combinations of binary type and projected-separation bin. Shaded regions show the observational constraints of Hwang and Zakamska (2025) , abbreviated as HZ25 in the legend. Points show the median simulated index across four upper eccentricity cutoffs, and bars span the corresponding 16th to 84th percentiles, quantifying sensitivity to $e_{\\mathrm{max}}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20941v2/ecc_sep.svg",
+            "caption": "Eccentricity power-law index, α \\alpha in P ⁡ ( e ) ∝ e α P(e)\\propto e^{\\alpha} , as a function of projected separation, s obs s_{\\mathrm{obs}} , for WD–MS ( top ) and WD–WD binaries ( bottom ). Blue shaded regions show the observational constraints of Hwang and Zakamska (2025) , abbreviated as HZ25. Colored curves show the model predictions, with shading indicating sensitivity to the upper eccentricity cutoff, e max e_{\\mathrm{max}} . The unidirectional kick is chosen with high N kicks = 10 3 N_{\\rm kicks}=10^{3} to contrast with the low N kicks N_{\\rm kicks} limit from the ER18 model. The two- and three-dimensional random-kick curves use N kicks = 10 N_{\\mathrm{kicks}}=10 and reproduce the WD–MS constraints most closely. The α \\alpha results for the ER18 model are also shown. None of the considered models reproduces the WD–WD constraint.",
+            "captionLatex": "Eccentricity power-law index, $\\alpha$ in $P(e)\\propto e^{\\alpha}$ , as a function of projected separation, $s_{\\mathrm{obs}}$ , for WD–MS ( top ) and WD–WD binaries ( bottom ). Blue shaded regions show the observational constraints of Hwang and Zakamska (2025) , abbreviated as HZ25. Colored curves show the model predictions, with shading indicating sensitivity to the upper eccentricity cutoff, $e_{\\mathrm{max}}$ . The unidirectional kick is chosen with high $N_{\\rm kicks}=10^{3}$ to contrast with the low $N_{\\rm kicks}$ limit from the ER18 model. The two- and three-dimensional random-kick curves use $N_{\\mathrm{kicks}}=10$ and reproduce the WD–MS constraints most closely. The $\\alpha$ results for the ER18 model are also shown. None of the considered models reproduces the WD–WD constraint."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20941v2/fCE_fdis.svg",
+            "caption": "Top : Fraction of simulated binaries removed as potential common envelope systems after reaching pericenter distances below 1 1 au. Bottom : Fraction of binaries classified as dissolved at the end of stellar evolution: unbound systems or those with semi-major axes above 10 5 10^{5} au, motivated by the stellar-flyby disruption estimate in Hamilton and Modak (2024) . Fractions in both panels are relative to the initial simulated population capable of forming at least one WD within the age of the Galaxy. The dashed line in both panels marks the initial fraction of binaries satisfying these two respective cases. Colors distinguish the kick models.",
+            "captionLatex": "Top : Fraction of simulated binaries removed as potential common envelope systems after reaching pericenter distances below $1$ au. Bottom : Fraction of binaries classified as dissolved at the end of stellar evolution: unbound systems or those with semi-major axes above $10^{5}$ au, motivated by the stellar-flyby disruption estimate in Hamilton and Modak (2024) . Fractions in both panels are relative to the initial simulated population capable of forming at least one WD within the age of the Galaxy. The dashed line in both panels marks the initial fraction of binaries satisfying these two respective cases. Colors distinguish the kick models."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.20941v2/eobs_dist.svg",
+            "caption": "Eccentricity distributions for selected models. Panels correspond to the binary types and projected-separation bins indicated. The adiabatic mass-loss and kick model by El-Badry and Rix (2018) is abbreviated as ER18. Shaded regions show the power-law distributions implied by the eccentricity-index constraints of Hwang and Zakamska (2025) , abbreviated as HZ25. Colored curves show the simulation predictions, and the dashed line shows the thermal distribution. The deficit at high eccentricity reflects preferential removal by the common envelope criterion, motivating fits with several upper eccentricity cutoffs, e max e_{\\mathrm{max}} .",
+            "captionLatex": "Eccentricity distributions for selected models. Panels correspond to the binary types and projected-separation bins indicated. The adiabatic mass-loss and kick model by El-Badry and Rix (2018) is abbreviated as ER18. Shaded regions show the power-law distributions implied by the eccentricity-index constraints of Hwang and Zakamska (2025) , abbreviated as HZ25. Colored curves show the simulation predictions, and the dashed line shows the thermal distribution. The deficit at high eccentricity reflects preferential removal by the common envelope criterion, motivating fits with several upper eccentricity cutoffs, $e_{\\mathrm{max}}$ ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2609.20941v2/vNkicks.svg",
+        "thumbnailAlt": "Top : Best-fitting cumulative root-mean-square kick velocities, v rms v_{\\mathrm{rms}} , as a function of the number of kicks, N kicks N_{\\mathrm{kicks}} , for a single kick, unidirectional kick, and random kicks in two and three dimensions. We fit v rms v_{\\mathrm{rms}} to the separation data of El"
       },
       {
         "absId": "2609.21105",
@@ -724,12 +806,40 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2609.21105v1/ARISE_spectra_2026-04-25_11.svg",
+            "caption": "ARISE median spectra per station calculated from periodically triggered data."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21105v1/Waveforms_83452715.0_3935PeV.svg",
+            "caption": "Electric-field traces after deconvolution of the antenna response, with a clear signal in all nine antennas operational at the time of the event."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21105v1/Waveforms_85239598.0_21259PeV.svg",
+            "caption": "Electric-field traces after deconvolution of the antenna response, with a clear signal in all 18 antennas operational at the time of the event."
+          },
+          {
             "url": "https://arxiv.org/html/2609.21105v1/Footprint_83452715.0_2041PeV.png",
             "caption": "These figures show the footprints of the two events. The gray line marks the projected shower axis, with the arrow indicating the propagation direction, and the dark-grey cross marks the reconstructed core position. The active antennas are shown at the center: each is drawn as a cross whose two arms correspond to the north–south and east–west polarizations, with the arm length encoding the signal strength in that channel and the color encoding the arrival time of the signal peak."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21105v1/opening_angle_histogram.svg",
+            "caption": "Opening angle between arrival directions reconstructed by ARISE with the per-station approach and SD-433."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21105v1/energy_histo.svg",
+            "caption": "Energy distribution of matched events as measured by SD-433."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21105v1/polar.svg",
+            "caption": "Arrival directions of matched air shower events as reconstructed by SD-433."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21105v1/core.svg",
+            "caption": "Shower cores with respect to antenna positions of ARISE and SD-433."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.21105v1/Footprint_83452715.0_2041PeV.png",
-        "thumbnailAlt": "These figures show the footprints of the two events. The gray line marks the projected shower axis, with the arrow indicating the propagation direction, and the dark-grey cross marks the reconstructed core position. The active antennas are shown at the center: each is drawn as a cross whose two arms",
+        "thumbnailUrl": "https://arxiv.org/html/2609.21105v1/ARISE_spectra_2026-04-25_11.svg",
+        "thumbnailAlt": "ARISE median spectra per station calculated from periodically triggered data.",
         "catchupDate": "2026-09-21"
       },
       {
@@ -815,17 +925,45 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2609.21837v1/ppt_circuit_response_single.svg",
+            "caption": "Fig. 1: Circuit-shaped MM signal and noise. The blue curve shows the circuit-shaped MM signal, the gray curve shows the total noise (coil thermal noise plus readout-electronics contributions such as amplifier noise), and the dashed line marks the signal injection time in the analysis window."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21837v1/fig_optimal_filter_positive_peak.svg",
+            "caption": "Fig. 2: OF of a signal-plus-noise waveform. Top: the circuit-shaped input waveform, with the signal injected at the window center marked by the dashed line. Middle: the normalized OF kernel 𝐡 γ = a γ ​ C − 1 ​ 𝐬 γ \\mathbf{h}_{\\gamma}=a_{\\gamma}C^{-1}\\mathbf{s}_{\\gamma} aligned with the signal. Bottom: the OF output, where the matched response forms a peak near the injection time. The red dashed lines indicate the ± 1 ​ σ \\pm 1\\sigma noise level after normalization, where σ \\sigma is the noise standard deviation.",
+            "captionLatex": "Fig. 2: OF of a signal-plus-noise waveform. Top: the circuit-shaped input waveform, with the signal injected at the window center marked by the dashed line. Middle: the normalized OF kernel $\\mathbf{h}_{\\gamma}=a_{\\gamma}C^{-1}\\mathbf{s}_{\\gamma}$ aligned with the signal. Bottom: the OF output, where the matched response forms a peak near the injection time. The red dashed lines indicate the $\\pm 1\\sigma$ noise level after normalization, where $\\sigma$ is the noise standard deviation."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21837v1/ppt_mismatch_example.svg",
+            "caption": "Fig. 3: Example of a large template mismatch for two on-axis trajectories with ρ 0 = θ = ϕ = 0 \\rho_{0}=\\theta=\\phi=0 . The upper panel compares the time-domain waveforms for v = 10 − 5 ​ c v=10^{-5}c (blue) and v = 10 − 3 ​ c v=10^{-3}c (orange); the signals are normalized to facilitate the comparison of the two waveform shapes. The lower panel shows that filtering the v = 10 − 3 ​ c v=10^{-3}c signal with the mismatched v = 10 − 5 ​ c v=10^{-5}c template (blue) yields a much smaller peak than filtering it with its self-matched template (orange), corresponding to an SNR loss of 55.6 % 55.6\\% .",
+            "captionLatex": "Fig. 3: Example of a large template mismatch for two on-axis trajectories with $\\rho_{0}=\\theta=\\phi=0$ . The upper panel compares the time-domain waveforms for $v=10^{-5}c$ (blue) and $v=10^{-3}c$ (orange); the signals are normalized to facilitate the comparison of the two waveform shapes. The lower panel shows that filtering the $v=10^{-3}c$ signal with the mismatched $v=10^{-5}c$ template (blue) yields a much smaller peak than filtering it with its self-matched template (orange), corresponding to an SNR loss of $55.6\\%$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21837v1/theoretical_detection_probability_vs_snr.svg",
+            "caption": "Fig. 4: Theoretical single-template detection probability for a normalized Gaussian response as a function of SNR."
+          },
+          {
             "url": "https://arxiv.org/html/2609.21837v1/template_bank_build_audit_L31.png",
             "caption": "Fig. 5: Construction and independent audit of the 113-template bank. Upper: maximum detection-probability loss over the 10 6 10^{6} construction trajectories as templates are added. Lower: loss distribution for 10 6 10^{6} independent audit trajectories. The dashed lines mark the 0.5 0.5 -pp coverage bound. The lower horizontal axis shows the base-10 logarithm of the self-matched response amplitude.",
             "captionLatex": "Fig. 5: Construction and independent audit of the 113-template bank. Upper: maximum detection-probability loss over the $10^{6}$ construction trajectories as templates are added. Lower: loss distribution for $10^{6}$ independent audit trajectories. The dashed lines mark the $0.5$ -pp coverage bound. The lower horizontal axis shows the base-10 logarithm of the self-matched response amplitude."
           },
           {
-            "url": "https://arxiv.org/html/2609.21837v1/MLP_sh_vertical_centered.png",
-            "caption": "Fig. 9: Architecture of the MLP trigger. The absolute responses of all 113 templates form the input vector, which is processed by FC layers with 16 and 8 hidden units and one output logit. The hidden layers use ReLU activations."
+            "url": "https://arxiv.org/html/2609.21837v1/ppt_stream_cluster_evaluation.svg",
+            "caption": "Fig. 6: Streaming evaluation of the template-bank trigger. Top: the signal-plus-noise waveform, with the injected signal highlighted around its center time. Middle: representative template responses and the maximum response magnitude, which is compared with the trigger threshold shown by the red dashed line. Bottom: consecutive above-threshold windows are grouped into an event cluster, and their overlapping intervals are merged into the saved waveform segment."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21837v1/max113_corrected_w99_all_speed_density.svg",
+            "caption": "Fig. 7: Background-subtracted trigger-offset distribution for the compact template-bank trigger at ε 0 = 10 − 3 \\varepsilon_{0}=10^{-3} . The dotted lines mark the pooled descriptive value W 99 = 10.75 ​ μ ​ s W_{99}=10.75~\\mu\\mathrm{s} .",
+            "captionLatex": "Fig. 7: Background-subtracted trigger-offset distribution for the compact template-bank trigger at $\\varepsilon_{0}=10^{-3}$ . The dotted lines mark the pooled descriptive value $W_{99}=10.75~\\mu\\mathrm{s}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21837v1/template_bank_comparison_vs_beta.svg",
+            "caption": "Fig. 8: Velocity-dependent net acceptance P net P_{\\mathrm{net}} of the compact template-bank trigger (113 templates) and the conventional template-bank trigger (601 templates) at a stored-data fraction of 10 − 3 10^{-3} . Both methods use separately calibrated thresholds and timing windows. The evaluation uses the same 3.2 × 10 6 3.2\\times 10^{6} signal-plus-noise records.",
+            "captionLatex": "Fig. 8: Velocity-dependent net acceptance $P_{\\mathrm{net}}$ of the compact template-bank trigger (113 templates) and the conventional template-bank trigger (601 templates) at a stored-data fraction of $10^{-3}$ . Both methods use separately calibrated thresholds and timing windows. The evaluation uses the same $3.2\\times 10^{6}$ signal-plus-noise records."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.21837v1/template_bank_build_audit_L31.png",
-        "thumbnailAlt": "Fig. 5: Construction and independent audit of the 113-template bank. Upper: maximum detection-probability loss over the 10 6 10^{6} construction trajectories as templates are added. Lower: loss distribution for 10 6 10^{6} independent audit trajectories. The dashed lines mark the 0.5 0.5 -pp coverag",
+        "thumbnailUrl": "https://arxiv.org/html/2609.21837v1/ppt_circuit_response_single.svg",
+        "thumbnailAlt": "Fig. 1: Circuit-shaped MM signal and noise. The blue curve shows the circuit-shaped MM signal, the gray curve shows the total noise (coil thermal noise plus readout-electronics contributions such as amplifier noise), and the dashed line marks the signal injection time in the analysis window.",
         "catchupDate": "2026-09-21"
       },
       {
@@ -847,6 +985,21 @@
           "nucl-th"
         ],
         "figures": [
+          {
+            "url": "https://arxiv.org/html/2609.21923v1/fig.bondi_f0p1_fullhot_t600_profiles.svg",
+            "caption": "Dissipative Bondi solution for f = 0.1 f=0.1 at t = 600 ​ r g / c t=600r_{g}/c . Solid black curves are the exact Bondi reference solution and red circles are proper-volume-weighted shell averages from the full GR19M simulation. The panels show ion density, ρ b / ρ B \\rho_{\\mathrm{b}}/\\rho_{B} , radial velocity − u r -u^{r} , ion temperature T i / T i ​ B T_{i}/T_{iB} , parallel heat flux q ∥ / p ∥ q_{\\parallel}/p_{\\parallel} , perpendicular-to-parallel matter-pressure ratio p ⟂ / p ∥ p_{\\perp}/p_{\\parallel} , bulk scalar pressure Π / p ∥ \\Pi/p_{\\parallel} , parallel electric field E ∥ / B 0 E_{\\parallel}/B_{0} , parallel dissipative electric current j ∥ / ( | q e | ​ n ¯ e ​ v A ) j_{\\parallel}/(|q_{e}|\\bar{n}_{e}{v_{\\rm A}}) , and electron temperature T e / T i T_{e}/T_{i} . Here the Bondi radius is r B = 10 ​ r g r_{B}=10r_{g} , ρ B := ρ b ​ ( r B ) \\rho_{B}:={\\rho_{\\mathrm{b}}}(r_{B}) is the reference ion rest-mass density, T i ​ B := T i ​ ( r B ) T_{iB}:=T_{i}(r_{B}) , B 0 := B ⁡ ( r B ) B_{0}:=B(r_{B}) is the initial magnetic field strength, and v A = [ B 2 / ( w i + B 2 ) ] 1 / 2 {v_{\\rm A}}=[B^{2}/(w_{i}+B^{2})]^{1/2} , with w i := ρ b + e th + p = ρ b ​ h w_{i}:={\\rho_{\\mathrm{b}}}+e_{\\rm th}+p={\\rho_{\\mathrm{b}}}h the ion thermal enthalpy density, is the nominal Alfvén speed. Here e th e_{\\rm th} and p p are the ion thermal internal-energy density and pressure.",
+            "captionLatex": "Dissipative Bondi solution for $f=0.1$ at $t=600r_{g}/c$ . Solid black curves are the exact Bondi reference solution and red circles are proper-volume-weighted shell averages from the full GR19M simulation. The panels show ion density, $\\rho_{\\mathrm{b}}/\\rho_{B}$ , radial velocity $-u^{r}$ , ion temperature $T_{i}/T_{iB}$ , parallel heat flux $q_{\\parallel}/p_{\\parallel}$ , perpendicular-to-parallel matter-pressure ratio $p_{\\perp}/p_{\\parallel}$ , bulk scalar pressure $\\Pi/p_{\\parallel}$ , parallel electric field $E_{\\parallel}/B_{0}$ , parallel dissipative electric current $j_{\\parallel}/(|q_{e}|\\bar{n}_{e}{v_{\\rm A}})$ , and electron temperature $T_{e}/T_{i}$ . Here the Bondi radius is $r_{B}=10r_{g}$ , $\\rho_{B}:={\\rho_{\\mathrm{b}}}(r_{B})$ is the reference ion rest-mass density, $T_{iB}:=T_{i}(r_{B})$ , $B_{0}:=B(r_{B})$ is the initial magnetic field strength, and ${v_{\\rm A}}=[B^{2}/(w_{i}+B^{2})]^{1/2}$ , with $w_{i}:={\\rho_{\\mathrm{b}}}+e_{\\rm th}+p={\\rho_{\\mathrm{b}}}h$ the ion thermal enthalpy density, is the nominal Alfvén speed. Here $e_{\\rm th}$ and $p$ are the ion thermal internal-energy density and pressure."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21923v1/fig.collisionless_beta4_t120p1_t320_morphology.svg",
+            "caption": "Weakly collisional Bondi-like accretion flow onto a Kerr black hole at initial total plasma beta β 0 = 4 \\beta_{0}=4 and t = 120.1 ​ r g / c t=120.1\\,r_{g}/c (top) and t = 320 ​ r g / c t=320\\,r_{g}/c (bottom), with r g = G ​ M / c 2 r_{g}=GM/c^{2} . Each panel has four quadrants. Across x = 0 x=0 : the ion number density n + / n 0 n_{+}/n_{0} on the left and the electron number density n − / n 0 n_{-}/n_{0} on the right, normalized to the homogeneous initial density n 0 = 1 n_{0}=1 . Across z = 0 z=0 : the equal-mass pair run, m i / m e = 1 m_{i}/m_{e}=1 , above and an otherwise identical unequal-mass run, m i / m e = 100 m_{i}/m_{e}=100 , below, as labeled. Both evolve the half-plane ϖ ≥ 0 \\varpi\\geq 0 , so only x < 0 x<0 is mirrored, and each half shows the corresponding run’s actual hemisphere; all four quadrants share one color scale. Black curves are poloidal magnetic-field lines of the run in that half, and the filled black region is the event-horizon interior.",
+            "captionLatex": "Weakly collisional Bondi-like accretion flow onto a Kerr black hole at initial total plasma beta $\\beta_{0}=4$ and $t=120.1\\,r_{g}/c$ (top) and $t=320\\,r_{g}/c$ (bottom), with $r_{g}=GM/c^{2}$ . Each panel has four quadrants. Across $x=0$ : the ion number density $n_{+}/n_{0}$ on the left and the electron number density $n_{-}/n_{0}$ on the right, normalized to the homogeneous initial density $n_{0}=1$ . Across $z=0$ : the equal-mass pair run, $m_{i}/m_{e}=1$ , above and an otherwise identical unequal-mass run, $m_{i}/m_{e}=100$ , below, as labeled. Both evolve the half-plane $\\varpi\\geq 0$ , so only $x<0$ is mirrored, and each half shows the corresponding run’s actual hemisphere; all four quadrants share one color scale. Black curves are poloidal magnetic-field lines of the run in that half, and the filled black region is the event-horizon interior."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.21923v1/fig.collisionless_beta4_averaged.svg",
+            "caption": "Horizon diagnostics for the β 0 = 4 \\beta_{0}=4 model, for two species mass ratios: the equal-mass pair run, m i / m e = 1 m_{i}/m_{e}=1 (red circles), and the otherwise identical unequal-mass run, m i / m e = 100 m_{i}/m_{e}=100 (blue squares). Panel (a) shows the mass accretion rate, M ˙ \\dot{M} , through the outer event horizon, normalized to the Bondi rate of the initial state, M ˙ B \\dot{M}_{\\rm B} . Panel (b) shows the magnetic flux threading the horizon, Φ = 1 2 ​ ∮ | B r | ​ − g ​ 𝑑 θ ​ 𝑑 ϕ \\Phi=\\tfrac{1}{2}\\oint|B^{r}|\\sqrt{-g}\\,{\\rm d}\\theta\\,{\\rm d}\\phi . Both curves are normalized to the same Φ 0 = 44.5 \\Phi_{0}=44.5 so that the panel compares absolute horizon fluxes. The black hole features a flux decay episode, which we fit with Φ ∝ e − t / τ Φ \\Phi\\propto e^{-t/\\tau_{\\Phi}} , giving τ Φ = 98 ± 11 ​ r g / c \\tau_{\\Phi}=98\\pm 11\\,r_{g}/c (dashed line, pair run only), in remarkable agreement with collisionless reconnection-mediated flux decay [ 147 , 59 ] . The unequal-mass run accumulates less flux initially and decays more slowly, retaining 0.75 ​ Φ 0 0.75\\,\\Phi_{0} at t = 320 ​ r g / c t=320\\,r_{g}/c .",
+            "captionLatex": "Horizon diagnostics for the $\\beta_{0}=4$ model, for two species mass ratios: the equal-mass pair run, $m_{i}/m_{e}=1$ (red circles), and the otherwise identical unequal-mass run, $m_{i}/m_{e}=100$ (blue squares). Panel (a) shows the mass accretion rate, $\\dot{M}$ , through the outer event horizon, normalized to the Bondi rate of the initial state, $\\dot{M}_{\\rm B}$ . Panel (b) shows the magnetic flux threading the horizon, $\\Phi=\\tfrac{1}{2}\\oint|B^{r}|\\sqrt{-g}\\,{\\rm d}\\theta\\,{\\rm d}\\phi$ . Both curves are normalized to the same $\\Phi_{0}=44.5$ so that the panel compares absolute horizon fluxes. The black hole features a flux decay episode, which we fit with $\\Phi\\propto e^{-t/\\tau_{\\Phi}}$ , giving $\\tau_{\\Phi}=98\\pm 11\\,r_{g}/c$ (dashed line, pair run only), in remarkable agreement with collisionless reconnection-mediated flux decay [ 147 , 59 ] . The unequal-mass run accumulates less flux initially and decays more slowly, retaining $0.75\\,\\Phi_{0}$ at $t=320\\,r_{g}/c$ ."
+          },
           {
             "url": "https://arxiv.org/html/2609.21923v1/fig.collisionless_beta4_t120p1_t320_kinetic_diagnostics.png",
             "caption": "Accretion properties of the near-horizon flow for the equal-mass pair run, m i / m e = 1 m_{i}/m_{e}=1 , of the β 0 = 4 \\beta_{0}=4 model. The panels are shown at different times t = 120.1 ​ r g / c t=120.1\\,r_{g}/c (top row) and t = 320 ​ r g / c t=320\\,r_{g}/c (bottom row), where r g = G ​ M / c 2 r_{g}=GM/c^{2} is the gravitational radius. Panels (a) and (d) show the ion number density n + / n 0 n_{+}/n_{0} on the left half-plane and the electron number density n − / n 0 n_{-}/n_{0} on the right. Panels (b) and (e) are split in the same way, with the field-aligned temperature anisotropy T ∥ / T ⟂ T_{\\parallel}/T_{\\perp} on the left and the ratio of the field-aligned heat flux to the parallel pressure, | q ∥ | / P ∥ |q_{\\parallel}|/P_{\\parallel} , on the right. Panels (c) and (f) show the rest-mass-weighted probability distribution of the flow in the ( β ∥ , T ⟂ / T ∥ ) (\\beta_{\\parallel},T_{\\perp}/T_{\\parallel}) plane, where β ∥ = 2 ​ P ∥ / b 2 \\beta_{\\parallel}=2P_{\\parallel}/b^{2} is the parallel plasma beta and b 2 b^{2} the comoving magnetic energy density. The dashed curves are the hard mirror and firehose bounds imposed by the closure. Black lines denote the magnetic field, filled circles the outer event horizon, and open circles the ergosphere of the Kerr black hole.",
@@ -871,25 +1024,10 @@
             "url": "https://arxiv.org/html/2609.21923v1/fig.wald_cold_gap_t62_reconnection_rate.png",
             "caption": "Wald current-sheet zoom-in at t = 62 ​ r g / c t=62\\,r_{g}/c . (Left) Magnitude of the dissipative current, | 𝒋 | = ( j μ ​ j μ ) 1 / 2 |\\bm{j}|=(j_{\\mu}j^{\\mu})^{1/2} with j μ ​ u μ = 0 j_{\\mu}u^{\\mu}=0 , shown as log 10 ⁡ ( | 𝒋 | / B 0 ) \\log_{10}(|\\bm{j}|/B_{0}) . White curves are evolved poloidal flux surfaces and the green curve is the ergosphere. The light-blue and yellow dashed lines and gold crosses mark two X-points, at r ​ sin ⁡ θ / r g = 1.511 r\\sin\\theta/r_{g}=1.511 and 1.800 1.800 . (Right) Instantaneous reconnection rates ℛ X \\mathcal{R}_{X} .",
             "captionLatex": "Wald current-sheet zoom-in at $t=62\\,r_{g}/c$ . (Left) Magnitude of the dissipative current, $|\\bm{j}|=(j_{\\mu}j^{\\mu})^{1/2}$ with $j_{\\mu}u^{\\mu}=0$ , shown as $\\log_{10}(|\\bm{j}|/B_{0})$ . White curves are evolved poloidal flux surfaces and the green curve is the ergosphere. The light-blue and yellow dashed lines and gold crosses mark two X-points, at $r\\sin\\theta/r_{g}=1.511$ and $1.800$ . (Right) Instantaneous reconnection rates $\\mathcal{R}_{X}$ ."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.21923v1/fig.wald_cold_gap_t62_charge_starvation.png",
-            "caption": "Current and nonideal-field diagnostics in the Wald current sheet at t = 62 ​ r g / c t=62r_{g}/c , with the two X-points from Fig. 8 highlighted. From top to bottom: the comoving nonideal electric-field magnitude | e | / B 0 |e|/{B_{0}} , the total four-current invariant − 𝒥 μ 𝒥 μ / ( | q e | n up v A ) 2 -{\\mathcal{J}_{\\mu}\\mathcal{J}^{\\mu}}/(|q_{e}|n_{\\rm up}{v_{\\rm A}})^{2} (negative values identify spacelike total current), and the FIDO-frame toroidal velocities v e ϕ ^ / v A v_{e}^{\\hat{\\phi}}/{v_{\\rm A}} and v i ϕ ^ / v A v_{i}^{\\hat{\\phi}}/{v_{\\rm A}} . White curves are evolved poloidal magnetic-flux surfaces. The light-blue and yellow dashed lines and gold crosses mark the selected X-points. Here n up n_{\\rm up} and v A v_{\\rm A} are the total FIDO carrier density and nominal Alfvén speed in the upstream.",
-            "captionLatex": "Current and nonideal-field diagnostics in the Wald current sheet at $t=62r_{g}/c$ , with the two X-points from Fig. 8 highlighted. From top to bottom: the comoving nonideal electric-field magnitude $|e|/{B_{0}}$ , the total four-current invariant $-{\\mathcal{J}_{\\mu}\\mathcal{J}^{\\mu}}/(|q_{e}|n_{\\rm up}{v_{\\rm A}})^{2}$ (negative values identify spacelike total current), and the FIDO-frame toroidal velocities $v_{e}^{\\hat{\\phi}}/{v_{\\rm A}}$ and $v_{i}^{\\hat{\\phi}}/{v_{\\rm A}}$ . White curves are evolved poloidal magnetic-flux surfaces. The light-blue and yellow dashed lines and gold crosses mark the selected X-points. Here $n_{\\rm up}$ and $v_{\\rm A}$ are the total FIDO carrier density and nominal Alfvén speed in the upstream."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.21923v1/fig.balding_sigma_pair_t60.png",
-            "caption": "Balding black hole magnetosphere at t = 60 ​ r g / c t=60\\,r_{g}/c . Panel (a) shows the cold total-pair magnetization σ pair = b μ ​ b μ / ( ρ + + ρ − ) \\sigma_{\\rm pair}=b_{\\mu}b^{\\mu}/(\\rho_{+}+\\rho_{-}) . Panel (b) shows r g ​ ( j μ ​ j μ ) 1 / 2 / ( b μ ​ b μ ) 1 / 2 r_{g}(j_{\\mu}j^{\\mu})^{1/2}/(b_{\\mu}b^{\\mu})^{1/2} , with j μ = Δ μ ​ 𝒥 ν ν j^{\\mu}=\\Delta^{\\mu}{}_{\\nu}\\mathcal{J}^{\\nu} the conduction current, j μ ​ u μ = 0 j^{\\mu}u_{\\mu}=0 , as in Fig. 8 . Both norms are spacetime invariants, and distances are measured in r g r_{g} . Green curves denote poloidal magnetic-flux surfaces, the white curve is the ergosphere, and the event-horizon interior is black and masked.",
-            "captionLatex": "Balding black hole magnetosphere at $t=60\\,r_{g}/c$ . Panel (a) shows the cold total-pair magnetization $\\sigma_{\\rm pair}=b_{\\mu}b^{\\mu}/(\\rho_{+}+\\rho_{-})$ . Panel (b) shows $r_{g}(j_{\\mu}j^{\\mu})^{1/2}/(b_{\\mu}b^{\\mu})^{1/2}$ , with $j^{\\mu}=\\Delta^{\\mu}{}_{\\nu}\\mathcal{J}^{\\nu}$ the conduction current, $j^{\\mu}u_{\\mu}=0$ , as in Fig. 8 . Both norms are spacetime invariants, and distances are measured in $r_{g}$ . Green curves denote poloidal magnetic-flux surfaces, the white curve is the ergosphere, and the event-horizon interior is black and masked."
-          },
-          {
-            "url": "https://arxiv.org/html/2609.21923v1/fig.balding_velocities_hphi_t35.png",
-            "caption": "Near-horizon flow and toroidal field during the onset of balding at t = 35 ​ r g / c t=35\\,r_{g}/c . Green lines represent poloidal magnetic-flux surfaces. White solid lines correspond to the ergosphere; white dashed lines indicate the stagnation surface, where the radial transport velocity, u r / u 0 u^{r}/u^{0} , changes sign. Also shown are the angular coordinate rate, d ​ θ / d ​ t = u θ / u 0 d\\theta/dt=u^{\\theta}/u^{0} , and the toroidal magnetic field H ϕ H_{\\phi} relative to the initial magnetic-field scale B 0 B_{0} .",
-            "captionLatex": "Near-horizon flow and toroidal field during the onset of balding at $t=35\\,r_{g}/c$ . Green lines represent poloidal magnetic-flux surfaces. White solid lines correspond to the ergosphere; white dashed lines indicate the stagnation surface, where the radial transport velocity, $u^{r}/u^{0}$ , changes sign. Also shown are the angular coordinate rate, $d\\theta/dt=u^{\\theta}/u^{0}$ , and the toroidal magnetic field $H_{\\phi}$ relative to the initial magnetic-field scale $B_{0}$ ."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.21923v1/fig.collisionless_beta4_t120p1_t320_kinetic_diagnostics.png",
-        "thumbnailAlt": "Accretion properties of the near-horizon flow for the equal-mass pair run, m i / m e = 1 m_{i}/m_{e}=1 , of the β 0 = 4 \\beta_{0}=4 model. The panels are shown at different times t = 120.1 ​ r g / c t=120.1\\,r_{g}/c (top row) and t = 320 ​ r g / c t=320\\,r_{g}/c (bottom row), where r g = G ​ M / c 2",
+        "thumbnailUrl": "https://arxiv.org/html/2609.21923v1/fig.bondi_f0p1_fullhot_t600_profiles.svg",
+        "thumbnailAlt": "Dissipative Bondi solution for f = 0.1 f=0.1 at t = 600 ​ r g / c t=600r_{g}/c . Solid black curves are the exact Bondi reference solution and red circles are proper-volume-weighted shell averages from the full GR19M simulation. The panels show ion density, ρ b / ρ B \\rho_{\\mathrm{b}}/\\rho_{B} , rad",
         "catchupDate": "2026-09-21"
       }
     ],
@@ -956,6 +1094,10 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2605.23739v4/MSWNet.svg",
+            "caption": "Schematic architecture of MSWNet. The overall encoder–decoder structure is summarized in the left panel, while the right panel expands a single stage showing the internal encoder/decoder layout, where all resolution changes are performed within the blocks. The encoder replaces pooling with DWT2D , caching detail coefficients (LH, HL, HH) at each level, which are then reused by the decoder through IDWT2D together with refined coarse (LL) representations. Features in the bottleneck are processed by three depthwise-separable convolution blocks without change in resolution or dimensionality."
+          },
+          {
             "url": "https://arxiv.org/html/2605.23739v4/Pipeline.png",
             "caption": "Inference pipeline. MSWNet transforms each raw patch into a processed patch (cleaned map), and a lightweight parameter estimator outputs a fixed set of predictions. Predictions are gated by a patch-scale global SNR statistic, filtered by confidence and IoU (NMS), stitched across overlapping patches, and then validated by S/N measured on the raw spectrogram. Events surviving the veto stage constitute the final candidate set."
           },
@@ -984,14 +1126,10 @@
           {
             "url": "https://arxiv.org/html/2605.23739v4/dwt_ablation.png",
             "caption": "Inference-time wavelet-path ablation. From left to right: denoised output, LL-only output, inverse-synthesized feature, and its LL-only counterpart."
-          },
-          {
-            "url": "https://arxiv.org/html/2605.23739v4/robustness_case1.png",
-            "caption": "Robustness gallery (left to right). Yellow boxes denote detections morphologically classified as linear, while red boxes indicate signals with curvature. (a) Target drifting narrowband track + broadband impulsive transient, with the corresponding MSWNet cleaned map and predicted box. (b) Target + curved interfering track, with the cleaned map and predicted box. (c) Target + quasi-sinusoidally modulated interference, with the cleaned map and predicted box. (d) Target spanning patch boundaries (tiling), with the stitching result across patches. The brightened area is the overlapping region and the green box is the equivalent detection obtained after cross-patch stitching."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2605.23739v4/Pipeline.png",
-        "thumbnailAlt": "Inference pipeline. MSWNet transforms each raw patch into a processed patch (cleaned map), and a lightweight parameter estimator outputs a fixed set of predictions. Predictions are gated by a patch-scale global SNR statistic, filtered by confidence and IoU (NMS), stitched across overlapping patches,",
+        "thumbnailUrl": "https://arxiv.org/html/2605.23739v4/MSWNet.svg",
+        "thumbnailAlt": "Schematic architecture of MSWNet. The overall encoder–decoder structure is summarized in the left panel, while the right panel expands a single stage showing the internal encoder/decoder layout, where all resolution changes are performed within the blocks. The encoder replaces pooling with DWT2D , c",
         "catchupDate": "2026-09-21"
       },
       {
@@ -1017,9 +1155,24 @@
             "captionLatex": "High-level schematic of the Astra-CLR contrastive learning framework. A raw light curve, parameterized by $(m,\\sigma,t,\\lambda)$ , is processed through the input representation pipeline, $\\mathbf{\\tilde{T}(\\cdot)}$ , to generate multi-scale temporal views (detailed in Figure 5 ). These asymmetric views—comprising one Global View ( $\\mathbf{GV,X}_{i}$ ) and two Local Views ( $\\mathbf{LVs,X}_{j},\\mathbf{X}_{k}$ )—collectively form a positive group . The augmented views are simultaneously passed through the shared AstraNet encoder, which consists of a backbone $\\mathbf{F}(\\cdot)$ and a projection head $\\mathbf{G}(\\cdot)$ . The backbone extracts a fixed-length global representation ( $\\mathbf{h}\\in\\mathbb{R}^{d_{\\text{model}}}$ ) for each view, which is then mapped by the projection head to a lower-dimensional latent space ( $\\mathbf{z}\\in\\mathbb{R}^{d_{\\text{proj}}}$ ; see Figure 6 ). Finally, the network is optimized via the NT-Xent objective ( $\\mathcal{L}_{\\text{total}}$ ), which maximizes the latent similarity among all projections $\\mathbf{z}\\in\\{\\mathbf{z}_{i},\\mathbf{z}_{j},\\mathbf{z}_{k}\\}$ within the same positive group as detailed in Section 3.2.3 ."
           },
           {
+            "url": "https://arxiv.org/html/2606.31627v2/random-window.svg",
+            "caption": "Schematic diagram of the Multi-Filter Random Window augmentation strategy used to generate a temporal view of fixed length l = 12 l=12 . For illustrative purposes, we assume the original light curve contains 10 consecutive detections per photometric filter ( g g , r r , i i ). The algorithm extracts a random, continuous temporal window from each filter. As denoted by the colored blocks, the strategy samples windows [ t 4 g t_{4}^{g} – t 7 g t_{7}^{g} ], [ t 5 r t_{5}^{r} – t 9 r t_{9}^{r} ], and [ t 0 i t_{0}^{i} – t 2 i t_{2}^{i} ] of lengths D g D_{g} , D r D_{r} , and D i D_{i} , respectively. These filter-specific windows are subsequently concatenated in the strict order of [ g , r , i ] [g,r,i] to construct the final unified view, perfectly satisfying the target sequence length ( l = D g + D r + D i = 12 l=D_{g}+D_{r}+D_{i}=12 ).",
+            "captionLatex": "Schematic diagram of the Multi-Filter Random Window augmentation strategy used to generate a temporal view of fixed length $l=12$ . For illustrative purposes, we assume the original light curve contains 10 consecutive detections per photometric filter ( $g$ , $r$ , $i$ ). The algorithm extracts a random, continuous temporal window from each filter. As denoted by the colored blocks, the strategy samples windows [ $t_{4}^{g}$ – $t_{7}^{g}$ ], [ $t_{5}^{r}$ – $t_{9}^{r}$ ], and [ $t_{0}^{i}$ – $t_{2}^{i}$ ] of lengths $D_{g}$ , $D_{r}$ , and $D_{i}$ , respectively. These filter-specific windows are subsequently concatenated in the strict order of $[g,r,i]$ to construct the final unified view, perfectly satisfying the target sequence length ( $l=D_{g}+D_{r}+D_{i}=12$ )."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.31627v2/original_lc.svg",
+            "caption": "The original, unaugmented Zubercal light curve of a source classified as an AGN in the Gaia DR3 variability catalog. The object corresponds to PS1 DR2 ID 174881967724736886 and Gaia DR3 ID 1564752621402023552, with equatorial coordinates ( α = 196.77249669015 ∘ \\alpha=196.77249669015^{\\circ} , δ = + 55.73835489225 ∘ \\delta=+55.73835489225^{\\circ} ) derived from Gaia DR3. This raw, multi-filter light curve serves as the baseline reference prior to the application of the data preprocessing and augmentation pipeline.",
+            "captionLatex": "The original, unaugmented Zubercal light curve of a source classified as an AGN in the Gaia DR3 variability catalog. The object corresponds to PS1 DR2 ID 174881967724736886 and Gaia DR3 ID 1564752621402023552, with equatorial coordinates ( $\\alpha=196.77249669015^{\\circ}$ , $\\delta=+55.73835489225^{\\circ}$ ) derived from Gaia DR3. This raw, multi-filter light curve serves as the baseline reference prior to the application of the data preprocessing and augmentation pipeline."
+          },
+          {
             "url": "https://arxiv.org/html/2606.31627v2/aug_lc.png",
             "caption": "Three augmented views generated from the baseline AGN light curve (Figure 3 ), collectively forming a single positive group for contrastive pre-training. Following data preprocessing, the y-axis now reflects the centered apparent magnitude ( m ′ m^{\\prime} ). Top: A Global View (GV) of sequence length l = 700 l=700 ( D g = 300 , D r = 350 , D i = 50 D_{g}=300,D_{r}=350,D_{i}=50 ), augmented with Gaussian noise ( σ noise = 0.05 \\sigma_{\\text{noise}}=0.05 ). Middle: A Local View (LV1) of length l = 350 l=350 ( D g = 150 , D r = 175 , D i = 25 D_{g}=150,D_{r}=175,D_{i}=25 ), representing a shorter, dense temporal sequence extracted via the multi-filter random window strategy. Bottom: A heavily augmented, sparse second Local View (LV2). While initially sampled from a wider sequence length of l = 700 l=700 ( D g = 300 , D r = 350 , D i = 50 D_{g}=300,D_{r}=350,D_{i}=50 ), the application of time-bin masking ( q = 5 q=5 , p = 50 % p=50\\% ) explicitly forces the model to ignore half the temporal bins, reducing the effective unmasked sequence length to l ≈ 350 l\\approx 350 . This view is additionally subjected to higher Gaussian noise ( σ noise = 0.10 \\sigma_{\\text{noise}}=0.10 ) and the synthetic injection of a photometric outlier (explicitly highlighted by the bounding box).",
             "captionLatex": "Three augmented views generated from the baseline AGN light curve (Figure 3 ), collectively forming a single positive group for contrastive pre-training. Following data preprocessing, the y-axis now reflects the centered apparent magnitude ( $m^{\\prime}$ ). Top: A Global View (GV) of sequence length $l=700$ ( $D_{g}=300,D_{r}=350,D_{i}=50$ ), augmented with Gaussian noise ( $\\sigma_{\\text{noise}}=0.05$ ). Middle: A Local View (LV1) of length $l=350$ ( $D_{g}=150,D_{r}=175,D_{i}=25$ ), representing a shorter, dense temporal sequence extracted via the multi-filter random window strategy. Bottom: A heavily augmented, sparse second Local View (LV2). While initially sampled from a wider sequence length of $l=700$ ( $D_{g}=300,D_{r}=350,D_{i}=50$ ), the application of time-bin masking ( $q=5$ , $p=50\\%$ ) explicitly forces the model to ignore half the temporal bins, reducing the effective unmasked sequence length to $l\\approx 350$ . This view is additionally subjected to higher Gaussian noise ( $\\sigma_{\\text{noise}}=0.10$ ) and the synthetic injection of a photometric outlier (explicitly highlighted by the bounding box)."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.31627v2/astra_emb.svg",
+            "caption": "Schematic overview of the input representation pipeline 𝐓 ~ ​ ( ⋅ ) \\mathbf{\\tilde{T}(\\cdot)} . A raw light curve ( m , σ , t , λ ) (m,\\sigma,t,\\lambda) is processed and augmented to yield features ( m ′ , t , log ⁡ λ ) (m^{\\prime},t,\\log\\lambda) . These are independently projected into d model d_{\\text{model}} -dimensional sequence ( 𝐄 seq \\mathbf{E}_{\\text{seq}} ), positional ( 𝐄 pos \\mathbf{E}_{\\text{pos}} ), and segment ( 𝐄 seg \\mathbf{E}_{\\text{seg}} ) embeddings. Their element-wise sum yields a final composite view ( 𝐗 = 𝐄 seq + 𝐄 pos + 𝐄 seg \\mathbf{X}=\\mathbf{E}_{\\text{seq}}+\\mathbf{E}_{\\text{pos}}+\\mathbf{E}_{\\text{seg}} ), which is subsequently passed to the AstraNet encoder.",
+            "captionLatex": "Schematic overview of the input representation pipeline $\\mathbf{\\tilde{T}(\\cdot)}$ . A raw light curve $(m,\\sigma,t,\\lambda)$ is processed and augmented to yield features $(m^{\\prime},t,\\log\\lambda)$ . These are independently projected into $d_{\\text{model}}$ -dimensional sequence ( $\\mathbf{E}_{\\text{seq}}$ ), positional ( $\\mathbf{E}_{\\text{pos}}$ ), and segment ( $\\mathbf{E}_{\\text{seg}}$ ) embeddings. Their element-wise sum yields a final composite view ( $\\mathbf{X}=\\mathbf{E}_{\\text{seq}}+\\mathbf{E}_{\\text{pos}}+\\mathbf{E}_{\\text{seg}}$ ), which is subsequently passed to the AstraNet encoder."
           },
           {
             "url": "https://arxiv.org/html/2606.31627v2/astranet.png",
@@ -1032,14 +1185,9 @@
             "captionLatex": "Schematic of the context-restricted Multi-Head Attention (MHA) mechanism. This block introduces a critical modification to the standard Transformer: an additive penalty matrix $\\mathbf{M}$ . Adding $\\mathbf{M}$ before the softmax ensures masked positions receive attention weights of exactly zero, so the model ignores artificially dropped or padded data as required by the data augmentation strategies."
           },
           {
-            "url": "https://arxiv.org/html/2606.31627v2/confusion_matrix_finetuned.png",
-            "caption": "Linear probing evaluation of the fine-tuned Astra-CLR representation on the 24 24 K balanced validation dataset. The matrix displays both absolute classification counts and row-wise predictive purity (in %) across the 12 12 variability classes. The highlighted rectangular blocks indicate the broader astronomical groupings, corresponding to the categorization previously outlined in Table 1 .",
-            "captionLatex": "Linear probing evaluation of the fine-tuned Astra-CLR representation on the $24$ K balanced validation dataset. The matrix displays both absolute classification counts and row-wise predictive purity (in %) across the $12$ variability classes. The highlighted rectangular blocks indicate the broader astronomical groupings, corresponding to the categorization previously outlined in Table 1 ."
-          },
-          {
-            "url": "https://arxiv.org/html/2606.31627v2/umap_ft.png",
-            "caption": "Hierarchical UMAP projection of the fine-tuned Astra-CLR latent space, encompassing ∼ 2.1 \\sim 2.1 million light curves. Center: The global latent space distribution colored by the six overarching variability groups outlined in Table 1 . This demonstrates the framework’s capacity to form tightly clustered, highly discriminable astronomical classes following label-efficient partial fine-tuning, consistent with its strong k k -NN classification performance ( > 76 % >76\\% ). Surrounding Inlets: Localized, magnified projections of each individual group. The colored borders of the inlet panels correspond directly to the broader color mapping in the central hub. Within each inlet, constituent sub-classes are visualized using high-contrast gradients of the parent color, as detailed in the single shared legend at the bottom. The strong topological separation of these sub-classes—such as the distinct isolation of AGN from other variability types—highlights the fine-grained representational robustness achieved by the fine-tuned Astra-CLR model.",
-            "captionLatex": "Hierarchical UMAP projection of the fine-tuned Astra-CLR latent space, encompassing $\\sim 2.1$ million light curves. Center: The global latent space distribution colored by the six overarching variability groups outlined in Table 1 . This demonstrates the framework’s capacity to form tightly clustered, highly discriminable astronomical classes following label-efficient partial fine-tuning, consistent with its strong $k$ -NN classification performance ( $>76\\%$ ). Surrounding Inlets: Localized, magnified projections of each individual group. The colored borders of the inlet panels correspond directly to the broader color mapping in the central hub. Within each inlet, constituent sub-classes are visualized using high-contrast gradients of the parent color, as detailed in the single shared legend at the bottom. The strong topological separation of these sub-classes—such as the distinct isolation of AGN from other variability types—highlights the fine-grained representational robustness achieved by the fine-tuned Astra-CLR model."
+            "url": "https://arxiv.org/html/2606.31627v2/three-windows.svg",
+            "caption": "Schematic diagram of the temporal views employed in the late fusion architecture. For illustrative purposes, we assume the original light curve sequence contains 20 consecutive detections per photometric filters - ( g g , r r , i i ). Following Equation 9 , the algorithm extracts a deterministic, continuous temporal window from each filter. These segments are subsequently concatenated along the temporal axis in the strict order of [ g , r , i ] [g,r,i] to construct three fixed-length views ( l = 9 l=9 ): start , mid , and end . Each view is processed independently through the AstraNet encoder, and their respective outputs are concatenated to yield the final fused global representation vector, 𝐡 fused ∈ ℝ 3 ​ d model \\mathbf{h}_{\\text{fused}}\\in\\mathbb{R}^{3d_{\\text{model}}} .",
+            "captionLatex": "Schematic diagram of the temporal views employed in the late fusion architecture. For illustrative purposes, we assume the original light curve sequence contains 20 consecutive detections per photometric filters - ( $g$ , $r$ , $i$ ). Following Equation 9 , the algorithm extracts a deterministic, continuous temporal window from each filter. These segments are subsequently concatenated along the temporal axis in the strict order of $[g,r,i]$ to construct three fixed-length views ( $l=9$ ): start , mid , and end . Each view is processed independently through the AstraNet encoder, and their respective outputs are concatenated to yield the final fused global representation vector, $\\mathbf{h}_{\\text{fused}}\\in\\mathbb{R}^{3d_{\\text{model}}}$ ."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2606.31627v2/astra-clr.png",
@@ -1092,13 +1240,14 @@
             "captionLatex": "Flow-chart diagram of the update procedure for a single node over a single timestep, detailing the extraction of the equivariant basis and the linear synthesis of the output as derivatives of the latent fields, which are integrated over timestep $\\Delta t$ to yield the next state."
           },
           {
+            "url": "https://arxiv.org/html/2607.27320v2/network_architecture.svg",
+            "caption": "KAN architecture of the LNCA update network f θ f_{\\theta} . The invariant scalar pool ℐ i \\mathcal{I}_{i} and cosmological parameter vector 𝜽 c \\boldsymbol{\\theta}_{c} are passed through three TaylorKAN layers whose output is decomposed into scalar weights that linearly modulate the equivariant basis to produce the field updates.",
+            "captionLatex": "KAN architecture of the LNCA update network $f_{\\theta}$ . The invariant scalar pool $\\mathcal{I}_{i}$ and cosmological parameter vector $\\boldsymbol{\\theta}_{c}$ are passed through three TaylorKAN layers whose output is decomposed into scalar weights that linearly modulate the equivariant basis to produce the field updates."
+          },
+          {
             "url": "https://arxiv.org/html/2607.27320v2/predicted_vs_target_residuals.png",
             "caption": "Visualization of the Lagrangian displacement fields for a linear “Zeldovich” displacement (1st Panel) and a full-gravity N-body simulation (2nd Panel) using the same initial conditions. The 4th Panel shows the difference between these two displacement fields, which is the target of our model. The 3rd panel shows the displacement field predicted by our Neural Automaton. We visualize displacement vectors here by coloring the Lagrangian coordinate ( 𝒒 \\boldsymbol{q} ) by the angular phase (hue) and magnitude (saturation/opacity) of the local displacement vector 𝚿 ⁡ ( 𝒒 ) \\boldsymbol{\\Psi}(\\boldsymbol{q}) or residual.",
             "captionLatex": "Visualization of the Lagrangian displacement fields for a linear “Zeldovich” displacement (1st Panel) and a full-gravity N-body simulation (2nd Panel) using the same initial conditions. The 4th Panel shows the difference between these two displacement fields, which is the target of our model. The 3rd panel shows the displacement field predicted by our Neural Automaton. We visualize displacement vectors here by coloring the Lagrangian coordinate ( $\\boldsymbol{q}$ ) by the angular phase (hue) and magnitude (saturation/opacity) of the local displacement vector $\\boldsymbol{\\Psi}(\\boldsymbol{q})$ or residual."
-          },
-          {
-            "url": "https://arxiv.org/html/2607.27320v2/LH_halo_comparison_4x4.png",
-            "caption": "Visualization of the large halos collapsed by our model, compared to those present in the ground-truth N-body simulations. Each of the 4 quadrants corresponds to a cosmology within the Quijote Latin Hypercube which is not included in our training set and which is far from fiducial. Particles are colored if the FoF Halo-Finder identifies them as a member of a given halo, halo colors represent the bulk velocity direction of the particles in each halo."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2607.27320v2/Stacked_z0_eulerian_density.png",
@@ -1122,47 +1271,47 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2604.16539v4/simba_analysis.png",
+            "url": "https://arxiv.org/html/2604.16539v5/simba_analysis.png",
             "caption": "Analysis of Simba ’s black hole population at z ≥ 4 z\\geq 4 . Top Left: Mass function in successive redshift bins, computed from the catalog’s black hole particle dynamical masses, whose floor sits at the simulation’s mass resolution near 10 7 ​ M ⊙ 10^{7}~\\text{M}_{\\odot} ; the subgrid black hole masses used for the scaling relations and the regression target (Figure 2 ) extend down to the seed mass near 10 4.2 ​ M ⊙ 10^{4.2}~\\text{M}_{\\odot} . Top Right: M BH M_{\\rm BH} - z z relation colored by the Eddington ratio. Bottom: Number density evolution.",
             "captionLatex": "Analysis of Simba ’s black hole population at $z\\geq 4$ . Top Left: Mass function in successive redshift bins, computed from the catalog’s black hole particle dynamical masses, whose floor sits at the simulation’s mass resolution near $10^{7}~\\text{M}_{\\odot}$ ; the subgrid black hole masses used for the scaling relations and the regression target (Figure 2 ) extend down to the seed mass near $10^{4.2}~\\text{M}_{\\odot}$ . Top Right: $M_{\\rm BH}$ - $z$ relation colored by the Eddington ratio. Bottom: Number density evolution."
           },
           {
-            "url": "https://arxiv.org/html/2604.16539v4/bh_scaling_relations.png",
+            "url": "https://arxiv.org/html/2604.16539v5/bh_scaling_relations.png",
             "caption": "Simba black hole scaling relations at z ≥ 4 z\\geq 4 that follow Habouzit et al. [20] , with fit slopes of IllustrisTNG overlaid and dashed lines of local scaling relations. The per-redshift running-median reference used for the regression target (Section III.3 ) is fitted independently to each simulation; the linear slopes illustrate the global structure but are not used to define Δ \\Delta .",
             "captionLatex": "Simba black hole scaling relations at $z\\geq 4$ that follow Habouzit et al. [20] , with fit slopes of IllustrisTNG overlaid and dashed lines of local scaling relations. The per-redshift running-median reference used for the regression target (Section III.3 ) is fitted independently to each simulation; the linear slopes illustrate the global structure but are not used to define $\\Delta$ ."
           },
           {
-            "url": "https://arxiv.org/html/2604.16539v4/trinity_simba_comparison.png",
+            "url": "https://arxiv.org/html/2604.16539v5/trinity_simba_comparison.png",
             "caption": "Comparison of median M BH M_{\\rm BH} - M ∗ M_{*} relations from Simba (red) and IllustrisTNG (green) against the Trinity empirical model (blue; Zhang et al. 74 ) at z = 4 z=4 –7. IllustrisTNG is shown at z = 4 z=4 –5, where sufficient black hole growth has occurred for a reliable median relation. The dark blue dashed curve in the z = 6 z=6 and z = 7 z=7 panels is Trinity’s intrinsic median relation, the underlying relation free of luminosity-selection bias [ 73 , Fig. 2 of] ; the public release tabulates it at z = 0 z=0 and z = 6 z=6 –10, so it is absent from the z = 4 z=4 and z = 5 z=5 panels. Gold stars mark JWST-discovered AGN [ 73 ] .",
             "captionLatex": "Comparison of median $M_{\\rm BH}$ - $M_{*}$ relations from Simba (red) and IllustrisTNG (green) against the Trinity empirical model (blue; Zhang et al. 74 ) at $z=4$ –7. IllustrisTNG is shown at $z=4$ –5, where sufficient black hole growth has occurred for a reliable median relation. The dark blue dashed curve in the $z=6$ and $z=7$ panels is Trinity’s intrinsic median relation, the underlying relation free of luminosity-selection bias [ 73 , Fig. 2 of] ; the public release tabulates it at $z=0$ and $z=6$ –10, so it is absent from the $z=4$ and $z=5$ panels. Gold stars mark JWST-discovered AGN [ 73 ] ."
           },
           {
-            "url": "https://arxiv.org/html/2604.16539v4/dp1_validation_combined.png",
+            "url": "https://arxiv.org/html/2604.16539v5/dp1_validation_combined.png",
             "caption": "Validation of the Simba forward model against LSST DP1. Top (a, b): color-color loci ( r − i r-i versus g − r g-r and r − i r-i versus i − z i-z ; Simba red, DP1 blue). The narrow tracks in the Simba locus are AGN-dominated objects whose unobscured colors are set deterministically by redshift with only a weak luminosity dependence through the ultraviolet slope term (Section III ). At z < 2 z<2 the median color offsets ( Simba minus DP1) are + 0.36 +0.36 in g − r g-r , − 0.28 -0.28 in r − i r-i , and − 0.37 -0.37 in i − z i-z , the positive g − r g-r offset indicating the simulated median is redder. Bottom (c–f): band-by-band magnitude distributions at z < 2 z<2 for g g , r r , i i , z z , with median offsets Δ ​ m = − 0.62 \\Delta m=-0.62 , − 0.98 -0.98 , − 0.70 -0.70 , − 0.33 -0.33 and KS statistics 0.304 0.304 , 0.366 0.366 , 0.296 0.296 , 0.195 0.195 . The z < 2 z<2 DP1 sample is 1,737 1{,}737 objects from the low- z z candidate class ( 58 58 with spectroscopic redshifts, the members of the 439 439 -object SIMBAD sample of Figure 5 that fall in this class at z < 2 z<2 ; the remaining 1,679 1{,}679 have color-based photometric redshifts from g − r g-r and r − i r-i following the color–redshift method of Richards et al. 55 ). Over the full low- z z candidate class ( N = 2,533 N=2{,}533 ; g − r < 1.0 g-r<1.0 , no redshift restriction) the cumulative i i -band medians give an offset of − 0.50 -0.50 , differing from the z < 2 z<2 value of − 0.70 -0.70 because the samples are defined differently.",
             "captionLatex": "Validation of the Simba forward model against LSST DP1. Top (a, b): color-color loci ( $r-i$ versus $g-r$ and $r-i$ versus $i-z$ ; Simba red, DP1 blue). The narrow tracks in the Simba locus are AGN-dominated objects whose unobscured colors are set deterministically by redshift with only a weak luminosity dependence through the ultraviolet slope term (Section III ). At $z Simba minus DP1) are $+0.36$ in $g-r$ , $-0.28$ in $r-i$ , and $-0.37$ in $i-z$ , the positive $g-r$ offset indicating the simulated median is redder. Bottom (c–f): band-by-band magnitude distributions at $z 5 that fall in this class at $z Richards et al. 55 ). Over the full low- $z$ candidate class ( $N=2{,}533$ ; $g-r<1.0$ , no redshift restriction) the cumulative $i$ -band medians give an offset of $-0.50$ , differing from the $z<2$ value of $-0.70$ because the samples are defined differently."
           },
           {
-            "url": "https://arxiv.org/html/2604.16539v4/dp1_redshift_distribution_simbad.png",
+            "url": "https://arxiv.org/html/2604.16539v5/dp1_redshift_distribution_simbad.png",
             "caption": "Redshift distribution of LSST DP1 AGN candidates ( N = 439 N=439 , median z = 1.38 z=1.38 ). These are spectroscopic, heterogeneous literature redshifts gathered through the SIMBAD cross-match; they are not a DP1 photometric-redshift product.",
             "captionLatex": "Redshift distribution of LSST DP1 AGN candidates ( $N=439$ , median $z=1.38$ ). These are spectroscopic, heterogeneous literature redshifts gathered through the SIMBAD cross-match; they are not a DP1 photometric-redshift product."
           },
           {
-            "url": "https://arxiv.org/html/2604.16539v4/simba_attention_heatmap_combined.png",
+            "url": "https://arxiv.org/html/2604.16539v5/simba_attention_heatmap_combined.png",
             "caption": "FT-Transformer attention heatmaps for Simba in the magnitude-limited mode (panel a) and the intrinsic mode (panel b), computed over the 27-feature photometry set used in the regressor and shown on a shared color scale. Rows and columns give the feature names, with thin white rules separating the apparent magnitudes, the colors, redshift, and the engineered features and cross terms; λ Edd \\lambda_{\\rm Edd} is not in the feature set and does not appear in these panels.",
             "captionLatex": "FT-Transformer attention heatmaps for Simba in the magnitude-limited mode (panel a) and the intrinsic mode (panel b), computed over the 27-feature photometry set used in the regressor and shown on a shared color scale. Rows and columns give the feature names, with thin white rules separating the apparent magnitudes, the colors, redshift, and the engineered features and cross terms; $\\lambda_{\\rm Edd}$ is not in the feature set and does not appear in these panels."
           },
           {
-            "url": "https://arxiv.org/html/2604.16539v4/seed_regressor_full_combined.png",
+            "url": "https://arxiv.org/html/2604.16539v5/seed_regressor_full_combined.png",
             "caption": "Simba regression, predicted versus true Δ \\Delta over the held-out folds, with the 1:1 line and the “true M ∗ M_{*} , z z ”, “host-magnitude proxy”, and “full photometry” trend lines overlaid. Top left (magnitude-limited mode): the full photometry reaches σ res = 0.5045 \\sigma_{\\rm res}=0.5045 dex against a host-magnitude proxy of 0.5588 0.5588 dex and a population scatter of 0.5982 0.5982 dex on N = 249,439 N=249{,}439 samples ( R 2 = 0.277 R^{2}=0.277 , recovery 15.7 % 15.7\\% , per-row bias 0.065 0.065 dex). Top right (intrinsic mode): the full photometry reaches σ res = 0.6534 \\sigma_{\\rm res}=0.6534 dex against a host-magnitude proxy of 0.6855 0.6855 dex and a population scatter of 0.6966 0.6966 dex on N = 249,658 N=249{,}658 samples ( R 2 = 0.103 R^{2}=0.103 , recovery 6.2 % 6.2\\% , per-row bias 0.091 0.091 dex). Bottom (intrinsic mode): the increment of the full photometry over the host-magnitude proxy in successive redshift bins, whose error bars are independent per-bin paired bootstraps ( 500 500 resamples of the out-of-fold residuals within each redshift bin). In both scatter panels R 2 R^{2} includes the per-row bias while σ res \\sigma_{\\rm res} is the bias-removed scatter and the fractional recovery is 1 − σ res / σ pop 1-\\sigma_{\\rm res}/\\sigma_{\\rm pop} (Section III.4 ).",
             "captionLatex": "Simba regression, predicted versus true $\\Delta$ over the held-out folds, with the 1:1 line and the “true $M_{*}$ , $z$ ”, “host-magnitude proxy”, and “full photometry” trend lines overlaid. Top left (magnitude-limited mode): the full photometry reaches $\\sigma_{\\rm res}=0.5045$ dex against a host-magnitude proxy of $0.5588$ dex and a population scatter of $0.5982$ dex on $N=249{,}439$ samples ( $R^{2}=0.277$ , recovery $15.7\\%$ , per-row bias $0.065$ dex). Top right (intrinsic mode): the full photometry reaches $\\sigma_{\\rm res}=0.6534$ dex against a host-magnitude proxy of $0.6855$ dex and a population scatter of $0.6966$ dex on $N=249{,}658$ samples ( $R^{2}=0.103$ , recovery $6.2\\%$ , per-row bias $0.091$ dex). Bottom (intrinsic mode): the increment of the full photometry over the host-magnitude proxy in successive redshift bins, whose error bars are independent per-bin paired bootstraps ( $500$ resamples of the out-of-fold residuals within each redshift bin). In both scatter panels $R^{2}$ includes the per-row bias while $\\sigma_{\\rm res}$ is the bias-removed scatter and the fractional recovery is $1-\\sigma_{\\rm res}/\\sigma_{\\rm pop}$ (Section III.4 )."
           },
           {
-            "url": "https://arxiv.org/html/2604.16539v4/delta_vs_host_color_fixed_mstar.png",
+            "url": "https://arxiv.org/html/2604.16539v5/delta_vs_host_color_fixed_mstar.png",
             "caption": "Residual Δ \\Delta against host-only g − r g-r color in two fixed stellar-mass bins ( log 10 ⁡ M ∗ = 9.5 \\log_{10}M_{*}=9.5 – 10 10 , 10 10 – 10.5 10.5 ) for Simba at z < 1.5 z<1.5 , restricted to objects within the reference’s per-redshift PCHIP stellar-mass support. In both bins redder hosts at fixed M ∗ M_{*} are more over-massive, with Spearman ρ = + 0.118 \\rho=+0.118 ( N = 63,905 N=63{,}905 ) and + 0.289 +0.289 ( N = 3,674 N=3{,}674 ), both at p < 10 − 4 p<10^{-4} . Resolving each bin by color locates the coupling in the heavily attenuated g − r ≥ 2 g-r\\geq 2 tail (Section IV.4 ); it routes through the dust column.",
             "captionLatex": "Residual $\\Delta$ against host-only $g-r$ color in two fixed stellar-mass bins ( $\\log_{10}M_{*}=9.5$ – $10$ , $10$ – $10.5$ ) for Simba at $z IV.4 ); it routes through the dust column."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2604.16539v4/simba_analysis.png",
+        "thumbnailUrl": "https://arxiv.org/html/2604.16539v5/simba_analysis.png",
         "thumbnailAlt": "Analysis of Simba ’s black hole population at z ≥ 4 z\\geq 4 . Top Left: Mass function in successive redshift bins, computed from the catalog’s black hole particle dynamical masses, whose floor sits at the simulation’s mass resolution near 10 7 ​ M ⊙ 10^{7}~\\text{M}_{\\odot} ; the subgrid black hole m",
         "catchupDate": "2026-09-21"
       },
@@ -1187,13 +1336,43 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2607.20233v3/totalcolor.png",
-            "caption": ": Color-color distributions in the g − r g-r versus g − z g-z plane for Night 2 (triangles) and Night 6 (dots). The plots compare the pure kilonova (left panel), and the pure afterglow and combined emission (right panel) for Case 1 (red) and Case 2 (blue).",
-            "captionLatex": ": Color-color distributions in the $g-r$ versus $g-z$ plane for Night 2 (triangles) and Night 6 (dots). The plots compare the pure kilonova (left panel), and the pure afterglow and combined emission (right panel) for Case 1 (red) and Case 2 (blue)."
+            "url": "https://arxiv.org/html/2607.20233v3/mutibands_transmission.svg",
+            "caption": ": The filter response curves of WFST bands ( u , g , r , i , z u,g,r,i,z ).",
+            "captionLatex": ": The filter response curves of WFST bands ( $u,g,r,i,z$ )."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.20233v3/knsamples_triple.svg",
+            "caption": ": Multi-band light curves of three representative simulated samples. In each band ( u , g , r , i , z u,g,r,i,z ), the solid lines with error bars denote the total observed magnitudes and black dotted lines represent the 5 ​ σ 5\\sigma limiting magnitudes. Theoretical components are decomposed into the afterglow (dashed lines) and the kilonova (dash-dotted lines). The shaded regions highlight the flux excess contributed by the kilonova relative to the afterglow background. All samples are placed at a fixed distance of 400 ​ Mpc 400\\,\\mathrm{Mpc} . The kilonova parameters are fixed to the best-fit values of the AT2017gfo template: m ej dyn = 10 − 2.27 ​ M ⊙ m_{\\mathrm{ej}}^{\\mathrm{dyn}}=10^{-2.27}\\,M_{\\odot} , m ej wind = 10 − 1.28 ​ M ⊙ m_{\\mathrm{ej}}^{\\mathrm{wind}}=10^{-1.28}\\,M_{\\odot} , Φ = 49.5 ∘ \\Phi=49.5\\,^{\\circ} [ 29 ] . The afterglow parameters are set to the median values of our adopted distributions: θ obs = 21.09 ∘ \\theta_{\\mathrm{obs}}=21.09\\,^{\\circ} , log ⁡ n 0 = − 2.5 \\log{n_{0}}=-2.5 , p = 2.35 p=2.35 , θ c = 0.25 \\theta_{c}=0.25 , log ⁡ ϵ e = − 2.0 \\log{\\epsilon_{e}}=-2.0 , log ⁡ ϵ B = − 3.5 \\log{\\epsilon_{B}}=-3.5 , while log ⁡ E 0 = 49.0 , 50.5 , 52.0 \\log{E_{0}}=49.0,50.5,52.0 from left to right, respectively.",
+            "captionLatex": ": Multi-band light curves of three representative simulated samples. In each band ( $u,g,r,i,z$ ), the solid lines with error bars denote the total observed magnitudes and black dotted lines represent the $5\\sigma$ limiting magnitudes. Theoretical components are decomposed into the afterglow (dashed lines) and the kilonova (dash-dotted lines). The shaded regions highlight the flux excess contributed by the kilonova relative to the afterglow background. All samples are placed at a fixed distance of $400\\,\\mathrm{Mpc}$ . The kilonova parameters are fixed to the best-fit values of the AT2017gfo template: $m_{\\mathrm{ej}}^{\\mathrm{dyn}}=10^{-2.27}\\,M_{\\odot}$ , $m_{\\mathrm{ej}}^{\\mathrm{wind}}=10^{-1.28}\\,M_{\\odot}$ , $\\Phi=49.5\\,^{\\circ}$ [ 29 ] . The afterglow parameters are set to the median values of our adopted distributions: $\\theta_{\\mathrm{obs}}=21.09\\,^{\\circ}$ , $\\log{n_{0}}=-2.5$ , $p=2.35$ , $\\theta_{c}=0.25$ , $\\log{\\epsilon_{e}}=-2.0$ , $\\log{\\epsilon_{B}}=-3.5$ , while $\\log{E_{0}}=49.0,50.5,52.0$ from left to right, respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.20233v3/distribution170817.svg",
+            "caption": "(a) Parameter distributions"
+          },
+          {
+            "url": "https://arxiv.org/html/2607.20233v3/probability170817.svg",
+            "caption": "(b) Identification efficiency"
+          },
+          {
+            "url": "https://arxiv.org/html/2607.20233v3/knmagcomparison.svg",
+            "caption": ": Comparison of multi-band ( u , g , r , i , z u,g,r,i,z ) light curves between AT2017gfo-like and sampled kilonova populations. The solid colored lines represent the median light curves of the sampled kilonova ensemble, with shaded regions indicating the 68 % 68\\% and 95 % 95\\% confidence intervals (CI). The black dotted line denotes the median light curves of the AT2017gfo-like samples.",
+            "captionLatex": ": Comparison of multi-band ( $u,g,r,i,z$ ) light curves between AT2017gfo-like and sampled kilonova populations. The solid colored lines represent the median light curves of the sampled kilonova ensemble, with shaded regions indicating the $68\\%$ and $95\\%$ confidence intervals (CI). The black dotted line denotes the median light curves of the AT2017gfo-like samples."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.20233v3/distributionkilo.svg",
+            "caption": "(a) Parameter distributions"
+          },
+          {
+            "url": "https://arxiv.org/html/2607.20233v3/probabilitykilo.svg",
+            "caption": "(b) Identification efficiency"
+          },
+          {
+            "url": "https://arxiv.org/html/2607.20233v3/band170817.svg",
+            "caption": "(a) Single-band survival rate of Case 1."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2607.20233v3/totalcolor.png",
-        "thumbnailAlt": ": Color-color distributions in the g − r g-r versus g − z g-z plane for Night 2 (triangles) and Night 6 (dots). The plots compare the pure kilonova (left panel), and the pure afterglow and combined emission (right panel) for Case 1 (red) and Case 2 (blue).",
+        "thumbnailUrl": "https://arxiv.org/html/2607.20233v3/mutibands_transmission.svg",
+        "thumbnailAlt": ": The filter response curves of WFST bands ( u , g , r , i , z u,g,r,i,z ).",
         "catchupDate": "2026-09-21"
       },
       {
@@ -1219,6 +1398,30 @@
             "captionLatex": "Agreement with the original Kurucz calculation over 300–1000 nm at $R_{\\rm grid}=300{,}000$ . Rows show a hot dwarf, the Sun, a red giant, and a K dwarf. Columns show the full normalized spectrum, a representative feature, and $\\Delta f_{\\rm norm}=f_{\\rm norm}^{\\mathrm{Payne\\,Zero}}-f_{\\rm norm}^{\\rm Kurucz}$ . Black and orange compare the complete calculations. In the residual panels, blue holds the atmosphere fixed to isolate synthesis, while orange includes independently converged atmospheres at the same labels. Residuals are multiplied by $10^{3}$ . From top to bottom, the synthesis-only and complete 99th-percentile absolute residuals are, in units of $10^{-3}$ , $(2.0,0.7)$ , $(2.8,2.2)$ , $(5.8,5.8)$ , and $(3.0,2.9)$ ."
           },
           {
+            "url": "https://arxiv.org/html/2607.24141v2/figure_02.svg",
+            "caption": "Synthesis runtime per spectrum at R grid = 300,000 R_{\\rm grid}=300{,}000 . The left panel compares 300–1000 nm calculations for four stellar types with the original serial Kurucz programs and Payne Zero on one NVIDIA V100, A100, or H100 GPU. The upper middle and right panels decompose the GPU wall for the Sun and K dwarf. The lower panel gives the total solar wall over 1500–1700 nm. Atomic and molecular line opacity dominate the GPU runtime.",
+            "captionLatex": "Synthesis runtime per spectrum at $R_{\\rm grid}=300{,}000$ . The left panel compares 300–1000 nm calculations for four stellar types with the original serial Kurucz programs and Payne Zero on one NVIDIA V100, A100, or H100 GPU. The upper middle and right panels decompose the GPU wall for the Sun and K dwarf. The lower panel gives the total solar wall over 1500–1700 nm. Atomic and molecular line opacity dominate the GPU runtime."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.24141v2/figure_03.svg",
+            "caption": "Synthesis scaling with wavelength span at R grid = 300,000 R_{\\rm grid}=300{,}000 . All windows begin at 300 nm and end at 400, 500, 700, or 1000 nm. Colored curves show the four stellar types on one H100. The dashed curve and shaded band give the median and range of the original Kurucz times for the same stars. The shallower H100 scaling increases the speedup as the spectral interval and retained transition count grow.",
+            "captionLatex": "Synthesis scaling with wavelength span at $R_{\\rm grid}=300{,}000$ . All windows begin at 300 nm and end at 400, 500, 700, or 1000 nm. Colored curves show the four stellar types on one H100. The dashed curve and shaded band give the median and range of the original Kurucz times for the same stars. The shallower H100 scaling increases the speedup as the spectral interval and retained transition count grow."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.24141v2/figure_04.svg",
+            "caption": "Atmosphere performance on an AMD EPYC 9B45 CPU. The left panel compares the mean wall per physical iteration from matched three-iteration runs for four stellar types. Payne Zero uses 16 threads. The middle panel shows its iteration wall from 1 to 32 threads. The right panel decomposes the red-giant iteration into physical stages for original Kurucz and 16-thread Payne Zero . The latter is 6–7 times faster across the four stars, with line opacity the largest remaining stage."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.24141v2/figure_05.svg",
+            "caption": "Accuracy and iteration cost of the five- and eight-label atmosphere initializers. The left panel compares the K = 160 K=160 PCA compression floor (dashed, open) with the complete held-out label-to-atmosphere error (solid, filled). Points are median standardized depth RMS values, with 16th–84th-percentile ranges. The middle panel gives a conservative spectral error bound after three physical-solver passes for six controls. By the triangle inequality, it sums the spectral change from passes three to five and the five-pass difference from the same stored reference. All lie below 5.1 × 10 − 3 5.1\\times 10^{-3} . The right panel compares iteration counts from nearby stored-atmosphere starts with the two learned starts. Horizontal segments mark medians of about 12, 5.5, and 4 iterations, respectively.",
+            "captionLatex": "Accuracy and iteration cost of the five- and eight-label atmosphere initializers. The left panel compares the $K=160$ PCA compression floor (dashed, open) with the complete held-out label-to-atmosphere error (solid, filled). Points are median standardized depth RMS values, with 16th–84th-percentile ranges. The middle panel gives a conservative spectral error bound after three physical-solver passes for six controls. By the triangle inequality, it sums the spectral change from passes three to five and the five-pass difference from the same stored reference. All lie below $5.1\\times 10^{-3}$ . The right panel compares iteration counts from nearby stored-atmosphere starts with the two learned starts. Horizontal segments mark medians of about 12, 5.5, and 4 iterations, respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.24141v2/figure_06.svg",
+            "caption": "Physical atmosphere structure and learned initialization. Columns vary T eff T_{\\rm eff} , log ⁡ g \\log g , [ M / H ] [\\mathrm{M}/\\mathrm{H}] , [ α / M ] [\\alpha/\\mathrm{M}] , or microturbulence as encoded by their color scales. Rows show six transformed depth profiles on a common Rosseland optical-depth grid. Dashed curves are converged physical atmospheres, and solid curves are the eight-label predictions used to initialize the physical solver.",
+            "captionLatex": "Physical atmosphere structure and learned initialization. Columns vary $T_{\\rm eff}$ , $\\log g$ , $[\\mathrm{M}/\\mathrm{H}]$ , $[\\alpha/\\mathrm{M}]$ , or microturbulence as encoded by their color scales. Rows show six transformed depth profiles on a common Rosseland optical-depth grid. Dashed curves are converged physical atmospheres, and solid curves are the eight-label predictions used to initialize the physical solver."
+          },
+          {
             "url": "https://arxiv.org/html/2607.24141v2/figure_07.png",
             "caption": "Controlled five-label fit to a normalized mock spectrum with S / N = 100 {\\rm S/N}=100 and known truth. The upper panels trace accepted fast-search candidates (circles), the optional correction informed by the first converged atmosphere (diamond), and the final solution from a converged atmosphere and synthesis (square) in the T eff T_{\\rm eff} – log ⁡ g \\log g and [ M / H ] [\\mathrm{M}/\\mathrm{H}] – [ α / M ] [\\alpha/\\mathrm{M}] planes. Color gives cumulative model time, and the hollow star marks the truth. The lower panels compare the mock observation with the final physical model over a representative wavelength interval, with shaded 1 ​ σ 1\\sigma noise bands. The recovered spectrum and labels use direct synthesis without a label-to-flux emulator.",
             "captionLatex": "Controlled five-label fit to a normalized mock spectrum with ${\\rm S/N}=100$ and known truth. The upper panels trace accepted fast-search candidates (circles), the optional correction informed by the first converged atmosphere (diamond), and the final solution from a converged atmosphere and synthesis (square) in the $T_{\\rm eff}$ – $\\log g$ and $[\\mathrm{M}/\\mathrm{H}]$ – $[\\alpha/\\mathrm{M}]$ planes. Color gives cumulative model time, and the hollow star marks the truth. The lower panels compare the mock observation with the final physical model over a representative wavelength interval, with shaded $1\\sigma$ noise bands. The recovered spectrum and labels use direct synthesis without a label-to-flux emulator."
@@ -1226,16 +1429,6 @@
           {
             "url": "https://arxiv.org/html/2607.24141v2/figure_08.png",
             "caption": "Full-band calibration of the solar and Arcturus FTS atlases in six contiguous wavelength strips. For each strip, the upper panel shows normalized flux and the lower panel shows atlas minus model. Black is the atlas, grey dashed uses the original line data, and orange dashed uses the independent four-parameter line fit for that standard. Residual panels share a fixed range within each star. The Arcturus column shows the winter atlas, while its fit weights the summer and winter epochs equally. The calibration contracts the residual forest across the full interval for both standards."
-          },
-          {
-            "url": "https://arxiv.org/html/2607.24141v2/figure_13.png",
-            "caption": "Elemental-abundance distributions from the balanced 1,600-target Payne Zero fit. Each panel shows one [ X / Fe ] [\\mathrm{X}/\\mathrm{Fe}] ratio against [ Fe / H ] [\\mathrm{Fe}/\\mathrm{H}] . The element is named above the panel. Orange and blue points and contours denote stars drawn from the APOGEE high- and low- α \\alpha samples, respectively. Colored contours enclose 50, 80, and 95 percent of the inverse-selection-weighted fitted density. Grey dashed contours show the corresponding APOGEE DR14 sample at 50 and 80 percent, computed from the same stars and weights. The fitted abundance planes show coherent element-dependent sequences rather than a single bulk metallicity coordinate.",
-            "captionLatex": "Elemental-abundance distributions from the balanced 1,600-target Payne Zero fit. Each panel shows one $[\\mathrm{X}/\\mathrm{Fe}]$ ratio against $[\\mathrm{Fe}/\\mathrm{H}]$ . The element is named above the panel. Orange and blue points and contours denote stars drawn from the APOGEE high- and low- $\\alpha$ samples, respectively. Colored contours enclose 50, 80, and 95 percent of the inverse-selection-weighted fitted density. Grey dashed contours show the corresponding APOGEE DR14 sample at 50 and 80 percent, computed from the same stars and weights. The fitted abundance planes show coherent element-dependent sequences rather than a single bulk metallicity coordinate."
-          },
-          {
-            "url": "https://arxiv.org/html/2607.24141v2/figure_16.png",
-            "caption": "Elemental-abundance distributions from the final physically converged fit of T eff T_{\\rm eff} , log ⁡ g \\log g , ξ \\xi , and the abundances. The layout and scales match Figure 13 . Colored points and contours show the final values for the two APOGEE samples. Gray dashed contours show the corresponding 50 and 80 percent density levels from APOGEE DR14.",
-            "captionLatex": "Elemental-abundance distributions from the final physically converged fit of $T_{\\rm eff}$ , $\\log g$ , $\\xi$ , and the abundances. The layout and scales match Figure 13 . Colored points and contours show the final values for the two APOGEE samples. Gray dashed contours show the corresponding 50 and 80 percent density levels from APOGEE DR14."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2607.24141v2/figure_01.png",
@@ -1341,5 +1534,7 @@
         "catchupDate": "2026-09-21"
       }
     ]
-  }
+  },
+  "figuresGeneratedAt": "2026-12-22T23:52:23.859Z",
+  "figuresVersion": 2
 }

@@ -4,12 +4,13 @@
   "source": "arxiv-catchup",
   "category": "astro-ph.IM",
   "date": "2026-10-21",
-  "generatedAt": "2026-10-21T05:54:10.184Z",
+  "generatedAt": "2026-12-23T00:05:44.523Z",
   "figuresStatus": "complete",
+  "figuresVersion": 2,
   "figureCounts": {
     "processed": 24,
     "total": 24,
-    "found": 20
+    "found": 22
   },
   "counts": {
     "new": 12,
@@ -176,14 +177,32 @@
             "captionLatex": "Color–magnitude diagram, colored by point density, of the sample of $\\sim 2.7$ million stars used to develop the autoencoder model. The horizontal axis shows the Gaia color $G_{\\mathrm{BP}}-G_{\\mathrm{RP}}$ , and the vertical axis show the absolute G-band magnitude, $M_{\\mathrm{G}}$ , calculated from the apparent G magnitude and the photo-geometric distance provided by Bailer-Jones et al. [5] ."
           },
           {
+            "url": "https://arxiv.org/html/2610.27252v1/errors_kde_1s_3s.svg",
+            "caption": "Kernel Density Estimate (KDE) of the mean squared error (MSE) in log 10 \\log_{10} space. The 1 ​ σ 1\\sigma threshold (red dashed line) was adopted to define the anomalous sample, while the 3 ​ σ 3\\sigma threshold (black dashed line) is shown for reference.",
+            "captionLatex": "Kernel Density Estimate (KDE) of the mean squared error (MSE) in $\\log_{10}$ space. The $1\\sigma$ threshold (red dashed line) was adopted to define the anomalous sample, while the $3\\sigma$ threshold (black dashed line) is shown for reference."
+          },
+          {
             "url": "https://arxiv.org/html/2610.27252v1/tsne_map.png",
             "caption": "Two-dimensional t-SNE maps. In the left panel, anomalous sources are colored by the reconstruction error, with sources showing large reconstruction errors highlighted in red. Here, the reconstruction error was computed from Eq. 1 , but using the scaled values of m j m_{j} (Sect. III.3 ). Using SIMBAD information, we also highlight five major groups in the map. In the right panel, sources are colored by the probability of being a star as provided by LeMoNNADE model. In both panels, except for the perplexity and the number of iterations, which were set to 50 and 5000, respectively, all the other hyperparameters were kept at their default values in the scikit-learn implementation of t-SNE.",
             "captionLatex": "Two-dimensional t-SNE maps. In the left panel, anomalous sources are colored by the reconstruction error, with sources showing large reconstruction errors highlighted in red. Here, the reconstruction error was computed from Eq. 1 , but using the scaled values of $m_{j}$ (Sect. III.3 ). Using SIMBAD information, we also highlight five major groups in the map. In the right panel, sources are colored by the probability of being a star as provided by LeMoNNADE model. In both panels, except for the perplexity and the number of iterations, which were set to 50 and 5000, respectively, all the other hyperparameters were kept at their default values in the scikit-learn implementation of t-SNE."
           },
           {
+            "url": "https://arxiv.org/html/2610.27252v1/sed_plots.svg",
+            "caption": "Examples of the typical J-PLUS spectral energy distribution of the five populations described in this work. From top to bottom: carbon-rich star, low-mass star, cataclysmic variable, white-dwarf–main-sequence binary, and polluted white dwarf."
+          },
+          {
             "url": "https://arxiv.org/html/2610.27252v1/figures/recomputed_tsne_stars.png",
             "caption": "Recomputed two-dimensional t-SNE map for sources with 𝚙 ​ _ ​ 𝚜𝚝𝚊𝚛 > 0.75 \\mathtt{p\\_star}>0.75 , as provided by LeMoNNADE , displaying the populations described in this work. Carbon stars are shown in green, low-mass stars in pink, cataclysmic systems in yellow, white dwarf–main sequence (WD–MS) systems in orange, and polluted white dwarfs in purple in the zoomed-in region.",
             "captionLatex": "Recomputed two-dimensional t-SNE map for sources with $\\mathtt{p\\_star}>0.75$ , as provided by LeMoNNADE , displaying the populations described in this work. Carbon stars are shown in green, low-mass stars in pink, cataclysmic systems in yellow, white dwarf–main sequence (WD–MS) systems in orange, and polluted white dwarfs in purple in the zoomed-in region."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27252v1/carbon_carbon-cand_control.svg",
+            "caption": "Median normalized spectral energy distributions ( m − r SDSS m-r_{\\rm SDSS} versus wavelength) for the confirmed carbon stars (blue, N = 7 N=7 ), the unconfirmed carbon star candidates (red, N = 95 N=95 ), and a field sample of 1000 sources drawn from the rest of the anomalous population. Shaded regions mark the 16th–84th percentile range. The candidates closely track the red continuum of the confirmed carbon stars and are well separated from the field sample, consistent with their identification as carbon star candidates.",
+            "captionLatex": "Median normalized spectral energy distributions ( $m-r_{\\rm SDSS}$ versus wavelength) for the confirmed carbon stars (blue, $N=7$ ), the unconfirmed carbon star candidates (red, $N=95$ ), and a field sample of 1000 sources drawn from the rest of the anomalous population. Shaded regions mark the 16th–84th percentile range. The candidates closely track the red continuum of the confirmed carbon stars and are well separated from the field sample, consistent with their identification as carbon star candidates."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27252v1/errors_distributions.svg",
+            "caption": "Comparison of the observational error (blue) and the reconstruction error (green) distributions. The normalized histograms show the probability densities of each error, with the x-axis restricted to the 99th percentile of the combined error distribution to reduce the influence of extreme outliers."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.27252v1/cmd_training_sample.png",
@@ -213,6 +232,21 @@
             "url": "https://arxiv.org/html/2610.27621v1/plot_1_wider.png",
             "caption": "System architecture. (a) Two-pass projection healing on a row. The first DCT-II reconstruction forms the syndrome, the gate sets the blend weights, and a second projection of the surviving coordinates supplies the repaired entries. The weight-alignment term shown is E w ​ _ ​ red = max ⁡ ( 0 , r ¯ w − ρ ) E_{\\mathrm{w\\_red}}=\\max(0,\\bar{r}_{\\mathrm{w}}-\\rho) . (b) Training uses four forwards: a clean pass, a contiguous input-block mask, a contiguous weight-block mask, and a contiguous weight sign flip. The range penalty is analytic on the weight rows, and the loss keeps the projection-healing terms separate from the fault-aware terms. (c) A hidden layer heals its weight rows, heals the pre-activation, and then applies the nonlinearity. The drawing continues through the next weight matrix to the clean output.",
             "captionLatex": "System architecture. (a) Two-pass projection healing on a row. The first DCT-II reconstruction forms the syndrome, the gate sets the blend weights, and a second projection of the surviving coordinates supplies the repaired entries. The weight-alignment term shown is $E_{\\mathrm{w\\_red}}=\\max(0,\\bar{r}_{\\mathrm{w}}-\\rho)$ . (b) Training uses four forwards: a clean pass, a contiguous input-block mask, a contiguous weight-block mask, and a contiguous weight sign flip. The range penalty is analytic on the weight rows, and the loss keeps the projection-healing terms separate from the fault-aware terms. (c) A hidden layer heals its weight rows, heals the pre-activation, and then applies the nonlinearity. The drawing continues through the next weight matrix to the clean output."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27621v1/regression_sweep_spatial_mbu_core4_int8_2x3_sdss_color.svg",
+            "caption": "MBU sweeps on six datasets ((a)–(f)). Log x-axis: accumulated weight-bit fraction I I over [ 10 − 4 , 1 ] [10^{-4},1] . Linear y-axis: held-out test RMSE in native target units (mean across 8 8 seeds; shaded bands are across-seed std). Curves: unprotected, Clipped, Ranger [ 25 ] , SECDED+interleaving, RedNet, Diehard, and Our Model (RedNet/Diehard are proxy implementations; Appendix H ). The dashed line is the untrained-random floor and the gray band is the uninformative region above it. Ranger matches Clipped by construction under INT8 (Appendix H ). SECDED dominates at low I I then saturates; Our Model stays below the software defenses longest. The SDSS panel uses the color features of Section 4.4 .",
+            "captionLatex": "MBU sweeps on six datasets ((a)–(f)). Log x-axis: accumulated weight-bit fraction $I$ over $[10^{-4},1]$ . Linear y-axis: held-out test RMSE in native target units (mean across $8$ seeds; shaded bands are across-seed std). Curves: unprotected, Clipped, Ranger [ 25 ] , SECDED+interleaving, RedNet, Diehard, and Our Model (RedNet/Diehard are proxy implementations; Appendix H ). The dashed line is the untrained-random floor and the gray band is the uninformative region above it. Ranger matches Clipped by construction under INT8 (Appendix H ). SECDED dominates at low $I$ then saturates; Our Model stays below the software defenses longest. The SDSS panel uses the color features of Section 4.4 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27621v1/bit_position_curves.svg",
+            "caption": "Per-bit-position curves on the six published checkpoints. (a) SBU relative RMSE damage vs. bit index. (b) SBU row-level gate detection excess vs. bit index (dotted: raw fire rate). (c)–(d) Short bursts ( m = 3 m=3 ) with forced start bit: relative damage and baseline-corrected false-negative rate vs. start bit. Low-order bits are nearly silent; the sign bit dominates both damage and detection.",
+            "captionLatex": "Per-bit-position curves on the six published checkpoints. (a) SBU relative RMSE damage vs. bit index. (b) SBU row-level gate detection excess vs. bit index (dotted: raw fire rate). (c)–(d) Short bursts ( $m=3$ ) with forced start bit: relative damage and baseline-corrected false-negative rate vs. start bit. Low-order bits are nearly silent; the sign bit dominates both damage and detection."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27621v1/alpha_sensitivity.svg",
+            "caption": "Sensitivity to the assumed multiplicity spectrum. Both axes use P ⁡ ( m ≥ 2 ) P(m\\geq 2) . (a) Measured sensitivity of + 5 % +5\\% RMSE, derived from Table 2 . (b) Sensitivity of the six-dataset mean relative excess AUC over the wide window I ∈ [ 10 − 4 , 1 ] I\\in[10^{-4},1] .",
+            "captionLatex": "Sensitivity to the assumed multiplicity spectrum. Both axes use $P(m\\geq 2)$ . (a) Measured sensitivity of $+5\\%$ RMSE, derived from Table 2 . (b) Sensitivity of the six-dataset mean relative excess AUC over the wide window $I\\in[10^{-4},1]$ ."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.27621v1/plot_1_wider.png",
@@ -305,17 +339,47 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2610.27742v1/fig01.svg",
+            "caption": "Estimator regimes defined by the dimensionless criterion. The horizontal and vertical axes show read noise σ R \\sigma_{\\mathrm{R}} and total pixel count rate f f . The gray boundaries indicate f ​ T / σ R 2 = 10 fT/\\sigma_{\\mathrm{R}}^{2}=10 : OLS has the lower variance below each boundary, whereas CDS has the lower variance above it. Colored points mark representative background rates for the camera’s HG, MG, and LG modes.",
+            "captionLatex": "Estimator regimes defined by the dimensionless criterion. The horizontal and vertical axes show read noise $\\sigma_{\\mathrm{R}}$ and total pixel count rate $f$ . The gray boundaries indicate $fT/\\sigma_{\\mathrm{R}}^{2}=10$ : OLS has the lower variance below each boundary, whereas CDS has the lower variance above it. Colored points mark representative background rates for the camera’s HG, MG, and LG modes."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27742v1/fig02.svg",
+            "caption": "Monte Carlo results for HG. Top: single-pixel relative root mean square error (RMSE), RMSE / RMSE GLS \\mathrm{RMSE}/\\mathrm{RMSE}_{\\mathrm{GLS}} , versus total pixel count rate f f . Bottom: RMSE of the net aperture count rate for a Gaussian PSF versus total source count rate F s F_{\\mathrm{s}} , excluding sky and dark background. Continuous curves show analytical RMSE ratios in the top panels and formal aperture uncertainties in the bottom panels; open markers show Monte Carlo results. The secondary horizontal axes show f ​ T / σ R \\sqrt{fT}/\\sigma_{\\mathrm{R}} , and vertical lines mark f ​ T / σ R 2 = 10 fT/\\sigma_{\\mathrm{R}}^{2}=10 .",
+            "captionLatex": "Monte Carlo results for HG. Top: single-pixel relative root mean square error (RMSE), $\\mathrm{RMSE}/\\mathrm{RMSE}_{\\mathrm{GLS}}$ , versus total pixel count rate $f$ . Bottom: RMSE of the net aperture count rate for a Gaussian PSF versus total source count rate $F_{\\mathrm{s}}$ , excluding sky and dark background. Continuous curves show analytical RMSE ratios in the top panels and formal aperture uncertainties in the bottom panels; open markers show Monte Carlo results. The secondary horizontal axes show $\\sqrt{fT}/\\sigma_{\\mathrm{R}}$ , and vertical lines mark $fT/\\sigma_{\\mathrm{R}}^{2}=10$ ."
+          },
+          {
             "url": "https://arxiv.org/html/2610.27742v1/fig03.png",
             "caption": "Observed field, 21 common sources, and 12 fixed background ROIs. Yellow open circles mark all 21 common sources, magenta boxes mark the ROIs, and the cyan dashed outline bounds the valid region."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27742v1/fig04.svg",
+            "caption": "Temporal residual scatter and formal uncertainties under definitions common to all estimators. Rows show dark and standard on-sky products; columns show the 20 s and 90 s configurations. Open points represent all 12 ROIs, and filled points pool sums of squares and degrees of freedom. Error bars are 95% paired bootstrap intervals (Section IV.2 ); dashed lines indicate y = x y=x .",
+            "captionLatex": "Temporal residual scatter and formal uncertainties under definitions common to all estimators. Rows show dark and standard on-sky products; columns show the 20 s and 90 s configurations. Open points represent all 12 ROIs, and filled points pool sums of squares and degrees of freedom. Error bars are 95% paired bootstrap intervals (Section IV.2 ); dashed lines indicate $y=x$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27742v1/fig05.svg",
+            "caption": "Read-prefix scans on the nominal 0.750 s grid. Top: OLS/CDS variance ratios for raw on-sky and dark data, with gray 95% paired bootstrap bands. Secondary axes show ⟨ f ⟩ ​ T / ⟨ σ R 2 ⟩ \\langle f\\rangle T/\\langle\\sigma_{R}^{2}\\rangle , using total rates and read-noise variances weighted by test-exposure and ROI-pixel counts. Vertical dashed lines mark the ideal criterion ⟨ f ⟩ ​ T / ⟨ σ R 2 ⟩ = 10 \\langle f\\rangle T/\\langle\\sigma_{R}^{2}\\rangle=10 ; the dark boundary lies beyond the scan. Bottom: empirical/model variance ratios for OLS and CDS, with solid curves for M0 and dashed curves for M2 with matched degrees of freedom. Horizontal reference lines indicate unity. M2 is estimated from training folds of the same sequence.",
+            "captionLatex": "Read-prefix scans on the nominal 0.750 s grid. Top: OLS/CDS variance ratios for raw on-sky and dark data, with gray 95% paired bootstrap bands. Secondary axes show $\\langle f\\rangle T/\\langle\\sigma_{R}^{2}\\rangle$ , using total rates and read-noise variances weighted by test-exposure and ROI-pixel counts. Vertical dashed lines mark the ideal criterion $\\langle f\\rangle T/\\langle\\sigma_{R}^{2}\\rangle=10$ ; the dark boundary lies beyond the scan. Bottom: empirical/model variance ratios for OLS and CDS, with solid curves for M0 and dashed curves for M2 with matched degrees of freedom. Horizontal reference lines indicate unity. M2 is estimated from training folds of the same sequence."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27742v1/fig06.svg",
+            "caption": "OLS–CDS operating-point tests for seven integrating-sphere aperture settings. Each setting contains 10 ramps and uses the same 12 fixed ROIs as the on-sky analysis. Left: prefix scans from 4 to 298 reads, with solid empirical variance ratios and dashed M0 predictions at the corresponding finite sample sizes. Squares mark the full-span endpoints; the vertical dotted line marks η = 10 \\eta=10 . Prefixes share reads, and no confidence bands are shown. Right: empirical ratios at 148.5 s with 95% percentile intervals from 5000 paired bootstrap resamples; open circles show M0. The horizontal line Q = 1 Q=1 indicates equal variance, with lower OLS scatter at Q < 1 Q<1 . Setting numbers are identifiers only; the horizontal coordinate uses measured total rates and fixed calibrated read noise.",
+            "captionLatex": "OLS–CDS operating-point tests for seven integrating-sphere aperture settings. Each setting contains 10 ramps and uses the same 12 fixed ROIs as the on-sky analysis. Left: prefix scans from 4 to 298 reads, with solid empirical variance ratios and dashed M0 predictions at the corresponding finite sample sizes. Squares mark the full-span endpoints; the vertical dotted line marks $\\eta=10$ . Prefixes share reads, and no confidence bands are shown. Right: empirical ratios at 148.5 s with 95% percentile intervals from 5000 paired bootstrap resamples; open circles show M0. The horizontal line $Q=1$ indicates equal variance, with lower OLS scatter at $Q<1$ . Setting numbers are identifiers only; the horizontal coordinate uses measured total rates and fixed calibrated read noise."
           },
           {
             "url": "https://arxiv.org/html/2610.27742v1/fig07.png",
             "caption": "Contiguous-block cross-validation of the covariance models. Top: OLS test-residual RMS divided by predicted standard deviation. Squares show M0, open circles M2, and error bars 95% conditional bootstrap intervals. The gray band is the 0.909 0.909 – 1.111 1.111 scale reference. Bottom: normalized lag covariance of read differences, ρ d ​ ( ℓ ) \\rho_{d}(\\ell) , for lags 0–8; lag 0 equals unity by definition. Faint points show all 12 ROIs and five folds. Curves are arithmetic means over ROIs and folds for each of the 20 s and 90 s configurations; insets enlarge the mean values at lags 2–8. The dark data provide a control sequence, whereas the on-sky covariance includes the total raw variations.",
             "captionLatex": "Contiguous-block cross-validation of the covariance models. Top: OLS test-residual RMS divided by predicted standard deviation. Squares show M0, open circles M2, and error bars 95% conditional bootstrap intervals. The gray band is the $0.909$ – $1.111$ scale reference. Bottom: normalized lag covariance of read differences, $\\rho_{d}(\\ell)$ , for lags 0–8; lag 0 equals unity by definition. Faint points show all 12 ROIs and five folds. Curves are arithmetic means over ROIs and folds for each of the 20 s and 90 s configurations; insets enlarge the mean values at lags 2–8. The dark data provide a control sequence, whereas the on-sky covariance includes the total raw variations."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27742v1/fig08.svg",
+            "caption": "End-to-end temporal repeatability by source brightness. Rows show the 20 s and 90 s configurations; columns show absolute and fractional scatter versus 2MASS J J magnitude. Open symbols represent raw scatter, and filled symbols represent residual scatter after leave-one-source-out removal of the exposure common mode. Colors and symbols distinguish FGLS, OLS, and CDS. Gray boxes connect the three estimators for each source. Large points and error bars show medians and 95% paired bootstrap intervals for the fixed brightness groups.",
+            "captionLatex": "End-to-end temporal repeatability by source brightness. Rows show the 20 s and 90 s configurations; columns show absolute and fractional scatter versus 2MASS $J$ magnitude. Open symbols represent raw scatter, and filled symbols represent residual scatter after leave-one-source-out removal of the exposure common mode. Colors and symbols distinguish FGLS, OLS, and CDS. Gray boxes connect the three estimators for each source. Large points and error bars show medians and 95% paired bootstrap intervals for the fixed brightness groups."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.27742v1/fig03.png",
-        "thumbnailAlt": "Observed field, 21 common sources, and 12 fixed background ROIs. Yellow open circles mark all 21 common sources, magenta boxes mark the ROIs, and the cyan dashed outline bounds the valid region.",
+        "thumbnailUrl": "https://arxiv.org/html/2610.27742v1/fig01.svg",
+        "thumbnailAlt": "Estimator regimes defined by the dimensionless criterion. The horizontal and vertical axes show read noise σ R \\sigma_{\\mathrm{R}} and total pixel count rate f f . The gray boundaries indicate f ​ T / σ R 2 = 10 fT/\\sigma_{\\mathrm{R}}^{2}=10 : OLS has the lower variance below each boundary, whereas ",
         "catchupDate": "2026-10-21"
       },
       {
@@ -344,6 +408,36 @@
             "url": "https://arxiv.org/html/2610.28006v1/figure02.png",
             "caption": "Joint distributions of centroid approximations and exact values, both in units of node supports. Nodes are sampled from the uniform (top row), piecewise-uniform (middle row) and normal (bottom row) distributions. Columns correspond to different centroid approximations, as indicated at the top of the Figure. Contours enclose roughly 40, 70, 90, 95, 99 and 99.7% of the total number of points. Centroid components are lumped together in the uniform- and normal-distribution cases, while only the component across the discontinuity is included in the piecewise-uniform case. The dashed black line marks the locus of vanishing error, while the dashed red line is the median in horizontal-axis bins. These results correspond to the ϕ 1 , 0 \\phi_{1,0} kernel of Wu (1995) with N eff = 20 N_{\\mathrm{eff}}=20 .",
             "captionLatex": "Joint distributions of centroid approximations and exact values, both in units of node supports. Nodes are sampled from the uniform (top row), piecewise-uniform (middle row) and normal (bottom row) distributions. Columns correspond to different centroid approximations, as indicated at the top of the Figure. Contours enclose roughly 40, 70, 90, 95, 99 and 99.7% of the total number of points. Centroid components are lumped together in the uniform- and normal-distribution cases, while only the component across the discontinuity is included in the piecewise-uniform case. The dashed black line marks the locus of vanishing error, while the dashed red line is the median in horizontal-axis bins. These results correspond to the $\\phi_{1,0}$ kernel of Wu (1995) with $N_{\\mathrm{eff}}=20$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.28006v1/figure03.svg",
+            "caption": "Error dispersion and central tendency (bias), as indicated by the labels in the vertical axes, in the weight and centroid approximations as a function of N eff N_{\\mathrm{eff}} . Columns correspond to different node distributions as described in Section 5.2 , which are indicated at the top of the Figure. Note the different vertical-axis range in the bottom-right panel. These results correspond to the ϕ 1 , 0 \\phi_{1,0} kernel of Wu (1995) .",
+            "captionLatex": "Error dispersion and central tendency (bias), as indicated by the labels in the vertical axes, in the weight and centroid approximations as a function of $N_{\\mathrm{eff}}$ . Columns correspond to different node distributions as described in Section 5.2 , which are indicated at the top of the Figure. Note the different vertical-axis range in the bottom-right panel. These results correspond to the $\\phi_{1,0}$ kernel of Wu (1995) ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.28006v1/figure04.svg",
+            "caption": "Error dispersion and central tendency (bias), as indicated by the labels in the vertical axes, in the ∂ 2 ζ ​ ∂ 1 H \\partial^{2}\\zeta\\ \\partial^{1}H weight and centroid approximations, as a function of N eff N_{\\mathrm{eff}} . Results are shown for the kernels mentioned in Section 5.3 and the node distributions described in Section 5.2 , as indicated in the legends.",
+            "captionLatex": "Error dispersion and central tendency (bias), as indicated by the labels in the vertical axes, in the $\\partial^{2}\\zeta\\ \\partial^{1}H$ weight and centroid approximations, as a function of $N_{\\mathrm{eff}}$ . Results are shown for the kernels mentioned in Section 5.3 and the node distributions described in Section 5.2 , as indicated in the legends."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.28006v1/figure05.svg",
+            "caption": "Relative error as a function of N eff N_{\\mathrm{eff}} for the integration of a constant function when the nodes are distributed in a cubic lattice. A total of N = 10 3 N=10^{3} nodes are distributed in a unit cube. Results are shown for four kernel functions, as indicated.",
+            "captionLatex": "Relative error as a function of $N_{\\mathrm{eff}}$ for the integration of a constant function when the nodes are distributed in a cubic lattice. A total of $N=10^{3}$ nodes are distributed in a unit cube. Results are shown for four kernel functions, as indicated."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.28006v1/figure06.svg",
+            "caption": "Relative error as a function of N eff N_{\\mathrm{eff}} for the integration of the uniform distribution. Positions of 10 3 10^{3} nodes are drawn randomly from said distribution and their weights are computed using the kernels and approximations indicated in the legends. Dotted lines show a least-squares fit to Equation 12 , for each kernel.",
+            "captionLatex": "Relative error as a function of $N_{\\mathrm{eff}}$ for the integration of the uniform distribution. Positions of $10^{3}$ nodes are drawn randomly from said distribution and their weights are computed using the kernels and approximations indicated in the legends. Dotted lines show a least-squares fit to Equation 12 , for each kernel."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.28006v1/figure07.svg",
+            "caption": "Relative error as a function of N eff N_{\\mathrm{eff}} for the integration of the normal distribution with a standard deviation of 0.1. Node positions are drawn randomly from said distribution and their weights are computed using the kernels and approximations indicated in the legends. Dotted lines show a least-squares fit to Equation 12 , for each kernel. From top to bottom, the number of nodes are 10 3 10^{3} , 40 3 40^{3} and 160 3 160^{3} .",
+            "captionLatex": "Relative error as a function of $N_{\\mathrm{eff}}$ for the integration of the normal distribution with a standard deviation of 0.1. Node positions are drawn randomly from said distribution and their weights are computed using the kernels and approximations indicated in the legends. Dotted lines show a least-squares fit to Equation 12 , for each kernel. From top to bottom, the number of nodes are $10^{3}$ , $40^{3}$ and $160^{3}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.28006v1/figure08.svg",
+            "caption": "Properties of the Sedov-blast-wave solution at t = 0.1 t=0.1 for the three weight approximations indicated in the legend. The top row shows the radial profiles of density, pressure and radial velocity, in which the red line corresponds to the self-similar solution. The middle row shows the respective errors, and the bottom row the differences between the ∂ 2 ζ ​ ∂ 1 H \\partial^{2}\\zeta\\ \\partial^{1}H and the ∂ 3 ζ ​ ∂ 2 H \\partial^{3}\\zeta\\ \\partial^{2}H approximations with respect to the ∂ 1 ζ ​ ∂ 1 H \\partial^{1}\\zeta\\ \\partial^{1}H approximation. The ϕ 1 , 0 \\phi_{1,0} kernel of Wu (1995) was used with N eff = 60 N_{\\mathrm{eff}}=60 . All the curves were obtained by smoothing per-node values with a Gaussian filter.",
+            "captionLatex": "Properties of the Sedov-blast-wave solution at $t=0.1$ for the three weight approximations indicated in the legend. The top row shows the radial profiles of density, pressure and radial velocity, in which the red line corresponds to the self-similar solution. The middle row shows the respective errors, and the bottom row the differences between the $\\partial^{2}\\zeta\\ \\partial^{1}H$ and the $\\partial^{3}\\zeta\\ \\partial^{2}H$ approximations with respect to the $\\partial^{1}\\zeta\\ \\partial^{1}H$ approximation. The $\\phi_{1,0}$ kernel of Wu (1995) was used with $N_{\\mathrm{eff}}=60$ . All the curves were obtained by smoothing per-node values with a Gaussian filter."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.28006v1/figure01.png",
@@ -393,12 +487,14 @@
         "published": "2026-10-21T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.28482",
-        "htmlUrl": "https://arxiv.org/html/2610.28482v1",
+        "htmlUrl": "https://arxiv.org/html/2610.28482v2",
         "authors": [
           "Andrés Alejandro Plazas Malagón",
           "Steve Allen",
           "Shreya Anand",
+          "Timo Anguita",
           "Muhammad Awais",
+          "Henry Best",
           "Simon Birrer",
           "Lindsey Bleem",
           "Robert Blum",
@@ -407,6 +503,7 @@
           "Alex Broughton",
           "Jeffrey L. Carlin",
           "Francisco Castander",
+          "Eric Charles",
           "Rebecca C. Chen",
           "Anirudh Chiti",
           "Lyla Choi",
@@ -420,6 +517,7 @@
           "Haruki Ebina",
           "Lukas Eisert",
           "Anthony Englert",
+          "Sydney Erickson",
           "Kevin Fanning",
           "Josh Frieman",
           "Shenming Fu",
@@ -439,11 +537,13 @@
           "Sean MacBride",
           "Alex I. Malz",
           "Steve Margheim",
+          "Philip J. Marshall",
           "Nigel J. Mason",
           "Guillem Megias Homar",
           "Simona Mei",
           "Hironao Miyatake",
           "Maia Moore",
+          "Ver'onica Motta",
           "Justin Myles",
           "Jeffrey A. Newman",
           "Anh Nguyen",
@@ -455,9 +555,12 @@
           "Anand Raichoor",
           "Andrew Rasmussen",
           "Maya Redden",
+          "Bernardita Ried Guachalla",
           "Steve Ritz",
           "Aaron Roodman",
+          "M'onica Rubio",
           "Leonid Sajkov",
+          "Paras Sharma",
           "Ben Sherwin",
           "Brian Stalder",
           "Chris Stubbs",
@@ -487,7 +590,7 @@
         "published": "2026-10-21T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.28485",
-        "htmlUrl": "https://arxiv.org/html/2610.28485v1",
+        "htmlUrl": "https://arxiv.org/html/2610.28485v2",
         "authors": [
           "Connor Fredrick",
           "Ryan K. Cole",
@@ -502,30 +605,39 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.28485v1/fig-1-opt2-b.png",
+            "url": "https://arxiv.org/html/2610.28485v2/fig-1-opt2-b.png",
             "caption": "Comparison of a grating-based astrophysical spectrometer to a laser heterodyne spectrometer designed in analogy to a modern optical clock. (a) Conceptual layout of a direct-detection grating spectrograph. The dispersed stellar spectrum is measured on a detector array, and Doppler shifts are determined by averaging the wavelength shifts of many lines across the stellar spectrum. (b) Schematic of a solar optical clock. A probe laser is locked to the center of a transition in the solar spectrum using heterodyne spectroscopy and modulation techniques. The frequency of the probe laser is simultaneously measured relative to an optical frequency comb. The resulting frequency measurements encode Doppler velocity information that can be used to probe phenomena related to exoplanets, solar physics, and atmospheric science."
           },
           {
-            "url": "https://arxiv.org/html/2610.28485v1/fig-2-d.png",
+            "url": "https://arxiv.org/html/2610.28485v2/fig-2-d.png",
             "caption": "Overview of our experimental approach. Sunlight is coupled into single-mode optical fiber and mixed with a local oscillator (LO) laser on a photodetector. The resulting heterodyne signal is measured within a defined radio-frequency bandwidth ( b b ) and passed to a power detection and rectification circuit. Frequency modulation of the LO laser and lock-in detection of the heterodyne signal power generate an error signal with a zero crossing at the center of the solar line. A loop filter locks the LO to the zero crossing, and the frequency of the stabilized LO laser is simultaneously measured against an optical frequency comb.",
             "captionLatex": "Overview of our experimental approach. Sunlight is coupled into single-mode optical fiber and mixed with a local oscillator (LO) laser on a photodetector. The resulting heterodyne signal is measured within a defined radio-frequency bandwidth ( $b$ ) and passed to a power detection and rectification circuit. Frequency modulation of the LO laser and lock-in detection of the heterodyne signal power generate an error signal with a zero crossing at the center of the solar line. A loop filter locks the LO to the zero crossing, and the frequency of the stabilized LO laser is simultaneously measured against an optical frequency comb."
           },
           {
-            "url": "https://arxiv.org/html/2610.28485v1/fig-4.png",
+            "url": "https://arxiv.org/html/2610.28485v2/fig-3.svg",
+            "caption": "(a) Sweeping the LO frequency reveals the solar iron line at 1565.28 nm. (b) The 1st-order error signal with a zero crossing at the center of the line. (c) Theoretical sensitivity vs. FM dither amplitude, assuming a total quantum efficiency of η t ​ o ​ t ≈ 0.7 \\eta_{tot}\\approx 0.7 and a mean photon occupancy of ⟨ n ⟩ ≈ 0.25 \\langle n\\rangle\\approx 0.25 photons/s-Hz. The solid lines show the change in sensitivity for 1st-order lock-in detection with different integrated optical bandwidths Δ ​ ν \\Delta\\nu , and the dashed and dotted lines show the change in sensitivity with 3rd-order lock-in detection and square-wave lock-in detection respectively.",
+            "captionLatex": "(a) Sweeping the LO frequency reveals the solar iron line at 1565.28 nm. (b) The 1st-order error signal with a zero crossing at the center of the line. (c) Theoretical sensitivity vs. FM dither amplitude, assuming a total quantum efficiency of $\\eta_{tot}\\approx 0.7$ and a mean photon occupancy of $\\langle n\\rangle\\approx 0.25$ photons/s-Hz. The solid lines show the change in sensitivity for 1st-order lock-in detection with different integrated optical bandwidths $\\Delta\\nu$ , and the dashed and dotted lines show the change in sensitivity with 3rd-order lock-in detection and square-wave lock-in detection respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.28485v2/fig-4.png",
             "caption": "Comparison of FM-locked and swept LHR. (a) Frequency shifts observed over 5000 seconds of continuous measurements. The SNR-efficient FM LHR (dark blue) reaches a higher precision in a shorter amount of time than swept LHR (light blue). A small drift is present due to coupling between the apparent orientation of the Sun’s rotational axis and a slight asymmetry in the antenna pattern of the light collection optics. Binning of the FM data to 100 s intervals yields the smoothed grey line. (b) The power spectral density (PSD) of these binned data clearly reveals the 5.5 min oscillation period characteristic of solar p-modes. (c) The Allan deviations of the FM and swept LHR data. Again, evidence of solar p-modes is present for the FM data, which shows a peak in the averaging time at half the p-mode period ( ∼ \\sim 150 s). The dotted lines represent the Allan deviation after linearly detrending the frequency shifts, and the dashed line indicates the theoretical quantum-limit for FM-locked LHR sensitivity discussed in Section 3 and derived analytically in the Appendix.",
             "captionLatex": "Comparison of FM-locked and swept LHR. (a) Frequency shifts observed over 5000 seconds of continuous measurements. The SNR-efficient FM LHR (dark blue) reaches a higher precision in a shorter amount of time than swept LHR (light blue). A small drift is present due to coupling between the apparent orientation of the Sun’s rotational axis and a slight asymmetry in the antenna pattern of the light collection optics. Binning of the FM data to 100 s intervals yields the smoothed grey line. (b) The power spectral density (PSD) of these binned data clearly reveals the 5.5 min oscillation period characteristic of solar p-modes. (c) The Allan deviations of the FM and swept LHR data. Again, evidence of solar p-modes is present for the FM data, which shows a peak in the averaging time at half the p-mode period ( $\\sim$ 150 s). The dotted lines represent the Allan deviation after linearly detrending the frequency shifts, and the dashed line indicates the theoretical quantum-limit for FM-locked LHR sensitivity discussed in Section 3 and derived analytically in the Appendix."
           },
           {
-            "url": "https://arxiv.org/html/2610.28485v1/fig-5.png",
+            "url": "https://arxiv.org/html/2610.28485v2/fig-5.png",
             "caption": "Simultaneous FM-locked and swept LHR data taken during the 2024 solar eclipse in Boulder CO, USA. (a) Optical frequency shifts measured during the eclipse, which clearly show the expected Rossiter-McLaughlin signature produced by the partial occultation of the solar disk. (b) Detrended frequency shifts between the swept and FM-locked measurements, illustrating the relative scatter between the two approaches. (c) Five-second Allan deviation for the FM-locked and swept measurements plotted as a function of time during the eclipse. Also shown is the independently measured solar irradiance which decreases during the eclipse, thereby increasing the frequency scatter and Allan deviation."
           },
           {
-            "url": "https://arxiv.org/html/2610.28485v1/expt_fig.png",
+            "url": "https://arxiv.org/html/2610.28485v2/scaling.svg",
+            "caption": "Estimated 1 s radial-velocity precision for frequency-locked LHR measurements of selected large angular diameter stars as a function of telescope diameter. For ease of comparison, we assume the same linewidth and absorption depth as the 1565 nm solar Fe I line studied in this work. Diffraction-limited 25-40 m class telescopes could enable radial-velocity precision on a single line at the level of tens m/s or better for a number of stellar targets."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.28485v2/expt_fig.png",
             "caption": "Detailed experimental schematic of the frequency modulated LHR system. With the exception of the solar tracking and fiber coupling optics, all components are located in a rooftop laboratory ∼ \\sim 20 m from the solar tracker. SMF: single-mode optical fiber, PMF: polarization-maintaining optical fiber, BPD: balanced photodetector, IM: electro-optic intensity modulator, LPF: low-pass filter, Amp: RF amplifier, Split: RF power splitter, Mix: RF mixer, Int: integrator, PLL: phase-lock loop.",
             "captionLatex": "Detailed experimental schematic of the frequency modulated LHR system. With the exception of the solar tracking and fiber coupling optics, all components are located in a rooftop laboratory $\\sim$ 20 m from the solar tracker. SMF: single-mode optical fiber, PMF: polarization-maintaining optical fiber, BPD: balanced photodetector, IM: electro-optic intensity modulator, LPF: low-pass filter, Amp: RF amplifier, Split: RF power splitter, Mix: RF mixer, Int: integrator, PLL: phase-lock loop."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.28485v1/fig-1-opt2-b.png",
+        "thumbnailUrl": "https://arxiv.org/html/2610.28485v2/fig-1-opt2-b.png",
         "thumbnailAlt": "Comparison of a grating-based astrophysical spectrometer to a laser heterodyne spectrometer designed in analogy to a modern optical clock. (a) Conceptual layout of a direct-detection grating spectrograph. The dispersed stellar spectrum is measured on a detector array, and Doppler shifts are determin",
         "catchupDate": "2026-10-21"
       },
@@ -573,11 +685,11 @@
       {
         "absId": "2610.27069",
         "title": "Deglobalising the fit: how to search for physics beyond vacuum General Relativity in LISA catalogues",
-        "summary": "The Laser Interferometer Space Antenna will observe up to $\\sim 10^{7}$ overlapping signals, which have to be characterised simultaneously with a global fit. This is a challenge for model comparison since rerunning the global fit for every physical model of interest, including deviations from vacuum General Relativity, is computationally demanding. An alternative is a two-step post-processing strategy: a first global fit with vacuum models only, after which a selected group of target sources is reanalysed under a different model with all other sources subtracted. We show that in this strategy a beyond-vacuum effect in a target source can be partly absorbed by the overlapping nuisance sources in the first fit, subtracted with them, and never reach the reanalysis. In the linear-signal approximation, the loss is captured by a single number, the masking ratio $\\mathcal{R}\\in[0,1]$. A deviation the global fit would detect at $n_\\sigma$ is reported by post-processing at $\\mathcal{R}\\,n_\\sigma$, and bounds in null tests are also reported too tight by the same factor. We show how to compute $\\mathcal{R}$ from the posterior samples of the vacuum global fit, and give an algorithm that ranks the nuisance sources by how much of the effect each can absorb, so that only those most correlated with it need to be refitted with the target in a down-scaled reanalysis with a few sources. We validate our method with full Markov-chain Monte Carlo inference on a toy model of 21 overlapping chirping sinusoids, where one carries a small non-linear chirp that represents the missed physics, while the other 20 act as nuisance sources. This method can serve as a basis for tests of General Relativity in realistic LISA mock datasets and can be adapted to study the impact of systematics between different gravitational-wave sources.",
+        "summary": "The Laser Interferometer Space Antenna will observe up to $\\sim 10^{7}$ overlapping signals, which have to be characterised simultaneously with a \\emph{global} fit. This is a challenge for model comparison since rerunning the global fit for every model of interest, including deviations from vacuum General Relativity, is computationally demanding. An alternative is a two-step post-processing strategy: a first global fit with vacuum models only, after which selected target sources are reanalysed under a different model with all other sources subtracted. We show that in this strategy a beyond-vacuum effect in a target source can be partly absorbed by the overlapping \\textit{nuisance} sources in the first fit, subtracted with them, and never reach the reanalysis. In the linear-signal approximation, the loss in reported detection significance is captured by a single number, the \\emph{masking ratio} $\\mathcal{R}\\in[0,1]$: a deviation the global fit would detect at $n_\\sigma$ is reported by post-processing at $\\mathcal{R}\\,n_\\sigma$, and, for a single beyond-vacuum parameter, bounds in null tests are reported too tight by the same factor. We show how to compute $\\mathcal{R}$ from the posterior samples of the vacuum global fit, and give an algorithm that ranks the nuisance sources by how much of the effect each can absorb, so that only the most correlated ones need to be refitted with the target. We validate our method with full Markov-chain Monte Carlo inference on a toy model of 21 overlapping chirping sinusoids, one of which carries a small non-linear chirp that represents the missed physics. Using our post-processing recipe, we are able to recover the global-fit result on the beyond-vacuum parameter to within $0.15\\sigma$ by refitting only 4 of the 20 nuisance sources. This method can serve as a basis for tests of General Relativity in realistic LISA mock datasets.",
         "published": "2026-10-21T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.27069",
-        "htmlUrl": "https://arxiv.org/html/2610.27069v1",
+        "htmlUrl": "https://arxiv.org/html/2610.27069v2",
         "authors": [
           "Francisco Duque",
           "Jonathan Gair"
@@ -588,13 +700,48 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.27069v1/toy_data_and_tracks.png",
-            "caption": "The toy model dataset. Left: the (noiseless) time-domain data stream, with the target source, with SNR = 50 \\rm SNR=50 , highlighted. Right: frequency tracks of the 21 21 chirping signals, coloured by SNR. The target is flanked by two pairs of nearly parallel tracks, group A below and group B above, while the remaining 16 16 sources cross its track during the observation. The dashed line is the target’s track when the beyond-vacuum effect of Eq. ( 87 ) is present with ε = 0.1 \\varepsilon=0.1 .",
-            "captionLatex": "The toy model dataset. Left: the (noiseless) time-domain data stream, with the target source, with $\\rm SNR=50$ , highlighted. Right: frequency tracks of the $21$ chirping signals, coloured by SNR. The target is flanked by two pairs of nearly parallel tracks, group A below and group B above, while the remaining $16$ sources cross its track during the observation. The dashed line is the target’s track when the beyond-vacuum effect of Eq. ( 87 ) is present with $\\varepsilon=0.1$ ."
+            "url": "https://arxiv.org/html/2610.27069v2/fig_masking_geometry.svg",
+            "caption": "Geometric picture of the masking effect in post-processing for a single beyond-vacuum parameter (without noise). Lengths correspond to signal-to-noise ratios measured with the noise-weighted inner product ( 3 ). The dashed line contains the vacuum templates ( 𝜽 b = 𝟎 \\bm{\\theta}^{\\mathrm{b}}=\\bm{0} ), along which the nuisance-source parameters 𝜽 c \\bm{\\theta}^{\\mathrm{c}} move the signal. The vacuum parameters of the target, which both strategies refit, are projected out. The data point T T differ from the vacuum point O O by the beyond-vacuum effect ( ∂ 𝜽 b m ) ​ 𝜽 0 b (\\partial_{\\bm{\\theta}^{\\mathrm{b}}}m)\\,\\bm{\\theta}^{\\mathrm{b}}_{0} , and F F is the vacuum template closest to T T . Left: ‖ F ​ T → ‖ 2 \\|\\overrightarrow{FT}\\|^{2} is twice the log-likelihood ratio between the best beyond-vacuum and vacuum fits, so the global fit detects the deviation at n σ = ‖ F ​ T → ‖ n_{\\sigma}=\\|\\overrightarrow{FT}\\| . Right: post-processing subtracts the nuisance sources together with the O ​ F → \\overrightarrow{OF} signal portion they absorbed in the vacuum fit, and refits the target source on the residual T ′ T^{\\prime} along the beyond-vacuum direction, recovering Q Q . The deviation from vacuum is then quoted at ‖ O ​ Q → ‖ = ℛ ​ n σ \\|\\overrightarrow{OQ}\\|=\\mathcal{R}\\,n_{\\sigma} , with ℛ = sin ⁡ α \\mathcal{R}=\\sin\\alpha ( 11 ).",
+            "captionLatex": "Geometric picture of the masking effect in post-processing for a single beyond-vacuum parameter (without noise). Lengths correspond to signal-to-noise ratios measured with the noise-weighted inner product ( 3 ). The dashed line contains the vacuum templates ( $\\bm{\\theta}^{\\mathrm{b}}=\\bm{0}$ ), along which the nuisance-source parameters $\\bm{\\theta}^{\\mathrm{c}}$ move the signal. The vacuum parameters of the target, which both strategies refit, are projected out. The data point $T$ differ from the vacuum point $O$ by the beyond-vacuum effect $(\\partial_{\\bm{\\theta}^{\\mathrm{b}}}m)\\,\\bm{\\theta}^{\\mathrm{b}}_{0}$ , and $F$ is the vacuum template closest to $T$ . Left: $\\|\\overrightarrow{FT}\\|^{2}$ is twice the log-likelihood ratio between the best beyond-vacuum and vacuum fits, so the global fit detects the deviation at $n_{\\sigma}=\\|\\overrightarrow{FT}\\|$ . Right: post-processing subtracts the nuisance sources together with the $\\overrightarrow{OF}$ signal portion they absorbed in the vacuum fit, and refits the target source on the residual $T^{\\prime}$ along the beyond-vacuum direction, recovering $Q$ . The deviation from vacuum is then quoted at $\\|\\overrightarrow{OQ}\\|=\\mathcal{R}\\,n_{\\sigma}$ , with $\\mathcal{R}=\\sin\\alpha$ ( 11 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27069v2/toy_data_and_tracks.png",
+            "caption": "The toy model dataset. Left: the (noiseless) time-domain data stream, with the target source, with SNR = 50 \\rm SNR=50 , highlighted. Right: frequency tracks of the 21 21 chirping signals, coloured by SNR. The target is flanked by two pairs of nearly parallel tracks, group A below and group B above, while the remaining 16 16 sources cross its track during the observation. The dashed line is the target’s track when the beyond-vacuum effect of Eq. ( 88 ) is present with ε = 0.1 \\varepsilon=0.1 .",
+            "captionLatex": "The toy model dataset. Left: the (noiseless) time-domain data stream, with the target source, with $\\rm SNR=50$ , highlighted. Right: frequency tracks of the $21$ chirping signals, coloured by SNR. The target is flanked by two pairs of nearly parallel tracks, group A below and group B above, while the remaining $16$ sources cross its track during the observation. The dashed line is the target’s track when the beyond-vacuum effect of Eq. ( 88 ) is present with $\\varepsilon=0.1$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27069v2/toy_posteriors_both_cases.svg",
+            "caption": "Marginal MCMC posteriors of the beyond-vacuum parameter ε \\varepsilon under the different strategies: simple post-processing, in which all nuisance sources are subtracted and only the target is refitted; the down-scaled fits in which group A, group B, or both are refitted jointly with the target source; and the full global fit. Left: vacuum dataset, ε 0 = 0 \\varepsilon_{0}=0 . All posteriors are centred on the truth (vertical dashed line), and only their widths differ. Post-processing is the narrowest, so the upper bound it implies is tighter than the data support, and freeing each group widens the posterior by the 1 / ℛ S 1/\\mathcal{R}_{S} of Table 1 , until with both groups freed it is almost indistinguishable from the global fit. Right: with a beyond-vacuum effect present, ε 0 = 0.1 \\varepsilon_{0}=0.1 . Post-processing is now shifted towards vacuum as well, by the factor ℛ 2 \\mathcal{R}^{2} of Eq. ( 48 ), so that it recovers a weaker effect at lower significance, in this case compatible with the null hypothesis. Freeing the groups moves the posterior back towards the truth, but note that here it is group B that recovers most of the effect, whereas in the vacuum case it was group A that carried most of the masking.",
+            "captionLatex": "Marginal MCMC posteriors of the beyond-vacuum parameter $\\varepsilon$ under the different strategies: simple post-processing, in which all nuisance sources are subtracted and only the target is refitted; the down-scaled fits in which group A, group B, or both are refitted jointly with the target source; and the full global fit. Left: vacuum dataset, $\\varepsilon_{0}=0$ . All posteriors are centred on the truth (vertical dashed line), and only their widths differ. Post-processing is the narrowest, so the upper bound it implies is tighter than the data support, and freeing each group widens the posterior by the $1/\\mathcal{R}_{S}$ of Table 1 , until with both groups freed it is almost indistinguishable from the global fit. Right: with a beyond-vacuum effect present, $\\varepsilon_{0}=0.1$ . Post-processing is now shifted towards vacuum as well, by the factor $\\mathcal{R}^{2}$ of Eq. ( 48 ), so that it recovers a weaker effect at lower significance, in this case compatible with the null hypothesis. Freeing the groups moves the posterior back towards the truth, but note that here it is group B that recovers most of the effect, whereas in the vacuum case it was group A that carried most of the masking."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27069v2/pooled_ladder_comparison_mcmc.svg",
+            "caption": "The averaged post-processing strategy of Sec. 5.4 in the toy model, for the target-only refit ( S = ∅ S=\\varnothing ) and the down-scaled fit with groups A and B freed, against the global fit, with the same colour scheme as in Fig. 3 . Solid curves are the averaged posteriors, obtained by drawing 128 128 nuisance configurations per analysis from the first-step vacuum posterior, rerunning the second step for each draw, and concatenating the chains. Dashed curves are the corresponding simple (best-fit-subtraction) posteriors of Fig. 3 . Left: vacuum injection. Averaging widens each posterior towards the global-fit width by 2 − ℛ res 2 \\sqrt{2-\\mathcal{R}_{\\rm res}^{2}} , Eq. ( 73 ) with ℛ → ℛ res \\mathcal{R}\\to\\mathcal{R}_{\\rm res} , so the reported bound becomes better calibrated, and the more sources are freed the smaller the correction. Right: beyond-vacuum injection. The means are essentially unchanged (Sec. 5.4 ), so averaging does not undo the masking of Eq. ( 48 ). The recovered value stays at ℛ res 2 ​ ε 0 \\mathcal{R}_{\\rm res}^{2}\\,\\varepsilon_{0} while the detection significance drops by 2 − ℛ res 2 \\sqrt{2-\\mathcal{R}_{\\rm res}^{2}} , Eq. ( 73 ).",
+            "captionLatex": "The averaged post-processing strategy of Sec. 5.4 in the toy model, for the target-only refit ( $S=\\varnothing$ ) and the down-scaled fit with groups A and B freed, against the global fit, with the same colour scheme as in Fig. 3 . Solid curves are the averaged posteriors, obtained by drawing $128$ nuisance configurations per analysis from the first-step vacuum posterior, rerunning the second step for each draw, and concatenating the chains. Dashed curves are the corresponding simple (best-fit-subtraction) posteriors of Fig. 3 . Left: vacuum injection. Averaging widens each posterior towards the global-fit width by $\\sqrt{2-\\mathcal{R}_{\\rm res}^{2}}$ , Eq. ( 73 ) with $\\mathcal{R}\\to\\mathcal{R}_{\\rm res}$ , so the reported bound becomes better calibrated, and the more sources are freed the smaller the correction. Right: beyond-vacuum injection. The means are essentially unchanged (Sec. 5.4 ), so averaging does not undo the masking of Eq. ( 48 ). The recovered value stays at $\\mathcal{R}_{\\rm res}^{2}\\,\\varepsilon_{0}$ while the detection significance drops by $\\sqrt{2-\\mathcal{R}_{\\rm res}^{2}}$ , Eq. ( 73 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27069v2/appendix_corner_null.svg",
+            "caption": "Vacuum injection: marginalised posterior of the target source’s parameters for the five analyses of Sec. 8.1 . Contours enclose 68 % 68\\% and 95 % 95\\% of the posterior probability, and the injected values are marked by the dashed lines.",
+            "captionLatex": "Vacuum injection: marginalised posterior of the target source’s parameters for the five analyses of Sec. 8.1 . Contours enclose $68\\%$ and $95\\%$ of the posterior probability, and the injected values are marked by the dashed lines."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27069v2/appendix_corner_bv.svg",
+            "caption": "Same as Fig. 5 , for the beyond-vacuum GR injection ε 0 = 0.1 \\varepsilon_{0}=0.1 . The post-processing recovery is biased from the truth along the ε \\varepsilon – f ˙ 0 \\dot{f}_{0} – f 0 f_{0} degeneracy, so the target’s vacuum parameters are biased together with ε \\varepsilon . Freeing group B in the second step of post-processing (or both groups) recovers almost the global-fit posterior, while freeing group A alone leaves it essentially unchanged.",
+            "captionLatex": "Same as Fig. 5 , for the beyond-vacuum GR injection $\\varepsilon_{0}=0.1$ . The post-processing recovery is biased from the truth along the $\\varepsilon$ – $\\dot{f}_{0}$ – $f_{0}$ degeneracy, so the target’s vacuum parameters are biased together with $\\varepsilon$ . Freeing group B in the second step of post-processing (or both groups) recovers almost the global-fit posterior, while freeing group A alone leaves it essentially unchanged."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27069v2/appendix_corner_groupA_bv.svg",
+            "caption": "Same as Fig. 6 for the nuisance sources in group A, plotted as displacements from the injected values. Blue is the first step of post-processing, the vacuum global fit, at whose best fit these sources are frozen and subtracted in target-only post-processing. Group A absorbs little of the effect at ε 0 = 0.1 \\varepsilon_{0}=0.1 , so this posterior is displaced from the injection by at most 0.5 ​ σ 0.5\\sigma . Once these sources are refitted alongside the target they are recovered on their injected values, to within 0.5 ​ σ 0.5\\sigma , with uncertainties around 10 10 – 15 % 15\\% tighter than the global-fit ones because the remaining nuisance sources stay fixed in the refit.",
+            "captionLatex": "Same as Fig. 6 for the nuisance sources in group A, plotted as displacements from the injected values. Blue is the first step of post-processing, the vacuum global fit, at whose best fit these sources are frozen and subtracted in target-only post-processing. Group A absorbs little of the effect at $\\varepsilon_{0}=0.1$ , so this posterior is displaced from the injection by at most $0.5\\sigma$ . Once these sources are refitted alongside the target they are recovered on their injected values, to within $0.5\\sigma$ , with uncertainties around $10$ – $15\\%$ tighter than the global-fit ones because the remaining nuisance sources stay fixed in the refit."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27069v2/appendix_corner_groupB_bv.svg",
+            "caption": "Same as Fig. 7 for the nuisance sources in group B. Here the first step (blue) is visibly biased: the best-fit chirp rates of sources 3 3 and 4 4 lie 2.4 ​ σ 2.4\\sigma and 1.1 ​ σ 1.1\\sigma from the injection, in units of the first-step posterior width σ \\sigma , and their other parameters by up to 0.7 ​ σ 0.7\\sigma . These are the values subtracted in target-only post-processing, while refitting group B with the target returns them to within 0.3 ​ σ 0.3\\sigma of the injection. The + + group B and + + groups A ∪ \\cup B posteriors coincide, so the former is hidden.",
+            "captionLatex": "Same as Fig. 7 for the nuisance sources in group B. Here the first step (blue) is visibly biased: the best-fit chirp rates of sources $3$ and $4$ lie $2.4\\sigma$ and $1.1\\sigma$ from the injection, in units of the first-step posterior width $\\sigma$ , and their other parameters by up to $0.7\\sigma$ . These are the values subtracted in target-only post-processing, while refitting group B with the target returns them to within $0.3\\sigma$ of the injection. The $+$ group B and $+$ groups A $\\cup$ B posteriors coincide, so the former is hidden."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.27069v1/toy_data_and_tracks.png",
-        "thumbnailAlt": "The toy model dataset. Left: the (noiseless) time-domain data stream, with the target source, with SNR = 50 \\rm SNR=50 , highlighted. Right: frequency tracks of the 21 21 chirping signals, coloured by SNR. The target is flanked by two pairs of nearly parallel tracks, group A below and group B above,",
+        "thumbnailUrl": "https://arxiv.org/html/2610.27069v2/fig_masking_geometry.svg",
+        "thumbnailAlt": "Geometric picture of the masking effect in post-processing for a single beyond-vacuum parameter (without noise). Lengths correspond to signal-to-noise ratios measured with the noise-weighted inner product ( 3 ). The dashed line contains the vacuum templates ( 𝜽 b = 𝟎 \\bm{\\theta}^{\\mathrm{b}}=\\bm{0",
         "catchupDate": "2026-10-21"
       },
       {
@@ -625,9 +772,24 @@
             "captionLatex": "Sky and volume localization of BNS signals, comparing the 2L (blue) and $\\Delta$ (orange) configurations of ET. Top row: moderate-SNR signal, HF sensitivity, i.e. with $f_{\\mathrm{min}}=6$ Hz and the HF instruments alone. Middle row: low-SNR signal, HF sensitivity. Bottom row: the same low-SNR signal as the middle row, but analyzed from $f_{\\mathrm{min}}=3$ Hz at the full design sensitivity (Appendix A ). Left column: $50\\%$ and $90\\%$ credible sky-localization contours, with the legend reporting the $90\\%$ credible sky area $(\\Delta\\Omega_{90\\%})$ and the optimal network SNR $(\\rho$ , see Appendix C ) for each configuration. The shaded band marks the night side of the Earth at the time of merger (for GW170817, this was 2017 Aug 17, 12:41:04 UTC). The inset zooms onto the localization mode around the true position, marked by the red cross. The thin red circle marks the $300~\\mathrm{deg}^{2}$ region around the true position used to define $P_{\\mathrm{main}}$ (see Section 2.2 ). Right column: the 50% and 90% credible localization volumes, projected onto the equatorial plane as seen looking down the north pole, with the Earth at the center ( $\\oplus$ ). The corresponding 90% credible comoving volume $(\\Delta V^{c}_{90\\%})$ is given in the legend. The inset shows the marginal luminosity distance posterior, with the injected value marked by the red dashed line. The top two rows are discussed in Section 3.1 , the bottom row in Section 3.2 ."
           },
           {
+            "url": "https://arxiv.org/html/2610.27081v1/injections_right.svg",
+            "caption": "Localization performance of BNS signals as a function of injected redshift ( z z , bottom axis) and luminosity distance ( D L D_{L} , top axis), at fixed sky localization, comparing the 2L (blue) and Δ \\Delta (orange) configurations of ET. From top to bottom: ( i ) (i) probability mass contained in the mode centered on the injected value ( P main P_{\\mathrm{main}} , Section 2.2 ) ; ( i ​ i ) (ii) the 90 % 90\\% credible sky area ( Δ ​ Ω 90 % \\Delta\\Omega_{90\\%} ), where the horizontal dashed line marks half of the solid angle of a sphere; and ( i ​ i ​ i ) (iii) the 90 % 90\\% credible comoving volume ( Δ ​ V 90 % c \\Delta V^{c}_{90\\%} ). See Section 3.1 for details.",
+            "captionLatex": "Localization performance of BNS signals as a function of injected redshift ( $z$ , bottom axis) and luminosity distance ( $D_{L}$ , top axis), at fixed sky localization, comparing the 2L (blue) and $\\Delta$ (orange) configurations of ET. From top to bottom: $(i)$ probability mass contained in the mode centered on the injected value ( $P_{\\mathrm{main}}$ , Section 2.2 ) ; $(ii)$ the $90\\%$ credible sky area ( $\\Delta\\Omega_{90\\%}$ ), where the horizontal dashed line marks half of the solid angle of a sphere; and $(iii)$ the $90\\%$ credible comoving volume ( $\\Delta V^{c}_{90\\%}$ ). See Section 3.1 for details."
+          },
+          {
             "url": "https://arxiv.org/html/2610.27081v1/skymap_panels_snr_ordered_v79-88.png",
             "caption": "BNS injections with fixed luminosity distance ( D L inj = 600 D_{L}^{\\mathrm{inj}}=600 Mpc, z inj = 0.124 z^{\\mathrm{inj}}=0.124 ) and inclination angle equal to 20° and varying true sky position, used to compare sky localization between the two ET geometries: the 2L configuration (blue) and the Δ \\Delta configuration (orange). Panels show ten such events, ordered by increasing optimal SNR with the 2L configuration, with 50 % 50\\% and 90 % 90\\% credible regions and the true source position marked by a green star. The legend of each panel reports the 90 % 90\\% credible sky area ( Δ ​ Ω 90 % \\Delta\\Omega_{90\\%} ) and the optimal SNR ( ρ ) (\\rho) for each configuration. See Section 3.1 for details. Figure 12 in Appendix G shows the same results but with inclination angle equal to 60 60 °.",
             "captionLatex": "BNS injections with fixed luminosity distance ( $D_{L}^{\\mathrm{inj}}=600$ Mpc, $z^{\\mathrm{inj}}=0.124$ ) and inclination angle equal to 20° and varying true sky position, used to compare sky localization between the two ET geometries: the 2L configuration (blue) and the $\\Delta$ configuration (orange). Panels show ten such events, ordered by increasing optimal SNR with the 2L configuration, with $50\\%$ and $90\\%$ credible regions and the true source position marked by a green star. The legend of each panel reports the $90\\%$ credible sky area ( $\\Delta\\Omega_{90\\%}$ ) and the optimal SNR $(\\rho)$ for each configuration. See Section 3.1 for details. Figure 12 in Appendix G shows the same results but with inclination angle equal to $60$ °."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27081v1/2L_ra_dec_dL_i_high_snr_check_approx_deg.svg",
+            "caption": "Marginalized posterior distributions (one- and two-dimensional) for the extrinsic parameters — right ascension, declination, luminosity distance, and inclination angle — for the 2L (upper panel) and Δ \\Delta (lower panel) configurations of ET. We compare four analyses: full likelihood (blue for 2L, orange for Δ \\Delta ), ℓ = 2 \\ell=2 modes only (teal), long-wavelength approximation (LWA, pink), and neglecting Earth rotation (dark red). Contours enclose the 68% and 95% credible regions, and vertical and horizontal lines mark the true injected values (Table 2 ); right ascension and declination are shown as offsets from their injected values. For reference, the angular size of the full Moon is shown in the right ascension–declination panel of the 2L configuration only. The gray lines show the prior distributions, rescaled for visibility. See Section 3.3 for details.",
+            "captionLatex": "Marginalized posterior distributions (one- and two-dimensional) for the extrinsic parameters — right ascension, declination, luminosity distance, and inclination angle — for the 2L (upper panel) and $\\Delta$ (lower panel) configurations of ET. We compare four analyses: full likelihood (blue for 2L, orange for $\\Delta$ ), $\\ell=2$ modes only (teal), long-wavelength approximation (LWA, pink), and neglecting Earth rotation (dark red). Contours enclose the 68% and 95% credible regions, and vertical and horizontal lines mark the true injected values (Table 2 ); right ascension and declination are shown as offsets from their injected values. For reference, the angular size of the full Moon is shown in the right ascension–declination panel of the 2L configuration only. The gray lines show the prior distributions, rescaled for visibility. See Section 3.3 for details."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27081v1/psd_comp.svg",
+            "caption": "Amplitude spectral densities (ASDs) adopted in this work, from Dupletsa et al. (2026, D26) Dupletsa and others (2026) , for the 2L configuration (15 km, blue) and the Δ \\Delta configuration (10 km, orange). For each geometry, the D26 sensitivities are shown for the high-frequency instrument alone (HF, solid) and for the combined HF and LF instruments (HFLF, shaded). Dashed lines show the HF ASDs from Branchesi et al. (2023, B23) Branchesi and others (2023) for comparison. See Section 2.1 and Appendix A for details.",
+            "captionLatex": "Amplitude spectral densities (ASDs) adopted in this work, from Dupletsa et al. (2026, D26) Dupletsa and others (2026) , for the 2L configuration (15 km, blue) and the $\\Delta$ configuration (10 km, orange). For each geometry, the D26 sensitivities are shown for the high-frequency instrument alone (HF, solid) and for the combined HF and LF instruments (HFLF, shaded). Dashed lines show the HF ASDs from Branchesi et al. (2023, B23) Branchesi and others (2023) for comparison. See Section 2.1 and Appendix A for details."
           },
           {
             "url": "https://arxiv.org/html/2610.27081v1/ET_1L_IT.png",
@@ -635,14 +797,14 @@
             "captionLatex": "Top panel: Characteristic strain of the BNS signal shown in the top panel of Figure 1 observed with the L-shaped interferometer at the Italian site of the 2L configuration (1L IT). The thick dark blue curve shows the full detector response, including frequency-dependent antenna patterns. The other curves isolate individual effects: neglecting Earth rotation (dark red), adopting the long-wavelength approximation (LWA, pink), and retaining only the $\\ell=2$ modes (green). The thin black curve shows the HF detector sensitivity (see also Appendix A ). Bottom panel: Phase difference of each approximation relative to the full response. See Appendix B for details."
           },
           {
-            "url": "https://arxiv.org/html/2610.27081v1/Delta_v6_TEOBResumS.png",
-            "caption": "Same as Figure 9 but for the Δ \\Delta configuration. See Appendix E for further details.",
-            "captionLatex": "Same as Figure 9 but for the $\\Delta$ configuration. See Appendix E for further details."
+            "url": "https://arxiv.org/html/2610.27081v1/injections_left.svg",
+            "caption": "Inference performance of BNS signals as a function of injected redshift ( z z ), comparing the 2L (blue) and Δ \\Delta (orange) configurations of ET. From top left to bottom right: ( i ) (i) the optimal network SNR ( ρ \\rho , Equation 7 ), with the gray line marking the threshold ρ = 8 \\rho=8 ; ( i ​ i ) (ii) the 95th percentile of the absolute differences between the exact log-likelihood and its relative-binning approximation; ( i ​ i ​ i ) (iii) the sampling time in days; and ( i ​ v ) (iv) the number of likelihood evaluations. See Appendix C for details.",
+            "captionLatex": "Inference performance of BNS signals as a function of injected redshift ( $z$ ), comparing the 2L (blue) and $\\Delta$ (orange) configurations of ET. From top left to bottom right: $(i)$ the optimal network SNR ( $\\rho$ , Equation 7 ), with the gray line marking the threshold $\\rho=8$ ; $(ii)$ the 95th percentile of the absolute differences between the exact log-likelihood and its relative-binning approximation; $(iii)$ the sampling time in days; and $(iv)$ the number of likelihood evaluations. See Appendix C for details."
           },
           {
-            "url": "https://arxiv.org/html/2610.27081v1/skymap_panels_snr_ordered_v89-98.png",
-            "caption": "BNS injections with fixed luminosity distance ( D L inj = 600 D_{L}^{\\mathrm{inj}}=600 Mpc, z inj = 0.124 z^{\\mathrm{inj}}=0.124 ) and inclination angle equal to 60 60 ° and varying true sky position, used to compare sky localization between the two ET geometries: the 2L configuration (blue) and the Δ \\Delta configuration (orange). Panels show ten such events in the same order of Figure 3 , with 50 % 50\\% and 90 % 90\\% credible regions and the true source position marked by a green star. The legend of each panel reports the 90 % 90\\% credible sky area ( Δ ​ Ω 90 % \\Delta\\Omega_{90\\%} ) and the optimal SNR ( ρ ) (\\rho) for each configuration. See Appendix G for details.",
-            "captionLatex": "BNS injections with fixed luminosity distance ( $D_{L}^{\\mathrm{inj}}=600$ Mpc, $z^{\\mathrm{inj}}=0.124$ ) and inclination angle equal to $60$ ° and varying true sky position, used to compare sky localization between the two ET geometries: the 2L configuration (blue) and the $\\Delta$ configuration (orange). Panels show ten such events in the same order of Figure 3 , with $50\\%$ and $90\\%$ credible regions and the true source position marked by a green star. The legend of each panel reports the $90\\%$ credible sky area ( $\\Delta\\Omega_{90\\%}$ ) and the optimal SNR $(\\rho)$ for each configuration. See Appendix G for details."
+            "url": "https://arxiv.org/html/2610.27081v1/check_snr_ratio.svg",
+            "caption": "Cumulative distribution function (CDF) of the network optimal SNR ratio between the two ET configurations ( ρ 2 ​ L / ρ Δ \\rho_{\\mathrm{2L}}/\\rho_{\\Delta} ), evaluated over 1000 BNS injections with inclination, sky position, phase, and polarization drawn randomly from the priors (Table 2 ). Markers indicate the ratio for the injections analyzed in this work. The black star denotes the event of Figs. 1 , 2 , 4 , 7 , 9 , and 10 , while green circles and gold squares denote the ten sky positions (labeled a – j ) of Figures 3 and 12 , for θ jn = 20 ∘ \\theta_{\\mathrm{jn}}=20^{\\circ} and 60 ∘ 60^{\\circ} , respectively. See Appendix D for details.",
+            "captionLatex": "Cumulative distribution function (CDF) of the network optimal SNR ratio between the two ET configurations ( $\\rho_{\\mathrm{2L}}/\\rho_{\\Delta}$ ), evaluated over 1000 BNS injections with inclination, sky position, phase, and polarization drawn randomly from the priors (Table 2 ). Markers indicate the ratio for the injections analyzed in this work. The black star denotes the event of Figs. 1 , 2 , 4 , 7 , 9 , and 10 , while green circles and gold squares denote the ten sky positions (labeled a – j ) of Figures 3 and 12 , for $\\theta_{\\mathrm{jn}}=20^{\\circ}$ and $60^{\\circ}$ , respectively. See Appendix D for details."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.27081v1/skymap_contours_v74.png",
@@ -793,7 +955,7 @@
         "published": "2026-10-21T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.27221",
-        "htmlUrl": "https://arxiv.org/html/2610.27221v1",
+        "htmlUrl": "https://arxiv.org/html/2610.27221v2",
         "authors": [
           "Giorgio Mentasti",
           "Carlo Contaldi"
@@ -802,6 +964,19 @@
           "gr-qc",
           "astro-ph.IM"
         ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.27221v2/satellite_scheme.svg",
+            "caption": "Observing geometry (schematic, not to scale). The spacecraft (right) orbits the Sun and spins about the Sun–satellite line (grey dashes; red arrow: one rotation). Its telescope points perpendicular to that axis, so each rotation sweeps the field (blue lines) along the shaded strip on the sky. The strip always passes through both ecliptic poles (top and bottom), so the stars in two small polar caps are crossed on every revolution. The figure was drawn as TikZ code by the AI model Claude Opus 5.5 (Anthropic) from a hand sketch by the authors, who checked the rendered geometry against the sketch and the text."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27221v2/hc_sensitivity.svg",
+            "caption": "Reach of the astrometric survey against PTAs and LISA ( μ \\mu Hz gap shaded), in two views of the same effective noise S eff ​ ( f ) ≡ [ h c sens ​ ( f ) ] 2 / f S_{\\rm eff}(f)\\equiv[h_{c}^{\\rm sens}(f)]^{2}/f . (a) Per-bin ( Δ ​ f = 1 / T obs \\Delta f=1/T_{\\rm obs} ) SNR = 1 \\mathrm{SNR}=1 characteristic strain, Eq. ( 30 ), rising as f \\sqrt{f} for the survey because Σ \\Sigma is white. (b) Power-law integrated sensitivity [ 50 , 20 ] in the same variable, Eq. ( 24 ), on the same axes: a power law tangent to a curve is detected at SNR = 1 \\mathrm{SNR}=1 ; dotted, the measured PTA background h c = 2.4 × 10 − 15 ( f / f yr ) − 2 / 3 h_{c}=2.4\\times 10^{-15}(f/f_{\\rm yr})^{-2/3} , drawn to 10 ​ μ 10\\,\\mu Hz. The four survey curves form a 2 × 2 2\\times 2 in aperture and sky coverage at one magnitude G = 13 G=13 and share T obs = 10 T_{\\rm obs}=10 yr with SKA and LISA; EPTA is drawn on its real 24.7 24.7 -yr DR2 baseline. The PTA curves are deliberately simple toy models. Conventions, parameters and caveats in Sec. V . Both panels were produced by Python code written by the AI model Claude Opus 5.5 (Anthropic) under the authors’ direction and checked by them as described in Sec. V .",
+            "captionLatex": "Reach of the astrometric survey against PTAs and LISA ( $\\mu$ Hz gap shaded), in two views of the same effective noise $S_{\\rm eff}(f)\\equiv[h_{c}^{\\rm sens}(f)]^{2}/f$ . (a) Per-bin ( $\\Delta f=1/T_{\\rm obs}$ ) $\\mathrm{SNR}=1$ characteristic strain, Eq. ( 30 ), rising as $\\sqrt{f}$ for the survey because $\\Sigma$ is white. (b) Power-law integrated sensitivity [ 50 , 20 ] in the same variable, Eq. ( 24 ), on the same axes: a power law tangent to a curve is detected at $\\mathrm{SNR}=1$ ; dotted, the measured PTA background $h_{c}=2.4\\times 10^{-15}(f/f_{\\rm yr})^{-2/3}$ , drawn to $10\\,\\mu$ Hz. The four survey curves form a $2\\times 2$ in aperture and sky coverage at one magnitude $G=13$ and share $T_{\\rm obs}=10$ yr with SKA and LISA; EPTA is drawn on its real $24.7$ -yr DR2 baseline. The PTA curves are deliberately simple toy models. Conventions, parameters and caveats in Sec. V . Both panels were produced by Python code written by the AI model Claude Opus 5.5 (Anthropic) under the authors’ direction and checked by them as described in Sec. V ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.27221v2/satellite_scheme.svg",
+        "thumbnailAlt": "Observing geometry (schematic, not to scale). The spacecraft (right) orbits the Sun and spins about the Sun–satellite line (grey dashes; red arrow: one rotation). Its telescope points perpendicular to that axis, so each rotation sweeps the field (blue lines) along the shaded strip on the sky. The st",
         "catchupDate": "2026-10-21"
       },
       {
@@ -839,6 +1014,11 @@
             "caption": ": The Galactic distribution of the 46 globular clusters in which pulsars, predominantly millisecond pulsars (MSPs), have been detected. Of these, 41 GCs are accessible to the uGMRT."
           },
           {
+            "url": "https://arxiv.org/html/2610.27303v1/gcgps_phase2_dispersion_snr_band3_band4.svg",
+            "caption": ": Fractional search S/N retained with 327.68 μ \\mu s and 1k channels. a) The sensitivity loss occurring due to intra-channel dispersion for MSPs in Band 3, Band 4. b) The sensitivity loss due to the sampling time for different duty cycle pulsars.",
+            "captionLatex": ": Fractional search S/N retained with 327.68 $\\mu$ s and 1k channels. a) The sensitivity loss occurring due to intra-channel dispersion for MSPs in Band 3, Band 4. b) The sensitivity loss due to the sampling time for different duty cycle pulsars."
+          },
+          {
             "url": "https://arxiv.org/html/2610.27303v1/Plots/Omega_centauri_multi-beam_17_antenna.png",
             "caption": ": Multibeam tiling for ω \\omega Centauri using 17 antennas per PC beam. The positions of the known pulsars are shown. The reduced array size produces broader beams, allowing the 160-beam configuration to cover the large angular extent of the cluster.",
             "captionLatex": ": Multibeam tiling for $\\omega$ Centauri using 17 antennas per PC beam. The positions of the known pulsars are shown. The reduced array size produces broader beams, allowing the 160-beam configuration to cover the large angular extent of the cluster."
@@ -846,6 +1026,10 @@
           {
             "url": "https://arxiv.org/html/2610.27303v1/Plots/OmegaCen_pulsar_radial_distribution.png",
             "caption": ": The histogram shows the offset of pulsars in Omega Centauri. The red vertical line indicates the core-radius and the green vertical line indicates the half-light radius of the globular cluster."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27303v1/ORION_Flowchart_new.svg",
+            "caption": ": Overview of the ORION multibeam pulsar-search pipeline. The 160 beams are processed in parallel using GPU-accelerated PULSCAN , followed by candidate thresholding, harmonic filtering, and multibeam coincidence filtering. Surviving candidates are refined using frequency localized PRESTO searches. Candidates are subsequently folded, automatically classified, and manually inspected."
           },
           {
             "url": "https://arxiv.org/html/2610.27303v1/candidate_SNR_frequency.png",
@@ -858,15 +1042,6 @@
           {
             "url": "https://arxiv.org/html/2610.27303v1/candidate_SNR_frequency_beam.png",
             "caption": "(c) Stage 2: Candidates after beam-level coincidence filtering."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.27303v1/Plots/pulscan_presto_overview.png",
-            "caption": ": Refinement of PULSCAN candidates using localized PRESTO searches. The left panel shows the Fourier derivative-bin ( z z ) versus Fourier-frequency-bin ( r r ) parameter space, while the right panel shows the corresponding DM– r r distribution. The broad regions associated with the PULSCAN candidates define the initial search space, within which the more precise PRESTO solutions are identified.",
-            "captionLatex": ": Refinement of PULSCAN candidates using localized PRESTO searches. The left panel shows the Fourier derivative-bin ( $z$ ) versus Fourier-frequency-bin ( $r$ ) parameter space, while the right panel shows the corresponding DM– $r$ distribution. The broad regions associated with the PULSCAN candidates define the initial search space, within which the more precise PRESTO solutions are identified."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.27303v1/Plots/ORION_vs_PSS_timing_sigma_updated.png",
-            "caption": ": Comparison of the processing time and detection significance of the Pulsar Search Script ( PSS ) and ORION for four simulated binary pulsars. (a) Processing time for each pipeline, with the observation duration and average PSS runtime indicated for reference. (b) Detection significance of the recovered pulsars. ORION substantially reduces processing time while achieving comparable detection significance"
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.27303v1/Plots/GCs_with_pulsars_in_spherical_coordinates.png",
@@ -880,7 +1055,7 @@
         "published": "2026-10-21T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.27415",
-        "htmlUrl": "https://arxiv.org/html/2610.27415v1",
+        "htmlUrl": "https://arxiv.org/html/2610.27415v2",
         "authors": [
           "O. Aghaei",
           "M. Agostini",
@@ -902,6 +1077,7 @@
           "M. Danninger",
           "T. DeYoung",
           "M. Dinkel",
+          "D. Edmunds",
           "A. Eimer",
           "N. Exconde",
           "A. Gärtner",
@@ -980,48 +1156,48 @@
           "B. Veenstra",
           "M. Velazquez",
           "L. von der Werth",
-          "C. Weaver",
-          "N. Whitehorn"
+          "C. Weaver"
         ],
         "categories": [
           "astro-ph.IM"
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.27415v1/instruments.png",
-            "caption": ": Isometric view of an optical module (left) and frontal view of a calibration module (right). Each optical module hemisphere carries eight PMTs, one acoustic receiver, and a set of directional flashers, with the flashers pointing up, down, and perpendicular to the line. Calibration module hemispheres replace four PMTs with a diffuse flasher system and a camera system."
+            "url": "https://arxiv.org/html/2610.27415v2/architecture.svg",
+            "caption": ": Planned tiers of the P-ONE detector architecture within the ONC network. P-ONE-1 forms the first, self-contained tier compatible with future superseding infrastructure."
           },
           {
-            "url": "https://arxiv.org/html/2610.27415v1/deployment-frame-2.png",
+            "url": "https://arxiv.org/html/2610.27415v2/instruments.png",
+            "caption": ": Isometric view of an optical module (left) and frontal view of a calibration module (right). Each optical module hemisphere carries eight PMTs, one acoustic receiver, and a set of directional flashers, with the flashers pointing up, down, and perpendicular to the line. Calibration module hemispheres replace four PMTs and the central directional flasher with a diffuse flasher system and a camera system."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27415v2/line-10-II.svg",
+            "caption": ": Conceptual drawing of the P-ONE-1 line showing 10 of 20 modules (left) and a detailed module segment view (right). Calibration module (P-CAL) hemispheres are located at positions 06 and 13, corresponding to 300 300\\, m and 650 650\\, m above the seafloor, respectively. Superscripts indicate which hemisphere treatments are present at each position. Figure adapted from [ 35 ] .",
+            "captionLatex": ": Conceptual drawing of the P-ONE-1 line showing 10 of 20 modules (left) and a detailed module segment view (right). Calibration module (P-CAL) hemispheres are located at positions 06 and 13, corresponding to $300\\,$ m and $650\\,$ m above the seafloor, respectively. Superscripts indicate which hemisphere treatments are present at each position. Figure adapted from [ 35 ] ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.27415v2/deployment-frame-2.png",
             "caption": "((a)) Deployment frame CAD drawing."
           },
           {
-            "url": "https://arxiv.org/html/2610.27415v1/figs/graphics/line.jpg",
+            "url": "https://arxiv.org/html/2610.27415v2/figs/graphics/line.jpg",
             "caption": "((b)) Assembled P-ONE-1 line at TRIUMF."
           },
           {
-            "url": "https://arxiv.org/html/2610.27415v1/module-systems.png",
+            "url": "https://arxiv.org/html/2610.27415v2/module-systems.png",
             "caption": ": Layout of the module hemisphere systems in P-ONE-1, shown for a regular P-OM. Note that acoustic receivers face into and outside the figure in A- and B-type hemispheres, respectively."
           },
           {
-            "url": "https://arxiv.org/html/2610.27415v1/figs/graphics/jig.jpg",
-            "caption": "((a)) Integration jig rendering."
+            "url": "https://arxiv.org/html/2610.27415v2/code-stack.svg",
+            "caption": ": Current workflow and interfaces for detector operation with the MIDAS, andromeda, and perseus stack. The MIDAS online database (ODB) is the central control interface."
           },
           {
-            "url": "https://arxiv.org/html/2610.27415v1/figs/graphics/jig-triumf.jpg",
-            "caption": "((b)) Integration jig at TRIUMF."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.27415v1/figs/graphics/wet-test-line-2.jpg",
-            "caption": "((a)) Submerged line."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.27415v1/figs/graphics/wet-test-pcal-2.jpg",
-            "caption": "((b)) P-CAL camera view."
+            "url": "https://arxiv.org/html/2610.27415v2/fft_hs01_before_midigations.png",
+            "caption": "((a)) Without noise mitigation."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.27415v1/instruments.png",
-        "thumbnailAlt": ": Isometric view of an optical module (left) and frontal view of a calibration module (right). Each optical module hemisphere carries eight PMTs, one acoustic receiver, and a set of directional flashers, with the flashers pointing up, down, and perpendicular to the line. Calibration module hemispher",
+        "thumbnailUrl": "https://arxiv.org/html/2610.27415v2/architecture.svg",
+        "thumbnailAlt": ": Planned tiers of the P-ONE detector architecture within the ONC network. P-ONE-1 forms the first, self-contained tier compatible with future superseding infrastructure.",
         "catchupDate": "2026-10-21"
       },
       {
@@ -1114,6 +1290,11 @@
             "captionLatex": "Geometry and coordinate systems. Left: Sky-plane geometry of a close microlensing event, with all angular separations scaled to the Einstein radius. The source is separated from the lens by $u$ and has angular radius $\\rho_{s}$ ; the nearest approach occurs at $u_{0}$ , and the surface is discretised into elements at separation $u^{\\prime}$ from the lens. Middle: Orientation of the stellar rotation axis, $\\mathbf{n}_{s}$ . The coordinate system has $\\hat{Z}$ pointing towards the observer, so the $\\hat{X}$ – $\\hat{Y}$ plane defines the sky plane (shown transparent). The inclination ( $i$ ) and azimuth ( $\\gamma$ ) define the three-dimensional orientation of the spin axis. Right: The two coordinate systems used in this work. The observer’s frame is shown as solid black curves at fixed polar angle $\\theta$ and azimuth $\\phi$ ; the stellar inertial frame is shown as dashed orange curves."
           },
           {
+            "url": "https://arxiv.org/html/2610.28005v1/PublicationPlot_full_power_spectra.svg",
+            "caption": "Illustrative noise-free oscillation power density spectra of a 1 ​ M ⊙ 1\\,M_{\\odot} star at three evolutionary stages. The spectra include modes up to l = 9 l=9 and use the microlensing-modified mode visibilities calculated in this work. Mixed modes, instrumental noise, and effects from rotational splitting and granulation have been omitted. Columns from left to right show source-lens separations of u / ρ s = 1000 u/\\rho_{s}=1000 , 1 1 , and 0.5 0.5 , while rows from top to bottom show the red giant, subgiant, and main-sequence stages.",
+            "captionLatex": "Illustrative noise-free oscillation power density spectra of a $1\\,M_{\\odot}$ star at three evolutionary stages. The spectra include modes up to $l=9$ and use the microlensing-modified mode visibilities calculated in this work. Mixed modes, instrumental noise, and effects from rotational splitting and granulation have been omitted. Columns from left to right show source-lens separations of $u/\\rho_{s}=1000$ , $1$ , and $0.5$ , while rows from top to bottom show the red giant, subgiant, and main-sequence stages."
+          },
+          {
             "url": "https://arxiv.org/html/2610.28005v1/PublicationPlot_l_visibilities2.png",
             "caption": "Microlensing enhances the visibility of high-degree modes. Relative squared visibilities V l 2 / V 0 2 V_{l}^{2}/V_{0}^{2} are shown for angular degrees l = 0 l=0 – 12 12 , coloured by the scaled source-lens separation u u , which varies from 0 0 (central transit) to 2 ​ ρ s 2\\rho_{s} . Note the orders-of-magnitude increase in visibility for high- l l modes as the lens approaches the stellar disk ( u ≲ ρ s u\\lesssim\\rho_{s} ).",
             "captionLatex": "Microlensing enhances the visibility of high-degree modes. Relative squared visibilities $V_{l}^{2}/V_{0}^{2}$ are shown for angular degrees $l=0$ – $12$ , coloured by the scaled source-lens separation $u$ , which varies from $0$ (central transit) to $2\\rho_{s}$ . Note the orders-of-magnitude increase in visibility for high- $l$ modes as the lens approaches the stellar disk ( $u\\lesssim\\rho_{s}$ )."
@@ -1158,6 +1339,37 @@
           "astro-ph.EP",
           "astro-ph.IM"
         ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.28117v1/morph.svg",
+            "caption": "An example of the three different modes chosen for the agglomerate structure, the equivalent particle radius is 0.8 microns while the number of monomers is 64."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.28117v1/01_new.svg",
+            "caption": "A sample of the extinction cross sections calculated for forsterite (left), spinel (middle) and silicon monoxide (right) in the range 1-25 micrometers using the NP_TMcode . Moving down the particle size grows from 0.5 to 7.0 μ \\mu m. Color coded is the morphology chosen: single sphere (purple), compact (green), porous (cyan) and elongated (orange).",
+            "captionLatex": "A sample of the extinction cross sections calculated for forsterite (left), spinel (middle) and silicon monoxide (right) in the range 1-25 micrometers using the NP_TMcode . Moving down the particle size grows from 0.5 to 7.0 $\\mu$ m. Color coded is the morphology chosen: single sphere (purple), compact (green), porous (cyan) and elongated (orange)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.28117v1/p02_abs_sca.svg",
+            "caption": "Upper panel: a detailed view on the relative contribution of scattering (red) and absorption (blue) to the extinction cross section (black). From left to right we plot forsterite, spinel and silicon monoxide for a particle of size 3 μ \\mu m either spherical (dashed line) or compact aggregate (solid line). In the lower panel we plot the real (red) and imaginary (blue) part of the permittivity for each species. Purple diamonds identify the results obtained running the ADDA code for the same compact ensemble.",
+            "captionLatex": "Upper panel: a detailed view on the relative contribution of scattering (red) and absorption (blue) to the extinction cross section (black). From left to right we plot forsterite, spinel and silicon monoxide for a particle of size 3 $\\mu$ m either spherical (dashed line) or compact aggregate (solid line). In the lower panel we plot the real (red) and imaginary (blue) part of the permittivity for each species. Purple diamonds identify the results obtained running the ADDA code for the same compact ensemble."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.28117v1/p03_diff.svg",
+            "caption": "Absolute difference between the various structures (same color coding as fig. 2 ) and the single sphere case for forsterite (left), spinel (middle) and silicon monoxide (right). The estimate is done for three wavelength ranges: 1-7 μ \\mu m (solid), 7-12 μ \\mu m (dashed) and 12-25 μ \\mu m (dotted).",
+            "captionLatex": "Absolute difference between the various structures (same color coding as fig. 2 ) and the single sphere case for forsterite (left), spinel (middle) and silicon monoxide (right). The estimate is done for three wavelength ranges: 1-7 $\\mu$ m (solid), 7-12 $\\mu$ m (dashed) and 12-25 $\\mu$ m (dotted)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.28117v1/transmitted_spectra.svg",
+            "caption": "Transmission spectrum for the fiducial planet between 1 and 10 microns. The color coding for the different structures is shown in the top left. In orange we show the contribution to the transmission spectrum from forsterite by using the output distribution of the condensate obtained with virga . The contribution to the transmission spectrum is shown for forsterite (dashed) and spinel (dotted) together with a model with scaled up dust mass (factor 2.0) for the single sphere case (dot-dashed, grey). Solid grey indicates what the transmission spectrum would be ignoring the presence of condensates."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.28117v1/main_cond_val.svg",
+            "caption": "Figure A1: Left plot: validation for the gas phase in the equilibrium chemistry case for our code cp_zephyr (dashed) and FastChem (solid). Middle plot: validation when condensation is switched on for the condensates studied here. Right plot: the cloud shapes for forsterite and spinel (dashed) vs the one obtained with Virga for a similar atmosphere (solid)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.28117v1/morph.svg",
+        "thumbnailAlt": "An example of the three different modes chosen for the agglomerate structure, the equivalent particle radius is 0.8 microns while the number of monomers is 64.",
         "catchupDate": "2026-10-21"
       }
     ],
@@ -1181,18 +1393,47 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2512.01283v2/yang2016.svg",
+            "caption": "Validation of inclination-induced polarization in scattered light. Simulation results for Q / I Q/I (black markers) and U / I U/I (red markers) are compared against the analytical solution (black curve). The agreement demonstrates correct implementation of scattering polarization dependencies.",
+            "captionLatex": "Validation of inclination-induced polarization in scattered light. Simulation results for $Q/I$ (black markers) and $U/I$ (red markers) are compared against the analytical solution (black curve). The agreement demonstrates correct implementation of scattering polarization dependencies."
+          },
+          {
             "url": "https://arxiv.org/html/2512.01283v2/kataoka_test_img.png",
             "caption": "Comparison of self-scattering polarization in a dust cylinder. Left: Kratos-polrad simulation showing polarized intensity (heatmap) and orientation (line segments). Middle: Equivalent RADMC-3D results. Right: Polarization fraction profiles along x = 0 x=0 demonstrate code agreement, with boundary differences attributable to periodic conditions in Kratos-polrad.",
             "captionLatex": "Comparison of self-scattering polarization in a dust cylinder. Left: Kratos-polrad simulation showing polarized intensity (heatmap) and orientation (line segments). Middle: Equivalent RADMC-3D results. Right: Polarization fraction profiles along $x=0$ demonstrate code agreement, with boundary differences attributable to periodic conditions in Kratos-polrad."
           },
           {
+            "url": "https://arxiv.org/html/2512.01283v2/spd_tst.svg",
+            "caption": "Speed test using the same physical layout described in § 3.1 , showing the performance of Kratos-polrad with varying numbers of simulated photon packets compared to RADMC-3D. The HIP-CPU case conducts Kratos-polrad calculations using the AMD Ryzen 7950X CPU, which is the same device used by the RADMC-3D tests. Other tests using RTX devices and 7900XTX are conducted on GPUs."
+          },
+          {
+            "url": "https://arxiv.org/html/2512.01283v2/quv_btwist.svg",
+            "caption": "Emergent polarization from a slab with twisting magnetic fields. Top panel: Magnetic field configuration showing continuous rotation across the slab. Lower panels: Normalized Stokes parameters Q / I Q/I , U / I U/I , and V / I V/I as functions of generation optical depth. Simulation results (red dots) show excellent agreement with analytical predictions (blue lines). Residual differences (green dots, magnified 50 × \\times ) demonstrate the accuracy of the polarization transformation implementation.",
+            "captionLatex": "Emergent polarization from a slab with twisting magnetic fields. Top panel: Magnetic field configuration showing continuous rotation across the slab. Lower panels: Normalized Stokes parameters $Q/I$ , $U/I$ , and $V/I$ as functions of generation optical depth. Simulation results (red dots) show excellent agreement with analytical predictions (blue lines). Residual differences (green dots, magnified 50 $\\times$ ) demonstrate the accuracy of the polarization transformation implementation."
+          },
+          {
+            "url": "https://arxiv.org/html/2512.01283v2/ptau_test.svg",
+            "caption": "Polarization fraction as a function of optical depth in a uniformly aligned dust slab. Simulation results from Kratos-polrad (red) show excellent agreement with analytical theory (black) up to τ ≈ 30 \\tau\\approx 30 , outperforming RADMC-3D (blue) in the high-optical-depth regime. The polarization is reversed at high optical depth in Kratos-polrad results, shown as dashed lines.",
+            "captionLatex": "Polarization fraction as a function of optical depth in a uniformly aligned dust slab. Simulation results from Kratos-polrad (red) show excellent agreement with analytical theory (black) up to $\\tau\\approx 30$ , outperforming RADMC-3D (blue) in the high-optical-depth regime. The polarization is reversed at high optical depth in Kratos-polrad results, shown as dashed lines."
+          },
+          {
+            "url": "https://arxiv.org/html/2512.01283v2/pptest.svg",
+            "caption": "Polarization patterns in plane-parallel atmospheres with aligned dust grains. Stokes parameters Q / I Q/I and U / I U/I are shown as functions of azimuthal viewing angle at fixed 45 ∘ 45^{\\circ} inclination for different optical depths. Results demonstrate the interplay between direct emission modulation and scattering-induced polarization, showing excellent agreement with established benchmarks.",
+            "captionLatex": "Polarization patterns in plane-parallel atmospheres with aligned dust grains. Stokes parameters $Q/I$ and $U/I$ are shown as functions of azimuthal viewing angle at fixed $45^{\\circ}$ inclination for different optical depths. Results demonstrate the interplay between direct emission modulation and scattering-induced polarization, showing excellent agreement with established benchmarks."
+          },
+          {
             "url": "https://arxiv.org/html/2512.01283v2/wwtest.png",
             "caption": "Polarization patterns from scattering by aligned dust grains in a uniform sphere. Top to bottom: Results for optical depths τ = 0.01 \\tau=0.01 , 1, and 10. Left column: Linear polarization fraction with overlaid orientation vectors. Right column: Circular polarization fraction. The transition from scattering-dominated to extinction-dominated regimes is clearly visible with increasing optical depth.",
             "captionLatex": "Polarization patterns from scattering by aligned dust grains in a uniform sphere. Top to bottom: Results for optical depths $\\tau=0.01$ , 1, and 10. Left column: Linear polarization fraction with overlaid orientation vectors. Right column: Circular polarization fraction. The transition from scattering-dominated to extinction-dominated regimes is clearly visible with increasing optical depth."
+          },
+          {
+            "url": "https://arxiv.org/html/2512.01283v2/convergence.svg",
+            "caption": "Convergence of the Stokes parameters in the uniform-slab test. Left: per-pixel dispersion of Stokes Q Q , normalised to its value at the reference run N ref = 9.9 × 10 8 N_{\\rm ref}=9.9\\times 10^{8} , versus packet number N N for the optical depths τ \\tau (colours) and albedos ω \\omega (line styles); the 12 curves shown all collapse onto the Poisson N − 1 / 2 N^{-1/2} scaling (dashed). Right: number of packets N req N_{\\rm req} required to reach a fractional accuracy ε \\varepsilon in Stokes Q Q as a function of optical depth, for three albedos. The horizontal dotted line and grey shading mark N ref = 9.9 × 10 8 N_{\\rm ref}=9.9\\times 10^{8} , the largest packet number actually simulated; points above it are extrapolations of the measured N − 1 / 2 N^{-1/2} scaling, not additional runs. The required photon number is governed primarily by the optical depth and only weakly by the albedo.",
+            "captionLatex": "Convergence of the Stokes parameters in the uniform-slab test. Left: per-pixel dispersion of Stokes $Q$ , normalised to its value at the reference run $N_{\\rm ref}=9.9\\times 10^{8}$ , versus packet number $N$ for the optical depths $\\tau$ (colours) and albedos $\\omega$ (line styles); the 12 curves shown all collapse onto the Poisson $N^{-1/2}$ scaling (dashed). Right: number of packets $N_{\\rm req}$ required to reach a fractional accuracy $\\varepsilon$ in Stokes $Q$ as a function of optical depth, for three albedos. The horizontal dotted line and grey shading mark $N_{\\rm ref}=9.9\\times 10^{8}$ , the largest packet number actually simulated; points above it are extrapolations of the measured $N^{-1/2}$ scaling, not additional runs. The required photon number is governed primarily by the optical depth and only weakly by the albedo."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2512.01283v2/kataoka_test_img.png",
-        "thumbnailAlt": "Comparison of self-scattering polarization in a dust cylinder. Left: Kratos-polrad simulation showing polarized intensity (heatmap) and orientation (line segments). Middle: Equivalent RADMC-3D results. Right: Polarization fraction profiles along x = 0 x=0 demonstrate code agreement, with boundary di",
+        "thumbnailUrl": "https://arxiv.org/html/2512.01283v2/yang2016.svg",
+        "thumbnailAlt": "Validation of inclination-induced polarization in scattered light. Simulation results for Q / I Q/I (black markers) and U / I U/I (red markers) are compared against the analytical solution (black curve). The agreement demonstrates correct implementation of scattering polarization dependencies.",
         "catchupDate": "2026-10-21"
       },
       {
@@ -1262,7 +1503,7 @@
         "published": "2026-10-21T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2609.10384",
-        "htmlUrl": "https://arxiv.org/html/2609.10384v2",
+        "htmlUrl": "https://arxiv.org/html/2609.10384v3",
         "authors": [
           "Steven E. Boggs"
         ],
@@ -1272,26 +1513,26 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2609.10384v2/figure1.png",
+            "url": "https://arxiv.org/html/2609.10384v3/figure1.png",
             "caption": "Representative geometry of a bigrid pair mounted in front of a photon-counting detector, showing characteristic sizes. The box at the right shows a blow up of a single grid, demonstrating the self-collimating FOV of the grid. Adapted from [ 10 ] ."
           },
           {
-            "url": "https://arxiv.org/html/2609.10384v2/figure2.png",
+            "url": "https://arxiv.org/html/2609.10384v3/figure2.png",
             "caption": "The ideal transmission function for a bigrid pair (solid line), compared to a realistic transmission function assuming μ ​ x = 2 \\mu x=2 (dashed line). The realistic transmission function largely retains the sawtooth shape of the ideal function, but with reduced amplitude and a nearly-constant leakage baseline.",
             "captionLatex": "The ideal transmission function for a bigrid pair (solid line), compared to a realistic transmission function assuming $\\mu x=2$ (dashed line). The realistic transmission function largely retains the sawtooth shape of the ideal function, but with reduced amplitude and a nearly-constant leakage baseline."
           },
           {
-            "url": "https://arxiv.org/html/2609.10384v2/figure3.png",
+            "url": "https://arxiv.org/html/2609.10384v3/figure3.png",
             "caption": "Four-phase demodulation factor Γ \\Gamma [Eq. ( 29 )] for the ideal grids (solid lines) and realistic grids ( μ ​ x = 2 \\mu x=2 , dashed lines). The realistic grid response is shifted to separate the curves, which are otherwise indistinguishable. The factor as defined repeats with a phase frequency of π \\pi , but is uniquely distinguishable over the full 2 ​ π 2\\pi source phase by distinguishing where R 1 − R 3 > 0 R_{1}-R_{3}>0 (white bands) and R 1 − R 3 < 0 R_{1}-R_{3}<0 (gray bands).",
             "captionLatex": "Four-phase demodulation factor $\\Gamma$ [Eq. ( 29 )] for the ideal grids (solid lines) and realistic grids ( $\\mu x=2$ , dashed lines). The realistic grid response is shifted to separate the curves, which are otherwise indistinguishable. The factor as defined repeats with a phase frequency of $\\pi$ , but is uniquely distinguishable over the full $2\\pi$ source phase by distinguishing where $R_{1}-R_{3}>0$ (white bands) and $R_{1}-R_{3}<0$ (gray bands)."
           },
           {
-            "url": "https://arxiv.org/html/2609.10384v2/figure4.png",
+            "url": "https://arxiv.org/html/2609.10384v3/figure4.png",
             "caption": "Schematic of a single-stage vernier cascade, where α 2 ≈ 1.25 ​ α 1 \\alpha_{2}\\approx 1.25\\alpha_{1} , leading to a beat frequency β 12 ≈ 5 ​ α 1 \\beta_{12}\\approx 5\\alpha_{1} and a per-stage disambiguation factor d ≈ 5 d\\approx 5 . The primary fringes ( α 1 \\alpha_{1} ) are shown in black, and the secondary fringes ( α 2 \\alpha_{2} ) are shown in gray. The overlapping fringes corresponding the true source location are labeled with θ \\theta . The separation between the neighboring fringes, Δ ​ η \\Delta\\eta , is also illustrated. From the vernier cascade, every beat period a single fringe remains a potential candidate location, while the other d − 1 d-1 fringes within the beat period can be rejected with high confidence.",
             "captionLatex": "Schematic of a single-stage vernier cascade, where $\\alpha_{2}\\approx 1.25\\alpha_{1}$ , leading to a beat frequency $\\beta_{12}\\approx 5\\alpha_{1}$ and a per-stage disambiguation factor $d\\approx 5$ . The primary fringes ( $\\alpha_{1}$ ) are shown in black, and the secondary fringes ( $\\alpha_{2}$ ) are shown in gray. The overlapping fringes corresponding the true source location are labeled with $\\theta$ . The separation between the neighboring fringes, $\\Delta\\eta$ , is also illustrated. From the vernier cascade, every beat period a single fringe remains a potential candidate location, while the other $d-1$ fringes within the beat period can be rejected with high confidence."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2609.10384v2/figure1.png",
+        "thumbnailUrl": "https://arxiv.org/html/2609.10384v3/figure1.png",
         "thumbnailAlt": "Representative geometry of a bigrid pair mounted in front of a photon-counting detector, showing characteristic sizes. The box at the right shows a blow up of a single grid, demonstrating the self-collimating FOV of the grid. Adapted from [ 10 ] .",
         "catchupDate": "2026-10-21"
       },

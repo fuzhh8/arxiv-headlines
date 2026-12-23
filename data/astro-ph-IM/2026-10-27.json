@@ -4,12 +4,13 @@
   "source": "arxiv-catchup",
   "category": "astro-ph.IM",
   "date": "2026-10-27",
-  "generatedAt": "2026-10-27T06:09:37.789Z",
+  "generatedAt": "2026-12-23T00:07:08.111Z",
   "figuresStatus": "complete",
+  "figuresVersion": 2,
   "figureCounts": {
     "processed": 37,
     "total": 37,
-    "found": 32
+    "found": 35
   },
   "counts": {
     "new": 12,
@@ -217,18 +218,32 @@
             "captionLatex": "Topographic maps of the vicinities of the nine selected observational sites. Each panel shows a $1.5^{\\circ}\\times 1.5^{\\circ}$ window centred on the MERRA-2 grid point, with the site name and the corresponding SRTM terrain elevation printed above it; the tick numbers are given on the outer frame only and the colour bar gives the elevation in metres. The geographic coordinates of the nine grid points are listed in Table 1 ."
           },
           {
+            "url": "https://arxiv.org/html/2610.34030v1/fig_3_new.svg",
+            "caption": "Monthly mean heatmap of the nighttime temperature field from 2000 to 2026 (a) and four-season vertical profile (b); the dashed line in the heatmap of panel (a) marks the WMO thermal tropopause. The left vertical axis of both panels is the altitude above sea level on a uniform scale, and the right axis gives the corresponding pressure."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34030v1/fig_4_new.svg",
+            "caption": "Monthly mean heatmap of the nighttime wind speed field from 2000 to 2026 (a) and four-season vertical profile (b); the dashed line in the heatmap of panel (a) marks the level of maximum wind speed, i.e. the tropopause jet axis. Similar to Fig. 3 , the left vertical axis is the altitude above sea level on a uniform scale, and the right vertical axis gives the corresponding pressure."
+          },
+          {
             "url": "https://arxiv.org/html/2610.34030v1/fig_5_new.png",
             "caption": "Three-dimensional surface plot of the seasonal C n 2 C_{n}^{2} difference for nighttime at Platform C from 2000 to 2026.",
             "captionLatex": "Three-dimensional surface plot of the seasonal $C_{n}^{2}$ difference for nighttime at Platform C from 2000 to 2026."
           },
           {
+            "url": "https://arxiv.org/html/2610.34030v1/fig_6_new.svg",
+            "caption": "Four-season vertical profile of nighttime C n 2 C_{n}^{2} at Platform C from 2000 to 2026.",
+            "captionLatex": "Four-season vertical profile of nighttime $C_{n}^{2}$ at Platform C from 2000 to 2026."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34030v1/fig_10_new.svg",
+            "caption": "Statistics of atmospheric turbulence related parameters. (a) Free-atmosphere seeing; (b) coherence length r 0 r_{0} ; (c) coherence time t 0 t_{0} , with the horizontal axis truncated at 10 10 ms, beyond which only 0.3 % 0.3\\% of the sample lies; and (d) isoplanatic angle θ 0 \\theta_{0} .",
+            "captionLatex": "Statistics of atmospheric turbulence related parameters. (a) Free-atmosphere seeing; (b) coherence length $r_{0}$ ; (c) coherence time $t_{0}$ , with the horizontal axis truncated at $10$ ms, beyond which only $0.3\\%$ of the sample lies; and (d) isoplanatic angle $\\theta_{0}$ ."
+          },
+          {
             "url": "https://arxiv.org/html/2610.34030v1/fig_7_new.png",
             "caption": "Three-dimensional surface plot of the nighttime C n 2 C_{n}^{2} difference between each directional site and the central point from 2000 to 2026. The month axis is labelled at February and August only, for legibility at this panel size.",
             "captionLatex": "Three-dimensional surface plot of the nighttime $C_{n}^{2}$ difference between each directional site and the central point from 2000 to 2026. The month axis is labelled at February and August only, for legibility at this panel size."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.34030v1/fig_validation_combined.png",
-            "caption": "Validation of the MERRA-2 derived seeing against simultaneous MASS and DIMM measurements at Platform C over the 2024–2026 overlap period (28 months)."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.34030v1/fig_1.png",
@@ -258,17 +273,36 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2610.34297v1/fig1_workflow.svg",
+            "caption": "The automated workflow, with a worked example. The banner at the top names the written protocol of the rules and the held-out test ( SI Appendix , sections S2 and S8). In step 1, the parser turns a passage of the text into a clause, with its fields and marks. The language model checks it and adds the clauses that the parser missed. In step 2, astronomical tools, which agents can call through MCP, give each clause (grid row) a verdict in each candidate year. The grid shows eight clauses in eight of the 701 years. Bits u j u_{j} follow from the verdicts of a row (Eq. 1 ). Only decisive clauses (orange bits), whatever their bits, decide which years stay in the strict set. Supporting clauses (blue bits) only order the years. Column T is the one year with which all decisive rows agree. Step 3 shows 91 years of the example, and each clock row marks the years with which the clauses of that clock agree. Fixed rules count the decisive clocks K K that agree with each year and add up its decisive bits I D I_{D} (Eq. 2 ). Year T leads on both and forms the strict set S S (Eq. 3 , orange). The supporting bits I S I_{S} (blue) order the years. The system then commits to one year, ranks the years or declines (Eq. 6 ).",
+            "captionLatex": "The automated workflow, with a worked example. The banner at the top names the written protocol of the rules and the held-out test ( SI Appendix , sections S2 and S8). In step 1, the parser turns a passage of the text into a clause, with its fields and marks. The language model checks it and adds the clauses that the parser missed. In step 2, astronomical tools, which agents can call through MCP, give each clause (grid row) a verdict in each candidate year. The grid shows eight clauses in eight of the 701 years. Bits $u_{j}$ follow from the verdicts of a row (Eq. 1 ). Only decisive clauses (orange bits), whatever their bits, decide which years stay in the strict set. Supporting clauses (blue bits) only order the years. Column T is the one year with which all decisive rows agree. Step 3 shows 91 years of the example, and each clock row marks the years with which the clauses of that clock agree. Fixed rules count the decisive clocks $K$ that agree with each year and add up its decisive bits $I_{D}$ (Eq. 2 ). Year T leads on both and forms the strict set $S$ (Eq. 3 , orange). The supporting bits $I_{S}$ (blue) order the years. The system then commits to one year, ranks the years or declines (Eq. 6 )."
+          },
+          {
             "url": "https://arxiv.org/html/2610.34297v1/fig2_diary.png",
             "caption": "A diary tablet and the information in its clauses. (a) ADART I no. − 322 -322 B (British Museum, BM 45962), a diary for 323/322 BCE that records the death of Alexander the Great. Photograph by Shaunnol, Wikimedia Commons, public domain. (b) The opening of X301322 from ADART III, one tablet line per row, colored orange for a decisive and blue for a supporting clause. Square brackets mark text that Sachs and Hunger restored. Each log-scaled bar shows the number n n of years that agree with the row’s strongest clause, labeled with log 2 ⁡ ( 701 / n ) \\log_{2}(701/n) bits (Eq. 1 gives the scoring). Gray rows hold unscored text, and their bars reach all 701 years (dashed line) at 0 bits.",
             "captionLatex": "A diary tablet and the information in its clauses. (a) ADART I no. $-322$ B (British Museum, BM 45962), a diary for 323/322 BCE that records the death of Alexander the Great. Photograph by Shaunnol, Wikimedia Commons, public domain. (b) The opening of X301322 from ADART III, one tablet line per row, colored orange for a decisive and blue for a supporting clause. Square brackets mark text that Sachs and Hunger restored. Each log-scaled bar shows the number $n$ of years that agree with the row’s strongest clause, labeled with $\\log_{2}(701/n)$ bits (Eq. 1 gives the scoring). Gray rows hold unscored text, and their bars reach all 701 years (dashed line) at 0 bits."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34297v1/fig3_x301492.svg",
+            "caption": "Five decisive clauses of X301492 narrow the candidates to one year. (a) Gray ticks mark the years that each clause agrees with on its own. Blue ticks mark the running intersection, and the counts of both are at the right. The orange row is the strict set computed from K K and I D I_{D} , the single year 150 BCE. (b) Decisive bits I D I_{D} of each candidate year. 150 BCE agrees with three clocks, and the five years with the next highest I D I_{D} agree with two each.",
+            "captionLatex": "Five decisive clauses of X301492 narrow the candidates to one year. (a) Gray ticks mark the years that each clause agrees with on its own. Blue ticks mark the running intersection, and the counts of both are at the right. The orange row is the strict set computed from $K$ and $I_{D}$ , the single year 150 BCE. (b) Decisive bits $I_{D}$ of each candidate year. 150 BCE agrees with three clocks, and the five years with the next highest $I_{D}$ agree with two each."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34297v1/fig4_benchmark.svg",
+            "caption": "Inclusion of the published year for the 120 benchmark records with decisive clauses, the 59 supporting-only records and all 179. (a) Percentage of records whose published year is among the first n n candidate years, on a logarithmic axis that ends at all 701 years. A record counts at n n only when each year ranked above or tied with its published year also lies within the first n n . (b) Percentage of records whose published year is in the first one or two groups, each a set of tied years.",
+            "captionLatex": "Inclusion of the published year for the 120 benchmark records with decisive clauses, the 59 supporting-only records and all 179. (a) Percentage of records whose published year is among the first $n$ candidate years, on a logarithmic axis that ends at all 701 years. A record counts at $n$ only when each year ranked above or tied with its published year also lies within the first $n$ . (b) Percentage of records whose published year is in the first one or two groups, each a set of tied years."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34297v1/figS1_sensitivity.svg",
+            "caption": "Figure S1: Sensitivity of the benchmark for the 120 records with decisive clauses, with the baseline values as dashed orange lines. (a) Published year in the first group, with all tied groups kept. (b) Median number of years in that group, on a logarithmic axis. (c) Published year in the strict set, on an axis that starts above zero. Each row changes one convention, removes one rule or clock, or changes one scoring policy. Group headers mark the six kinds of change, and section S7 defines each row. The row “Fixed Delta T shift” shifts ephemeris time, separately from the three eclipse trials of the baseline."
           },
           {
             "url": "https://arxiv.org/html/2610.34297v1/figS2_adart_iv.png",
             "caption": "Figure S2: Strict candidate sets of the 56 ADART IV entries that keep a decisive clause. Each row is one entry, from the narrowest set at the top to the widest at the bottom, in the order of Table S7 . Dark marks are strict candidates over the 701 years. Marks that repeat at a fixed spacing come from one clock, such as Jupiter, which returns to a sign about every 12 years."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.34297v1/fig2_diary.png",
-        "thumbnailAlt": "A diary tablet and the information in its clauses. (a) ADART I no. − 322 -322 B (British Museum, BM 45962), a diary for 323/322 BCE that records the death of Alexander the Great. Photograph by Shaunnol, Wikimedia Commons, public domain. (b) The opening of X301322 from ADART III, one tablet line per ",
+        "thumbnailUrl": "https://arxiv.org/html/2610.34297v1/fig1_workflow.svg",
+        "thumbnailAlt": "The automated workflow, with a worked example. The banner at the top names the written protocol of the rules and the held-out test ( SI Appendix , sections S2 and S8). In step 1, the parser turns a passage of the text into a clause, with its fields and marks. The language model checks it and adds th",
         "catchupDate": "2026-10-27"
       },
       {
@@ -278,7 +312,7 @@
         "published": "2026-10-27T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.34627",
-        "htmlUrl": "https://arxiv.org/html/2610.34627v1",
+        "htmlUrl": "https://arxiv.org/html/2610.34627v2",
         "authors": [
           "Marc Balboa Corominas"
         ],
@@ -288,12 +322,28 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.34627v1/fig04.png",
+            "url": "https://arxiv.org/html/2610.34627v2/fig01.svg",
+            "caption": "Evidence architecture of the programme. The five primary scientific planes retain their own truth conditions; BAII is an auxiliary literature-positioning evidence rather than a result plane."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34627v2/fig02.svg",
+            "caption": "Progression from the F2 observational pilot to the catalogue-scale F3A stress test. Denominators remain phase-specific and are not pooled."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34627v2/fig03.svg",
+            "caption": "Catalogue-scale F3A baseline gate and baseline-conditioned methodological transitions. The mismatch category is a reproduction mismatch, and transition labels are not confusion-matrix outcomes."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34627v2/fig04.png",
             "caption": "Independent HELDOUT synthetic selection surface across the frozen design. Hatched N/E cells denote structural no exposure rather than zero selection."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34627v2/fig05.svg",
+            "caption": "Conditional period recovery for the 152 selected true positives out of 1800 eligible synthetic positives. Period accuracy is conditioned on selection and is not a completeness measure."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.34627v1/fig04.png",
-        "thumbnailAlt": "Independent HELDOUT synthetic selection surface across the frozen design. Hatched N/E cells denote structural no exposure rather than zero selection.",
+        "thumbnailUrl": "https://arxiv.org/html/2610.34627v2/fig01.svg",
+        "thumbnailAlt": "Evidence architecture of the programme. The five primary scientific planes retain their own truth conditions; BAII is an auxiliary literature-positioning evidence rather than a result plane.",
         "catchupDate": "2026-10-27"
       },
       {
@@ -546,6 +596,14 @@
             "caption": "Fig. 1 : Typical HEP DAQ architecture. In the AdvCam design the dedicated readout-system stage (purple boxes) is bypassed: front-end data flow directly from the front-end electronics to the builder network."
           },
           {
+            "url": "https://arxiv.org/html/2610.35171v1/dcqcn_loop_article.svg",
+            "caption": "Fig. 2 : DCQCN feedback loop: the switch ECN-marks, the receiver replies with a CNP, the sender reacts."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.35171v1/lst_topology.svg",
+            "caption": "Fig. 3 : Simulated AdvCam-like tree topology: eight senders (5–12) feed three leaf switches (2, 3, 4); leaf 3 aggregates four senders, leaves 2 and 4 only two each. The leaves converge on a single root switch (1) and one receiver (0)."
+          },
+          {
             "url": "https://arxiv.org/html/2610.35171v1/images/pfc_unfairness.png",
             "caption": "Fig. 4 : Per-sender throughput with PFC only, ECN disabled. Senders behind the two-sender leaves (5–6, 11–12) obtain ∼ \\sim 1.58 Gb/s, while those behind the four-sender leaf (7–10) obtain only ∼ \\sim 0.81 Gb/s — a textbook parking-lot effect.",
             "captionLatex": "Fig. 4 : Per-sender throughput with PFC only, ECN disabled. Senders behind the two-sender leaves (5–6, 11–12) obtain $\\sim$ 1.58 Gb/s, while those behind the four-sender leaf (7–10) obtain only $\\sim$ 0.81 Gb/s — a textbook parking-lot effect."
@@ -560,22 +618,12 @@
             "caption": "Fig. 6 : Instantaneous throughput of one sender (node 12) in the ns-3 DCQCN run: oscillations around the fair-share rate during contention, sharp climb to the line rate as the other flows complete."
           },
           {
-            "url": "https://arxiv.org/html/2610.35171v1/images/dcqcn_sim_dashboard.png",
-            "caption": "Fig. 9 : DCQCN cocotb simulation dashboard. Top: measured throughput vs. emulated-switch threshold. Middle: R C R_{C} and R T R_{T} . Bottom: congestion estimator α \\alpha . Dashed green vertical lines mark CNPs received by the FPGA.",
-            "captionLatex": "Fig. 9 : DCQCN cocotb simulation dashboard. Top: measured throughput vs. emulated-switch threshold. Middle: $R_{C}$ and $R_{T}$ . Bottom: congestion estimator $\\alpha$ . Dashed green vertical lines mark CNPs received by the FPGA."
+            "url": "https://arxiv.org/html/2610.35171v1/dcqcn_block2.svg",
+            "caption": "Fig. 7 : FPGA network stack with the DCQCN rate limiter inserted between the RoCEv2 engine and the SURF UDP/IP+MAC."
           },
           {
-            "url": "https://arxiv.org/html/2610.35171v1/images/dcqcn_setup_nob.png",
-            "caption": "Fig. 10 : Hardware test bed: three KCU105 RoCEv2+DCQCN senders, one ECN-enabled FS N5860-48SC switch, one ConnectX-5 receiver. All links at 10 Gb/s."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.35171v1/images/no_dcqcn.png",
-            "caption": "Fig. 11 : Three-sender incast, DCQCN disabled: chaotic on/off pattern, unfair allocation."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.35171v1/images/dcqcn_hw_fairshare_v2.png",
-            "caption": "Fig. 12 : Three-sender incast, DCQCN enabled (parameters from Table II ): fair ∼ \\sim 3.3 Gb/s share, reactive redistribution as senders finish, 9.77 Gb/s aggregate.",
-            "captionLatex": "Fig. 12 : Three-sender incast, DCQCN enabled (parameters from Table II ): fair $\\sim$ 3.3 Gb/s share, reactive redistribution as senders finish, 9.77 Gb/s aggregate."
+            "url": "https://arxiv.org/html/2610.35171v1/dcqcn_sim.svg",
+            "caption": "Fig. 8 : DCQCN firmware simulation architecture: cocotb drives the HDL stack in Questa; Scapy bridges XGMII to a Soft-RoCE VM; an emulated switch monitors throughput and forges CNPs back when a threshold is exceeded."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.35171v1/images/DAQ_topology.jpg",
@@ -657,6 +705,43 @@
           "gr-qc",
           "astro-ph.IM"
         ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.33444v1/likelihood_compare_oversampled_conventional.svg",
+            "caption": "Absolute log-likelihood error for the oversampled conventional Fourier model and MEAL as a function of their respective frequency grid refinement parameters, j j and g g . Both calculations use the same upper cutoff f max = 25 / T obs f_{\\max}=25/T_{\\rm obs} . In the conventional model, Δ ​ f = 1 / ( j ​ T obs ) \\Delta f=1/(jT_{\\rm obs}) and the number of Fourier modes grows as n F = 25 ​ j n_{F}=25j . In MEAL, the projected basis, constructed from n F = 25 n_{F}=25 Fourier modes, is held fixed, while g g refines only the numerical Wiener-Khinchin integration used to construct Φ MEAL \\Phi_{\\rm MEAL} . Both methods converge toward the true likelihood as the frequency grid is refined, but MEAL achieves smaller errors at comparable grid density without increasing the basis dimension.",
+            "captionLatex": "Absolute log-likelihood error for the oversampled conventional Fourier model and MEAL as a function of their respective frequency grid refinement parameters, $j$ and $g$ . Both calculations use the same upper cutoff $f_{\\max}=25/T_{\\rm obs}$ . In the conventional model, $\\Delta f=1/(jT_{\\rm obs})$ and the number of Fourier modes grows as $n_{F}=25j$ . In MEAL, the projected basis, constructed from $n_{F}=25$ Fourier modes, is held fixed, while $g$ refines only the numerical Wiener-Khinchin integration used to construct $\\Phi_{\\rm MEAL}$ . Both methods converge toward the true likelihood as the frequency grid is refined, but MEAL achieves smaller errors at comparable grid density without increasing the basis dimension."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.33444v1/likelihood_compare_FFTInt.svg",
+            "caption": "Absolute log-likelihood error for FFT-Int and MEAL as a function of the number of interpolation nodes N node N_{\\rm node} . The FFT-Int model uses linear interpolation bases F int F_{\\rm int} of dimension N node N_{\\rm node} , while the corresponding MEAL basis F p F_{p} is constructed from the same F int F_{\\rm int} at each N node N_{\\rm node} . Both methods have the same Wiener-Khinchin frequency range, with f max = f Nyq = ( N node − 1 ) / ( 2 ​ T obs ) f_{\\max}=f_{\\rm Nyq}=(N_{\\rm node}-1)/(2T_{\\rm obs}) . The FFT oversampling parameter ω \\omega and the MEAL grid parameter g g are both set to 10 10 . MEAL gives consistently smaller likelihood errors.",
+            "captionLatex": "Absolute log-likelihood error for FFT-Int and MEAL as a function of the number of interpolation nodes $N_{\\rm node}$ . The FFT-Int model uses linear interpolation bases $F_{\\rm int}$ of dimension $N_{\\rm node}$ , while the corresponding MEAL basis $F_{p}$ is constructed from the same $F_{\\rm int}$ at each $N_{\\rm node}$ . Both methods have the same Wiener-Khinchin frequency range, with $f_{\\max}=f_{\\rm Nyq}=(N_{\\rm node}-1)/(2T_{\\rm obs})$ . The FFT oversampling parameter $\\omega$ and the MEAL grid parameter $g$ are both set to $10$ . MEAL gives consistently smaller likelihood errors."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.33444v1/likelihood_compare2.svg",
+            "caption": "Log-likelihoods computed using the oversampled conventional and MEAL models for the realistic dataset. The horizontal axis j j is defined through Δ ​ f = 1 / ( j ​ T obs ) \\Delta f=1/(jT_{\\rm obs}) . The conventional likelihood (solid green) converges to the true one as j j increases. The MEAL model (dashed orange) achieves better accuracy with n F = 30 n_{F}=30 (see text).",
+            "captionLatex": "Log-likelihoods computed using the oversampled conventional and MEAL models for the realistic dataset. The horizontal axis $j$ is defined through $\\Delta f=1/(jT_{\\rm obs})$ . The conventional likelihood (solid green) converges to the true one as $j$ increases. The MEAL model (dashed orange) achieves better accuracy with $n_{F}=30$ (see text)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.33444v1/MEAL_3p2_corner_legendre_new.svg",
+            "caption": "Corner plot of the GWB parameters in the conventional (green) and MEAL (orange) models. The blue lines represent the injected values."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.33444v1/MEAL_PSD_3_2_gamma_legendre_new.svg",
+            "caption": "Reconstruction of the PSD in the conventional (green) and MEAL (orange) models. The vertical red dashed lines represent the discrete frequencies k / T obs k/T_{\\rm obs} in the conventional model, and the numbers above label k k . The black dashed curve is the injected PSD, whose Gaussian feature is confined between 10 / T obs 10/T_{\\rm obs} and 11 / T obs 11/T_{\\rm obs} .",
+            "captionLatex": "Reconstruction of the PSD in the conventional (green) and MEAL (orange) models. The vertical red dashed lines represent the discrete frequencies $k/T_{\\rm obs}$ in the conventional model, and the numbers above label $k$ . The black dashed curve is the injected PSD, whose Gaussian feature is confined between $10/T_{\\rm obs}$ and $11/T_{\\rm obs}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.33444v1/Legendre_orf_reconstruction_new.svg",
+            "caption": "Reconstruction of the Legendre ORF (up to the fourth order) in the MEAL model. The black dashed curve is the injected Hellings-Downs curve."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.33444v1/likelihood_speed2.svg",
+            "caption": "Average likelihood evaluation times for the conventional and MEAL models, using two simple datasets similar to the dataset in Subsection IV.1 . The horizontal axis represents the number of basis functions, and g g denotes the density of the frequency grid for numerical integration in MEAL.",
+            "captionLatex": "Average likelihood evaluation times for the conventional and MEAL models, using two simple datasets similar to the dataset in Subsection IV.1 . The horizontal axis represents the number of basis functions, and $g$ denotes the density of the frequency grid for numerical integration in MEAL."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.33444v1/likelihood_compare_oversampled_conventional.svg",
+        "thumbnailAlt": "Absolute log-likelihood error for the oversampled conventional Fourier model and MEAL as a function of their respective frequency grid refinement parameters, j j and g g . Both calculations use the same upper cutoff f max = 25 / T obs f_{\\max}=25/T_{\\rm obs} . In the conventional model, Δ ​ f = 1 / ",
         "catchupDate": "2026-10-27"
       },
       {
@@ -682,6 +767,10 @@
           "astro-ph.IM"
         ],
         "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.33759v1/DAQ_Architecture_cropped.svg",
+            "caption": ": FPGA hardware platform and external interfaces."
+          },
           {
             "url": "https://arxiv.org/html/2610.33759v1/figures/Readout_Diagram.png",
             "caption": "(a) Top-level block diagram of the FPGA readout firmware. Blue blocks are Verilog modules inside the FPGA; ASIC0, ASIC1, the EZ-USB controller, oscillator, and PLL are external hardware components."
@@ -710,14 +799,10 @@
           {
             "url": "https://arxiv.org/html/2610.33759v1/figures/integrated_adc_readout.png",
             "caption": ": Integrated ADC readout timing: acquire mode (flag set on a hit) and sparse readout (13 clocks/channel, token per channel; powered-down channels skipped). Inset: trigger-to-flag latency ( 667 ns)."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.33759v1/figures/dac_linearity_overlay.png",
-            "caption": "(a) Pulser DAC output as a function of input Pulser DAC codes(voltage domain). The residual is expressed as a percentage of the full-scale voltage (INL)."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.33759v1/figures/Readout_Diagram.png",
-        "thumbnailAlt": "(a) Top-level block diagram of the FPGA readout firmware. Blue blocks are Verilog modules inside the FPGA; ASIC0, ASIC1, the EZ-USB controller, oscillator, and PLL are external hardware components.",
+        "thumbnailUrl": "https://arxiv.org/html/2610.33759v1/DAQ_Architecture_cropped.svg",
+        "thumbnailAlt": ": FPGA hardware platform and external interfaces.",
         "catchupDate": "2026-10-27"
       },
       {
@@ -736,6 +821,29 @@
           "astro-ph.CO",
           "astro-ph.IM"
         ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.33955v1/pk_ratio.svg",
+            "caption": "Ratio of the power spectrum from low-fidelity FastPM simulations (with number of steps N s = 20 N_{\\rm s}=20 (dashed) and 200 (solid)) and high-fidelity CAMELS simulations, averaged over all simulations. We consider the N-body matter power, hydrodynamic CDM-only power, and hydrodynamic total matter power (CDM+baryons; all) from CAMELS.",
+            "captionLatex": "Ratio of the power spectrum from low-fidelity FastPM simulations (with number of steps $N_{\\rm s}=20$ (dashed) and 200 (solid)) and high-fidelity CAMELS simulations, averaged over all simulations. We consider the N-body matter power, hydrodynamic CDM-only power, and hydrodynamic total matter power (CDM+baryons; all) from CAMELS."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.33955v1/nltp_camels_tng_kmax5_nsims.svg",
+            "caption": "The performance of the inference (NLTP) on the SBI models trained on only “high-fidelity” CAMELS simulations (solid black), and when pretrained on “low-fidelity” (FastPM) then finetuned on “high-fidelity” (CAMELS) simulations (dashed), as a function of the number of high-fidelity simulations ( N sim high − fid . N^{\\rm high-fid.}_{\\rm sim} ). The dotted line at NLTP=1 is the target NLTP at which we estimate the computational gain in the main text. From left to right column, the models are trained or finetuned using the power spectrum from N-body simulations, the CDM-only power spectrum in hydrodynamical simulations, and the total matter power spectrum in hydrodynamical simulations. Pretraining can be seen to require considerably fewer high-fidelity simulations.",
+            "captionLatex": "The performance of the inference (NLTP) on the SBI models trained on only “high-fidelity” CAMELS simulations (solid black), and when pretrained on “low-fidelity” (FastPM) then finetuned on “high-fidelity” (CAMELS) simulations (dashed), as a function of the number of high-fidelity simulations ( $N^{\\rm high-fid.}_{\\rm sim}$ ). The dotted line at NLTP=1 is the target NLTP at which we estimate the computational gain in the main text. From left to right column, the models are trained or finetuned using the power spectrum from N-body simulations, the CDM-only power spectrum in hydrodynamical simulations, and the total matter power spectrum in hydrodynamical simulations. Pretraining can be seen to require considerably fewer high-fidelity simulations."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.33955v1/nltp_camels_tng_kmax5_ncpuh.svg",
+            "caption": "Like Figure 2 , but as a function of CPU hours required to produce the simulations used for training (including for pretraining). Pretraining can be seen to require considerably fewer CPU hours: cheaper pretraining sets (red and blue) have the best performance when the simulation budget is low, with more expensive pretraining sets (green) overtaking for larger compute budgets."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.33955v1/coverage_camels_tng_kmax5_wshades.svg",
+            "caption": "Expected coverage probability computed using the Tests of Accuracy with Random Points (TARP) method for the posteriors generated for the N s = 20 N_{s}=20 and N sim pre = 2,000 N_{\\rm sim}^{\\rm pre}=2{,}000 case. The panels are divided by the types of power spectrum: N-body dark matter (left column), cold dark matter only in hydrodynamical simulations (middle column), and total matter in hydrodynamical simulations (right column). Each row shows the posterior calibration for different numbers of “high-fidelity” simulations ( N sims high − fid . N^{\\rm high-fid.}_{\\text{sims}} ). Solid lines denote the baseline models trained exclusively on “high-fidelity” CAMELS simulations, while dash-dotted lines represent the multi-fidelity models finetuned from FastPM pretraining. The diagonal dotted line indicates a perfectly calibrated posterior where the expected coverage matches the credibility level α \\alpha . Shaded regions indicate ± 1 \\pm 1 standard deviation in coverage across the three independently initialized models.",
+            "captionLatex": "Expected coverage probability computed using the Tests of Accuracy with Random Points (TARP) method for the posteriors generated for the $N_{s}=20$ and $N_{\\rm sim}^{\\rm pre}=2{,}000$ case. The panels are divided by the types of power spectrum: N-body dark matter (left column), cold dark matter only in hydrodynamical simulations (middle column), and total matter in hydrodynamical simulations (right column). Each row shows the posterior calibration for different numbers of “high-fidelity” simulations ( $N^{\\rm high-fid.}_{\\text{sims}}$ ). Solid lines denote the baseline models trained exclusively on “high-fidelity” CAMELS simulations, while dash-dotted lines represent the multi-fidelity models finetuned from FastPM pretraining. The diagonal dotted line indicates a perfectly calibrated posterior where the expected coverage matches the credibility level $\\alpha$ . Shaded regions indicate $\\pm 1$ standard deviation in coverage across the three independently initialized models."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.33955v1/pk_ratio.svg",
+        "thumbnailAlt": "Ratio of the power spectrum from low-fidelity FastPM simulations (with number of steps N s = 20 N_{\\rm s}=20 (dashed) and 200 (solid)) and high-fidelity CAMELS simulations, averaged over all simulations. We consider the N-body matter power, hydrodynamic CDM-only power, and hydrodynamic total matter ",
         "catchupDate": "2026-10-27"
       },
       {
@@ -755,6 +863,25 @@
           "hep-ex",
           "hep-ph"
         ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.34325v1/Covg.svg",
+            "caption": "Coverage as a function of θ = 𝔸 ​ u 1 \\theta=\\mathbb{{A}}\\sqrt{u_{1}} for the 1-scan BPM and the 2-scan likelihood “mix” frameworks. Calibrated value λ 0.1 \\lambda_{0.1} for BPM comes from equation ( 5 )—see text for details.",
+            "captionLatex": "Coverage as a function of $\\theta=\\mathbb{{A}}\\sqrt{u_{1}}$ for the 1-scan BPM and the 2-scan likelihood “mix” frameworks. Calibrated value $\\lambda_{0.1}$ for BPM comes from equation ( 5 )—see text for details."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34325v1/ULvsB.svg",
+            "caption": "Top: Expected upper limit as a function of β \\beta , for θ = 0 \\theta=0 and 90 % 90\\% CL. Bottom: Relative difference between the limiting cases ω → 0 \\omega\\to 0 and ω → ∞ \\omega\\to\\infty (solid) and between the “mix” and ω → ∞ \\omega\\to\\infty unconstrained likelihood approach (dashed). The geometric test reaches 𝔼 ⁡ [ ϑ ul ] = 6.3 \\mathbb{E}[\\vartheta_{\\text{{ul}}}]=6.3 for β = 5 \\beta=5 .",
+            "captionLatex": "Top: Expected upper limit as a function of $\\beta$ , for $\\theta=0$ and $90\\%$ CL. Bottom: Relative difference between the limiting cases $\\omega\\to 0$ and $\\omega\\to\\infty$ (solid) and between the “mix” and $\\omega\\to\\infty$ unconstrained likelihood approach (dashed). The geometric test reaches $\\mathbb{E}[\\vartheta_{\\text{{ul}}}]=6.3$ for $\\beta=5$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34325v1/alpha.svg",
+            "caption": "Expected upper limits at 90 % 90\\% CL on the | C a ​ γ | |C_{a\\gamma}| coupling achievable by ALPHA [ 6 ] (see text). The line-widths/shaded regions represent the interval 3 ≤ β ≤ 5 3\\leq\\beta\\leq 5 .",
+            "captionLatex": "Expected upper limits at $90\\%$ CL on the $|C_{a\\gamma}|$ coupling achievable by ALPHA [ 6 ] (see text). The line-widths/shaded regions represent the interval $3\\leq\\beta\\leq 5$ ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.34325v1/Covg.svg",
+        "thumbnailAlt": "Coverage as a function of θ = 𝔸 ​ u 1 \\theta=\\mathbb{{A}}\\sqrt{u_{1}} for the 1-scan BPM and the 2-scan likelihood “mix” frameworks. Calibrated value λ 0.1 \\lambda_{0.1} for BPM comes from equation ( 5 )—see text for details.",
         "catchupDate": "2026-10-27"
       },
       {
@@ -794,17 +921,22 @@
             "captionLatex": "Sky distribution of all detected sources in Galactic coordinates, with the Galactic centre in the middle and longitude increasing to the left. Shown is the surface density in equal-area HEALPix cells with $N_{\\rm side}=16$ , each covering approximately $13.4\\,\\mathrm{deg}^{2}$ ; the logarithmic colour scale gives sources per square degree. Flagged sources are included. Spatial variations combine real source structure, diffuse-emission contamination, and the non-uniform selection of the rendered image."
           },
           {
+            "url": "https://arxiv.org/html/2610.34395v1/detection_positions.svg",
+            "caption": "Base-model detection validation on the spatial test regions, excluding known remnant regions. Left: point-source completeness against eRASS1 as a function of reference 0.2–2.3 keV flux, averaged over the test footprint. Right: chance-corrected association reliability in S/N bins. The final bin also contains saturated detections, whose formal detection significance is represented as infinite in the catalogue. These detections should not be interpreted using ordinary noise statistics. The 90% completeness level is not reached by the monotone completeness estimate."
+          },
+          {
             "url": "https://arxiv.org/html/2610.34395v1/flux_comparison.png",
             "caption": "Direct flux validation against 2RXS (left), the XMM-Newton slew survey XMMSL3 (middle), and eRASS1 (right). Dots mark individual associations: blue denotes the western footprint (DE) and red the eastern footprint (RU). Image fluxes are in 0.2–2.3 keV; reference bands are labelled on each abscissa, and the solid lines indicate numerical equality rather than a spectral conversion. The external panels use the final catalogue with the eastern flux-scale correction applied. The 2RXS sample requires detection likelihood at least 10, screening flag zero, and no significant extent; nearest image matches lie within 120 ​ ″ 120\\arcsec . Its native 0.1–2.4 keV fluxes are estimated from count rates and hardness ratios. The XMMSL3 panel uses point-like detections grouped by unique source with median flux above 2 × 10 − 12 2\\times 10^{-12} erg ​ cm − 2 ​ s − 1 \\mathrm{erg\\,cm^{-2}\\,s^{-1}} in 0.2–2.0 keV and matches within 180 ​ ″ 180\\arcsec . Both external samples exclude remnant masks and a 0.5 ​ ° 0.5\\degr region around the image joins. The eRASS1 panel contains 3697 point-like reference associations in the western test regions, with positive broad-band reference flux and separation below 150 ​ ″ 150\\arcsec , as in Table 2 . It uses base-model fluxes. No source-by-source band conversion or variability correction is applied, and the plotted associations are not statistically corrected for chance matches.",
             "captionLatex": "Direct flux validation against 2RXS (left), the XMM-Newton slew survey XMMSL3 (middle), and eRASS1 (right). Dots mark individual associations: blue denotes the western footprint (DE) and red the eastern footprint (RU). Image fluxes are in 0.2–2.3 keV; reference bands are labelled on each abscissa, and the solid lines indicate numerical equality rather than a spectral conversion. The external panels use the final catalogue with the eastern flux-scale correction applied. The 2RXS sample requires detection likelihood at least 10, screening flag zero, and no significant extent; nearest image matches lie within $120\\arcsec$ . Its native 0.1–2.4 keV fluxes are estimated from count rates and hardness ratios. The XMMSL3 panel uses point-like detections grouped by unique source with median flux above $2\\times 10^{-12}$ $\\mathrm{erg\\,cm^{-2}\\,s^{-1}}$ in 0.2–2.0 keV and matches within $180\\arcsec$ . Both external samples exclude remnant masks and a $0.5\\degr$ region around the image joins. The eRASS1 panel contains 3697 point-like reference associations in the western test regions, with positive broad-band reference flux and separation below $150\\arcsec$ , as in Table 2 . It uses base-model fluxes. No source-by-source band conversion or variability correction is applied, and the plotted associations are not statistically corrected for chance matches."
           },
           {
-            "url": "https://arxiv.org/html/2610.34395v1/figA8_bright_residuals.png",
-            "caption": "Examples of source modelling in the tile products. Columns show the input, fitted background plus source model, and source-subtracted image in the same display units. Rows show, from top to bottom, an unsaturated point-like reference source, a saturated point-like source, an extended reference source, and a blend. The cyan cross marks the selected eRASS1 reference position; orange circles mark image-catalogue sources. Axes give Galactic longitude and latitude. The panels illustrate residuals and association ambiguities; the labels describe the reference-source selection and do not assert that every fitted component has the corresponding physical morphology."
+            "url": "https://arxiv.org/html/2610.34395v1/fig11_lognlogs.svg",
+            "caption": "Cumulative number counts at | b | > 20 ​ ° |b|>20\\degr . Left: image catalogues in the western (blue) and eastern (red) footprints, eRASS1 (black dashed), and 2RXS (dotted). Shading shows counting errors N / Ω \\sqrt{N}/\\Omega , without completeness or calibration uncertainties. Image and eRASS1 fluxes refer to 0.2–2.3 keV; 2RXS retains its native 0.1–2.4 keV band. Right: eastern/western image counts (red) and western image/eRASS1 counts (blue). All samples use the same HEALPix mask for the rendered footprint, image-edge margin, 0.5 ​ ° 0.5\\degr join exclusions, and all SNRcat masks; the retained mask area normalises each curve. The 2RXS sample additionally retains its catalogue likelihood and screening cuts. No completeness or band-conversion correction is applied.",
+            "captionLatex": "Cumulative number counts at $|b|>20\\degr$ . Left: image catalogues in the western (blue) and eastern (red) footprints, eRASS1 (black dashed), and 2RXS (dotted). Shading shows counting errors $\\sqrt{N}/\\Omega$ , without completeness or calibration uncertainties. Image and eRASS1 fluxes refer to 0.2–2.3 keV; 2RXS retains its native 0.1–2.4 keV band. Right: eastern/western image counts (red) and western image/eRASS1 counts (blue). All samples use the same HEALPix mask for the rendered footprint, image-edge margin, $0.5\\degr$ join exclusions, and all SNRcat masks; the retained mask area normalises each curve. The 2RXS sample additionally retains its catalogue likelihood and screening cuts. No completeness or band-conversion correction is applied."
           },
           {
-            "url": "https://arxiv.org/html/2610.34395v1/figA7_healpix_data.png",
-            "caption": "Calibrated HEALPix image (top) and source-subtracted, gap-filled companion rendering (bottom), in Galactic coordinates. Both use the same per-channel display limits and asinh stretch; colours correspond to the three image channels after empirical calibration against the eRASS1 HiPS bands. The subtraction removes fitted source components, but unresolved sources and extended structures remain. Cyan outlines identify SNRcat remnants; yellow outlines and labels identify broad or named extended objects. Orange outlines identify additional bright-source masks applied for this plot. Clipped-core pixels replaced by model backgrounds and interpolated footprint gaps are not recovered observations. The displayed map does not propagate the tile-level modelling mask."
+            "url": "https://arxiv.org/html/2610.34395v1/figA8_bright_residuals.png",
+            "caption": "Examples of source modelling in the tile products. Columns show the input, fitted background plus source model, and source-subtracted image in the same display units. Rows show, from top to bottom, an unsaturated point-like reference source, a saturated point-like source, an extended reference source, and a blend. The cyan cross marks the selected eRASS1 reference position; orange circles mark image-catalogue sources. Axes give Galactic longitude and latitude. The panels illustrate residuals and association ambiguities; the labels describe the reference-source selection and do not assert that every fitted component has the corresponding physical morphology."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.34395v1/fig01_input_image.png",
@@ -836,6 +968,15 @@
             "caption": "Panels (a) and (c) display the full HMI LOS magnetogram FOVs for NOAA AR13664 and AR13842, which produce recurring X-class flares. For each flare, panels (b) and (d) are zoomed-in views of HMI LOS magnetic field (left), AIA 1700 Å flare ribbons (center), and AIA 94 Å flare loops (right). Panel (b) highlights AR13664 during the X1.0 & M7.2 flare on 2024 May 8; X2.2 & X1.1 on May 9; X3.9 on May 10; and X5.8 on May 11. Panel (d) covers AR13842 during X7.1 and X9.0 flares on October 1 and 3, 2024."
           },
           {
+            "url": "https://arxiv.org/html/2610.34510v1/Fig2.svg",
+            "caption": "Panel (a) shows the temporal evolution of helicity accumulation (dotted orange line) and winding accumulation (solid magenta line) in AR 13664 from 00:00 UT on May 8, 2024, to 04:00 UT on May 11, 2024. The GOES 1–8 Å X-ray flux (dashed black line) is plotted against the right-hand y y -axis in panels (b), (c), and (d). Vertical dotted lines indicate the peak times of flares ≥ \\geq M5.0. Panel (b) displays the temporal evolution of the helicity flux ( H ˙ \\dot{H} , orange line). Panel (c) shows the winding flux, L ˙ \\dot{L} (green line; units of km 4 ​ s − 1 \\mathrm{km}^{4}\\,\\mathrm{s}^{-1} ), overlaid with the running mean, μ \\mu , calculated from the preceding hour of data, and an envelope of μ ± 2 ​ σ \\mu\\pm 2\\sigma (green shaded region), where σ \\sigma represents the standard deviation. Significant excursions beyond the 2 ​ σ 2\\sigma threshold are highlighted (see red lines in panel ’c’), indicating potential statistical precursor signatures. Panel (d) shows the temporal evolution of the winding flux smoothed using a three-dimensional Gaussian filter ( L ˙ G \\dot{L}_{G} ; blue line) and backward-looking signal (the running mean of the preceding hour, μ \\mu ; dashed grey curve and a μ ± 2 ​ σ \\mu\\pm 2\\sigma envelope; green shaded region), with red stars marking distinct excursions of the precursor indicator preceding the major flaring activity.",
+            "captionLatex": "Panel (a) shows the temporal evolution of helicity accumulation (dotted orange line) and winding accumulation (solid magenta line) in AR 13664 from 00:00 UT on May 8, 2024, to 04:00 UT on May 11, 2024. The GOES 1–8 Å X-ray flux (dashed black line) is plotted against the right-hand $y$ -axis in panels (b), (c), and (d). Vertical dotted lines indicate the peak times of flares $\\geq$ M5.0. Panel (b) displays the temporal evolution of the helicity flux ( $\\dot{H}$ , orange line). Panel (c) shows the winding flux, $\\dot{L}$ (green line; units of $\\mathrm{km}^{4}\\,\\mathrm{s}^{-1}$ ), overlaid with the running mean, $\\mu$ , calculated from the preceding hour of data, and an envelope of $\\mu\\pm 2\\sigma$ (green shaded region), where $\\sigma$ represents the standard deviation. Significant excursions beyond the $2\\sigma$ threshold are highlighted (see red lines in panel ’c’), indicating potential statistical precursor signatures. Panel (d) shows the temporal evolution of the winding flux smoothed using a three-dimensional Gaussian filter ( $\\dot{L}_{G}$ ; blue line) and backward-looking signal (the running mean of the preceding hour, $\\mu$ ; dashed grey curve and a $\\mu\\pm 2\\sigma$ envelope; green shaded region), with red stars marking distinct excursions of the precursor indicator preceding the major flaring activity."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34510v1/Fig3.svg",
+            "caption": "Similar to Figure 2, but for AR 13842, covering the period from 2024 October 1 at 17:00 UT to 2024 October 3 at 15:00 UT."
+          },
+          {
             "url": "https://arxiv.org/html/2610.34510v1/Fig4.png",
             "caption": "Zoomed-in temporal profiles of winding flux ( L ˙ \\dot{L} ; a-i) for five X-class and four M-class flares from AR 13664. Panels (j, k, l): Temporal evolution for X7.1, M3.6 and X9.0 flares from AR 13842. GOES soft X-ray flux (blue) and SOLSEX X-ray counts (red; panels j, k, l) are overplotted. Flare and winding flux peaks are marked by vertical dotted blue and black lines, respectively, highlighting preflare activity.",
             "captionLatex": "Zoomed-in temporal profiles of winding flux ( $\\dot{L}$ ; a-i) for five X-class and four M-class flares from AR 13664. Panels (j, k, l): Temporal evolution for X7.1, M3.6 and X9.0 flares from AR 13842. GOES soft X-ray flux (blue) and SOLSEX X-ray counts (red; panels j, k, l) are overplotted. Flare and winding flux peaks are marked by vertical dotted blue and black lines, respectively, highlighting preflare activity."
@@ -859,16 +1000,6 @@
             "url": "https://arxiv.org/html/2610.34510v1/Fig8.png",
             "caption": "Panels (a, g): Simultaneous time evolution of winding flux (black line with solid circles) and winding-flux-based masked PIL pixel counts (gray bars) through the preflare-to-peak phase of X1.0 and M7.2 flares from AR 13664 and X9.0 flare from AR 13842. Red vertical dashed lines mark flare peak times. Panels (b, d, h): Winding-based masked PIL maps showing strong PILs represented by yellow ( | ℒ ˙ | ≥ |\\dot{\\mathcal{L}}|\\geq 5000 km 2 /s), green ( | ℒ ˙ | ≥ |\\dot{\\mathcal{L}}|\\geq 7500 km 2 /s) and red ( | ℒ ˙ | ≥ |\\dot{\\mathcal{L}}|\\geq 10000 km 2 /s) hollow ( | B z | ≥ |B_{z}|\\geq 500 G) and filled ( | B z | ≥ |B_{z}|\\geq 1000 G) contours, indicating preflare activity of the flares mentioned in panels (a, g). Panels (c, e, i): Composite B z B_{z} and AIA 1700 Å (red–yellow) maps, revealing flare ribbons around strong PILs during the peak time of flares mentioned in panels (a, g). Panels (f, j): Temporal evolution of winding-flux-based masked PIL pixel counts for the entire temporal domain of AR 13664 and AR 13842, indicating pre- and post-flare activity for all the flares analyzed in this study.",
             "captionLatex": "Panels (a, g): Simultaneous time evolution of winding flux (black line with solid circles) and winding-flux-based masked PIL pixel counts (gray bars) through the preflare-to-peak phase of X1.0 and M7.2 flares from AR 13664 and X9.0 flare from AR 13842. Red vertical dashed lines mark flare peak times. Panels (b, d, h): Winding-based masked PIL maps showing strong PILs represented by yellow ( $|\\dot{\\mathcal{L}}|\\geq$ 5000 km 2 /s), green ( $|\\dot{\\mathcal{L}}|\\geq$ 7500 km 2 /s) and red ( $|\\dot{\\mathcal{L}}|\\geq$ 10000 km 2 /s) hollow ( $|B_{z}|\\geq$ 500 G) and filled ( $|B_{z}|\\geq$ 1000 G) contours, indicating preflare activity of the flares mentioned in panels (a, g). Panels (c, e, i): Composite $B_{z}$ and AIA 1700 Å (red–yellow) maps, revealing flare ribbons around strong PILs during the peak time of flares mentioned in panels (a, g). Panels (f, j): Temporal evolution of winding-flux-based masked PIL pixel counts for the entire temporal domain of AR 13664 and AR 13842, indicating pre- and post-flare activity for all the flares analyzed in this study."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.34510v1/Fig9.png",
-            "caption": "Spatiotemporal evolution of strong ∇ ( P ​ I ​ L ) \\nabla(PIL) pixel clustering before flare onset, derived from winding-based masked PIL maps for X1.0, M7.2 (AR13664, left) and X9.0 (AR13842, right). Colored tiles indicate locations where winding-based masked ∇ ( P ​ I ​ L ) \\nabla(PIL) exceeds 2000 G Mm -1 . Coronal connectivity is traced by overplotted AIA 94 Å intensity (black loops). Clustering and temporal growth of high-gradient PIL segments highlight pre-flare magnetic geometry and localization of intense activity.",
-            "captionLatex": "Spatiotemporal evolution of strong $\\nabla(PIL)$ pixel clustering before flare onset, derived from winding-based masked PIL maps for X1.0, M7.2 (AR13664, left) and X9.0 (AR13842, right). Colored tiles indicate locations where winding-based masked $\\nabla(PIL)$ exceeds 2000 G Mm -1 . Coronal connectivity is traced by overplotted AIA 94 Å intensity (black loops). Clustering and temporal growth of high-gradient PIL segments highlight pre-flare magnetic geometry and localization of intense activity."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.34510v1/Fig10.png",
-            "caption": "Spatiotemporal evolution of strong ∇ ( P ​ I ​ L ) \\nabla(PIL) pixels before flare onset, derived from winding-based masked PIL data for three major flares in AR13664, isolates potential triggering sites during recurrent activity. Panels (a–d) show ∇ ( P ​ I ​ L ) \\nabla(PIL) evolution for X1.0 and M7.2 using a threshold of 2000 G Mm -1 . Panels (e–h) and (i–l) present X2.2 evolution at 2000 G Mm -1 and 2500 G Mm -1 , respectively, while panels (m–p) and (q–t) show X5.8 at 2000 G Mm -1 and 5000 G Mm -1 . Varying the threshold allows identification of possible triggering sites (white circles) associated with the recurring flares.",
-            "captionLatex": "Spatiotemporal evolution of strong $\\nabla(PIL)$ pixels before flare onset, derived from winding-based masked PIL data for three major flares in AR13664, isolates potential triggering sites during recurrent activity. Panels (a–d) show $\\nabla(PIL)$ evolution for X1.0 and M7.2 using a threshold of 2000 G Mm -1 . Panels (e–h) and (i–l) present X2.2 evolution at 2000 G Mm -1 and 2500 G Mm -1 , respectively, while panels (m–p) and (q–t) show X5.8 at 2000 G Mm -1 and 5000 G Mm -1 . Varying the threshold allows identification of possible triggering sites (white circles) associated with the recurring flares."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.34510v1/Fig1.png",
@@ -882,7 +1013,7 @@
         "published": "2026-10-27T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.34554",
-        "htmlUrl": "https://arxiv.org/html/2610.34554v1",
+        "htmlUrl": "https://arxiv.org/html/2610.34554v2",
         "authors": [
           "Christopher J. Santorelli",
           "Alexander M. Wyglinski"
@@ -894,43 +1025,45 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.34554v1/candidates_pole.png",
+            "url": "https://arxiv.org/html/2610.34554v2/lunarrf_concept.svg",
+            "caption": "Fig. 1: Candidate LunarRF mast sites are enumerated on the south-polar terrain (left). For each mast, the system computes what it can reach with the terrain in the way, the ground in view, the ground just behind a rim that diffraction still reaches, and the ground that is hidden (center). Every footprint is merged into one pole-wide coverage atlas, darker where several masts overlap (right). Fig. 2 names the inputs, the processing loop and the outputs of the system outlined here, while Fig. 3 details the operations inside the processing block."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34554v2/lunarrf_level0.svg",
+            "caption": "Fig. 2: The terrain, the candidate mast table and the link budget enter the level-0 LunarRF processing block as its three inputs. The block produces the atlas layers, the per-mast coverage table and the run manifest. Processing is a loop between two components with fully separate state. The footprint engine owns one mast at a time on the GPU, and the resolver owns the pole-wide accumulators on the CPU. The footprint is the only data that crosses between them. The resolver applies order-independent per-cell rules, so the candidate list can be sharded and run in parallel, and a run that stops continues from its manifest rather than from the start."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34554v2/lunarrf_level1.svg",
+            "caption": "Fig. 3: The engine evaluates the terrain geometry once per mast on 8192 8192 radial profiles. It evaluates the propagation loss once per band on those same profiles. The loss model therefore sees the raw, unsmoothed terrain. The footprint carries the received power, the line-of-sight flag and the range of every cell. Nothing is thresholded or cached inside the engine. The resolver merges each footprint into the per-tile accumulators without knowing which mast it is merging, which shard produced it, or in what order the footprints arrive. This independence allows the run to be sharded and resumed. Run management is shared by both halves. It is the only place that reads the manifest. The link budget, the diffraction model and the merge rules are given in Sections III-C and III-D .",
+            "captionLatex": "Fig. 3: The engine evaluates the terrain geometry once per mast on $8192$ radial profiles. It evaluates the propagation loss once per band on those same profiles. The loss model therefore sees the raw, unsmoothed terrain. The footprint carries the received power, the line-of-sight flag and the range of every cell. Nothing is thresholded or cached inside the engine. The resolver merges each footprint into the per-tile accumulators without knowing which mast it is merging, which shard produced it, or in what order the footprints arrive. This independence allows the run to be sharded and resumed. Run management is shared by both halves. It is the only place that reads the manifest. The link budget, the diffraction model and the merge rules are given in Sections III-C and III-D ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34554v2/candidates_pole.png",
             "caption": "Fig. 4: Candidate mast sites are shown on the orbit-adjusted LOLA 20 m 20\\text{\\,}\\mathrm{m} DEM in south polar stereographic projection, 80 ​ ° S– 90 ​ ° S. Gray marks the 10 , 499 10,499 ridge-class sites, and magenta marks the 1328 1328 landing-site-class sites. Orange rings mark the ridge sites whose height differs by more than 20 m 20\\text{\\,}\\mathrm{m} between the PDS LDEM_80S_20M and the adjusted product ( n = 77 n=77 ). All 77 are higher in the adjusted product (Section III-B5 ). Black outlines show the nine 2024 region footprints as solid lines and the 2022-only footprints as dashed lines, numbered beside each footprint.",
             "captionLatex": "Fig. 4: Candidate mast sites are shown on the orbit-adjusted LOLA $20\\text{\\,}\\mathrm{m}$ DEM in south polar stereographic projection, S– S. Gray marks the $10,499$ ridge-class sites, and magenta marks the $1328$ landing-site-class sites. Orange rings mark the ridge sites whose height differs by more than $20\\text{\\,}\\mathrm{m}$ between the PDS LDEM_80S_20M and the adjusted product ( $n=77$ ). All 77 are higher in the adjusted product (Section III-B5 ). Black outlines show the nine 2024 region footprints as solid lines and the 2022-only footprints as dashed lines, numbered beside each footprint."
           },
           {
-            "url": "https://arxiv.org/html/2610.34554v1/single_mast_base_case.png",
+            "url": "https://arxiv.org/html/2610.34554v2/concept_profile.svg",
+            "caption": "Fig. 5: Receiver classes are sketched along one ray from a mast on schematic terrain. Receivers in geometric line of sight are served at near free-space power. Receivers hidden just behind a crest can still be served by diffraction over it, at reduced power. Receivers deep in shadow, or in view but beyond the range of the link budget, are not served. The engine makes this test on every ray and every cell of the window."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34554v2/single_mast_base_case.png",
             "caption": "Fig. 6: The base case of the atlas engine is shown for one candidate mast (candidate 6430, ridge class, 84.13 ​ ° S, 131.66 ​ ° W) at 1.8 GHz 1.8\\text{\\,}\\mathrm{GHz} with the atlas link budget ( 30 dBm 30\\text{\\,}\\mathrm{d}\\mathrm{B}\\mathrm{m} base station, isotropic antennas, 4 m 4\\text{\\,}\\mathrm{m} mast, 1.5 m 1.5\\text{\\,}\\mathrm{m} receiver, effective threshold − 94.4 dBm -94.4\\text{\\,}\\mathrm{d}\\mathrm{B}\\mathrm{m} , ray radius 22.0 km 22.0\\text{\\,}\\mathrm{km} ). Panel (a) gives a plan view of the 2207 × 2207 2207\\times 2207 -cell DEM window ( 20 m 20\\text{\\,}\\mathrm{m} cells). Light gray marks the cells covered in line of sight ( 226.8 km 2 226.8\\text{\\,}{\\mathrm{km}}^{2} ), dark gray marks the cells covered by diffraction ( 1.1 km 2 1.1\\text{\\,}{\\mathrm{km}}^{2} ), and white marks the cells not covered. The mast covers 227.9 km 2 227.9\\text{\\,}{\\mathrm{km}}^{2} and sees 324.3 km 2 324.3\\text{\\,}{\\mathrm{km}}^{2} of the 1526 km 2 1526\\text{\\,}{\\mathrm{km}}^{2} disc. Panel (b) shows the terrain along A–A ′ (azimuth 30 ​ ° , chosen to cross the visible valley wall) with the sphere drop applied. It draws the horizon ray through the crest that shadows the valley, a direct ray to a visible receiver on the far wall, and a diffracted path over the far crest to a shadowed receiver. The strip marks receivers without line of sight. Panel (c) shows the received power along A–A ′ . The curves are the atlas value (Delta-Bullington on every receiver), free space and the coverage threshold. The strip marks covered receivers. The far wall is covered in line of sight at 8.6 – 13.4 km 8.613.4\\text{\\,}\\mathrm{km} , the valley floor is 25 – 35 dB 2535\\text{\\,}\\mathrm{d}\\mathrm{B} below free space, and the only receivers covered without line of sight lie just beyond the near crest.",
             "captionLatex": "Fig. 6: The base case of the atlas engine is shown for one candidate mast (candidate 6430, ridge class, S, W) at $1.8\\text{\\,}\\mathrm{GHz}$ with the atlas link budget ( $30\\text{\\,}\\mathrm{d}\\mathrm{B}\\mathrm{m}$ base station, isotropic antennas, $4\\text{\\,}\\mathrm{m}$ mast, $1.5\\text{\\,}\\mathrm{m}$ receiver, effective threshold $-94.4\\text{\\,}\\mathrm{d}\\mathrm{B}\\mathrm{m}$ , ray radius $22.0\\text{\\,}\\mathrm{km}$ ). Panel (a) gives a plan view of the $2207\\times 2207$ -cell DEM window ( $20\\text{\\,}\\mathrm{m}$ cells). Light gray marks the cells covered in line of sight ( $226.8\\text{\\,}{\\mathrm{km}}^{2}$ ), dark gray marks the cells covered by diffraction ( $1.1\\text{\\,}{\\mathrm{km}}^{2}$ ), and white marks the cells not covered. The mast covers $227.9\\text{\\,}{\\mathrm{km}}^{2}$ and sees $324.3\\text{\\,}{\\mathrm{km}}^{2}$ of the $1526\\text{\\,}{\\mathrm{km}}^{2}$ disc. Panel (b) shows the terrain along A–A ′ (azimuth , chosen to cross the visible valley wall) with the sphere drop applied. It draws the horizon ray through the crest that shadows the valley, a direct ray to a visible receiver on the far wall, and a diffracted path over the far crest to a shadowed receiver. The strip marks receivers without line of sight. Panel (c) shows the received power along A–A ′ . The curves are the atlas value (Delta-Bullington on every receiver), free space and the coverage threshold. The strip marks covered receivers. The far wall is covered in line of sight at $8.613.4\\text{\\,}\\mathrm{km}$ , the valley floor is $2535\\text{\\,}\\mathrm{d}\\mathrm{B}$ below free space, and the only receivers covered without line of sight lie just beyond the near crest."
           },
           {
-            "url": "https://arxiv.org/html/2610.34554v1/atlas_power_pole.png",
+            "url": "https://arxiv.org/html/2610.34554v2/pe_profiles.svg",
+            "caption": "Fig. 7: Excess loss is shown along real LOLA profiles. Orange marks the split-step parabolic-equation reference with the impedance ground, and blue marks Delta-Bullington, the atlas value. The terrain profile is shaded. The strip along the top marks receivers in shadow (gray) and receivers behind a segment steeper than 5 ​ ° (hatched), the limit adopted for the shadow comparison. One profile is shown per latitude band and class at 1.8 GHz 1.8\\text{\\,}\\mathrm{GHz} , in each case at the azimuth with the most receivers inside the slope limit. The retired two-ray layer is not drawn because it coincides with the atlas value at this scale.",
+            "captionLatex": "Fig. 7: Excess loss is shown along real LOLA profiles. Orange marks the split-step parabolic-equation reference with the impedance ground, and blue marks Delta-Bullington, the atlas value. The terrain profile is shaded. The strip along the top marks receivers in shadow (gray) and receivers behind a segment steeper than (hatched), the limit adopted for the shadow comparison. One profile is shown per latitude band and class at $1.8\\text{\\,}\\mathrm{GHz}$ , in each case at the azimuth with the most receivers inside the slope limit. The retired two-ray layer is not drawn because it coincides with the atlas value at this scale."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34554v2/atlas_power_pole.png",
             "caption": "Fig. 8: Best-server received power is shown over the 80 ​ ° S– 90 ​ ° S disc with every candidate mast active, (a) at 1.8 GHz 1.8\\text{\\,}\\mathrm{GHz} and (b) at 5.855 GHz 5.855\\text{\\,}\\mathrm{GHz} . The maps are 160 m 160\\text{\\,}\\mathrm{m} block-maximum mosaics rendered at 640 m 640\\text{\\,}\\mathrm{m} . Gray marks the cells below the − 94.4 dBm -94.4\\text{\\,}\\mathrm{d}\\mathrm{B}\\mathrm{m} threshold, which are not coverable. Black outlines show the nine 2024 Artemis candidate landing regions as solid lines and the three 2022-only regions with public footprints as dashed lines. Dotted rings mark 82 ​ ° S to 88 ​ ° S. Footprints are numbered, and the key below the map matches Table XI . At 1.8 GHz 1.8\\text{\\,}\\mathrm{GHz} the uncoverable area is concentrated on, but not confined to, the large permanently shadowed crater floors near the pole (Table VI ). At 5.855 GHz 5.855\\text{\\,}\\mathrm{GHz} the plains between ridge clusters also fall below threshold.",
             "captionLatex": "Fig. 8: Best-server received power is shown over the S– S disc with every candidate mast active, (a) at $1.8\\text{\\,}\\mathrm{GHz}$ and (b) at $5.855\\text{\\,}\\mathrm{GHz}$ . The maps are $160\\text{\\,}\\mathrm{m}$ block-maximum mosaics rendered at $640\\text{\\,}\\mathrm{m}$ . Gray marks the cells below the $-94.4\\text{\\,}\\mathrm{d}\\mathrm{B}\\mathrm{m}$ threshold, which are not coverable. Black outlines show the nine 2024 Artemis candidate landing regions as solid lines and the three 2022-only regions with public footprints as dashed lines. Dotted rings mark S to S. Footprints are numbered, and the key below the map matches Table XI . At $1.8\\text{\\,}\\mathrm{GHz}$ the uncoverable area is concentrated on, but not confined to, the large permanently shadowed crater floors near the pole (Table VI ). At $5.855\\text{\\,}\\mathrm{GHz}$ the plains between ridge clusters also fall below threshold."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.34554v1/atlas_power_pole_allbands.png",
-            "caption": "Fig. 9: Best-server received power for all five bands, same rendering and region numbering as Fig. 8 , with the symbols and the region key in the lower-right panel. The coverable area shrinks toward the candidate clusters as the free-space range falls from 22.0 km 22.0\\text{\\,}\\mathrm{km} at 1.8 GHz 1.8\\text{\\,}\\mathrm{GHz} to 1.6 km 1.6\\text{\\,}\\mathrm{km} at 25.375 GHz 25.375\\text{\\,}\\mathrm{GHz} .",
-            "captionLatex": "Fig. 9: Best-server received power for all five bands, same rendering and region numbering as Fig. 8 , with the symbols and the region key in the lower-right panel. The coverable area shrinks toward the candidate clusters as the free-space range falls from $22.0\\text{\\,}\\mathrm{km}$ at $1.8\\text{\\,}\\mathrm{GHz}$ to $1.6\\text{\\,}\\mathrm{km}$ at $25.375\\text{\\,}\\mathrm{GHz}$ ."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.34554v1/atlas_count_pole.png",
-            "caption": "Fig. 10: Serving redundancy is shown as the number of candidate masts whose received power at the cell exceeds the threshold, (a) at 1.8 GHz 1.8\\text{\\,}\\mathrm{GHz} and (b) at 5.855 GHz 5.855\\text{\\,}\\mathrm{GHz} . Region outlines and numbering follow Fig. 8 . The count depends on the candidate density ( 1 km 1\\text{\\,}\\mathrm{km} spacing) and is a measure of siting flexibility, not of a network property. The floors of illuminated craters such as Amundsen (at about x = 170 km x=$170\\text{\\,}\\mathrm{km}$ , y = 0 y=0 ) are seen by every rim site, while the plains between ridge clusters are served by one or two distant masts.",
-            "captionLatex": "Fig. 10: Serving redundancy is shown as the number of candidate masts whose received power at the cell exceeds the threshold, (a) at $1.8\\text{\\,}\\mathrm{GHz}$ and (b) at $5.855\\text{\\,}\\mathrm{GHz}$ . Region outlines and numbering follow Fig. 8 . The count depends on the candidate density ( $1\\text{\\,}\\mathrm{km}$ spacing) and is a measure of siting flexibility, not of a network property. The floors of illuminated craters such as Amundsen (at about $x=$170\\text{\\,}\\mathrm{km}$$ , $y=0$ ) are seen by every rim site, while the plains between ridge clusters are served by one or two distant masts."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.34554v1/atlas_regions_1p800GHz.png",
-            "caption": "Fig. 14: Best-server received power at 1.8 GHz 1.8\\text{\\,}\\mathrm{GHz} is shown in each Artemis candidate landing region with a public USGS footprint ( 20 m 20\\text{\\,}\\mathrm{m} resolution rendered at 40 m 40\\text{\\,}\\mathrm{m} , 8 km 8\\text{\\,}\\mathrm{km} margin around the footprint). Panel numbers follow Fig. 4 and Table XI . Black triangles mark the ridge-class sites, and white circles mark the landing-site class. The black box is the footprint, dashed for the 2022-only regions. Panels (a)–(i) are the nine 2024 regions, and panels (j)–(l) are the 2022-only regions.",
-            "captionLatex": "Fig. 14: Best-server received power at $1.8\\text{\\,}\\mathrm{GHz}$ is shown in each Artemis candidate landing region with a public USGS footprint ( $20\\text{\\,}\\mathrm{m}$ resolution rendered at $40\\text{\\,}\\mathrm{m}$ , $8\\text{\\,}\\mathrm{km}$ margin around the footprint). Panel numbers follow Fig. 4 and Table XI . Black triangles mark the ridge-class sites, and white circles mark the landing-site class. The black box is the footprint, dashed for the 2022-only regions. Panels (a)–(i) are the nine 2024 regions, and panels (j)–(l) are the 2022-only regions."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.34554v1/atlas_region_bands.png",
-            "caption": "Fig. 15: Band dependence is shown at two contrasting regions. Nobile Rim 2 (top, region 6) is 97.7 % 97.7\\text{\\,}\\mathrm{\\%} coverable at 1.8 GHz 1.8\\text{\\,}\\mathrm{GHz} and 32.0 % 32.0\\text{\\,}\\mathrm{\\%} at 25.375 GHz 25.375\\text{\\,}\\mathrm{GHz} . Peak near Cabeus B (bottom, region 7) is 85.4 % 85.4\\text{\\,}\\mathrm{\\%} and 1.9 % 1.9\\text{\\,}\\mathrm{\\%} at the same bands. Peak near Cabeus B is itself the high ground. Its steep flanks are shadowed from the sites on the massif and, at the higher bands, beyond the range of the sites below it (Section IV-D ).",
-            "captionLatex": "Fig. 15: Band dependence is shown at two contrasting regions. Nobile Rim 2 (top, region 6) is $97.7\\text{\\,}\\mathrm{\\%}$ coverable at $1.8\\text{\\,}\\mathrm{GHz}$ and $32.0\\text{\\,}\\mathrm{\\%}$ at $25.375\\text{\\,}\\mathrm{GHz}$ . Peak near Cabeus B (bottom, region 7) is $85.4\\text{\\,}\\mathrm{\\%}$ and $1.9\\text{\\,}\\mathrm{\\%}$ at the same bands. Peak near Cabeus B is itself the high ground. Its steep flanks are shadowed from the sites on the massif and, at the higher bands, beyond the range of the sites below it (Section IV-D )."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.34554v1/candidates_pole.png",
-        "thumbnailAlt": "Fig. 4: Candidate mast sites are shown on the orbit-adjusted LOLA 20 m 20\\text{\\,}\\mathrm{m} DEM in south polar stereographic projection, 80 ​ ° S– 90 ​ ° S. Gray marks the 10 , 499 10,499 ridge-class sites, and magenta marks the 1328 1328 landing-site-class sites. Orange rings mark the ridge sites ",
+        "thumbnailUrl": "https://arxiv.org/html/2610.34554v2/lunarrf_concept.svg",
+        "thumbnailAlt": "Fig. 1: Candidate LunarRF mast sites are enumerated on the south-polar terrain (left). For each mast, the system computes what it can reach with the terrain in the way, the ground in view, the ground just behind a rim that diffraction still reaches, and the ground that is hidden (center). Every foot",
         "catchupDate": "2026-10-27"
       },
       {
@@ -963,6 +1096,10 @@
             "url": "https://arxiv.org/html/2610.34687v1/ml_slide.png",
             "caption": "Several ways of using M ​ L ML to perform inference of the solar state vector given observations. These include performing a direct inversion given the observations, or model the forward process in a data-driven manner.",
             "captionLatex": "Several ways of using $ML$ to perform inference of the solar state vector given observations. These include performing a direct inversion given the observations, or model the forward process in a data-driven manner."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34687v1/aia_segment.svg",
+            "caption": "Solar observations in AIA at 193 Å in the left panel, and AIA 1700 Å in the right panel. Several features in the images are marked in both the images. Credit: SDO/AIA team from LMSAL."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.34687v1/figs/Sun_poster.png",
@@ -992,6 +1129,16 @@
             "url": "https://arxiv.org/html/2610.34848v1/frb20210415C_waterfall.png",
             "caption": "Overview of FRB 20210415C and the quantities used in the analysis. (a) Frequency-integrated Stokes- I I profile (grey) with the retained bin-integrated EMG fit (blue). (b) Dedispersed dynamic spectrum, averaged into 6.25-MHz display channels; grey rows are masked channels. Time is measured from the centre μ \\mu of the full-band Gaussian component. Black points mark the 53 per-channel arrival times, defined as the leading-edge half-maximum time of each channel’s fitted EMG profile. Horizontal dashed lines mark the boundaries of the nine sub-bands; channels above the uppermost line are not used in the sub-band analysis, and the hatched highest-frequency sub-band is excluded from the primary tail–frequency fit but retained for the all-nine-sub-band Gaussian-width diagnostic. The dashed curve traces t − μ = τ ref ​ ( ν / ν ref ) α t-\\mu=\\tau_{\\rm ref}(\\nu/\\nu_{\\rm ref})^{\\alpha} from the free-width fit, corresponding to one fitted e-folding time of the tail. (c) Time-integrated spectrum of the unmasked channels (grey line); the grey bands mark the masked intervals in panel (b). The blue curve is the running-power-law spectral model from the Second CHIME/FRB Catalog, S ⁡ ( ν ) S(\\nu) , used to define the flux-weighted sub-band frequencies and the injected spectra. The hatched band marks the highest-frequency sub-band; its unmasked channels are shown for completeness but do not enter the eight-sub-band tail–frequency fit. (d) Per-channel arrival times relative to the fitted linear relation at ν ref \\nu_{\\rm ref} , with fitted slope d ​ t / d ​ ν = ( − 4.6 ± 2.6 ) × 10 − 4 ​ ms ​ MHz − 1 \\mathrm{d}t/\\mathrm{d}\\nu=(-4.6\\pm 2.6)\\times 10^{-4}~\\mathrm{ms\\,MHz^{-1}} .",
             "captionLatex": "Overview of FRB 20210415C and the quantities used in the analysis. (a) Frequency-integrated Stokes- $I$ profile (grey) with the retained bin-integrated EMG fit (blue). (b) Dedispersed dynamic spectrum, averaged into 6.25-MHz display channels; grey rows are masked channels. Time is measured from the centre $\\mu$ of the full-band Gaussian component. Black points mark the 53 per-channel arrival times, defined as the leading-edge half-maximum time of each channel’s fitted EMG profile. Horizontal dashed lines mark the boundaries of the nine sub-bands; channels above the uppermost line are not used in the sub-band analysis, and the hatched highest-frequency sub-band is excluded from the primary tail–frequency fit but retained for the all-nine-sub-band Gaussian-width diagnostic. The dashed curve traces $t-\\mu=\\tau_{\\rm ref}(\\nu/\\nu_{\\rm ref})^{\\alpha}$ from the free-width fit, corresponding to one fitted e-folding time of the tail. (c) Time-integrated spectrum of the unmasked channels (grey line); the grey bands mark the masked intervals in panel (b). The blue curve is the running-power-law spectral model from the Second CHIME/FRB Catalog, $S(\\nu)$ , used to define the flux-weighted sub-band frequencies and the injected spectra. The hatched band marks the highest-frequency sub-band; its unmasked channels are shown for completeness but do not enter the eight-sub-band tail–frequency fit. (d) Per-channel arrival times relative to the fitted linear relation at $\\nu_{\\rm ref}$ , with fitted slope $\\mathrm{d}t/\\mathrm{d}\\nu=(-4.6\\pm 2.6)\\times 10^{-4}~\\mathrm{ms\\,MHz^{-1}}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34848v1/frb20210415C_subband.svg",
+            "caption": "Frequency-resolved tail measurements and Gaussian-width diagnostics for FRB 20210415C. (a) Empirical sub-band tail timescales τ emp , j \\tau_{{\\rm emp},j} obtained when both σ int , j \\sigma_{{\\rm int},j} and τ emp , j \\tau_{{\\rm emp},j} are free in every EMG fit. The solid curve is the fitted power law, and the dotted curve is the reference α = − 4 \\alpha=-4 relation normalised to the fitted τ ref \\tau_{\\rm ref} at ν ref \\nu_{\\rm ref} . The lower strip shows the normalised residual ( τ emp , j − τ fit , j ) / σ τ , j (\\tau_{{\\rm emp},j}-\\tau_{{\\rm fit},j})/\\sigma_{\\tau,j} , where τ fit , j \\tau_{{\\rm fit},j} is the power-law prediction at ν eff , j \\nu_{{\\rm eff},j} . (b) Gaussian-component widths σ int , j \\sigma_{{\\rm int},j} obtained from the free-width EMG fits used in panel (a). The solid line is the fit to all nine sub-bands, β = − 1.36 ± 0.22 \\beta=-1.36\\pm 0.22 , and the dashed line is the fit to the retained sub-bands with ν eff , j > 440 \\nu_{{\\rm eff},j}>440 MHz, β = − 0.92 ± 0.19 \\beta=-0.92\\pm 0.19 . The dotted line shows a reference β = − 1 \\beta=-1 relation with the same normalisation as the dashed fit, and the dash-dotted line marks the common width σ int = 1.12 \\sigma_{\\rm int}=1.12 ms imposed in panel (c). (c) Tail timescales recovered after refitting the same sub-band profiles with σ int = 1.12 \\sigma_{\\rm int}=1.12 ms fixed and τ emp , j \\tau_{{\\rm emp},j} free. The curves and lower residual strip are defined as in panel (a). (d) Change in the recovered tail timescale between the free-width and fixed-width fits, | Δ ​ τ j | / σ ¯ τ , j |\\Delta\\tau_{j}|/\\bar{\\sigma}_{\\tau,j} , where Δ ​ τ j ≡ τ emp , j free − τ emp , j fixed \\Delta\\tau_{j}\\equiv\\tau_{{\\rm emp},j}^{\\rm free}-\\tau_{{\\rm emp},j}^{\\rm fixed} and σ ¯ τ , j ≡ ( σ τ , j free + σ τ , j fixed ) / 2 \\bar{\\sigma}_{\\tau,j}\\equiv(\\sigma_{\\tau,j}^{\\rm free}+\\sigma_{\\tau,j}^{\\rm fixed})/2 . The dotted horizontal line marks a change equal to one mean profile-fit uncertainty, and the dashed line ",
+            "captionLatex": "Frequency-resolved tail measurements and Gaussian-width diagnostics for FRB 20210415C. (a) Empirical sub-band tail timescales $\\tau_{{\\rm emp},j}$ obtained when both $\\sigma_{{\\rm int},j}$ and $\\tau_{{\\rm emp},j}$ are free in every EMG fit. The solid curve is the fitted power law, and the dotted curve is the reference $\\alpha=-4$ relation normalised to the fitted $\\tau_{\\rm ref}$ at $\\nu_{\\rm ref}$ . The lower strip shows the normalised residual $(\\tau_{{\\rm emp},j}-\\tau_{{\\rm fit},j})/\\sigma_{\\tau,j}$ , where $\\tau_{{\\rm fit},j}$ is the power-law prediction at $\\nu_{{\\rm eff},j}$ . (b) Gaussian-component widths $\\sigma_{{\\rm int},j}$ obtained from the free-width EMG fits used in panel (a). The solid line is the fit to all nine sub-bands, $\\beta=-1.36\\pm 0.22$ , and the dashed line is the fit to the retained sub-bands with $\\nu_{{\\rm eff},j}>440$ MHz, $\\beta=-0.92\\pm 0.19$ . The dotted line shows a reference $\\beta=-1$ relation with the same normalisation as the dashed fit, and the dash-dotted line marks the common width $\\sigma_{\\rm int}=1.12$ ms imposed in panel (c). (c) Tail timescales recovered after refitting the same sub-band profiles with $\\sigma_{\\rm int}=1.12$ ms fixed and $\\tau_{{\\rm emp},j}$ free. The curves and lower residual strip are defined as in panel (a). (d) Change in the recovered tail timescale between the free-width and fixed-width fits, $|\\Delta\\tau_{j}|/\\bar{\\sigma}_{\\tau,j}$ , where $\\Delta\\tau_{j}\\equiv\\tau_{{\\rm emp},j}^{\\rm free}-\\tau_{{\\rm emp},j}^{\\rm fixed}$ and $\\bar{\\sigma}_{\\tau,j}\\equiv(\\sigma_{\\tau,j}^{\\rm free}+\\sigma_{\\tau,j}^{\\rm fixed})/2$ . The dotted horizontal line marks a change equal to one mean profile-fit uncertainty, and the dashed line marks the median value of 0.74 for the retained sub-bands. Open grey symbols show the highest-frequency sub-band for completeness. It is excluded from the tail–frequency fits in panels (a) and (c) and from the retained-sub-band median in panel (d), but is included in the all-nine-sub-ban"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.34848v1/alpha_injection_recovery.svg",
+            "caption": "Injection–recovery tests of the scattering-frequency index. (a) Recovered versus injected α \\alpha for the free-width analysis. Points and error bars show the mean and standard deviation of 100 trials at each injected value. Blue squares and orange circles use the flux-weighted sub-band frequencies in the extended and observed windows, respectively; open triangles use arithmetic-mean frequencies in the observed window. The dotted line marks one-to-one recovery, and the shaded band shows the measured free-width value, α = − 3.95 ± 0.07 \\alpha=-3.95\\pm 0.07 . The observed- and extended-window recoveries agree to within 0.02, while the arithmetic-mean convention shifts the recovered index by approximately 0.04 relative to the flux-weighted convention. (b) Recovered sub-band tail timescales for injections with α = − 4 \\alpha=-4 . The black curve is the injected relation; blue squares and orange circles show the median recovery from the extended and observed windows, respectively, with error bars spanning the 16th–84th percentiles of 100 trials. Their agreement shows that truncation of the low-frequency tails does not alter the recovered frequency dependence.",
+            "captionLatex": "Injection–recovery tests of the scattering-frequency index. (a) Recovered versus injected $\\alpha$ for the free-width analysis. Points and error bars show the mean and standard deviation of 100 trials at each injected value. Blue squares and orange circles use the flux-weighted sub-band frequencies in the extended and observed windows, respectively; open triangles use arithmetic-mean frequencies in the observed window. The dotted line marks one-to-one recovery, and the shaded band shows the measured free-width value, $\\alpha=-3.95\\pm 0.07$ . The observed- and extended-window recoveries agree to within 0.02, while the arithmetic-mean convention shifts the recovered index by approximately 0.04 relative to the flux-weighted convention. (b) Recovered sub-band tail timescales for injections with $\\alpha=-4$ . The black curve is the injected relation; blue squares and orange circles show the median recovery from the extended and observed windows, respectively, with error bars spanning the 16th–84th percentiles of 100 trials. Their agreement shows that truncation of the low-frequency tails does not alter the recovered frequency dependence."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.34848v1/frb20210415C_waterfall.png",
@@ -1176,12 +1323,41 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.35174v1/corner_hardstate_dynesty_full.png",
-            "caption": "One and two dimensional posteriors for the hard state fit. The dashed lines indicate the 68th-percentile of each distribution."
+            "url": "https://arxiv.org/html/2610.35174v1/posteriors_powerlaw.svg",
+            "caption": "Posterior distribution when the true value is near a grid point and the interpolation error is minimal (left plot), and in between two when the interpolation error is maximal (right plot). The true value is shown by the dashed line."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.35174v1/chisq_powerlaw.svg",
+            "caption": "Top panel: fit statistic as a function of the photon index. Middle panel: the gradient of the fit statistic. Bottom panel: contribution of the terms in eq. 11 to the likelihood gradient. The grid of photon indexes is shown by the dotted lines."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.35174v1/posteriors_powerlaw_bimodal.svg",
+            "caption": "Posterior distributions with large model misspecification. In the case of the table model, the posterior becomes artificially bi-modal. The table model grid point is shown by the dotted line."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.35174v1/posteriors_diskbb_wide.svg",
+            "caption": "Posterior distributions crossing multiple grid points, showing multi-modality due to the linear interpolation error. The table model grid point is shown by the dotted line."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.35174v1/acceptance_fraction.svg",
+            "caption": "Acceptance rate of different chains, as a function of problem posterior shape and dimensionality. A unimodal, moderately dimensional problem n = 15 n=15 is as challenging for the sampler as a multimodal, low dimensional n = 7 n=7 one.",
+            "captionLatex": "Acceptance rate of different chains, as a function of problem posterior shape and dimensionality. A unimodal, moderately dimensional problem $n=15$ is as challenging for the sampler as a multimodal, low dimensional $n=7$ one."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.35174v1/posterior_incl.svg",
+            "caption": "Top panel: one-dimensional posterior for the source inclination. Bottom panel: trace plot for the same parameter. Some of the walkers appear to cluster or be bounded by grid points, which are shown by the dashed lines."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.35174v1/posterior_spin.svg",
+            "caption": "Top panel: one-dimensional posterior for the spin. Bottom panel: trace plot for the same parameter. The non-physical impact of the grid points (in dashed lines) on the walker paths, and therefore on the posterior, is obvious."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.35174v1/spin_stat.svg",
+            "caption": "Top panel: fit statistic as a function of black hole spin. As in the top panel of Fig. 2 , the likelihood gradient is discontinuous."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.35174v1/corner_hardstate_dynesty_full.png",
-        "thumbnailAlt": "One and two dimensional posteriors for the hard state fit. The dashed lines indicate the 68th-percentile of each distribution.",
+        "thumbnailUrl": "https://arxiv.org/html/2610.35174v1/posteriors_powerlaw.svg",
+        "thumbnailAlt": "Posterior distribution when the true value is near a grid point and the interpolation error is minimal (left plot), and in between two when the interpolation error is maximal (right plot). The true value is shown by the dashed line.",
         "catchupDate": "2026-10-27"
       },
       {
@@ -1338,22 +1514,46 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2610.35825v1/cand1_H_hist.svg",
+            "caption": "Histograms of the SSSBs in the MPCORB catalog (solid line), the nominal candidates selected after a detailed ephemeris check with a criterion of V < 13.6 V<13.6 (striped pattern), and the extended candidates selected after a detailed ephemeris check with a criterion of V < 16.0 V<16.0 (shaded region). The upper axis indicates the equivalent diameter assuming a geometric albedo of p V = 0.15 p_{V}=0.15 . Alt text: Histograms comparing the distributions of all cataloged and observable SSSBs.",
+            "captionLatex": "Histograms of the SSSBs in the MPCORB catalog (solid line), the nominal candidates selected after a detailed ephemeris check with a criterion of $V<13.6$ (striped pattern), and the extended candidates selected after a detailed ephemeris check with a criterion of $V<16.0$ (shaded region). The upper axis indicates the equivalent diameter assuming a geometric albedo of $p_{V}=0.15$ . Alt text: Histograms comparing the distributions of all cataloged and observable SSSBs."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.35825v1/cand2_orbelem.svg",
+            "caption": "Distribution of the potential candidates in the semi-major axis–eccentricity plane. Main-belt objects, near-Earth objects, and others are represented by circles, squares, and crosses, respectively. Open symbols indicate the nominal candidates selected after a detailed ephemeris check with a criterion of V < 13.6 V<13.6 , whereas filled symbols show the extended candidates selected with a criterion of V < 16.0 V<16.0 . The dashed line indicates the boundary corresponding to a perihelion distance of q = 1.3 q=1.3 au, which separates near-Earth objects from the other populations. Alt text: Scatter plot showing the orbital distribution of potential observable SSSBs.",
+            "captionLatex": "Distribution of the potential candidates in the semi-major axis–eccentricity plane. Main-belt objects, near-Earth objects, and others are represented by circles, squares, and crosses, respectively. Open symbols indicate the nominal candidates selected after a detailed ephemeris check with a criterion of $V<13.6$ , whereas filled symbols show the extended candidates selected with a criterion of $V<16.0$ . The dashed line indicates the boundary corresponding to a perihelion distance of $q=1.3$ au, which separates near-Earth objects from the other populations. Alt text: Scatter plot showing the orbital distribution of potential observable SSSBs."
+          },
+          {
             "url": "https://arxiv.org/html/2610.35825v1/cand2_lambeta_example.png",
             "caption": "Distribution of the potential candidates on January 1, 2032, in ecliptic coordinates. Potential candidates with V < 13.6 V<13.6 and 13.6 ≤ V < 16.0 13.6\\leq V<16.0 are represented by open circles and crosses, respectively. The Sun is marked with a star, and regions that are unobservable due to the solar elongation constraint are shaded. Alt text: Ecliptic sky map showing potentially observable targets and the region excluded by solar elongation constraints.",
             "captionLatex": "Distribution of the potential candidates on January 1, 2032, in ecliptic coordinates. Potential candidates with $V<13.6$ and $13.6\\leq V<16.0$ are represented by open circles and crosses, respectively. The Sun is marked with a star, and regions that are unobservable due to the solar elongation constraint are shaded. Alt text: Ecliptic sky map showing potentially observable targets and the region excluded by solar elongation constraints."
           },
           {
-            "url": "https://arxiv.org/html/2610.35825v1/SED_combined_N3.png",
-            "caption": "Model SED calculations for Ceres (left), Eros (middle), and Hektor (right). For each target, the top panel (a) shows the predicted flux density at each epoch, while the bottom panel (b) shows the corresponding flux ratio between reflected and thermal radiation. The color coding represents heliocentric distance. The vertical dashed lines indicate the wavelength where the reflected and thermal flux contributions are equal. Alt text: Modeled spectral energy distributions of Ceres, Eros, and Hektor showing reflected and thermal emission contributions."
+            "url": "https://arxiv.org/html/2610.35825v1/ephem_Ceres.svg",
+            "caption": "Example ephemeris of the dwarf planet in the main belt Ceres. (upper) Solar elongation. The solar elongation constraints are shown as hatched. (lower) V V magnitude. Periods satisfying the solar elongation constraint are shown as thick lines, while those not satisfying the constraint are shown as thin lines. Alt text: Visibility plot of Ceres showing solar elongation and brightness variation over time.",
+            "captionLatex": "Example ephemeris of the dwarf planet in the main belt Ceres. (upper) Solar elongation. The solar elongation constraints are shown as hatched. (lower) $V$ magnitude. Periods satisfying the solar elongation constraint are shown as thick lines, while those not satisfying the constraint are shown as thin lines. Alt text: Visibility plot of Ceres showing solar elongation and brightness variation over time."
           },
           {
-            "url": "https://arxiv.org/html/2610.35825v1/Fthermal_equals_Fref.png",
-            "caption": "Heliocentric distance versus transition wavelength where the thermal emission equals the reflected solar flux ( F thermal = F ref F_{\\mathrm{thermal}}=F_{\\mathrm{ref}} ). The data density for the observation epochs of candidate asteroids is presented as two-dimensional histograms across three geometric albedo ( p V p_{V} ) bins, corresponding to p V < 0.1 p_{V}<0.1 (top), 0.1 ≤ p V < 0.2 0.1\\leq p_{V}<0.2 (middle), and p V ≥ 0.2 p_{V}\\geq 0.2 (bottom). The colorbar on the right of each panel indicates the number of data points (count) within each grid cell. Alt text: Two-dimensional distributions of transition wavelength and heliocentric distance for candidate asteroids.",
-            "captionLatex": "Heliocentric distance versus transition wavelength where the thermal emission equals the reflected solar flux ( $F_{\\mathrm{thermal}}=F_{\\mathrm{ref}}$ ). The data density for the observation epochs of candidate asteroids is presented as two-dimensional histograms across three geometric albedo ( $p_{V}$ ) bins, corresponding to $p_{V}<0.1$ (top), $0.1\\leq p_{V}<0.2$ (middle), and $p_{V}\\geq 0.2$ (bottom). The colorbar on the right of each panel indicates the number of data points (count) within each grid cell. Alt text: Two-dimensional distributions of transition wavelength and heliocentric distance for candidate asteroids."
+            "url": "https://arxiv.org/html/2610.35825v1/ephem_Eros.svg",
+            "caption": "Same as Fig. 4 , but for Eros. Alt text: Visibility plot of Eros showing solar elongation and brightness variation over time."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.35825v1/ephem_Hektor.svg",
+            "caption": "Same as Fig. 4 , but for Hektor. Alt text: Visibility plot of Hektor showing solar elongation and brightness variation over time."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.35825v1/cand2_various_hist.svg",
+            "caption": "Histograms of the nominal candidates at each epoch: (a) V magnitude; (b) solar phase angle, α \\alpha ; (c) heliocentric distance, r h r_{h} , (d) observer-centric distance, Δ \\Delta ; (e) ecliptic longitude, λ \\lambda ; (f) ecliptic latitude, β \\beta ; (g) galactic longitude, l l ; and (h) galactic latitude, b b ; Main-belt objects and near-Earth objects are shown with solid and dashed lines, respectively. Alt text: Histograms showing the distributions of observable candidate properties, including brightness, distances, and sky positions.",
+            "captionLatex": "Histograms of the nominal candidates at each epoch: (a) V magnitude; (b) solar phase angle, $\\alpha$ ; (c) heliocentric distance, $r_{h}$ , (d) observer-centric distance, $\\Delta$ ; (e) ecliptic longitude, $\\lambda$ ; (f) ecliptic latitude, $\\beta$ ; (g) galactic longitude, $l$ ; and (h) galactic latitude, $b$ ; Main-belt objects and near-Earth objects are shown with solid and dashed lines, respectively. Alt text: Histograms showing the distributions of observable candidate properties, including brightness, distances, and sky positions."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.35825v1/cand2_skymotion_hist.svg",
+            "caption": "Apparent sky motion rates of Ariel potential candidates. The nominal candidates selected after a detailed ephemeris check with V < 13.6 V<13.6 are shown in a striped pattern, while the extended candidates with V < 16.0 V<16.0 are shown in a hatched region. The vertical lines indicate the typical sky motions of Jupiter (J), Mars (M), and Venus (V), as well as the JWST stability limit of 75 milliarcseconds per second. Alt text: Distribution of apparent sky motion rates for potential Ariel targets.",
+            "captionLatex": "Apparent sky motion rates of Ariel potential candidates. The nominal candidates selected after a detailed ephemeris check with $V<13.6$ are shown in a striped pattern, while the extended candidates with $V<16.0$ are shown in a hatched region. The vertical lines indicate the typical sky motions of Jupiter (J), Mars (M), and Venus (V), as well as the JWST stability limit of 75 milliarcseconds per second. Alt text: Distribution of apparent sky motion rates for potential Ariel targets."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.35825v1/cand2_lambeta_example.png",
-        "thumbnailAlt": "Distribution of the potential candidates on January 1, 2032, in ecliptic coordinates. Potential candidates with V < 13.6 V<13.6 and 13.6 ≤ V < 16.0 13.6\\leq V<16.0 are represented by open circles and crosses, respectively. The Sun is marked with a star, and regions that are unobservable due to the s",
+        "thumbnailUrl": "https://arxiv.org/html/2610.35825v1/cand1_H_hist.svg",
+        "thumbnailAlt": "Histograms of the SSSBs in the MPCORB catalog (solid line), the nominal candidates selected after a detailed ephemeris check with a criterion of V < 13.6 V<13.6 (striped pattern), and the extended candidates selected after a detailed ephemeris check with a criterion of V < 16.0 V<16.0 (shaded region",
         "catchupDate": "2026-10-27"
       }
     ],
@@ -1402,6 +1602,31 @@
             "captionLatex": "Finite scalar spectral-cube reference at the channel centers nearest $0.76$ , $1.25$ , and $2.20\\,\\mu\\mathrm{m}$ . Columns: source $S$ , measurement $\\mathsf{H}S+\\epsilon$ , and Wiener reconstruction $\\widehat{S}$ , on a common radiance scale. The $128\\times 128$ fields retain blur/noise outside the illuminated support; outlines mark the limb and $60^{\\circ}$ terminator. Lower panel: RMS total error, regularization bias and response-centered noise over $128$ channels and $7,872$ selected pixels, with covariance-predicted $\\sigma_{\\rm rec}=0.003015$ . Appendix A defines the scene, scalar blur, noise, inverse, and boundaries. This scalar test is distinct from the ten-cell Fisher reference and does not establish wave-optical SGL reconstruction performance."
           },
           {
+            "url": "https://arxiv.org/html/2606.29138v3/fig03_spectroscopic_model.svg",
+            "caption": "Two distinct spectral references. (a) Gaussian optical-depth templates for the 0.45 0.45 – 2.40 ​ μ ​ m 2.40\\,\\mu\\mathrm{m} Fisher experiment, before transfer and instrumental convolution. (b) Unlensed continuum photon irradiance of the Sun/Earth analogue at 30 ​ pc 30\\,\\mathrm{pc} , separating reflected and thermal photons. (c) Absolute R = 70 R=70 channel rates for planet, corona, unmasked host, and total background. (d) Extracted-intensity and n = 128 n=128 recovered-pixel SNR for 300 ​ s 300\\,{\\rm s} per sample. Panels (b)–(d) use the 0.4 ​ m 0.4\\,{\\rm m} ideal solar-suppression reference with finite-source gain, Airy extraction, detector terms, and the coronal floor. Full-band axes are logarithmic. Dashed lines mark detector-arm boundaries; hollow circles retain partial-width bins. Continuum-channel SNR is not molecular-detection significance.",
+            "captionLatex": "Two distinct spectral references. (a) Gaussian optical-depth templates for the $0.45$ – $2.40\\,\\mu\\mathrm{m}$ Fisher experiment, before transfer and instrumental convolution. (b) Unlensed continuum photon irradiance of the Sun/Earth analogue at $30\\,\\mathrm{pc}$ , separating reflected and thermal photons. (c) Absolute $R=70$ channel rates for planet, corona, unmasked host, and total background. (d) Extracted-intensity and $n=128$ recovered-pixel SNR for $300\\,{\\rm s}$ per sample. Panels (b)–(d) use the $0.4\\,{\\rm m}$ ideal solar-suppression reference with finite-source gain, Airy extraction, detector terms, and the coronal floor. Full-band axes are logarithmic. Dashed lines mark detector-arm boundaries; hollow circles retain partial-width bins. Continuum-channel SNR is not molecular-detection significance."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.29138v3/fig04_extended_wavelength_trade.svg",
+            "caption": "Optical acceptance and background budget of the continuum reference. (a) The normalized Airy acceptance for the planet ring and the two lensed host-star images in the circular extraction aperture. (b) Absolute R = 70 R=70 coronal, host, diffuse-sky, dark-current, and 40 ​ K 40\\,{\\rm K} optics rates. (c) Geometric ring–solar-limb separation in units of 1.22 ​ λ / d 1.22\\lambda/d for three apertures; this diagnoses separation, not coronagraph throughput or SNR. (d) Continuum recovered-pixel and 64 64 -sample regional SNR at 300 ​ s 300\\,{\\rm s} per sample, with G reg = 7.77 G_{\\rm reg}=7.77 and an unaveraged common coronal floor. Filled markers locate diagnostic channels; hollow circles retain partial bins. These are not molecular detections. Wavelength axes are logarithmic; the solar photosphere is ideally suppressed.",
+            "captionLatex": "Optical acceptance and background budget of the continuum reference. (a) The normalized Airy acceptance for the planet ring and the two lensed host-star images in the circular extraction aperture. (b) Absolute $R=70$ coronal, host, diffuse-sky, dark-current, and $40\\,{\\rm K}$ optics rates. (c) Geometric ring–solar-limb separation in units of $1.22\\lambda/d$ for three apertures; this diagnoses separation, not coronagraph throughput or SNR. (d) Continuum recovered-pixel and $64$ -sample regional SNR at $300\\,{\\rm s}$ per sample, with $G_{\\rm reg}=7.77$ and an unaveraged common coronal floor. Filled markers locate diagnostic channels; hollow circles retain partial bins. These are not molecular detections. Wavelength axes are logarithmic; the solar photosphere is ideally suppressed."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.29138v3/fig05_reconstruction_covariance.svg",
+            "caption": "Reconstruction-covariance bracket for regional spectral coaddition. Panel (a) shows normalized residual correlation functions for a scalar Gaussian covariance, two- and three-times-longer Gaussian correlation lengths, and an illustrative heavy-tailed power-law covariance motivated by the long-tail behavior that may appear in a chromatic ring-sector SGL inverse. The reproduced curves use K ( r ) = exp [ − r 2 / ( 2 ℓ 2 ) ] K(r)=\\exp[-r^{2}/(2\\ell^{2})] with ℓ = 0.35 , 0.70 , 1.05 \\ell=0.35,0.70,1.05 pixels and K ⁡ ( r ) = ( 1 + r / 0.35 ) − 1 K(r)=(1+r/0.35)^{-1} . Panel (b) uses equal weights and equal signal/variance in each square region; these are covariance brackets, not measured SGL residuals. For an 8 × 8 8\\times 8 region the scalar Gaussian gain is 7.77 7.77 , while the two- and three-times Gaussian brackets give 4.83 4.83 and 3.36 3.36 and the power-law tail gives 3.00 3.00 . The Gaussian brackets are controlled sensitivity tests, not conservative upper bounds on degradation; a flight-relevant wave-optical reconstruction could produce still different C rec C_{\\rm rec} .",
+            "captionLatex": "Reconstruction-covariance bracket for regional spectral coaddition. Panel (a) shows normalized residual correlation functions for a scalar Gaussian covariance, two- and three-times-longer Gaussian correlation lengths, and an illustrative heavy-tailed power-law covariance motivated by the long-tail behavior that may appear in a chromatic ring-sector SGL inverse. The reproduced curves use $K(r)=\\exp[-r^{2}/(2\\ell^{2})]$ with $\\ell=0.35,0.70,1.05$ pixels and $K(r)=(1+r/0.35)^{-1}$ . Panel (b) uses equal weights and equal signal/variance in each square region; these are covariance brackets, not measured SGL residuals. For an $8\\times 8$ region the scalar Gaussian gain is $7.77$ , while the two- and three-times Gaussian brackets give $4.83$ and $3.36$ and the power-law tail gives $3.00$ . The Gaussian brackets are controlled sensitivity tests, not conservative upper bounds on degradation; a flight-relevant wave-optical reconstruction could produce still different $C_{\\rm rec}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.29138v3/fig06_spectral_performance_envelope.svg",
+            "caption": "Absolute continuum sensitivity for the 0.4 ​ m 0.4\\,{\\rm m} ideal solar-suppression reference at 30 ​ pc 30\\,\\mathrm{pc} and 650 ​ AU 650\\,\\mathrm{AU} . (a) Detected R = 70 R=70 planet, corona, unmasked-host, and total-background channel rates in electrons per second. (b) Extracted-ring SNR for R = 20 , 50 , 100 R=20,50,100 at 300 ​ s 300\\,{\\rm s} per sample. (c) Recovered-pixel SNR at R = 70 R=70 for n = 64,128,256 n=64,128,256 and the n = 128 n=128 regional reference with statistical gain G = 8 G=8 ; the common floor is not averaged down. (d) Per-sample exposures for channel SNR 3 3 , including 60 ​ s 60\\,{\\rm s} subframes ( 30 ​ s 30\\,{\\rm s} for n = 256 n=256 ). Shaded strips identify floor-limited intervals; upward triangles mark finite exposures above 10 5 10^{5} h. Hollow circles retain partial-width bins; dashed lines mark detector-arm boundaries. Wavelength axes are linear. Table 15 gives the normalization. These continuum-channel estimates use an assumed scalar reconstruction response; they are not molecular retrieval times.",
+            "captionLatex": "Absolute continuum sensitivity for the $0.4\\,{\\rm m}$ ideal solar-suppression reference at $30\\,\\mathrm{pc}$ and $650\\,\\mathrm{AU}$ . (a) Detected $R=70$ planet, corona, unmasked-host, and total-background channel rates in electrons per second. (b) Extracted-ring SNR for $R=20,50,100$ at $300\\,{\\rm s}$ per sample. (c) Recovered-pixel SNR at $R=70$ for $n=64,128,256$ and the $n=128$ regional reference with statistical gain $G=8$ ; the common floor is not averaged down. (d) Per-sample exposures for channel SNR $3$ , including $60\\,{\\rm s}$ subframes ( $30\\,{\\rm s}$ for $n=256$ ). Shaded strips identify floor-limited intervals; upward triangles mark finite exposures above $10^{5}$ h. Hollow circles retain partial-width bins; dashed lines mark detector-arm boundaries. Wavelength axes are linear. Table 15 gives the normalization. These continuum-channel estimates use an assumed scalar reconstruction response; they are not molecular retrieval times."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.29138v3/fig07_thermal_branch_trade.svg",
+            "caption": "Thermal-branch comparison using the continuum reference of Fig. 6 , with R = 50 R=50 . (a) Reflected, emitted, and total planet/host contrasts. (b) Ring, n = 128 n=128 recovered-pixel, and regional SNR at 300 ​ s 300\\,{\\rm s} per sample, with g n = 0.181993 g_{n}=0.181993 and statistical gains 3.00 3.00 and 7.77 7.77 . (c) Pixel exposures and cumulative 64 64 -sample regional acquisitions for channel SNR 3 3 ; shaded 3.3 3.3 and 4.3 ​ μ ​ m 4.3\\,\\mu\\mathrm{m} channels cannot reach the target under the 0.1 0.1 -ppm common floor. (d) Regional acquisition-time ratios, G = 7.77 G=7.77 , for half optical throughput, twice coronal radiance, 80 ​ K 80\\,{\\rm K} optics, or 10 − 8 10^{-8} photosphere transmission. Gray shading marks the baseline floor; orange adds the doubled-corona limit. Ratios require both times finite; read schedules and the common floor are retained. Full-band axes are linear. Regional totals exclude overheads and wider sampling required by a nonlocal inverse; they are not thermal molecular-detection times.",
+            "captionLatex": "Thermal-branch comparison using the continuum reference of Fig. 6 , with $R=50$ . (a) Reflected, emitted, and total planet/host contrasts. (b) Ring, $n=128$ recovered-pixel, and regional SNR at $300\\,{\\rm s}$ per sample, with $g_{n}=0.181993$ and statistical gains $3.00$ and $7.77$ . (c) Pixel exposures and cumulative $64$ -sample regional acquisitions for channel SNR $3$ ; shaded $3.3$ and $4.3\\,\\mu\\mathrm{m}$ channels cannot reach the target under the $0.1$ -ppm common floor. (d) Regional acquisition-time ratios, $G=7.77$ , for half optical throughput, twice coronal radiance, $80\\,{\\rm K}$ optics, or $10^{-8}$ photosphere transmission. Gray shading marks the baseline floor; orange adds the doubled-corona limit. Ratios require both times finite; read schedules and the common floor are retained. Full-band axes are linear. Regional totals exclude overheads and wider sampling required by a nonlocal inverse; they are not thermal molecular-detection times."
+          },
+          {
             "url": "https://arxiv.org/html/2606.29138v3/fig08_retrieved_maps.png",
             "caption": "Diagnostic-index recovery in the explicit scalar-cube reference of Fig. 2 . All 7,872 7,872 geometrically selected pixels are included; Appendix A specifies the common band/continuum weights and mask. Color shows counts per bin; the gray dashed line is equality and the red solid line is the unweighted least-squares trend. Correlations and RMSE are calculated from the unbinned source/recovered pairs. These statistics include the specified response bias and ratio noise; they are not gas-column errors or independent-radiative-transfer validation. No noisy quality cut or clipping is applied.",
             "captionLatex": "Diagnostic-index recovery in the explicit scalar-cube reference of Fig. 2 . All $7,872$ geometrically selected pixels are included; Appendix A specifies the common band/continuum weights and mask. Color shows counts per bin; the gray dashed line is equality and the red solid line is the unweighted least-squares trend. Correlations and RMSE are calculated from the unbinned source/recovered pairs. These statistics include the specified response bias and ratio noise; they are not gas-column errors or independent-radiative-transfer validation. No noisy quality cut or clipping is applied."
@@ -1434,29 +1659,45 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2607.04785v2/model_distribution_two_panel.svg",
+            "caption": "Left: the reflection spectrum coloured as a function of how far the inner-most radius of the disk extends. Dark blue indicates smaller truncation of the disk and more reflection and relativistic effects, bright yellow indicates larger truncation and less reflection and relativistic effects. Right: the reflection spectrum coloured as a function of inclination of the disk in respect to the observer. The larger the inclination, the closer to edge on the disk is."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.04785v2/film_mlp_arch.svg",
+            "caption": "Visualisation of the emulator architecture. Input blocks are plotted in blue, featurizing blocks are plotted in orange, FiLM-MLP blocks are coloured in green, the head blocks (trend-heads and end of FiLM-MLP blocks) are plotted in purple, and the output spectrum block is plotted in red. The shape of the input shape of each block is shown below the block. B indicates the batch size, L indicates the length of the energy grid, N shows the number of FiLM-MLP blocks (6 in the case of the final network), d is the base width (376) of the feed-forward network (FFN), and b is the number of bands (256) in the random Fourier features (RFF). GELU is the Gaussian Error Linear Unit activation function ( Hendrycks and Gimpel, 2016 ) ."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.04785v2/run9_spectra_comparison.svg",
+            "caption": "Top panel: the reltrans (blue solid) and RTFAST2 (orange dashed) spectra in k ​ e ​ V / c ​ m 2 / s keV/cm^{2}/s units. Bottom panel: The fractional difference between RTFAST2 and reltrans . A value of 1 corresponds to a 1% offset of the emulated spectrum compared to the original reltrans value.",
+            "captionLatex": "Top panel: the reltrans (blue solid) and RTFAST2 (orange dashed) spectra in $keV/cm^{2}/s$ units. Bottom panel: The fractional difference between RTFAST2 and reltrans . A value of 1 corresponds to a 1% offset of the emulated spectrum compared to the original reltrans value."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.04785v2/residual_distribution.svg",
+            "caption": "Distribution of the percentage residual difference between RTFAST2 and reltrans as a function of energy. The shade of region indicates the 25 − 75 % 25-75\\% , 5 − 95 % 5-95\\% , and 1 − 99 % 1-99\\% region in increasing lightness respectively.",
+            "captionLatex": "Distribution of the percentage residual difference between RTFAST2 and reltrans as a function of energy. The shade of region indicates the $25-75\\%$ , $5-95\\%$ , and $1-99\\%$ region in increasing lightness respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.04785v2/emulator_correction_corner.svg",
+            "caption": "Posteriors on simulated reltrans data. We show RTFAST2 uncorrected, after each of the two rounds of the multiplicative correction of Section 4.1 , and a reference inference run with reltransDCp itself on the same simulated data. The true values used to generate the simulated data are marked by dashed grey lines."
+          },
+          {
             "url": "https://arxiv.org/html/2607.04785v2/run9_posterior_predictive_no_color.png",
             "caption": "Top panel: Plot of the distribution of 200 model evaluations drawn from the posterior, compared to the simulated data. A zoomed in-set panel shows the posteriors draw distribution about the relativistic Fe-K line. While we plot the 25 − 75 % 25-75\\% (dark blue shaded) and 2.5 − 97.5 % 2.5-97.5\\% (light blue shaded) bands as filled in bands, they are not visible to the naked eye in the full plot and are tightly distributed in the zoomed plot, showing the tight constraints. The median posterior predictive draw is plotted as a solid blue line that passes close to through the data. Bottom panel: We plot the distribution of residuals (coloured same as the top panel) as a function of energy. The median residuals are plotted as black dots.",
             "captionLatex": "Top panel: Plot of the distribution of 200 model evaluations drawn from the posterior, compared to the simulated data. A zoomed in-set panel shows the posteriors draw distribution about the relativistic Fe-K line. While we plot the $25-75\\%$ (dark blue shaded) and $2.5-97.5\\%$ (light blue shaded) bands as filled in bands, they are not visible to the naked eye in the full plot and are tightly distributed in the zoomed plot, showing the tight constraints. The median posterior predictive draw is plotted as a solid blue line that passes close to through the data. Bottom panel: We plot the distribution of residuals (coloured same as the top panel) as a function of energy. The median residuals are plotted as black dots."
           },
           {
-            "url": "https://arxiv.org/html/2607.04785v2/reltrans_pca_scatter.png",
-            "caption": "Scatter plots of PCA vector magnitude vs height, spin and inclination in the first, second and third column respectively."
+            "url": "https://arxiv.org/html/2607.04785v2/emuerr_convergence.svg",
+            "caption": "Emulator error before the correction and after each round. Top: the mean error, with the shaded band giving the 95 % 95\\% range across draws. The broad continuum structure is removed after the first round, leaving a narrow residual at the Fe K edge. Bottom: the parameter-dependent scatter about the mean. Because each round samples a different region of parameter space, the scatter is not directly comparable between curves and its apparent increase does not indicate worse emulation.",
+            "captionLatex": "Emulator error before the correction and after each round. Top: the mean error, with the shaded band giving the $95\\%$ range across draws. The broad continuum structure is removed after the first round, leaving a narrow residual at the Fe K edge. Bottom: the parameter-dependent scatter about the mean. Because each round samples a different region of parameter space, the scatter is not directly comparable between curves and its apparent increase does not indicate worse emulation."
           },
           {
-            "url": "https://arxiv.org/html/2607.04785v2/run9_trace_plots.png",
-            "caption": "Trace plots of the MCMC walkers. The truth for each parameter is plotted as a horizontal red line."
-          },
-          {
-            "url": "https://arxiv.org/html/2607.04785v2/hcscan_error_vs_param.png",
-            "caption": "Mean relative error per spectrum against each model parameter. Points are coloured by the magnitude of the error."
-          },
-          {
-            "url": "https://arxiv.org/html/2607.04785v2/hcscan_heatmaps.png",
-            "caption": "Mean relative error across pairs of parameters. Edge-on and very high coronae trend to have the worst reconstruction."
+            "url": "https://arxiv.org/html/2607.04785v2/emuerr_components.svg",
+            "caption": "Leading principal components of the parameter-dependent error δ \\delta . The second and third components are sharply localised at the Fe K edge.",
+            "captionLatex": "Leading principal components of the parameter-dependent error $\\delta$ . The second and third components are sharply localised at the Fe K edge."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2607.04785v2/run9_posterior_predictive_no_color.png",
-        "thumbnailAlt": "Top panel: Plot of the distribution of 200 model evaluations drawn from the posterior, compared to the simulated data. A zoomed in-set panel shows the posteriors draw distribution about the relativistic Fe-K line. While we plot the 25 − 75 % 25-75\\% (dark blue shaded) and 2.5 − 97.5 % 2.5-97.5\\% (li",
+        "thumbnailUrl": "https://arxiv.org/html/2607.04785v2/model_distribution_two_panel.svg",
+        "thumbnailAlt": "Left: the reflection spectrum coloured as a function of how far the inner-most radius of the disk extends. Dark blue indicates smaller truncation of the disk and more reflection and relativistic effects, bright yellow indicates larger truncation and less reflection and relativistic effects. Right: t",
         "catchupDate": "2026-10-27"
       },
       {
@@ -1500,9 +1741,19 @@
             "caption": "The polarizer was divided into four quadrants to examine position-dependent polarization effects. The illumination spot was translated to each quadrant to test whether the polarization axis orientation and contrast ratio varied across the aperture of the polarizer."
           },
           {
+            "url": "https://arxiv.org/html/2607.14258v2/lab_setup_lens_pd_v2.svg",
+            "caption": "Schematic of the laboratory setup used in the lens and photodiode configuration (Section IV.3.1 ). The beam from the QTH10 light source passes through a Sloan r ′ r^{\\prime} bandpass filter, a rotating polarizer, the Canon 400 mm f / 2.8 f/2.8 lens, and a fixed polarizer installed in the drop-in filter holder. The Hamamatsu photodiode is placed at the focal plane of the lens.",
+            "captionLatex": "Schematic of the laboratory setup used in the lens and photodiode configuration (Section IV.3.1 ). The beam from the QTH10 light source passes through a Sloan $r^{\\prime}$ bandpass filter, a rotating polarizer, the Canon 400 mm $f/2.8$ lens, and a fixed polarizer installed in the drop-in filter holder. The Hamamatsu photodiode is placed at the focal plane of the lens."
+          },
+          {
             "url": "https://arxiv.org/html/2607.14258v2/Transmission_Canon.jpg",
             "caption": "Laboratory setup for polarimetric characterization. Left: Setup used for transmission efficiency measurements, showing the illumination source, polarizer, and bandpass filter assembly with photodiode readout. Right: Setup with the Canon 400 mm f / 2.8 f/2.8 lens in place. An additional beam-confining wall and iris were typically included in the configuration to reduce stray light, though not shown here.",
             "captionLatex": "Laboratory setup for polarimetric characterization. Left: Setup used for transmission efficiency measurements, showing the illumination source, polarizer, and bandpass filter assembly with photodiode readout. Right: Setup with the Canon 400 mm $f/2.8$ lens in place. An additional beam-confining wall and iris were typically included in the configuration to reduce stray light, though not shown here."
+          },
+          {
+            "url": "https://arxiv.org/html/2607.14258v2/malus_law_curve_Corrected.svg",
+            "caption": "Measured photodiode response as a function of the relative angle between two Canon circular polarizers in the lens and photodiode configuration, with the Sloan r ′ r^{\\prime} bandpass filter in place. The blue points show the measured average counts within the aperture at each rotation angle, and the solid curve shows the best-fit Malus’s law model.",
+            "captionLatex": "Measured photodiode response as a function of the relative angle between two Canon circular polarizers in the lens and photodiode configuration, with the Sloan $r^{\\prime}$ bandpass filter in place. The blue points show the measured average counts within the aperture at each rotation angle, and the solid curve shows the best-fit Malus’s law model."
           },
           {
             "url": "https://arxiv.org/html/2607.14258v2/ScribingStage.jpeg",
@@ -1510,9 +1761,9 @@
             "captionLatex": "Polarization axis scribing station developed for DragonflyPol. The setup enables repeatable transmission axis marking at better than $0.2^{\\circ}$ precision. Components include the QTH10 illumination source, Sloan $r^{\\prime}$ bandpass filter, pinhole, polarizing beamsplitter cube (reference axis), motorized rotation stage, and Hamamatsu photodiode readout."
           },
           {
-            "url": "https://arxiv.org/html/2607.14258v2/twflat_20250912.png",
-            "caption": "Total counts in twilight flat fields across the array, grouped by polarization angle ( 0 ∘ 0^{\\circ} , 45 ∘ 45^{\\circ} , 90 ∘ 90^{\\circ} , 135 ∘ 135^{\\circ} ). Signal levels are broadly stable across units sharing the same polarization orientation. Occasional missing points correspond to dropped frames; a temporary outlier was traced to a momentary malfunction and re-tested subsequently.",
-            "captionLatex": "Total counts in twilight flat fields across the array, grouped by polarization angle ( $0^{\\circ}$ , $45^{\\circ}$ , $90^{\\circ}$ , $135^{\\circ}$ ). Signal levels are broadly stable across units sharing the same polarization orientation. Occasional missing points correspond to dropped frames; a temporary outlier was traced to a momentary malfunction and re-tested subsequently."
+            "url": "https://arxiv.org/html/2607.14258v2/lab_setup_scribing_v2.svg",
+            "caption": "Schematic of the polarization axis scribing station (Section IV.4 ). The beam from the QTH10 light source passes through a Sloan r ′ r^{\\prime} bandpass filter, a pinhole, and a polarizing beamsplitter cube (PBS) serving as the fixed reference axis. The Canon circular polarizer under characterization is placed after the cube and rotated on the motorized stage; the photodiode records the transmitted intensity as a function of rotation angle, from which the transmission axis is determined.",
+            "captionLatex": "Schematic of the polarization axis scribing station (Section IV.4 ). The beam from the QTH10 light source passes through a Sloan $r^{\\prime}$ bandpass filter, a pinhole, and a polarizing beamsplitter cube (PBS) serving as the fixed reference axis. The Canon circular polarizer under characterization is placed after the cube and rotated on the motorized stage; the photodiode records the transmitted intensity as a function of rotation angle, from which the transmission axis is determined."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2607.14258v2/DF1_FullView.jpeg",
@@ -1526,7 +1777,7 @@
         "published": "2026-10-27T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.25117",
-        "htmlUrl": "https://arxiv.org/html/2610.25117v2",
+        "htmlUrl": "https://arxiv.org/html/2610.25117v3",
         "authors": [
           "Itamar Giron",
           "Menahem Krief",
@@ -1538,46 +1789,48 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.25117v2/shestakov_figure1_compton_mfp.png",
-            "caption": "(a) Compton mean free path"
+            "url": "https://arxiv.org/html/2610.25117v3/compton_scattering_schematic.svg",
+            "caption": "Schematic of Compton scattering. An incident photon with energy ℰ \\mathcal{E} and direction Ω → \\vec{\\Omega} scatters off a free electron moving with velocity u → e \\vec{u}_{e} , producing a scattered photon with energy ℰ ′ \\mathcal{E}^{\\prime} and direction Ω → ′ \\vec{\\Omega}^{\\prime} . The scattering angle θ \\theta is the angle between the incident and scattered photon directions.",
+            "captionLatex": "Schematic of Compton scattering. An incident photon with energy $\\mathcal{E}$ and direction $\\vec{\\Omega}$ scatters off a free electron moving with velocity $\\vec{u}_{e}$ , producing a scattered photon with energy $\\mathcal{E}^{\\prime}$ and direction $\\vec{\\Omega}^{\\prime}$ . The scattering angle $\\theta$ is the angle between the incident and scattered photon directions."
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v2/shestakov_figure2_transport_mfp.png",
-            "caption": "(b) Transport mean free path"
+            "url": "https://arxiv.org/html/2610.25117v3/kernel_energy_profile.svg",
+            "caption": "Energy profile of the Compton scattering kernel 𝒦 \\mathcal{K} at k B ​ T = 10 k_{\\rm B}T=10 keV and fixed scattering angle ξ = 0 \\xi=0 for three incident photon energies.",
+            "captionLatex": "Energy profile of the Compton scattering kernel $\\mathcal{K}$ at $k_{\\rm B}T=10$ keV and fixed scattering angle $\\xi=0$ for three incident photon energies."
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v2/sigma_matrix_T1keV.png",
-            "caption": "(a) k B ​ T = 1 ​ keV k_{\\rm B}T=1~\\mathrm{keV}",
-            "captionLatex": "(a) $k_{\\rm B}T=1~\\mathrm{keV}$"
+            "url": "https://arxiv.org/html/2610.25117v3/kernel_angle_profile.svg",
+            "caption": "Angular profile of the Compton scattering kernel 𝒦 \\mathcal{K} at k B ​ T = 10 k_{\\rm B}T=10 keV and fixed ℰ = 10 \\mathcal{E}=10 keV for four outgoing-to-incoming energy ratios.",
+            "captionLatex": "Angular profile of the Compton scattering kernel $\\mathcal{K}$ at $k_{\\rm B}T=10$ keV and fixed $\\mathcal{E}=10$ keV for four outgoing-to-incoming energy ratios."
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v2/sigma_matrix_T10keV.png",
-            "caption": "(b) k B ​ T = 10 ​ keV k_{\\rm B}T=10~\\mathrm{keV}",
-            "captionLatex": "(b) $k_{\\rm B}T=10~\\mathrm{keV}$"
+            "url": "https://arxiv.org/html/2610.25117v3/kernel_energy_profile_deriv.svg",
+            "caption": "Energy profile of the temperature derivative ∂ 𝒦 / ∂ T \\partial\\mathcal{K}/\\partial T of the Compton kernel at k B ​ T = 10 k_{\\rm B}T=10 keV and fixed scattering angle ξ = 0 \\xi=0 for three incident photon energies.",
+            "captionLatex": "Energy profile of the temperature derivative $\\partial\\mathcal{K}/\\partial T$ of the Compton kernel at $k_{\\rm B}T=10$ keV and fixed scattering angle $\\xi=0$ for three incident photon energies."
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v2/sigma_matrix_T50keV.png",
-            "caption": "(c) k B ​ T = 50 ​ keV k_{\\rm B}T=50~\\mathrm{keV}",
-            "captionLatex": "(c) $k_{\\rm B}T=50~\\mathrm{keV}$"
+            "url": "https://arxiv.org/html/2610.25117v3/kernel_angle_profile_deriv.svg",
+            "caption": "Angular profile of the temperature derivative ∂ 𝒦 / ∂ T \\partial\\mathcal{K}/\\partial T of the Compton kernel at k B ​ T = 10 k_{\\rm B}T=10 keV and fixed ℰ = 10 \\mathcal{E}=10 keV for four outgoing-to-incoming energy ratios.",
+            "captionLatex": "Angular profile of the temperature derivative $\\partial\\mathcal{K}/\\partial T$ of the Compton kernel at $k_{\\rm B}T=10$ keV and fixed $\\mathcal{E}=10$ keV for four outgoing-to-incoming energy ratios."
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v2/sigma_matrix_T100keV.png",
-            "caption": "(d) k B ​ T = 100 ​ keV k_{\\rm B}T=100~\\mathrm{keV}",
-            "captionLatex": "(d) $k_{\\rm B}T=100~\\mathrm{keV}$"
+            "url": "https://arxiv.org/html/2610.25117v3/series_terms_vs_tau_alpha.svg",
+            "caption": "Number of series terms required as a function of τ ​ α max \\tau\\alpha_{\\max} at a relative tolerance ϵ rel = 10 − 8 \\epsilon_{\\rm rel}=10^{-8} for the power series ( A8 ) (blue) and the asymptotic series ( B12 ) (red). Each line style corresponds to a different representative configuration. The vertical dashed line marks the dispatch threshold τ ​ α max = 0.035 \\tau\\alpha_{\\max}=0.035 .",
+            "captionLatex": "Number of series terms required as a function of $\\tau\\alpha_{\\max}$ at a relative tolerance $\\epsilon_{\\rm rel}=10^{-8}$ for the power series ( A8 ) (blue) and the asymptotic series ( B12 ) (red). Each line style corresponds to a different representative configuration. The vertical dashed line marks the dispatch threshold $\\tau\\alpha_{\\max}=0.035$ ."
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v2/dsigma_dT_matrix_T1keV.png",
-            "caption": "(a) k B ​ T = 1 ​ keV k_{\\rm B}T=1~\\mathrm{keV}",
-            "captionLatex": "(a) $k_{\\rm B}T=1~\\mathrm{keV}$"
+            "url": "https://arxiv.org/html/2610.25117v3/case_02.svg",
+            "caption": "(a) ℰ ′ / ℰ = 0.95 \\mathcal{E}^{\\prime}/\\mathcal{E}=0.95 , k B ​ T = 0.01 k_{\\rm B}T=0.01 keV",
+            "captionLatex": "(a) $\\mathcal{E}^{\\prime}/\\mathcal{E}=0.95$ , $k_{\\rm B}T=0.01$ keV"
           },
           {
-            "url": "https://arxiv.org/html/2610.25117v2/dsigma_dT_matrix_T10keV.png",
-            "caption": "(b) k B ​ T = 10 ​ keV k_{\\rm B}T=10~\\mathrm{keV}",
-            "captionLatex": "(b) $k_{\\rm B}T=10~\\mathrm{keV}$"
+            "url": "https://arxiv.org/html/2610.25117v3/case_03.svg",
+            "caption": "(b) ℰ ′ / ℰ = 1.05 \\mathcal{E}^{\\prime}/\\mathcal{E}=1.05 , k B ​ T = 1.0 k_{\\rm B}T=1.0 keV",
+            "captionLatex": "(b) $\\mathcal{E}^{\\prime}/\\mathcal{E}=1.05$ , $k_{\\rm B}T=1.0$ keV"
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.25117v2/shestakov_figure1_compton_mfp.png",
-        "thumbnailAlt": "(a) Compton mean free path",
+        "thumbnailUrl": "https://arxiv.org/html/2610.25117v3/compton_scattering_schematic.svg",
+        "thumbnailAlt": "Schematic of Compton scattering. An incident photon with energy ℰ \\mathcal{E} and direction Ω → \\vec{\\Omega} scatters off a free electron moving with velocity u → e \\vec{u}_{e} , producing a scattered photon with energy ℰ ′ \\mathcal{E}^{\\prime} and direction Ω → ′ \\vec{\\Omega}^{\\prime} . The scatter",
         "catchupDate": "2026-10-27"
       },
       {
@@ -1605,6 +1858,16 @@
             "caption": "Overview of AstroVLBench tasks and model performance. (a) Representative input examples for each of the five data modalities: optical galaxy imaging (Task 1), radio imaging (Task 2), multi-wavelength SED plots (Task 3), multi-band light curves (Task 4), and optical spectra (Task 5). Each task targets a distinct astronomical reasoning capability. (b) Distribution of evaluation instances across all tasks and class labels. (c) Radar plot comparing overall accuracy of the six frontier models across the five task categories under the guided baseline prompt condition."
           },
           {
+            "url": "https://arxiv.org/html/2604.24589v2/figure2.svg",
+            "caption": "Frontier VLM performance across five astronomical modalities. Accuracy with 95% bootstrap confidence intervals for six frontier models under the guided baseline prompt condition. (a) Task 1: binary AGN/Galaxy classification ( N = 557 N=557 ). (b) Task 2: Fanaroff-Riley classification on MiraBest_F (FIRST, solid) and MiraBest_N (NVSS, hatched), illustrating resolution dependence ( N = 833 N=833 ). (c) Task 3: three-class SED classification ( N = 168 N=168 ). (d) Task 4: five-class light curve classification ( N = 142 N=142 ). (e) Task 5: hierarchical spectral interpretation Q1/Q2/Q3 ( N = 700 / 500 / 400 N=700/500/400 ), showing progressive difficulty. Models are ordered consistently across panels.",
+            "captionLatex": "Frontier VLM performance across five astronomical modalities. Accuracy with 95% bootstrap confidence intervals for six frontier models under the guided baseline prompt condition. (a) Task 1: binary AGN/Galaxy classification ( $N=557$ ). (b) Task 2: Fanaroff-Riley classification on MiraBest_F (FIRST, solid) and MiraBest_N (NVSS, hatched), illustrating resolution dependence ( $N=833$ ). (c) Task 3: three-class SED classification ( $N=168$ ). (d) Task 4: five-class light curve classification ( $N=142$ ). (e) Task 5: hierarchical spectral interpretation Q1/Q2/Q3 ( $N=700/500/400$ ), showing progressive difficulty. Models are ordered consistently across panels."
+          },
+          {
+            "url": "https://arxiv.org/html/2604.24589v2/figure3.svg",
+            "caption": "Perceptual vs. conceptual guidance (Gemini 3 Pro). a, b. Accuracy under three prompt conditions (unguided, physical, phenomenological) with 95% bootstrap CIs for Task 1 ( N = 557 N=557 ) and Task 4 ( N = 142 N=142 ). c, d. UpSet plots showing case-level overlap across the three prompt conditions, bars stacked by ground-truth class.",
+            "captionLatex": "Perceptual vs. conceptual guidance (Gemini 3 Pro). a, b. Accuracy under three prompt conditions (unguided, physical, phenomenological) with 95% bootstrap CIs for Task 1 ( $N=557$ ) and Task 4 ( $N=142$ ). c, d. UpSet plots showing case-level overlap across the three prompt conditions, bars stacked by ground-truth class."
+          },
+          {
             "url": "https://arxiv.org/html/2604.24589v2/figure5.png",
             "caption": "Representative examples of physically valid reasoning by Gemini 3 Pro on Task 5 (Spectral Interpretation). The three panels illustrate the hierarchical Q1 → \\to Q2 → \\to Q3 reasoning chain on DESI optical spectra, with the model’s answer and verbatim reasoning shown below each input spectrum. Key reasoning steps are highlighted in bold purple.",
             "captionLatex": "Representative examples of physically valid reasoning by Gemini 3 Pro on Task 5 (Spectral Interpretation). The three panels illustrate the hierarchical Q1 $\\to$ Q2 $\\to$ Q3 reasoning chain on DESI optical spectra, with the model’s answer and verbatim reasoning shown below each input spectrum. Key reasoning steps are highlighted in bold purple."
@@ -1624,14 +1887,6 @@
           {
             "url": "https://arxiv.org/html/2604.24589v2/task3_confusion_3class.png",
             "caption": "Figure S4: Task 3: SED Classification:3-class. Row-normalized confusion matrices for Galaxy / Type-1 AGN / Type-2 AGN classification."
-          },
-          {
-            "url": "https://arxiv.org/html/2604.24589v2/task3_confusion_2class_agn.png",
-            "caption": "Figure S5: Task 3: SED Classification:2-class (AGN merged). Row-normalized confusion matrices after merging Type-1 and Type-2 AGN into a single AGN class."
-          },
-          {
-            "url": "https://arxiv.org/html/2604.24589v2/task4_confusion.png",
-            "caption": "Figure S6: Task 4: Light Curve Classification:Confusion Matrices. Row-normalized confusion matrices for the five-class AGN/Mira/RRL/SNIa/TDE classification."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2604.24589v2/figure1.png",
@@ -1796,12 +2051,12 @@
       },
       {
         "absId": "2610.31286",
-        "title": "The first selection of optimal targets for the Lazuli ExtraSolar Coronagraph's reflected starlight exoplanet campaign",
+        "title": "Proposed optimal targets for a Lazuli ExtraSolar Coronagraph reflected starlight exoplanet campaign",
         "summary": "Direct detection and characterization of exoplanet atmospheres via reflected starlight enables probes of composition of mature exoplanet systems (since flux is decoupled from age) at closer separations than via thermal emission (due to observations in visible wavelengths), and even probes of biosignatures. New and upcoming ground and space-based platforms are enabling these observations for the first time. Recently the 3-m Lazuli Space Telescope, from the Eric and Wendy Schmidt Observatory System, was announced, which will be equipped with the ExtraSolar Coronagraph (ESC) designed for reflected light gas giant exoplanet observations in visible wavelengths. In this paper we present 27 known giant exoplanets that could make up an optimal first target list for these observations. This target list spans ages and temperatures of planets not probed before by direct imaging, but some of which will also be accessible to the \\textsl{Nancy Grace Roman} Coronagraph instrument and the ELT-METIS thermal imager, providing comprehensive atmosphere characterization and synergies. We discuss the science enabled by ESC observations of this target list and enhancements provided by future astrometric and radial velocity measurements.",
         "published": "2026-10-27T00:00:00.000Z",
         "updated": null,
         "link": "https://arxiv.org/abs/2610.31286",
-        "htmlUrl": "https://arxiv.org/html/2610.31286v2",
+        "htmlUrl": "https://arxiv.org/html/2610.31286v3",
         "authors": [
           "Logan A. Pearce",
           "Ewan Douglas"
@@ -1812,46 +2067,46 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.31286v2/Target-decision-tree.png",
+            "url": "https://arxiv.org/html/2610.31286v3/Target-decision-tree.png",
             "caption": "Illustration of the target list decision process, described in Section II ."
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v2/KeplerianElements.png",
+            "url": "https://arxiv.org/html/2610.31286v3/KeplerianElements.png",
             "caption": "Diagram of the coordinate system and orbital elements used in this analysis. The + x ^ +\\hat{x} and + y ^ +\\hat{y} directions form the sky plane and correspond to the +Decl and +R.A directions respectively. The + z ^ +\\hat{z} direction forms a right-handed coordinate system corresponding to towards the observer. (Note that this follows the direct imaging convention and opposite the typical RV convention of + z ^ +\\hat{z} being away from the observer). M ⊙ and m p denote the host star and planet respectively, with i , ω i,\\omega and Ω \\Omega describing the planet’s angle with respect to the sky plane and reference direction of +Decl ( + x ^ +\\hat{x} ). ν \\nu is the true anomaly describing the angle in the orbit plane of the planet past periastron at a given time. The black dot notes the location of the ascending node, where the planet transitions from behind to in front of the sky plane. Orbital parameters are further described in Table 1",
             "captionLatex": "Diagram of the coordinate system and orbital elements used in this analysis. The $+\\hat{x}$ and $+\\hat{y}$ directions form the sky plane and correspond to the +Decl and +R.A directions respectively. The $+\\hat{z}$ direction forms a right-handed coordinate system corresponding to towards the observer. (Note that this follows the direct imaging convention and opposite the typical RV convention of $+\\hat{z}$ being away from the observer). M ⊙ and m p denote the host star and planet respectively, with $i,\\omega$ and $\\Omega$ describing the planet’s angle with respect to the sky plane and reference direction of +Decl ( $+\\hat{x}$ ). $\\nu$ is the true anomaly describing the angle in the orbit plane of the planet past periastron at a given time. The black dot notes the location of the ascending node, where the planet transitions from behind to in front of the sky plane. Orbital parameters are further described in Table 1"
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v2/Lazuli-planets-lod-vs-fluxcont-variable-inc-alb.png",
+            "url": "https://arxiv.org/html/2610.31286v3/Lazuli-planets-lod-vs-fluxcont-variable-inc-alb.png",
             "caption": "Candidate targets from Exoplanet Archive in maximum projected skyplane separation vs planet-star flux ratio in Lambertian contrast. Markers correspond to the maximum separation given the mean literature inclination constraint, or at i = 60 ∘ i=60^{\\circ} if no inclination constraint, and at geometric albedo A g = 0.5 {}_{g}=0.5 , a Jupiter-like albedo. X-axis error bars correspond to max projected separation for i = 10 ∘ i=10^{\\circ} and i = 90 ∘ i=90^{\\circ} where no inclination constraint available. Y-axis error bars correspond to Lambertian contrast at A g = 0.1 {}_{g}=0.1 and A g = 0.7 {}_{g}=0.7 (Venus-like atmosphere). Markers are color coded by host star Gaia magnitude. Solid markers are for planets with host stars brighter than 5th magnitude; semi-transparent markers are for host stars brighter than 8th magnitude. Histograms show planets in bins of 0.05″ and 1 dex of contrast. The teal shaded region shows the estimated inner and outer working angle (3 λ / D \\lambda/D – 20 λ / D \\lambda/D at 0.63 μ \\mu m; 0.12 – 0.86″) and the target contrast limit 2 × 10 − 9 \\times 10^{-9} . The blue line marks the most optimistic Roman CGI contrast curve generated by corgietc [ 115 ] and retrieved from V. Bailey [8] at https://github.com/roman-corgi/DI-flux-ratio-plot/ . Takeaway: Lazuli’s detection region accesses planets slightly closer than Roman CGI given the larger primary mirror and potential to access shorter wavelength imaging; uncertainties on planet atmosphere and orbital elements move potential targets in and out of detection region.",
             "captionLatex": "Candidate targets from Exoplanet Archive in maximum projected skyplane separation vs planet-star flux ratio in Lambertian contrast. Markers correspond to the maximum separation given the mean literature inclination constraint, or at $i=60^{\\circ}$ if no inclination constraint, and at geometric albedo A ${}_{g}=0.5$ , a Jupiter-like albedo. X-axis error bars correspond to max projected separation for $i=10^{\\circ}$ and $i=90^{\\circ}$ where no inclination constraint available. Y-axis error bars correspond to Lambertian contrast at A ${}_{g}=0.1$ and A ${}_{g}=0.7$ (Venus-like atmosphere). Markers are color coded by host star Gaia magnitude. Solid markers are for planets with host stars brighter than 5th magnitude; semi-transparent markers are for host stars brighter than 8th magnitude. Histograms show planets in bins of 0.05″ and 1 dex of contrast. The teal shaded region shows the estimated inner and outer working angle (3 $\\lambda/D$ – 20 $\\lambda/D$ at 0.63 $\\mu$ m; 0.12 – 0.86″) and the target contrast limit 2 $\\times 10^{-9}$ . The blue line marks the most optimistic Roman CGI contrast curve generated by corgietc [ 115 ] and retrieved from V. Bailey [8] at https://github.com/roman-corgi/DI-flux-ratio-plot/ . Takeaway: Lazuli’s detection region accesses planets slightly closer than Roman CGI given the larger primary mirror and potential to access shorter wavelength imaging; uncertainties on planet atmosphere and orbital elements move potential targets in and out of detection region."
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v2/14Herb-completeness.png",
+            "url": "https://arxiv.org/html/2610.31286v3/14Herb-completeness.png",
             "caption": "Separation vs planet-star Lambertian contrast for the top two candidate target planets, 14 Her b and GJ 832 b, for A g = 0.5 {}_{g}=0.5 (left, purple) and A g = 0.1 − 0.7 {}_{g}=0.1-0.7 (right, orange) computed from orbital elements tabulated in Table 2 . Colormap traces density of orbit realizations described in Section II.4 . Orange (left) and purple (right) contours trace regions containing 68% (solid), 95% (dashed), and 99.7% (dotted) of orbit realizations. The top of each axis shows the fraction f f of points within the detection region, marked by the teal box. For 14 Her b the fraction is the same for the design (10 λ / D \\lambda/D ) and goal (20 λ / D \\lambda/D ) OWAs, but GJ 832 b is undetectable at the design OWA of 10 λ / D \\lambda/D",
             "captionLatex": "Separation vs planet-star Lambertian contrast for the top two candidate target planets, 14 Her b and GJ 832 b, for A ${}_{g}=0.5$ (left, purple) and A ${}_{g}=0.1-0.7$ (right, orange) computed from orbital elements tabulated in Table 2 . Colormap traces density of orbit realizations described in Section II.4 . Orange (left) and purple (right) contours trace regions containing 68% (solid), 95% (dashed), and 99.7% (dotted) of orbit realizations. The top of each axis shows the fraction $f$ of points within the detection region, marked by the teal box. For 14 Her b the fraction is the same for the design (10 $\\lambda/D$ ) and goal (20 $\\lambda/D$ ) OWAs, but GJ 832 b is undetectable at the design OWA of 10 $\\lambda/D$"
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v2/gammaCepb-completeness.png",
+            "url": "https://arxiv.org/html/2610.31286v3/gammaCepb-completeness.png",
             "caption": "Same as Figure 4 for the two top priority candidate targets without inclination constraints: γ \\gamma Cep b (top) and 47 UMa c (bottom). Left: Orbit simulation for A g = 0.5 {}_{g}=0.5 and i = 60 ∘ i=60^{\\circ} . Orbit simulation for A g = 0.1 − 0.7 {}_{g}=0.1-0.7 and inclination drawn from cos ⁡ i \\cos i on uniform distribution on [-1.0,1.0]. Takeaway: Both targets have a high percentage of orbit within the detection region, even with all unknowns folded in. However the lack of i i and Ω \\Omega would complicate observations and interpretation so these are not the top priority targets without those constraints.",
             "captionLatex": "Same as Figure 4 for the two top priority candidate targets without inclination constraints: $\\gamma$ Cep b (top) and 47 UMa c (bottom). Left: Orbit simulation for A ${}_{g}=0.5$ and $i=60^{\\circ}$ . Orbit simulation for A ${}_{g}=0.1-0.7$ and inclination drawn from $\\cos i$ on uniform distribution on [-1.0,1.0]. Takeaway: Both targets have a high percentage of orbit within the detection region, even with all unknowns folded in. However the lack of $i$ and $\\Omega$ would complicate observations and interpretation so these are not the top priority targets without those constraints."
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v2/star-cmd.png",
+            "url": "https://arxiv.org/html/2610.31286v3/star-cmd.png",
             "caption": "Properties of the selected targets and their host stars. Top left : Gaia color-magnitude diagram showing the effective temperature (colormap) and spectral type of host stars compared to a sample of Gaia sources [ 106 ] . Most targets orbit AFGK stars, with one (GJ 832 b) orbiting an M dwarf star. Top right : Host star R.A. and Decl. on an Aitoff projection color coded by distance. ϵ \\epsilon Eri is the closest system (3.2 pc) and HD 75302 is the furthest (30.3 pc). Middle : planet equilibrium temperature (T eq , left) and Earth-equivalent instellation flux (right) as a function of mass (circle markers) or M sin ⁡ i \\sin i (star markers), color coded by score. For planets without inclination estimates mass uncertainties span literature minimum mass uncertainty to maximum mass (M sin ⁡ i / sin ⁡ ( 10 ∘ ) \\sin i/\\sin(10^{\\circ}) ). Earth and Jupiter values are marked with teal lines; the magenta line marks the coldest effective temperatures of planets directly imaged to date. Most, but not all, gas giant planet targets are cooler and receive less stellar flux than Earth but more than Jupiter. Bottom : Orbital period (left) and star age (right) as a function of mass as above, color coded by score. On bottom left we show a vertical teal line at the mass of Neptune ( ∼ \\sim 0.05 M Jup ) and at 13 M Jup to illustrate that our targets are all likely gas giants. Many systems have periods shorter than a few years, meaning the planet will likely move significantly during a long observation. Reflected light direct imaging is decoupled from age, and our target list spans systems at all stages of evolution, with β \\beta Pic the youngest at ∼ \\sim 0.6 Gyr and HD 219134 the oldest at ∼ \\sim 11 Gyr.",
             "captionLatex": "Properties of the selected targets and their host stars. Top left : Gaia color-magnitude diagram showing the effective temperature (colormap) and spectral type of host stars compared to a sample of Gaia sources [ 106 ] . Most targets orbit AFGK stars, with one (GJ 832 b) orbiting an M dwarf star. Top right : Host star R.A. and Decl. on an Aitoff projection color coded by distance. $\\epsilon$ Eri is the closest system (3.2 pc) and HD 75302 is the furthest (30.3 pc). Middle : planet equilibrium temperature (T eq , left) and Earth-equivalent instellation flux (right) as a function of mass (circle markers) or M $\\sin i$ (star markers), color coded by score. For planets without inclination estimates mass uncertainties span literature minimum mass uncertainty to maximum mass (M $\\sin i/\\sin(10^{\\circ})$ ). Earth and Jupiter values are marked with teal lines; the magenta line marks the coldest effective temperatures of planets directly imaged to date. Most, but not all, gas giant planet targets are cooler and receive less stellar flux than Earth but more than Jupiter. Bottom : Orbital period (left) and star age (right) as a function of mass as above, color coded by score. On bottom left we show a vertical teal line at the mass of Neptune ( $\\sim$ 0.05 M Jup ) and at 13 M Jup to illustrate that our targets are all likely gas giants. Many systems have periods shorter than a few years, meaning the planet will likely move significantly during a long observation. Reflected light direct imaging is decoupled from age, and our target list spans systems at all stages of evolution, with $\\beta$ Pic the youngest at $\\sim$ 0.6 Gyr and HD 219134 the oldest at $\\sim$ 11 Gyr."
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v2/system_architecture.png",
+            "url": "https://arxiv.org/html/2610.31286v3/system_architecture.png",
             "caption": "Architectures of target systems. Selected targets are color coded by score, additional known bodies in the system are colored black, with semi-major axis on the x-axis. Planet-mass objects (M p < 13 {}_{p}<13 M Jup ) are shown by circles, stellar companions are marked with stars. Planet marker size corresponds to (minimum) mass. The optimistic habitable zone [ 70 , Eqn 4 & 5] for each host star is shown in teal. β \\beta Pic b & c, HD 160691 b, 47 UMa b, π \\pi Men b, υ \\upsilon And d, HD 216437 b, 7 CMa b & c, HD 10647 b γ \\gamma Cep b, and HD 192310 c are in their star’s HZ, while HD 114783 c, HD 164922 b, HD 128311 c, and HD 192310 c have interior smaller planets in the HZ.",
             "captionLatex": "Architectures of target systems. Selected targets are color coded by score, additional known bodies in the system are colored black, with semi-major axis on the x-axis. Planet-mass objects (M ${}_{p} M Jup ) are shown by circles, stellar companions are marked with stars. Planet marker size corresponds to (minimum) mass. The optimistic habitable zone [ 70 , Eqn 4 & 5] for each host star is shown in teal. $\\beta$ Pic b & c, HD 160691 b, 47 UMa b, $\\pi$ Men b, $\\upsilon$ And d, HD 216437 b, 7 CMa b & c, HD 10647 b $\\gamma$ Cep b, and HD 192310 c are in their star’s HZ, while HD 114783 c, HD 164922 b, HD 128311 c, and HD 192310 c have interior smaller planets in the HZ."
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v2/jup-vs-m81.png",
+            "url": "https://arxiv.org/html/2610.31286v3/jup-vs-m81.png",
             "caption": "Left : Full-disk reflected light albedo spectrum of Jupiter (blue; E. Karkoschka 67 ) compared to a model Jupiter-like spectrum at 150 K from R. J. MacDonald et al. [81] . Complex hydrocarbon hazes in Jupiter’s atmosphere scatter blue light, suppressing Jupiter’s flux in a way not easily reflected in models. Right : broadband color-magnitude at 0.45 and 0.63 μ \\mu m, with error bars for S/N = 10 (thin) and 20 (thick). We computed the photometric uncertainty as σ = S / N × f \\sigma=\\rm{S/N}\\times f , where f is the planet-star flux contrast at the filter central wavelength. Hazes make the 0.45–0.63 μ \\mu m color redder than without, distinguishable at > 1 ​ σ >1\\sigma at S/N = 20. Takeaway : observing targets at wavelengths < < 0.5 μ \\mu m can probe the presence of hydrocarbon hazes outside the solar system, and is potentially distinguishable at moderate S/N.",
             "captionLatex": "Left : Full-disk reflected light albedo spectrum of Jupiter (blue; E. Karkoschka 67 ) compared to a model Jupiter-like spectrum at 150 K from R. J. MacDonald et al. [81] . Complex hydrocarbon hazes in Jupiter’s atmosphere scatter blue light, suppressing Jupiter’s flux in a way not easily reflected in models. Right : broadband color-magnitude at 0.45 and 0.63 $\\mu$ m, with error bars for S/N = 10 (thin) and 20 (thick). We computed the photometric uncertainty as $\\sigma=\\rm{S/N}\\times f$ , where f is the planet-star flux contrast at the filter central wavelength. Hazes make the 0.45–0.63 $\\mu$ m color redder than without, distinguishable at $>1\\sigma$ at S/N = 20. Takeaway : observing targets at wavelengths $<$ 0.5 $\\mu$ m can probe the presence of hydrocarbon hazes outside the solar system, and is potentially distinguishable at moderate S/N."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.31286v2/Target-decision-tree.png",
+        "thumbnailUrl": "https://arxiv.org/html/2610.31286v3/Target-decision-tree.png",
         "thumbnailAlt": "Illustration of the target list decision process, described in Section II .",
         "catchupDate": "2026-10-27"
       }

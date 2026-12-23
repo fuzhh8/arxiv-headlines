@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 27,
     "total": 27,
-    "found": 25
+    "found": 27
   },
   "counts": {
     "new": 9,
@@ -67,13 +67,13 @@
             "caption": "Fig. 6: Experimental setup for acquiring sequential real sky images. The setup consists of a rotation stage, an iPhone, and a star tracker (ST). The iPhone image on the right is an actual image captured with a 500 ms exposure, whereas the ST centroid image is an illustration showing the expected centroid locations of stars rather than an actual ST image."
           },
           {
+            "url": "https://arxiv.org/html/2610.30186v1/noise_ablation.svg",
+            "caption": "Fig. 7: Ablation on the four noises on the catalog dataset. The figure compares SIGNN++ with SIGNN [ 1 ] , Tetra [ 8 ] , and ROSIA [ 9 ] . Each ablation consists of 11 noise levels, including the noise-free case. The maximum noise levels are 50% for drop noise, 50% for false-star noise, 0.1 for magnitude noise, and 0.01 rad for positional noise."
+          },
+          {
             "url": "https://arxiv.org/html/2610.30186v1/random_image_inference.png",
             "caption": "Fig. 8: Inference results on random-view real night-sky images. The image contains overall motion blur caused by camera shake. SIGNN++ successfully solves the image. Since SIGNN++ connects edges only between stars separated by 1 ∘ 1^{\\circ} – 4 ∘ 4^{\\circ} , it is robust to duplicated centroids caused by motion blur and can successfully identify the stars.",
             "captionLatex": "Fig. 8: Inference results on random-view real night-sky images. The image contains overall motion blur caused by camera shake. SIGNN++ successfully solves the image. Since SIGNN++ connects edges only between stars separated by $1^{\\circ}$ – $4^{\\circ}$ , it is robust to duplicated centroids caused by motion blur and can successfully identify the stars."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.30186v1/sequence_inference.png",
-            "caption": "Fig. 9: Inference results on sequential real night-sky images. SIGNN++ successfully solves six frames of the fifth sequence in Table IV . As shown in the cropped image on the right, a star streak is detected as two separate centroids, causing the other SID methods to fail identification. In contrast, SIGNN++ successfully identifies the stars despite this duplicated centroid caused by the streak."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.30186v1/celestial_navigation.png",
@@ -100,6 +100,19 @@
           {
             "url": "https://arxiv.org/html/2610.30282v1/benchmark_construction.png",
             "caption": "Dataset construction pipeline. We extract comparisons from astronomy papers, screen them using performance differences and authors’ explanations, and write binary questions with expert review throughout."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30282v1/retrieval_year_journal.svg",
+            "caption": "Publication-year distribution of the historical retrieval corpus (2014–2023), stacked by journal. Numbers above the bars show annual paper counts."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30282v1/dataset_distribution.svg",
+            "caption": "Dataset distribution by astronomy topic (left) and ML method group (right). Circle sizes and numbers show question counts; blue and hatched orange indicate Easy and Hard questions. Each question has one astronomy label, while ML groups cover both answer options and may overlap. Other methods combines groups with fewer than 10 questions, with duplicates removed. AEs: autoencoders; RNNs: recurrent neural networks; SVMs: support vector machines; kNN: nearest-neighbor methods; SOM: self-organizing maps. High-energy and time-domain includes compact objects, transients, gravitational waves, and particle observations."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30282v1/rag_k_ablation.svg",
+            "caption": "RAG K K ablation for GPT-5.6 Luna, with Text RAG on top and Structured RAG on the bottom. Dash-dotted lines show the baseline for direct prompting.",
+            "captionLatex": "RAG $K$ ablation for GPT-5.6 Luna, with Text RAG on top and Structured RAG on the bottom. Dash-dotted lines show the baseline for direct prompting."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.30282v1/benchmark_construction.png",
@@ -233,17 +246,47 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2610.30656v1/distance_chain.svg",
+            "caption": "Separability of superluminous supernovae against the distance information supplied: five-fold F 1 F_{1} on the four classes with a spectroscopic redshift for every member (the three supernova classes and TDE), under the same hierarchy and folds, so that consecutive points differ only in the distance information. The first three links are available at alert time; the last uses a spectroscopic redshift as a reference for the distance information in this model.",
+            "captionLatex": "Separability of superluminous supernovae against the distance information supplied: five-fold $F_{1}$ on the four classes with a spectroscopic redshift for every member (the three supernova classes and TDE), under the same hierarchy and folds, so that consecutive points differ only in the distance information. The first three links are available at alert time; the last uses a spectroscopic redshift as a reference for the distance information in this model."
+          },
+          {
             "url": "https://arxiv.org/html/2610.30656v1/confusion_final.png",
             "caption": "Out-of-fold confusion matrix for the headline configuration, in percentages of the true class (sizes in the row labels). The structured leaks are SN CC into SN Ia, SLSN into SN CC, and tidal disruption events divided between the supernova classes and AGN."
           },
           {
-            "url": "https://arxiv.org/html/2610.30656v1/scorer_heatmap.png",
-            "caption": "Detection at a 1 % 1\\% false-alarm budget for every scorer and every hidden class, in the light-curve feature space before the host block is added. Columns to the left of the divider are leave-one-class-out tests; the two on the right are the out-of-taxonomy hold-out. On the out-of-taxonomy hold-out, only the uncertainty scores (top four rows) have appreciable mass in the extreme tail, and energy carries most of it, with the CVs as the one exception, since they are found through the density scores and the consensus.",
-            "captionLatex": "Detection at a $1\\%$ false-alarm budget for every scorer and every hidden class, in the light-curve feature space before the host block is added. Columns to the left of the divider are leave-one-class-out tests; the two on the right are the out-of-taxonomy hold-out. On the out-of-taxonomy hold-out, only the uncertainty scores (top four rows) have appreciable mass in the extreme tail, and energy carries most of it, with the CVs as the one exception, since they are found through the density scores and the consensus."
+            "url": "https://arxiv.org/html/2610.30656v1/conformal_bts.svg",
+            "caption": "Class-conditional conformal prediction on the headline classifier, out of fold. Left: empirical per-class coverage against the nominal level for two miscoverage rates. Right: mean prediction-set size per true class: an SLSN receives on average 1.7 1.7 candidate labels at α = 0.10 \\alpha=0.10 , typically { \\{ SLSN, SN CC } \\} , mirroring Fig. 2 . Mean sizes below one at α = 0.32 \\alpha=0.32 reflect empty sets.",
+            "captionLatex": "Class-conditional conformal prediction on the headline classifier, out of fold. Left: empirical per-class coverage against the nominal level for two miscoverage rates. Right: mean prediction-set size per true class: an SLSN receives on average $1.7$ candidate labels at $\\alpha=0.10$ , typically $\\{$ SLSN, SN CC $\\}$ , mirroring Fig. 2 . Mean sizes below one at $\\alpha=0.32$ reflect empty sets."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30656v1/discovery_curve.svg",
+            "caption": "Recovery of out-of-taxonomy objects against the number of candidates a human inspected, from a 1628 1628 -object stream containing 53 53 of them. Left: the active loop against a static blind ranking; the dotted line marks the 1 % 1\\% false-alarm budget. Right: the same loop resolved by family.",
+            "captionLatex": "Recovery of out-of-taxonomy objects against the number of candidates a human inspected, from a $1628$ -object stream containing $53$ of them. Left: the active loop against a static blind ranking; the dotted line marks the $1\\%$ false-alarm budget. Right: the same loop resolved by family."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30656v1/continuum.svg",
+            "caption": "The same eleven confirmed members used in three ways, for the TDEs (left) and the classical novae (right). The combiner remains well below the other options in both families, while promotion to a trained class reaches the 80 % 80\\% level (dotted line). The last bar of each family is the supervised class at a fixed false-alarm rate (Table 8 ).",
+            "captionLatex": "The same eleven confirmed members used in three ways, for the TDEs (left) and the classical novae (right). The combiner remains well below the other options in both families, while promotion to a trained class reaches the $80\\%$ level (dotted line). The last bar of each family is the supervised class at a fixed false-alarm rate (Table 8 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30656v1/phase_diagram.svg",
+            "caption": "Detection at a 1 % 1\\% false-alarm budget against the number of confirmed members in the training set, for the TDEs and the classical novae. Shaded bands mark N 80 N_{80} , the number of confirmations at which a family reaches 80 % 80\\% . Crosses show the same labels spent on the combiner over the anomaly scores, and open diamonds the four families without a parent class. Right: N 80 N_{80} against the false-alarm budget.",
+            "captionLatex": "Detection at a $1\\%$ false-alarm budget against the number of confirmed members in the training set, for the TDEs and the classical novae. Shaded bands mark $N_{80}$ , the number of confirmations at which a family reaches $80\\%$ . Crosses show the same labels spent on the combiner over the anomaly scores, and open diamonds the four families without a parent class. Right: $N_{80}$ against the false-alarm budget."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30656v1/horizon.svg",
+            "caption": "Performance against the length of the light curve, for the adopted configuration on a fixed split. Left: per-class F 1 F_{1} . Centre: macro F 1 F_{1} with and without external context; the shaded band is what the context adds. Right: blind detection of the out-of-taxonomy objects by the consensus and by the energy rule at a nominal 1 % 1\\% false-alarm threshold. The realised test false-alarm rates appear in Table 4 .",
+            "captionLatex": "Performance against the length of the light curve, for the adopted configuration on a fixed split. Left: per-class $F_{1}$ . Centre: macro $F_{1}$ with and without external context; the shaded band is what the context adds. Right: blind detection of the out-of-taxonomy objects by the consensus and by the energy rule at a nominal $1\\%$ false-alarm threshold. The realised test false-alarm rates appear in Table 4 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30656v1/object_card.svg",
+            "caption": "The per-object report of the deployed module for the fast blue optical transient ZTF18abcfcoo (AT2018cow), one of the out-of-taxonomy objects of the benchmark, whose 15 15 detections over 58 58 days route it to the full-curve model. The prediction set at α = 0.10 \\alpha=0.10 excludes the most probable class, CV (red bar below the α \\alpha line), the credibility is about a quarter of the median for that class, and the consensus of the anomaly scores flags it at a 1 % 1\\% false-alarm rate ( p = 0.009 p=0.009 ), so that the object is sent to expert review. The energy percentile is shown as a diagnostic.",
+            "captionLatex": "The per-object report of the deployed module for the fast blue optical transient ZTF18abcfcoo (AT2018cow), one of the out-of-taxonomy objects of the benchmark, whose $15$ detections over $58$ days route it to the full-curve model. The prediction set at $\\alpha=0.10$ excludes the most probable class, CV (red bar below the $\\alpha$ line), the credibility is about a quarter of the median for that class, and the consensus of the anomaly scores flags it at a $1\\%$ false-alarm rate ( $p=0.009$ ), so that the object is sent to expert review. The energy percentile is shown as a diagnostic."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.30656v1/confusion_final.png",
-        "thumbnailAlt": "Out-of-fold confusion matrix for the headline configuration, in percentages of the true class (sizes in the row labels). The structured leaks are SN CC into SN Ia, SLSN into SN CC, and tidal disruption events divided between the supernova classes and AGN.",
+        "thumbnailUrl": "https://arxiv.org/html/2610.30656v1/distance_chain.svg",
+        "thumbnailAlt": "Separability of superluminous supernovae against the distance information supplied: five-fold F 1 F_{1} on the four classes with a spectroscopic redshift for every member (the three supernova classes and TDE), under the same hierarchy and folds, so that consecutive points differ only in the distance",
         "catchupDate": "2026-10-23"
       },
       {
@@ -308,7 +351,19 @@
         "categories": [
           "astro-ph.IM"
         ],
-        "catchupDate": "2026-10-23"
+        "catchupDate": "2026-10-23",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.31287v1/si-radius-vs-energy.svg",
+            "caption": "Radial position required to focus an on-axis source at a focal length of 18 m as a function of photon energy for the principal crystallographic reflections of silicon. The adopted design uses Si(220) over 80–200 keV and adds Si(111) at smaller radii."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.31287v1/eff-area.svg",
+            "caption": "Ideal on-axis effective area of the SiLC Laue-lens design as a function of photon energy, assuming a 90% optical filling factor. The Si(220) (green) and Si(111) (red) contributions are shown separately together with their total (black)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.31287v1/si-radius-vs-energy.svg",
+        "thumbnailAlt": "Radial position required to focus an on-axis source at a focal length of 18 m as a function of photon energy for the principal crystallographic reflections of silicon. The adopted design uses Si(220) over 80–200 keV and adds Si(111) at smaller radii."
       },
       {
         "absId": "2610.31450",
@@ -395,23 +450,48 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.31559v1/method2_25small.png",
-            "caption": "A schematic representation of the advanced analysis method applied to GRB analysis. The signal and background interval are selected here to produce a signal and background spectrum and ASAD. The spectral and polarization parameters are folded through a spectral and polarization response to produce modeled ASADs which include the instrumental component I ⁡ ( φ ) I(\\varphi) . In addition, rather than subtracting the respective background contributions from the data they are added to the modeled spectrum and ASAD allowing these to be directly fitted against the data.",
-            "captionLatex": "A schematic representation of the advanced analysis method applied to GRB analysis. The signal and background interval are selected here to produce a signal and background spectrum and ASAD. The spectral and polarization parameters are folded through a spectral and polarization response to produce modeled ASADs which include the instrumental component $I(\\varphi)$ . In addition, rather than subtracting the respective background contributions from the data they are added to the modeled spectrum and ASAD allowing these to be directly fitted against the data."
+            "url": "https://arxiv.org/html/2610.31559v1/Figure1_onAxisIdeal.svg",
+            "caption": "The idealized photon reference frame for Compton scattering. The incident photon momentum k → \\vec{k} is aligned with the negative z − z- axis, and the polarization vector ξ → \\vec{\\xi} is along the positive x − x- axis. In this configuration, the Klein-Nishina azimuthal angle ϕ \\phi coincides with the standard spherical azimuthal coordinate.",
+            "captionLatex": "The idealized photon reference frame for Compton scattering. The incident photon momentum $\\vec{k}$ is aligned with the negative $z-$ axis, and the polarization vector $\\vec{\\xi}$ is along the positive $x-$ axis. In this configuration, the Klein-Nishina azimuthal angle $\\phi$ coincides with the standard spherical azimuthal coordinate."
           },
           {
-            "url": "https://arxiv.org/html/2610.31559v1/fig_mode2_motivation.png",
-            "caption": "The mode 1 residual against the GEANT4 polarized ASADs of GRB 170114A, in units of the combined per-bin uncertainty averaged over polarization angle. Left: the residual over energy and polarization angle at the azimuthal bin η = 79.5 ∘ \\eta=79.5^{\\circ} , the bin with the largest median sinusoid amplitude above the 50 keV floor (shaded). Right: the residual against polarization angle in the same bin at 100, 150, 250 and 400 keV, one panel per energy on shared axes, each with its points and its fit of a constant plus one sinusoid in 2 ​ ϕ o 2\\phi_{o} .",
-            "captionLatex": "The mode 1 residual against the GEANT4 polarized ASADs of GRB 170114A, in units of the combined per-bin uncertainty averaged over polarization angle. Left: the residual over energy and polarization angle at the azimuthal bin $\\eta=79.5^{\\circ}$ , the bin with the largest median sinusoid amplitude above the 50 keV floor (shaded). Right: the residual against polarization angle in the same bin at 100, 150, 250 and 400 keV, one panel per energy on shared axes, each with its points and its fit of a constant plus one sinusoid in $2\\phi_{o}$ ."
+            "url": "https://arxiv.org/html/2610.31559v1/Figure2_onAxisReal.svg",
+            "caption": "A generalized on-axis measurement in the detector frame. The incident photon momentum k → \\vec{k} remains along the negative z − z- axis, but the polarization vector ξ → \\vec{\\xi} makes an angle ϕ o \\phi_{o} with the detector’s positive x − x- axis. The measured spherical azimuthal angle η \\eta is related to the intrinsic Klein-Nishina scattering angle ϕ \\phi through a rigid planar rotation, η = ϕ + ϕ o \\eta=\\phi+\\phi_{o} .",
+            "captionLatex": "A generalized on-axis measurement in the detector frame. The incident photon momentum $\\vec{k}$ remains along the negative $z-$ axis, but the polarization vector $\\vec{\\xi}$ makes an angle $\\phi_{o}$ with the detector’s positive $x-$ axis. The measured spherical azimuthal angle $\\eta$ is related to the intrinsic Klein-Nishina scattering angle $\\phi$ through a rigid planar rotation, $\\eta=\\phi+\\phi_{o}$ ."
           },
           {
-            "url": "https://arxiv.org/html/2610.31559v1/fig13_chi2_maps_two_modes.png",
-            "caption": "Reduced χ ν 2 \\chi^{2}_{\\nu} of the mode 1 (left column) and mode 2 (right column) constructions against the GEANT4 polarized ASADs of GRB 170101A, GRB 170114A and GRB 170210A (rows, by zenith angle), over the 150 energies and 60 independent polarization angles of each response. One color scale is shared by all six panels, white at χ ν 2 = 1 \\chi^{2}_{\\nu}=1 , blue below and orange above; the scale tops at the largest quoted mode 1 value, and the few mode 2 cells above it, all at 50 to 65 keV, are drawn at the top color. The region below the 50 keV floor is shaded and does not set the scale. The two input-angle rows of the mode 2 column ( ϕ o = 0 ∘ \\phi_{o}=0^{\\circ} and 45 ∘ 45^{\\circ} ) are blank. Each panel names the comparison geometry and the median over the quoted cells.",
-            "captionLatex": "Reduced $\\chi^{2}_{\\nu}$ of the mode 1 (left column) and mode 2 (right column) constructions against the GEANT4 polarized ASADs of GRB 170101A, GRB 170114A and GRB 170210A (rows, by zenith angle), over the 150 energies and 60 independent polarization angles of each response. One color scale is shared by all six panels, white at $\\chi^{2}_{\\nu}=1$ , blue below and orange above; the scale tops at the largest quoted mode 1 value, and the few mode 2 cells above it, all at 50 to 65 keV, are drawn at the top color. The region below the 50 keV floor is shaded and does not set the scale. The two input-angle rows of the mode 2 column ( $\\phi_{o}=0^{\\circ}$ and $45^{\\circ}$ ) are blank. Each panel names the comparison geometry and the median over the quoted cells."
+            "url": "https://arxiv.org/html/2610.31559v1/Figure3_ASAD_parameters.svg",
+            "caption": "A schematic illustration of the azimuthal scattering angle distribution (ASAD) for a polarized beam in an ideal detector, parameterized by the model of Equation 3 : modulation amplitude A A , offset B B , and polarization angle ϕ o \\phi_{o} .",
+            "captionLatex": "A schematic illustration of the azimuthal scattering angle distribution (ASAD) for a polarized beam in an ideal detector, parameterized by the model of Equation 3 : modulation amplitude $A$ , offset $B$ , and polarization angle $\\phi_{o}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.31559v1/fig05_harmonics_vs_delta.svg",
+            "caption": "Relative amplitudes a k a_{k} of the first four Fourier components (periods 360 ∘ 360^{\\circ} , 180 ∘ 180^{\\circ} , 120 ∘ 120^{\\circ} and 90 ∘ 90^{\\circ} ) of the ASAD against the source zenith angle δ \\delta at 50, 100 and 300 keV, for the fully polarized ASAD at ϕ o = 0 \\phi_{o}=0 (left), the unpolarized ASAD (middle) and their ratio (right), computed with the framework of Section III with no threshold gate.",
+            "captionLatex": "Relative amplitudes $a_{k}$ of the first four Fourier components (periods $360^{\\circ}$ , $180^{\\circ}$ , $120^{\\circ}$ and $90^{\\circ}$ ) of the ASAD against the source zenith angle $\\delta$ at 50, 100 and 300 keV, for the fully polarized ASAD at $\\phi_{o}=0$ (left), the unpolarized ASAD (middle) and their ratio (right), computed with the framework of Section III with no threshold gate."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.31559v1/fig06int_static.svg",
+            "caption": "The projected azimuthal scattering angle distribution of an off-axis beam, at E = 200 E=200 keV, Π = 100 % \\Pi=100\\% , δ = 40 ∘ \\delta=40^{\\circ} , λ = 0 ∘ \\lambda=0^{\\circ} , ϕ o = 0 ∘ \\phi_{o}=0^{\\circ} . (a) The ASAD in the photon frame, where the polarization vector defines the x γ x_{\\gamma} axis, drawn in the detector frame by the rotation of Section III.1 , and the projected ASAD on the detector plane, with the incident beam direction. (b) The projected ASAD compared with the on-axis ASAD at the same beam, and its harmonic components of periods 360 ∘ 360^{\\circ} , 180 ∘ 180^{\\circ} , 120 ∘ 120^{\\circ} and 90 ∘ 90^{\\circ} . (c) The relative harmonic amplitudes | a k | |a_{k}| , k = 1 k=1 to 5 5 of the fully polarized projected ASAD, of the unpolarized one and of their ratio, the divided (corrected) ASAD, matching the three columns of Figure 4 . The outlined k = 2 k=2 bar for the divided ASAD is the μ 100 \\mu_{100} of the classical analysis of Section V.1 . The interactive version recomputes every panel from the transformed Klein-Nishina cross-section as the polarization degree, energy, zenith angle, azimuth and polarization angle are varied. It can also switch on the threshold gate of Equation 21 with adjustable μ \\mu and σ \\sigma .",
+            "captionLatex": "The projected azimuthal scattering angle distribution of an off-axis beam, at $E=200$ keV, $\\Pi=100\\%$ , $\\delta=40^{\\circ}$ , $\\lambda=0^{\\circ}$ , $\\phi_{o}=0^{\\circ}$ . (a) The ASAD in the photon frame, where the polarization vector defines the $x_{\\gamma}$ axis, drawn in the detector frame by the rotation of Section III.1 , and the projected ASAD on the detector plane, with the incident beam direction. (b) The projected ASAD compared with the on-axis ASAD at the same beam, and its harmonic components of periods $360^{\\circ}$ , $180^{\\circ}$ , $120^{\\circ}$ and $90^{\\circ}$ . (c) The relative harmonic amplitudes $|a_{k}|$ , $k=1$ to $5$ of the fully polarized projected ASAD, of the unpolarized one and of their ratio, the divided (corrected) ASAD, matching the three columns of Figure 4 . The outlined $k=2$ bar for the divided ASAD is the $\\mu_{100}$ of the classical analysis of Section V.1 . The interactive version recomputes every panel from the transformed Klein-Nishina cross-section as the polarization degree, energy, zenith angle, azimuth and polarization angle are varied. It can also switch on the threshold gate of Equation 21 with adjustable $\\mu$ and $\\sigma$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.31559v1/idealSimVisual_GoldandNile_0000.svg",
+            "caption": "The geometry of the ideal GEANT4 simulation: a continuous slab made entirely of hydrogen with high density irradiated by a plane-parallel mono-energetic beam incident with zenith angle δ = 40 ∘ \\delta=40^{\\circ} . The scattered photon momentum k ′ → \\vec{k^{\\prime}} is recorded immediately after the first Compton scatter, and used to calculate the azimuthal scattering angles φ \\varphi in the detector plane.",
+            "captionLatex": "The geometry of the ideal GEANT4 simulation: a continuous slab made entirely of hydrogen with high density irradiated by a plane-parallel mono-energetic beam incident with zenith angle $\\delta=40^{\\circ}$ . The scattered photon momentum $\\vec{k^{\\prime}}$ is recorded immediately after the first Compton scatter, and used to calculate the azimuthal scattering angles $\\varphi$ in the detector plane."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.31559v1/fig08_compton_window.svg",
+            "caption": "Valid Compton coincidence window as a function of incident photon energy E γ E_{\\gamma} for three detector energy thresholds: E t ​ h = 10 , 20 ​ and ​ 50 ​ keV E_{th}=10,20\\;\\text{and}\\;50\\;\\text{keV} . For each threshold, the shaded band spans the range of scattering angles θ min < θ < θ max \\theta_{\\text{min}}<\\theta<\\theta_{\\text{max}} for which both the recoil electron and the scattered photon deposit energy above E t ​ h E_{th} , satisfying the coincidence condition. The solid upper boundary θ max \\theta_{\\text{max}} is set by the scattered photon condition E γ ′ = E t ​ h E^{\\prime}_{\\gamma}=E_{th} (Equation 17 , left), and the dashed lower boundary θ min \\theta_{\\text{min}} is set by the recoil electron condition E e = E t ​ h E_{e}=E_{th} (Equation 17 , right). For the two lower thresholds, the scattered photon condition is trivially satisfied across the plotted energy range and θ max \\theta_{\\text{max}} remains pinned at 180 ∘ 180^{\\circ} . The downward triangle on the x − x- axis marks the crossover energy E γ , min E_{\\gamma,\\text{min}} for each threshold, below which no scattering angle can simultaneously satisfy both conditions and the window for coincident detection closes entirely. The window widens with increasing E γ E_{\\gamma} and shrinks with increasing E th E_{\\text{th}} , directly reducing the fraction of the Klein-Nishina angular distribution accessible to the instrument and therefore limiting its polarimetric sensitivity.",
+            "captionLatex": "Valid Compton coincidence window as a function of incident photon energy $E_{\\gamma}$ for three detector energy thresholds: $E_{th}=10,20\\;\\text{and}\\;50\\;\\text{keV}$ . For each threshold, the shaded band spans the range of scattering angles $\\theta_{\\text{min}} 17 , left), and the dashed lower boundary $\\theta_{\\text{min}}$ is set by the recoil electron condition $E_{e}=E_{th}$ (Equation 17 , right). For the two lower thresholds, the scattered photon condition is trivially satisfied across the plotted energy range and $\\theta_{\\text{max}}$ remains pinned at $180^{\\circ}$ . The downward triangle on the $x-$ axis marks the crossover energy $E_{\\gamma,\\text{min}}$ for each threshold, below which no scattering angle can simultaneously satisfy both conditions and the window for coincident detection closes entirely. The window widens with increasing $E_{\\gamma}$ and shrinks with increasing $E_{\\text{th}}$ , directly reducing the fraction of the Klein-Nishina angular distribution accessible to the instrument and therefore limiting its polarimetric sensitivity."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.31559v1/fig_gate.svg",
+            "caption": "The threshold gate for the POLAR values μ = 25 \\mu=25 keV and σ = 75 \\sigma=75 keV, three elements on one axis. The stems are the sampled threshold weights of the construction of Appendix C : 11 thresholds sampled at equal spacing over μ ± 3 ​ σ \\mu\\pm 3\\sigma , each with its Gaussian weight, the samples at negative energy combined at zero; they sum to one. The staircase is the cumulative sum of those weights, which is the acceptance of the sampled construction. The thin outline is the Gaussian threshold distribution over the full range of effective threshold energies; its part at negative energies (shaded) is the mass that is moved to zero. The solid curve is the closed-form limit, the error-function gate of Equation 21 , read at a deposit equal to the effective threshold energy on the axis, that is against the smaller of the two energy deposits, with the mean μ \\mu marked as the half-height point and σ \\sigma as the width of the turn-on.",
+            "captionLatex": "The threshold gate for the POLAR values $\\mu=25$ keV and $\\sigma=75$ keV, three elements on one axis. The stems are the sampled threshold weights of the construction of Appendix C : 11 thresholds sampled at equal spacing over $\\mu\\pm 3\\sigma$ , each with its Gaussian weight, the samples at negative energy combined at zero; they sum to one. The staircase is the cumulative sum of those weights, which is the acceptance of the sampled construction. The thin outline is the Gaussian threshold distribution over the full range of effective threshold energies; its part at negative energies (shaded) is the mass that is moved to zero. The solid curve is the closed-form limit, the error-function gate of Equation 21 , read at a deposit equal to the effective threshold energy on the axis, that is against the smaller of the two energy deposits, with the mean $\\mu$ marked as the half-height point and $\\sigma$ as the width of the turn-on."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.31559v1/method2_25small.png",
-        "thumbnailAlt": "A schematic representation of the advanced analysis method applied to GRB analysis. The signal and background interval are selected here to produce a signal and background spectrum and ASAD. The spectral and polarization parameters are folded through a spectral and polarization response to produce m",
+        "thumbnailUrl": "https://arxiv.org/html/2610.31559v1/Figure1_onAxisIdeal.svg",
+        "thumbnailAlt": "The idealized photon reference frame for Compton scattering. The incident photon momentum k → \\vec{k} is aligned with the negative z − z- axis, and the polarization vector ξ → \\vec{\\xi} is along the positive x − x- axis. In this configuration, the Klein-Nishina azimuthal angle ϕ \\phi coincides with ",
         "catchupDate": "2026-10-23"
       }
     ],
@@ -442,35 +522,44 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.30203v1/self_lensing_observable_space.png",
+            "url": "https://arxiv.org/html/2610.30203v2/self_lensing_observable_space.png",
             "caption": "Relationship between self-lensing peak amplification, crossing time, lens mass, orbital period, and inclination for a Sun-like stellar companion."
           },
           {
-            "url": "https://arxiv.org/html/2610.30203v1/lens_mass_relative_error_by_lens_mass.png",
+            "url": "https://arxiv.org/html/2610.30203v2/example_joint_fit.svg",
+            "caption": "Example joint photometric–RV MCMC fit to a simulated self-lensing event. The simulated system has M lens = 18.29 ​ M ⊙ M_{\\mathrm{lens}}=18.29\\,M_{\\odot} , M ⋆ = 15.21 ​ M ⊙ M_{\\star}=15.21\\,M_{\\odot} , R ⋆ = 8.83 ​ R ⊙ R_{\\star}=8.83\\,R_{\\odot} , T eff = 21032 T_{\\mathrm{eff}}=21032 K, and distance d = 16.62 d=16.62 kpc. Its orbital parameters are a = 49.32 a=49.32 au, e = 0.620 e=0.620 , i = 89.99680 ∘ i=89.99680^{\\circ} , and ω = 182.79 ∘ \\omega=182.79^{\\circ} , with P orb = 21858 P_{\\mathrm{orb}}=21858 d and effective crossing time τ eff = 6.85 \\tau_{\\mathrm{eff}}=6.85 d. Left: the simulated photometry in 6-h bins and ten targeted RV measurements with instrumental accuracy σ ins = 10 \\sigma_{\\mathrm{ins}}=10 m s -1 , each with residuals beneath. The solid curves show the sample with the highest posterior value. Right: marginal distributions and joint 68 and 95 per cent contours from the post-burn-in joint-fit samples; red solid lines and square markers indicate the simulated true values, while green dashed lines and circular markers indicate the highest-posterior model. Inclination is shown as the angular departure from an edge-on orbit.",
+            "captionLatex": "Example joint photometric–RV MCMC fit to a simulated self-lensing event. The simulated system has $M_{\\mathrm{lens}}=18.29\\,M_{\\odot}$ , $M_{\\star}=15.21\\,M_{\\odot}$ , $R_{\\star}=8.83\\,R_{\\odot}$ , $T_{\\mathrm{eff}}=21032$ K, and distance $d=16.62$ kpc. Its orbital parameters are $a=49.32$ au, $e=0.620$ , $i=89.99680^{\\circ}$ , and $\\omega=182.79^{\\circ}$ , with $P_{\\mathrm{orb}}=21858$ d and effective crossing time $\\tau_{\\mathrm{eff}}=6.85$ d. Left: the simulated photometry in 6-h bins and ten targeted RV measurements with instrumental accuracy $\\sigma_{\\mathrm{ins}}=10$ m s -1 , each with residuals beneath. The solid curves show the sample with the highest posterior value. Right: marginal distributions and joint 68 and 95 per cent contours from the post-burn-in joint-fit samples; red solid lines and square markers indicate the simulated true values, while green dashed lines and circular markers indicate the highest-posterior model. Inclination is shown as the angular departure from an edge-on orbit."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30203v2/lens_mass_relative_error_by_lens_mass.png",
             "caption": "Median lens mass relative error as a function of the true lens mass. Cell values give the median | Δ ​ M lens | / M lens |\\Delta M_{\\mathrm{lens}}|/M_{\\mathrm{lens}} in per cent for each fitted subset and observing strategy.",
             "captionLatex": "Median lens mass relative error as a function of the true lens mass. Cell values give the median $|\\Delta M_{\\mathrm{lens}}|/M_{\\mathrm{lens}}$ in per cent for each fitted subset and observing strategy."
           },
           {
-            "url": "https://arxiv.org/html/2610.30203v1/lens_mass_class_recovery_by_lens_mass.png",
+            "url": "https://arxiv.org/html/2610.30203v2/lens_mass_class_recovery_by_lens_mass.png",
             "caption": "Compact-object class recovery fraction as a function of the true lens mass. A system is counted as recovered when the fitted mass falls in the same compact-object mass bin as the true mass, using M lens < 3 ​ M ⊙ M_{\\mathrm{lens}}<3\\,M_{\\odot} for white dwarf or neutron-star lenses, 3 ≤ M lens / M ⊙ < 5 3\\leq M_{\\mathrm{lens}}/M_{\\odot}<5 for the mass gap, 5 ≤ M lens / M ⊙ < 20 5\\leq M_{\\mathrm{lens}}/M_{\\odot}<20 for lower-mass black holes, and 20 ≤ M lens / M ⊙ < 50 20\\leq M_{\\mathrm{lens}}/M_{\\odot}<50 for higher-mass black holes.",
             "captionLatex": "Compact-object class recovery fraction as a function of the true lens mass. A system is counted as recovered when the fitted mass falls in the same compact-object mass bin as the true mass, using $M_{\\mathrm{lens}}<3\\,M_{\\odot}$ for white dwarf or neutron-star lenses, $3\\leq M_{\\mathrm{lens}}/M_{\\odot}<5$ for the mass gap, $5\\leq M_{\\mathrm{lens}}/M_{\\odot}<20$ for lower-mass black holes, and $20\\leq M_{\\mathrm{lens}}/M_{\\odot}<50$ for higher-mass black holes."
           },
           {
-            "url": "https://arxiv.org/html/2610.30203v1/orbital_period_relative_error_by_period.png",
+            "url": "https://arxiv.org/html/2610.30203v2/orbital_period_relative_error_by_period.png",
             "caption": "Median orbital-period relative error as a function of the true orbital period. Cell values give the median | Δ ​ P orb | / P orb |\\Delta P_{\\mathrm{orb}}|/P_{\\mathrm{orb}} in per cent for each fitted subset and observing strategy.",
             "captionLatex": "Median orbital-period relative error as a function of the true orbital period. Cell values give the median $|\\Delta P_{\\mathrm{orb}}|/P_{\\mathrm{orb}}$ in per cent for each fitted subset and observing strategy."
           },
           {
-            "url": "https://arxiv.org/html/2610.30203v1/population_weighted_rv_followup_heatmaps_counts_class.png",
-            "caption": "Compact-object class recovery percentage, scaled by population-synthesis results, for each observing strategy and instrumental RV accuracy. Columns within each panel give bins in true lens mass; the results are aggregated over orbital period. The population-synthesis sample contains no objects in the omitted lens-mass ranges."
+            "url": "https://arxiv.org/html/2610.30203v2/prefit_improvement_by_n_rv.svg",
+            "caption": "Comparison between the photometry-only pre-fit accuracy, RV-only fit accuracy, and joint photometry plus RV fit accuracy. The RV-only fits use an evenly spaced observing schedule and no photometric information; the photometry+RV fits use the photometric peak time and targeted RV schedule. Separate panels show the fitted parameters. Points show the median relative error in each parameter as a function of the number of RV measurements, and shaded regions show the interquartile range."
           },
           {
-            "url": "https://arxiv.org/html/2610.30203v1/population_weighted_rv_followup_heatmaps_relative_error_macc.png",
-            "caption": "Median relative error for fitted lens mass scaled to the detectable population from population synthesis. Cell values give the median emulated | Δ ​ M lens | / M lens |\\Delta M_{\\mathrm{lens}}|/M_{\\mathrm{lens}} in per cent for each observing strategy and instrumental RV accuracy. Columns within each panel give bins in true lens mass; the results are aggregated over orbital period. The population-synthesis sample contains no objects in the omitted lens-mass ranges.",
-            "captionLatex": "Median relative error for fitted lens mass scaled to the detectable population from population synthesis. Cell values give the median emulated $|\\Delta M_{\\mathrm{lens}}|/M_{\\mathrm{lens}}$ in per cent for each observing strategy and instrumental RV accuracy. Columns within each panel give bins in true lens mass; the results are aggregated over orbital period. The population-synthesis sample contains no objects in the omitted lens-mass ranges."
+            "url": "https://arxiv.org/html/2610.30203v2/prefit_improvement_by_lens_mass_range.svg",
+            "caption": "Comparison between photometry-only pre-fit accuracy, RV-only fit accuracy, and joint photometry plus RV fit accuracy, separated by true lens-mass range. RV-only fits use an evenly spaced observing schedule and no photometric information; photometry+RV fits use the photometric peak time and targeted RV schedule. Rows show fitted parameters and columns show true lens-mass ranges. Points show the median relative error as a function of the number of RV measurements, and shaded regions show the interquartile range."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30203v2/prefit_compact_object_class_by_lens_mass_range.svg",
+            "caption": "Compact-object class recovery for the photometry-only pre-fit, RV-only fit, and joint photometry plus RV fit, separated by true lens-mass range. RV-only fits use an evenly spaced observing schedule and no photometric information; photometry+RV fits use the photometric peak time and targeted RV schedule. A system is counted as correct when the fitted lens mass falls in the same broad compact-object class as the true mass, using M lens < 3 ​ M ⊙ M_{\\mathrm{lens}}<3\\,M_{\\odot} for white dwarf or neutron-star lenses, 3 ≤ M lens / M ⊙ < 5 3\\leq M_{\\mathrm{lens}}/M_{\\odot}<5 for the mass gap, 5 ≤ M lens / M ⊙ < 20 5\\leq M_{\\mathrm{lens}}/M_{\\odot}<20 for lower-mass black holes, and 20 ≤ M lens / M ⊙ < 50 20\\leq M_{\\mathrm{lens}}/M_{\\odot}<50 for higher-mass black holes. Points show the percentage of fitted systems in the correct class as a function of the number of RV measurements; the horizontal dotted line marks 80 per cent.",
+            "captionLatex": "Compact-object class recovery for the photometry-only pre-fit, RV-only fit, and joint photometry plus RV fit, separated by true lens-mass range. RV-only fits use an evenly spaced observing schedule and no photometric information; photometry+RV fits use the photometric peak time and targeted RV schedule. A system is counted as correct when the fitted lens mass falls in the same broad compact-object class as the true mass, using $M_{\\mathrm{lens}}<3\\,M_{\\odot}$ for white dwarf or neutron-star lenses, $3\\leq M_{\\mathrm{lens}}/M_{\\odot}<5$ for the mass gap, $5\\leq M_{\\mathrm{lens}}/M_{\\odot}<20$ for lower-mass black holes, and $20\\leq M_{\\mathrm{lens}}/M_{\\odot}<50$ for higher-mass black holes. Points show the percentage of fitted systems in the correct class as a function of the number of RV measurements; the horizontal dotted line marks 80 per cent."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.30203v1/self_lensing_observable_space.png",
+        "thumbnailUrl": "https://arxiv.org/html/2610.30203v2/self_lensing_observable_space.png",
         "thumbnailAlt": "Relationship between self-lensing peak amplification, crossing time, lens mass, orbital period, and inclination for a Sun-like stellar companion.",
         "catchupDate": "2026-10-23"
       },
@@ -497,6 +586,10 @@
             "caption": ": Exploratory prototype hydrostatic sign audit. A mathematically valid nonlinear divider can still yield the wrong physical derivative if the integrator polarity is not included in the equation-to-circuit mapping."
           },
           {
+            "url": "https://arxiv.org/html/2610.30230v1/fig_prototype0_clean.svg",
+            "caption": ": Cleaned signal-flow reconstruction of the exploratory prototype hydrostatic-equilibrium branch. The original exploratory Multisim sheets are reproduced in Supplementary Section S1."
+          },
+          {
             "url": "https://arxiv.org/html/2610.30230v1/figures/fig_conditioning.png",
             "caption": ": Conditioning comparison among the raw u u , regularized v v , and derivative-state formulations. The preferred physical convention uses w = − θ ′ w=-\\theta^{\\prime} so that the auxiliary state remains positive.",
             "captionLatex": ": Conditioning comparison among the raw $u$ , regularized $v$ , and derivative-state formulations. The preferred physical convention uses $w=-\\theta^{\\prime}$ so that the auxiliary state remains positive."
@@ -512,6 +605,11 @@
             "captionLatex": ": Final case-specific $n=3$ ideal internal-node voltages after the coefficient-preserving headroom repairs."
           },
           {
+            "url": "https://arxiv.org/html/2610.30230v1/fig_universal_w_platform.svg",
+            "caption": ": Common positive-gradient ( w = − θ ′ w=-\\theta^{\\prime} ) analog-computer architecture for the n = 0 n=0 , n = 1 n=1 , and n = 3 n=3 Lane–Emden benchmarks. The inverting integrators implement the derivative sign explicitly; the AD734 divider realizes V w / V ξ V_{w}/V_{\\xi} with a 1-V reference input.",
+            "captionLatex": ": Common positive-gradient ( $w=-\\theta^{\\prime}$ ) analog-computer architecture for the $n=0$ , $n=1$ , and $n=3$ Lane–Emden benchmarks. The inverting integrators implement the derivative sign explicitly; the AD734 divider realizes $V_{w}/V_{\\xi}$ with a 1-V reference input."
+          },
+          {
             "url": "https://arxiv.org/html/2610.30230v1/figures/fig_common_platform.png",
             "caption": ": Common-platform gradient-state voltage for the n = 0 n=0 , n = 1 n=1 , and n = 3 n=3 benchmark family.",
             "captionLatex": ": Common-platform gradient-state voltage for the $n=0$ , $n=1$ , and $n=3$ benchmark family."
@@ -519,14 +617,6 @@
           {
             "url": "https://arxiv.org/html/2610.30230v1/figures/fig_error_propagation.png",
             "caption": ": Propagation of effective block errors to the global polytropic observables."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.30230v1/figures/fig_common_mode.png",
-            "caption": ": Predicted reduction in cross-benchmark ratio uncertainty when the principal polytropes share one calibrated analog-computer backbone. Absolute uncertainties remain primary and are not replaced by the ratio measurement."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.30230v1/figures/fig_self_closed_states.png",
-            "caption": ": Dimensionless self-closed four-state stellar-structure architecture. This system is an architecture demonstration with idealized closures and is not interpreted as a calibrated physical star."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.30230v1/figures/fig_prototype0_hydrostatic_sign.png",
@@ -665,6 +755,11 @@
             "caption": "Schematic of IBD event-selection strategy in a seawater-based neutrino telescope."
           },
           {
+            "url": "https://arxiv.org/html/2610.30754v1/Neutron_27M_20.svg",
+            "caption": "Left : Expected prompt–delayed time-difference distributions for IBD candidates per hDOM after applying the selection criteria described in the text, including both IBD events and accidental background pairs. The signal is normalized to the 27 ​ M ⊙ 27\\,\\mathrm{M_{\\odot}} Garching model [ 41 ] at a distance of 20 kpc; the pure-water case is shown for comparison. Right : Expected CCSN discovery significance as a function of distance for the prompt-only and prompt-delayed selections, compared with published sensitivities of IceCube for the 20 ​ M ⊙ 20\\,\\mathrm{M_{\\odot}} Lawrence–Livermore model [ 2 , 43 ] and of KM3NeT for the 27 ​ M ⊙ 27\\,\\mathrm{M_{\\odot}} Garching model [ 14 , 10 ] , based on non-oscillated CCSN fluxes.",
+            "captionLatex": "Left : Expected prompt–delayed time-difference distributions for IBD candidates per hDOM after applying the selection criteria described in the text, including both IBD events and accidental background pairs. The signal is normalized to the $27\\,\\mathrm{M_{\\odot}}$ Garching model [ 41 ] at a distance of 20 kpc; the pure-water case is shown for comparison. Right : Expected CCSN discovery significance as a function of distance for the prompt-only and prompt-delayed selections, compared with published sensitivities of IceCube for the $20\\,\\mathrm{M_{\\odot}}$ Lawrence–Livermore model [ 2 , 43 ] and of KM3NeT for the $27\\,\\mathrm{M_{\\odot}}$ Garching model [ 14 , 10 ] , based on non-oscillated CCSN fluxes."
+          },
+          {
             "url": "https://arxiv.org/html/2610.30754v1/AmBe_exp.png",
             "caption": "Left : Experimental setup at CJPL, showing the hDOM and AmBe neutron source deployed in a 0.5 ton water tank. Right : Measured prompt–delayed time-difference ( Δ \\Delta T) distributions for different water configurations after subtraction of the accidental background estimated from the Δ ​ T > 0.5 \\Delta\\mathrm{T}>0.5 ms region. The gray dashed curve shows the simulated neutron capture time distribution. The different datasets correspond to independent hDOM measurement runs under source-on and source-off conditions.",
             "captionLatex": "Left : Experimental setup at CJPL, showing the hDOM and AmBe neutron source deployed in a 0.5 ton water tank. Right : Measured prompt–delayed time-difference ( $\\Delta$ T) distributions for different water configurations after subtraction of the accidental background estimated from the $\\Delta\\mathrm{T}>0.5$ ms region. The gray dashed curve shows the simulated neutron capture time distribution. The different datasets correspond to independent hDOM measurement runs under source-on and source-off conditions."
@@ -696,6 +791,35 @@
             "url": "https://arxiv.org/html/2610.30772v1/fig2_mi_mechanism.png",
             "caption": "Absolute magnitude M i ​ ( z = 2 ) M_{i}(z=2) against black hole mass for the 104,740 Y. Shen et al. (2011) DR7 quasars from which magnitudes are drawn (grey hexagons, shaded by count). The solid curve is the running median of the drawn magnitudes and the dashed line the single M i = − 23 M_{i}=-23 given to every system in two further sets of injections (Section 3.5 ). The magnitude axis is inverted so that brighter quasars sit higher.",
             "captionLatex": "Absolute magnitude $M_{i}(z=2)$ against black hole mass for the 104,740 Y. Shen et al. (2011) DR7 quasars from which magnitudes are drawn (grey hexagons, shaded by count). The solid curve is the running median of the drawn magnitudes and the dashed line the single $M_{i}=-23$ given to every system in two further sets of injections (Section 3.5 ). The magnitude axis is inverted so that brighter quasars sit higher."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30772v1/fig3_cadences.svg",
+            "caption": "Observation times of the cadences against time since the first epoch: the Stripe 82 cadence, three of the 49 PTF cadences (a short-, the median- and a long-baseline example) and the LSST-like cadence. Labels give the number of epochs and the baseline. All three PTF examples hold more epochs than the median PTF cadence (114)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30772v1/fig4_detection_anatomy.svg",
+            "caption": "Illustration of the detection test for one system on the median-baseline PTF cadence of Figure 2 , with log 10 ⁡ ( M BH / M ⊙ ) = 8.5 \\log_{10}(M_{\\rm BH}/M_{\\odot})=8.5 , M i = − 24 M_{i}=-24 , z = 1 z=1 , P = 300 P=300 d and A = 0.3 A=0.3 mag. Top: injected signal (grey) and simulated light curve (dots) for the sinusoid (left) and sawtooth (right). Bottom: periodogram (blue), per-bin thresholds from N MC = 2000 N_{\\rm MC}=2000 null light curves (orange), injected frequency f 0 f_{0} (green) and, for the sawtooth, its harmonics (dotted).",
+            "captionLatex": "Illustration of the detection test for one system on the median-baseline PTF cadence of Figure 2 , with $\\log_{10}(M_{\\rm BH}/M_{\\odot})=8.5$ , $M_{i}=-24$ , $z=1$ , $P=300$ d and $A=0.3$ mag. Top: injected signal (grey) and simulated light curve (dots) for the sinusoid (left) and sawtooth (right). Bottom: periodogram (blue), per-bin thresholds from $N_{\\rm MC}=2000$ null light curves (orange), injected frequency $f_{0}$ (green) and, for the sawtooth, its harmonics (dotted)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30772v1/fig1_recovery_vs_mass.svg",
+            "caption": "Significance-only recovery (no period check) against primary black hole mass in eight 0.5-dex bins, for sinusoids (left) and sawtooth signals (right), with M i M_{i} drawn from DR7 and N MC = 10 5 N_{\\rm MC}=10^{5} on the LSST-like (triangles), Stripe 82 (circles) and PTF (squares) cadences, and with M i = − 23 M_{i}=-23 and N MC = 10 4 N_{\\rm MC}=10^{4} on the Stripe 82 cadence (diamonds, dashed; only its trend compares). Periods are drawn from U ⁡ [ 30,779 ] U[30,779] d, and from U ⁡ [ 200 , 1100 ] U[200,1100] d on Stripe 82. The shaded band is the high-mass range, log ⁡ M 1 ∈ [ 8 , 10 ) \\log M_{1}\\in[8,10) . Errors are binomial, widened on PTF for the shared cadences.",
+            "captionLatex": "Significance-only recovery (no period check) against primary black hole mass in eight 0.5-dex bins, for sinusoids (left) and sawtooth signals (right), with $M_{i}$ drawn from DR7 and $N_{\\rm MC}=10^{5}$ on the LSST-like (triangles), Stripe 82 (circles) and PTF (squares) cadences, and with $M_{i}=-23$ and $N_{\\rm MC}=10^{4}$ on the Stripe 82 cadence (diamonds, dashed; only its trend compares). Periods are drawn from $U[30,779]$ d, and from $U[200,1100]$ d on Stripe 82. The shaded band is the high-mass range, $\\log M_{1}\\in[8,10)$ . Errors are binomial, widened on PTF for the shared cadences."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30772v1/fig5_cadence_studies.svg",
+            "caption": "Significance-only recovery (no period check) by cadence for sinusoids (left) and sawtooth signals (right) in three studies: this work (circles; PTF and LSST-like only, log ⁡ M 1 ∈ [ 8 , 10 ) \\log M_{1}\\in[8,10) , M i M_{i} drawn from DR7, N MC = 10 5 N_{\\rm MC}=10^{5} ; daily sampling is in Figure 7 ), the LCH26 periodogram (triangles) and the Gaussian-process model of L. Bertassi et al. (2026) (squares; Bayes-factor thresholds log 10 ⁡ B = 5 \\log_{10}B=5 , or 3 at LSST-like cadence; a different method, so only the order of its cadences compares), both for the full LCH26 sample, whose idealised cadence samples the PTF-like baselines daily. Our errors are binomial, widened on PTF.",
+            "captionLatex": "Significance-only recovery (no period check) by cadence for sinusoids (left) and sawtooth signals (right) in three studies: this work (circles; PTF and LSST-like only, $\\log M_{1}\\in[8,10)$ , $M_{i}$ drawn from DR7, $N_{\\rm MC}=10^{5}$ ; daily sampling is in Figure 7 ), the LCH26 periodogram (triangles) and the Gaussian-process model of L. Bertassi et al. (2026) (squares; Bayes-factor thresholds $\\log_{10}B=5$ , or 3 at LSST-like cadence; a different method, so only the order of its cadences compares), both for the full LCH26 sample, whose idealised cadence samples the PTF-like baselines daily. Our errors are binomial, widened on PTF."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30772v1/fig6_lsst_amp_period.svg",
+            "caption": "Significance-only recovery (no period check) at LSST-like cadence for log ⁡ M 1 ∈ [ 8 , 10 ) \\log M_{1}\\in[8,10) , with M i M_{i} drawn from DR7 and N MC = 10 5 N_{\\rm MC}=10^{5} , for sinusoids (circles) and sawtooth signals (squares). (a) Recovery against A / σ A/\\sigma , injected amplitude over DRW amplitude, in ten bins of 150 injections, with the LCH26 LSST-like sinusoid curve read from their Figure 5 (triangles, open where it merges with their idealised curve). (b) Recovery against injected period in five bins of 300 injections, with the LCH26 LSST-like averages over their own periods (horizontal lines). Errors are binomial.",
+            "captionLatex": "Significance-only recovery (no period check) at LSST-like cadence for $\\log M_{1}\\in[8,10)$ , with $M_{i}$ drawn from DR7 and $N_{\\rm MC}=10^{5}$ , for sinusoids (circles) and sawtooth signals (squares). (a) Recovery against $A/\\sigma$ , injected amplitude over DRW amplitude, in ten bins of 150 injections, with the LCH26 LSST-like sinusoid curve read from their Figure 5 (triangles, open where it merges with their idealised curve). (b) Recovery against injected period in five bins of 300 injections, with the LCH26 LSST-like averages over their own periods (horizontal lines). Errors are binomial."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30772v1/fig7_daily_sampling.svg",
+            "caption": "Significance-only recovery (no period check) for log ⁡ M 1 ∈ [ 8 , 10 ) \\log M_{1}\\in[8,10) on the 49 PTF baselines at N MC = 10 4 N_{\\rm MC}=10^{4} , against median epochs per light curve, for sinusoids (left) and sawtooth signals (right): observed cadences with and without repeat exposures merged, two rebuilds at the LCH26 mean night spacing (open markers) and daily sampling. Triangles are the LCH26 PTF-like and idealised values ( N MC = 10 5 N_{\\rm MC}=10^{5} ; only the direction of each step compares), at the epoch counts their text implies. Errors are clustered over the 49 cadences.",
+            "captionLatex": "Significance-only recovery (no period check) for $\\log M_{1}\\in[8,10)$ on the 49 PTF baselines at $N_{\\rm MC}=10^{4}$ , against median epochs per light curve, for sinusoids (left) and sawtooth signals (right): observed cadences with and without repeat exposures merged, two rebuilds at the LCH26 mean night spacing (open markers) and daily sampling. Triangles are the LCH26 PTF-like and idealised values ( $N_{\\rm MC}=10^{5}$ ; only the direction of each step compares), at the epoch counts their text implies. Errors are clustered over the 49 cadences."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.30772v1/fig2_mi_mechanism.png",
@@ -724,13 +848,46 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2610.30871v1/Plot_rh_rE.svg",
+            "caption": "Earth - comet distance for the three virtual target comets in AU. The right-hand scale shows the equivalent linear resolution at the comet, assuming 0.1 arcseconds astrometry (see Sect. 2.1.2 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30871v1/WaterProduction_MJD.svg",
+            "caption": "50 water production curves from the thermophysical model on the reference orbit of C/2001 Q4 (NEAT). The x-axis shows the time in days centred around perihelion, the y-axis shows the outgassing rate in mol/s. The subfigure shows the kernel density estimation for the peak outgassing times of all samples."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30871v1/OSC_Elements.svg",
+            "caption": "Distributions of changes in osculating elements of the 94 Marsden LPC solutions available from JPL compared to the 1000 Monte-Carlo sampled thermophysical models on reference orbit C/2001 Q4 (NEAT). A force multiplication of 4 is used. Bin-sizes from left to right and top to bottom are: 0.00769 d, 0.000677 ∘ , 0.00331 ∘ , 7.652 × 10 − 5 \\times 10^{-5} , 0.000163 ∘ , and 6.403 × 10 − 5 \\times 10^{-5} AU, respectively.",
+            "captionLatex": "Distributions of changes in osculating elements of the 94 Marsden LPC solutions available from JPL compared to the 1000 Monte-Carlo sampled thermophysical models on reference orbit C/2001 Q4 (NEAT). A force multiplication of 4 is used. Bin-sizes from left to right and top to bottom are: 0.00769 d, 0.000677 ∘ , 0.00331 ∘ , 7.652 $\\times 10^{-5}$ , 0.000163 ∘ , and 6.403 $\\times 10^{-5}$ AU, respectively."
+          },
+          {
             "url": "https://arxiv.org/html/2610.30871v1/NGA_TRAJDIV.png",
             "caption": "Top left: 50 sampled radial accelerations, top right: 50 sampled tangential component and bottom left: 50 sampled normal component of the Monte-Carlo sampled thermophysical model on the reference trajectory of C/2001 Q4 (NEAT) with Marsden as comparison. The bottom right shows the trajectory deviation compared to a two-body problem for the 1000 Monte Carlo samples and the Marsden result. The σ \\sigma ’s relate to the distribution at perihelion.",
             "captionLatex": "Top left: 50 sampled radial accelerations, top right: 50 sampled tangential component and bottom left: 50 sampled normal component of the Monte-Carlo sampled thermophysical model on the reference trajectory of C/2001 Q4 (NEAT) with Marsden as comparison. The bottom right shows the trajectory deviation compared to a two-body problem for the 1000 Monte Carlo samples and the Marsden result. The $\\sigma$ ’s relate to the distribution at perihelion."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30871v1/1000351_Position_Days_Marsden.svg",
+            "caption": "Perihelion position distributions, Δ \\Delta , of fitted comet C/2001 Q4 orbits compared to a Marsden reference orbit (Model I). The x-axis describes when the last observation took place, the y-axis describes the distribution at perihelion, and the points show medians with error bars given by the interquartile range. Blue dots are Case A and orange triangles, Case B.",
+            "captionLatex": "Perihelion position distributions, $\\Delta$ , of fitted comet C/2001 Q4 orbits compared to a Marsden reference orbit (Model I). The x-axis describes when the last observation took place, the y-axis describes the distribution at perihelion, and the points show medians with error bars given by the interquartile range. Blue dots are Case A and orange triangles, Case B."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30871v1/1002491_Position_Days_Marsden.svg",
+            "caption": "Perihelion position distributions, Δ \\Delta , of fitted comet C/2008 A1 orbits compared to a Marsden reference orbit (Model I). The points and axes are as above in Fig. 5 .",
+            "captionLatex": "Perihelion position distributions, $\\Delta$ , of fitted comet C/2008 A1 orbits compared to a Marsden reference orbit (Model I). The points and axes are as above in Fig. 5 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30871v1/1003283_Position_Days_Marsden.svg",
+            "caption": "Perihelion position distributions, Δ \\Delta , of fitted comet C/2013 US10 orbits compared to a Marsden reference orbit (Model I). The points and axes are as above in Fig. 5 .",
+            "captionLatex": "Perihelion position distributions, $\\Delta$ , of fitted comet C/2013 US10 orbits compared to a Marsden reference orbit (Model I). The points and axes are as above in Fig. 5 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30871v1/1000351_Position_Days_AiT_False.svg",
+            "caption": "Perihelion position distributions, Δ \\Delta , of fitted comet C/2001 Q4 orbits compared to thermophysically-perturbed reference orbits (Model II). The x-axis describes when the last observation took place, the y-axis describes the distribution at perihelion, and the points show medians over the full suite of Monte Carlo NGA samples with error bars given by the interquartile range. Blue dots are Case A, orange triangles, Case B, and green diamonds, Case C. The horizontal solid and dotted lines denote the full-orbit Case C median and interquartile range respectively.",
+            "captionLatex": "Perihelion position distributions, $\\Delta$ , of fitted comet C/2001 Q4 orbits compared to thermophysically-perturbed reference orbits (Model II). The x-axis describes when the last observation took place, the y-axis describes the distribution at perihelion, and the points show medians over the full suite of Monte Carlo NGA samples with error bars given by the interquartile range. Blue dots are Case A, orange triangles, Case B, and green diamonds, Case C. The horizontal solid and dotted lines denote the full-orbit Case C median and interquartile range respectively."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.30871v1/NGA_TRAJDIV.png",
-        "thumbnailAlt": "Top left: 50 sampled radial accelerations, top right: 50 sampled tangential component and bottom left: 50 sampled normal component of the Monte-Carlo sampled thermophysical model on the reference trajectory of C/2001 Q4 (NEAT) with Marsden as comparison. The bottom right shows the trajectory deviati",
+        "thumbnailUrl": "https://arxiv.org/html/2610.30871v1/Plot_rh_rE.svg",
+        "thumbnailAlt": "Earth - comet distance for the three virtual target comets in AU. The right-hand scale shows the equivalent linear resolution at the comet, assuming 0.1 arcseconds astrometry (see Sect. 2.1.2 ).",
         "catchupDate": "2026-10-23"
       },
       {
@@ -755,6 +912,18 @@
             "url": "https://arxiv.org/html/2610.30894v1/curtain_overview.png",
             "caption": "(a) A neutrino telescope, here on IceCube’s array geometry: a neutrino ( ν \\nu ) interacts and the outgoing muon ( μ \\mu ) lights OMs along its path. Marker color is arrival time, area is charge. (b) CURTAIN ’s masking scheme on the same simulated event, cut at the threshold T T . Filled circles are the encoder’s input. The model is queried at three kinds of positions: open circles are OMs that light up only after T T (positives); green crosses are the dark OMs nearest to each positive (hard negatives); blue plus signs are dark OMs drawn at random (easy negatives). Below, the hit-time distribution, curtained off after T T .",
             "captionLatex": "(a) A neutrino telescope, here on IceCube’s array geometry: a neutrino ( $\\nu$ ) interacts and the outgoing muon ( $\\mu$ ) lights OMs along its path. Marker color is arrival time, area is charge. (b) CURTAIN ’s masking scheme on the same simulated event, cut at the threshold $T$ . Filled circles are the encoder’s input. The model is queried at three kinds of positions: open circles are OMs that light up only after $T$ (positives); green crosses are the dark OMs nearest to each positive (hard negatives); blue plus signs are dark OMs drawn at random (easy negatives). Below, the hit-time distribution, curtained off after $T$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30894v1/fig_pretrain_scaling.svg",
+            "caption": "CURTAIN pretraining performance. Left : held-out SSL loss against the number of pretraining events. Middle : query ROC-AUC for separating the positives from the easy negatives, from the hard negatives, and from all negatives together. Right : ROC curves of the encoder pretrained on 3.9 million events."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30894v1/fig_finetune_ema.svg",
+            "caption": "Downstream performance against the number of pretraining events, after finetuning on 100 thousand labeled events. Left and middle : median energy and angular error on hexagon , the geometry also used for pretraining, for CURTAIN and the Neptune and PolarBERT baselines; the angular-error axis is logarithmic. Right : median angular error on flower_l , a geometry never seen during pretraining, for CURTAIN only. Dashed lines: DeepIce trained from scratch on the same labeled events."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.30894v1/fig_architecture.svg",
+            "caption": "The CURTAIN pretraining architecture. Visible pulses enter the encoder backbone on the left; held-out sensor positions are embedded separately on the right and cross-attend to the encoded event, so the encoder never sees a mask token and the SpaceTime bias stays well defined."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.30894v1/curtain_overview.png",
@@ -853,18 +1022,46 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.31006v1/cartoon_flare.png",
-            "caption": ": Sketch of a star with a flare. The flare (oversized yellow disc of radius r f r_{\\mathrm{f}} at a distance d d from the centre of the star) causes a shift of length Δ ​ x \\Delta x of the photocentre. We assumed a symmetry on the y → \\overrightarrow{y} and z → \\overrightarrow{z} axes.",
-            "captionLatex": ": Sketch of a star with a flare. The flare (oversized yellow disc of radius $r_{\\mathrm{f}}$ at a distance $d$ from the centre of the star) causes a shift of length $\\Delta x$ of the photocentre. We assumed a symmetry on the $\\overrightarrow{y}$ and $\\overrightarrow{z}$ axes."
+            "url": "https://arxiv.org/html/2610.31006v1/colormag.svg",
+            "caption": ": Colour-magnitude diagram of the 1284 CNS5 stars within 15 pc. Triangles are stars with colours, magnitudes or known spectral types inconsistent with M dwarfs. Empty circles are stars compatible with M stars but without known spectral type in the literature."
           },
           {
-            "url": "https://arxiv.org/html/2610.31006v1/dx_flare_astrosig.png",
-            "caption": ": Angular shift of the photocentre due to a flare: Top : Δ ​ x \\Delta x compared to the astrometric significance δ astro \\delta_{\\rm astro} . Colours represent the distance to the star, the grey dashed line shows δ astro = 2.9 ​ σ \\delta_{\\rm astro}=2.9\\sigma . Bottom : Δ ​ x \\Delta x compared to the astrometric signature α UEVA \\alpha_{\\rm UEVA} . Empty and coloured markers show stars with δ astro < 2.9 ​ σ \\delta_{\\rm astro}<2.9\\sigma and δ astro ≥ 2.9 ​ σ \\delta_{\\rm astro}\\geq 2.9\\sigma , respectively. The grey dashed line shows α UEVA = Δ ​ x \\alpha_{\\rm UEVA}=\\Delta x . Both : each point and error bar represents a star for which 2000 shifts were computed with T f = 9000 ± 500 T_{\\mathrm{f}}=9000\\pm 500 K and d = r ∗ d=r_{*} .",
-            "captionLatex": ": Angular shift of the photocentre due to a flare: Top : $\\Delta x$ compared to the astrometric significance $\\delta_{\\rm astro}$ . Colours represent the distance to the star, the grey dashed line shows $\\delta_{\\rm astro}=2.9\\sigma$ . Bottom : $\\Delta x$ compared to the astrometric signature $\\alpha_{\\rm UEVA}$ . Empty and coloured markers show stars with $\\delta_{\\rm astro} Both : each point and error bar represents a star for which 2000 shifts were computed with $T_{\\mathrm{f}}=9000\\pm 500$ K and $d=r_{*}$ ."
+            "url": "https://arxiv.org/html/2610.31006v1/astro_sign.svg",
+            "caption": ": Astrometric significances in M15 using Gaia ’s ruwe (red), the Hipparcos - Gaia PMa (blue), and the maximum between the two quantity for each star (black)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.31006v1/FP_fraction.svg",
+            "caption": ": FP fraction in M15 by threshold of astrometric significance. Horizontal and vertical dashed lines cross the curve at 2.9 σ \\sigma and 1.006% of FP (156 detections).",
+            "captionLatex": ": FP fraction in M15 by threshold of astrometric significance. Horizontal and vertical dashed lines cross the curve at 2.9 $\\sigma$ and 1.006% of FP (156 detections)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.31006v1/CNS5_12_Gaia.svg",
+            "caption": ": GaiaPMEX detection maps for companions to two representative stars: CNS5 12 (top panel, Gaia only, purple) and CNS5 581 (bottom panel, Gaia + Hipparcos , green). The bound companion lies within the contours, with confidence levels being, from lightest to darkest: 68.3%, 95.4%, and 99.97%. The magenta dashed lines are the boundaries between planets and BDs (deuterium burning limit, 13 M Jup {}_{\\textrm{Jup}} , Spiegel et al. 2011 ) and between brown dwarfs and stars (hydrogen-burning limit, 80 M Jup {}_{\\textrm{Jup}} as an approximation from the results of Chabrier et al. 2023 ).",
+            "captionLatex": ": GaiaPMEX detection maps for companions to two representative stars: CNS5 12 (top panel, Gaia only, purple) and CNS5 581 (bottom panel, Gaia + Hipparcos , green). The bound companion lies within the contours, with confidence levels being, from lightest to darkest: 68.3%, 95.4%, and 99.97%. The magenta dashed lines are the boundaries between planets and BDs (deuterium burning limit, 13 M ${}_{\\textrm{Jup}}$ , Spiegel et al. 2011 ) and between brown dwarfs and stars (hydrogen-burning limit, 80 M ${}_{\\textrm{Jup}}$ as an approximation from the results of Chabrier et al. 2023 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.31006v1/DetLim_all.svg",
+            "caption": ": Median of the detection limits obtained in DI using various archival data (colour coded). ρ \\rho is the projected separation. T23, EB24 and B19 are Gaia -related works hence all 156 targets have such detection limits. The numbers of stars with available detection limit are indicated in parenthesis. Abbreviations are listed in Table 4 . References are detailed in Sect. 3.3 . We do not show the JWST limits for CNS5 1067 from Bogat et al. (2025) for clarity as they are two orders of magnitude below the present ones.",
+            "captionLatex": ": Median of the detection limits obtained in DI using various archival data (colour coded). $\\rho$ is the projected separation. T23, EB24 and B19 are Gaia -related works hence all 156 targets have such detection limits. The numbers of stars with available detection limit are indicated in parenthesis. Abbreviations are listed in Table 4 . References are detailed in Sect. 3.3 . We do not show the JWST limits for CNS5 1067 from Bogat et al. (2025) for clarity as they are two orders of magnitude below the present ones."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.31006v1/CNS5_1724_zoom_v2.svg",
+            "caption": ": Example of a known stellar companion compatible with the GaiaPMEX detection map of the companion to CNS5 1724. The yellow star is CD-44 3045 B, a co-moving companion with a 2.8″projected separation in WDS, which falls in the 1 ​ σ 1\\sigma confidence level (darkest shading).",
+            "captionLatex": ": Example of a known stellar companion compatible with the GaiaPMEX detection map of the companion to CNS5 1724. The yellow star is CD-44 3045 B, a co-moving companion with a 2.8″projected separation in WDS, which falls in the $1\\sigma$ confidence level (darkest shading)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.31006v1/CNS5_3994.svg",
+            "caption": ": The three stars with bound stellar companions consistent with the GaiaPMEX detection maps assuming eccentric orbits: CNS5 3994 (left), CNS5 4259 (centre) and CNS5 4968 (right). Red stars are bound companions. Horizontal bars represent the possible a a assuming the projected separation found in the WDS catalogue and an eccentricity of 0.95.",
+            "captionLatex": ": The three stars with bound stellar companions consistent with the GaiaPMEX detection maps assuming eccentric orbits: CNS5 3994 (left), CNS5 4259 (centre) and CNS5 4968 (right). Red stars are bound companions. Horizontal bars represent the possible $a$ assuming the projected separation found in the WDS catalogue and an eccentricity of 0.95."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.31006v1/CNS5_2411.svg",
+            "caption": ": Known substellar companions consistent with the Gaia astrometry. From left to right, top to bottom : GaiaPMEX detection map for companions to CNS5 2411 (Ross 93), CNS5 3103 (G 123-45), CNS5 4246 (G 139-29), CNS5 4343 (GJ 687), and CNS5 5192 (WT 766). Known substellar companions in the literature are shown in yellow. See text for further information. All maps assume an inclination of 90 ∘ . Note on GJ 687 : the markers show the masses and a a of GJ 687 b (yellow) and c (magenta) when assuming an orbital inclination of 90 ∘ (circles) and 11 ∘ (diamonds). The GaiaPMEX map with assumed inclinations of 90 ∘ and 11 ∘ are similar enough to show both solutions on the same map.",
+            "captionLatex": ": Known substellar companions consistent with the Gaia astrometry. From left to right, top to bottom : GaiaPMEX detection map for companions to CNS5 2411 (Ross 93), CNS5 3103 (G 123-45), CNS5 4246 (G 139-29), CNS5 4343 (GJ 687), and CNS5 5192 (WT 766). Known substellar companions in the literature are shown in yellow. See text for further information. All maps assume an inclination of 90 ∘ . Note on GJ 687 : the markers show the masses and $a$ of GJ 687 b (yellow) and c (magenta) when assuming an orbital inclination of 90 ∘ (circles) and 11 ∘ (diamonds). The GaiaPMEX map with assumed inclinations of 90 ∘ and 11 ∘ are similar enough to show both solutions on the same map."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.31006v1/cartoon_flare.png",
-        "thumbnailAlt": ": Sketch of a star with a flare. The flare (oversized yellow disc of radius r f r_{\\mathrm{f}} at a distance d d from the centre of the star) causes a shift of length Δ ​ x \\Delta x of the photocentre. We assumed a symmetry on the y → \\overrightarrow{y} and z → \\overrightarrow{z} axes.",
+        "thumbnailUrl": "https://arxiv.org/html/2610.31006v1/colormag.svg",
+        "thumbnailAlt": ": Colour-magnitude diagram of the 1284 CNS5 stars within 15 pc. Triangles are stars with colours, magnitudes or known spectral types inconsistent with M dwarfs. Empty circles are stars compatible with M stars but without known spectral type in the literature.",
         "catchupDate": "2026-10-23"
       },
       {
@@ -896,6 +1093,11 @@
             "captionLatex": ": Overview of the COSMOS-Web filament catalog construction pipeline. The flow proceeds from the input data (COSMOS-Web DR1 and TNG300-1; left) through tomographic slicing and mock light-cone construction, $w_{\\rm fil}$ map stacking, persistence threshold calibration via mock data, and DisPerSE re-extraction, to the final optimal filaments ( $\\mathcal{F}_{\\rm 2D,obs}$ )."
           },
           {
+            "url": "https://arxiv.org/html/2610.31168v1/z_check.svg",
+            "caption": ": z phot z_{\\rm phot} error and corresponding line-of-sight positional uncertainties ( D Δ ​ z D_{\\rm\\Delta z} ) of galaxies above different mass thresholds with respect to their redshifts. Median values and error bars are calculated for each redshift bin marked with vertical dashed lines.",
+            "captionLatex": ": $z_{\\rm phot}$ error and corresponding line-of-sight positional uncertainties ( $D_{\\rm\\Delta z}$ ) of galaxies above different mass thresholds with respect to their redshifts. Median values and error bars are calculated for each redshift bin marked with vertical dashed lines."
+          },
+          {
             "url": "https://arxiv.org/html/2610.31168v1/wfil_map_illus.png",
             "caption": ": Stacked illustration of filaments extracted from all 500 realizations (left panel) and its corresponding w fil w_{\\rm fil} map with a resolution of 250 ckpc (right panel) of the 8th slice in the observed sample.",
             "captionLatex": ": Stacked illustration of filaments extracted from all 500 realizations (left panel) and its corresponding $w_{\\rm fil}$ map with a resolution of 250 ckpc (right panel) of the 8th slice in the observed sample."
@@ -906,19 +1108,24 @@
             "captionLatex": ": Side view of the dark matter distribution of the first mock light-cone slice extracted from the TNG300-1 simulation box in comoving space (upper panel) and the corresponding 2D projection from the front view (lower panel). Colors indicate the surface density of dark matter, in units of log( $\\mathrm{M_{\\odot}\\cdot ckpc^{-2}}$ ) (upper panel) and log( $\\mathrm{M_{\\odot}\\cdot deg^{-2}}$ ) (lower panel). For the upper panel, labels X and Z represent the Cartesian coordinates ( $x_{ob}$ , $z_{ob}$ ) that originate at the observer."
           },
           {
-            "url": "https://arxiv.org/html/2610.31168v1/Fig10_combined_panel_slice_8_q50_1221.png",
-            "caption": ": Illustration of filament extraction results for slice 8 (0.69 < z z < 0.74) of the TNG300-1 mock catalog at the best-match n σ , pred n_{\\sigma,\\rm pred} (left) and the worst-match n σ , pred n_{\\sigma,\\rm pred} (right). The value of n σ , pred n_{\\sigma,\\rm pred} is shown above each panel. Blue lines mark the reference filaments, while red lines indicate predicted filaments. Halos with R 200 ​ c > 500 R_{200c}>500 ckpc are shown as magenta circles, and the w fil w_{\\rm fil} gray-scale map is shown in the background.",
-            "captionLatex": ": Illustration of filament extraction results for slice 8 (0.69 < $z$ < 0.74) of the TNG300-1 mock catalog at the best-match $n_{\\sigma,\\rm pred}$ (left) and the worst-match $n_{\\sigma,\\rm pred}$ (right). The value of $n_{\\sigma,\\rm pred}$ is shown above each panel. Blue lines mark the reference filaments, while red lines indicate predicted filaments. Halos with $R_{200c}>500$ ckpc are shown as magenta circles, and the $w_{\\rm fil}$ gray-scale map is shown in the background."
+            "url": "https://arxiv.org/html/2610.31168v1/zmed_vs_uncertainty_uvista_ks_binned.svg",
+            "caption": ": Variation in the median values of z phot z_{\\rm phot} error Δ ​ z \\Delta z with Ks-band magnitudes and redshifts in the observed sample. Shaded regions represent the uncertainties between the 16th and 84th percentiles.",
+            "captionLatex": ": Variation in the median values of $z_{\\rm phot}$ error $\\Delta z$ with Ks-band magnitudes and redshifts in the observed sample. Shaded regions represent the uncertainties between the 16th and 84th percentiles."
           },
           {
-            "url": "https://arxiv.org/html/2610.31168v1/Fig_wfil_contour_slice8.png",
-            "caption": ": w fil w_{\\rm fil} contour map of slice 8 ( 0.69 < z < 0.74 0.69<z<0.74 ) of the COSMOS-Web catalog, with ln ⁡ ( 1 + w fil ) \\ln(1+w_{\\rm fil}) contour levels from 2 to 8. Predicted filament segments extracted at the optimal n σ , pred n_{\\sigma,\\rm pred} (magenta lines, Table 2 ) are overlaid, together with galaxy groups (dashed black circles) from the overlapping slices 7, 8, and 9. Groups’ R 200 ​ c R_{200c} radii are shown to scale at the slice 8 mid-redshift ( z ≈ 0.71 z\\approx 0.71 ). HSC star masks are shown as opaque white filled regions.",
-            "captionLatex": ": $w_{\\rm fil}$ contour map of slice 8 ( $0.69 2 ) are overlaid, together with galaxy groups (dashed black circles) from the overlapping slices 7, 8, and 9. Groups’ $R_{200c}$ radii are shown to scale at the slice 8 mid-redshift ( $z\\approx 0.71$ ). HSC star masks are shown as opaque white filled regions."
+            "url": "https://arxiv.org/html/2610.31168v1/zmed_vs_uncertainty_sanity_check_even.svg",
+            "caption": ": Validation of the reproduced Δ ​ z \\Delta z in the mock galaxy sample. Panels from left to right correspond to increasing Ks-band magnitudes. In each panel, the solid black line and shaded region denote the median value and associated uncertainty of the observed sample, consistent with those presented in Figure 5 , while the colored line and shaded region denote the median value and associated uncertainty of the mock-reproduced sample.",
+            "captionLatex": ": Validation of the reproduced $\\Delta z$ in the mock galaxy sample. Panels from left to right correspond to increasing Ks-band magnitudes. In each panel, the solid black line and shaded region denote the median value and associated uncertainty of the observed sample, consistent with those presented in Figure 5 , while the colored line and shaded region denote the median value and associated uncertainty of the mock-reproduced sample."
           },
           {
-            "url": "https://arxiv.org/html/2610.31168v1/pfil_map_67slice_grid.jpg",
-            "caption": "Figure D.1 : Calibrated filament-probability maps for all 67 tomographic slices. Each panel corresponds to one slice (slice 0 at top-left, slice 66 at bottom-right), showing the per-pixel filament probability P ∈ [ 0 , 1 ] P\\in[0,1] on the rotated COSMOS-Web footprint.",
-            "captionLatex": "Figure D.1 : Calibrated filament-probability maps for all 67 tomographic slices. Each panel corresponds to one slice (slice 0 at top-left, slice 66 at bottom-right), showing the per-pixel filament probability $P\\in[0,1]$ on the rotated COSMOS-Web footprint."
+            "url": "https://arxiv.org/html/2610.31168v1/Fig7_best_sigma_q50_no_mw_1221.svg",
+            "caption": ": Distributions of n σ , pred , best n_{\\sigma,\\rm pred,best} (left) and the corresponding density distributions of Ξ best \\Xi_{\\rm best} (right) obtained via kernel density estimation (KDE), for n σ , ref = 2.5 n_{\\sigma,\\rm ref}=2.5 , considering the 50% most robust reference filaments. Different colors denote redshift bins. The peak values for each group are determined by KDE and indicated by short line segments at the top of each panel, for the full sample (gray line) and for individual redshift bins (colored lines).",
+            "captionLatex": ": Distributions of $n_{\\sigma,\\rm pred,best}$ (left) and the corresponding density distributions of $\\Xi_{\\rm best}$ (right) obtained via kernel density estimation (KDE), for $n_{\\sigma,\\rm ref}=2.5$ , considering the 50% most robust reference filaments. Different colors denote redshift bins. The peak values for each group are determined by KDE and indicated by short line segments at the top of each panel, for the full sample (gray line) and for individual redshift bins (colored lines)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.31168v1/Fig8_rbn50_best_dist_q50_1221.svg",
+            "caption": ": Distance separation distributions at the optimal n σ , pred n_{\\sigma,\\rm pred} for each redshift bin, with n σ , ref = 2.5 n_{\\sigma,\\rm ref}=2.5 and the 50% most robust reference filaments. Different columns represent different redshift bins, with increasing redshift from left to right. Red (blue) lines refer to 3D → \\rightarrow 2D (2D → \\rightarrow 3D). The shaded region indicates the 16th–84th percentile range within each group. Expectation values are marked as short vertical lines above each panel, with values shown in the legend.",
+            "captionLatex": ": Distance separation distributions at the optimal $n_{\\sigma,\\rm pred}$ for each redshift bin, with $n_{\\sigma,\\rm ref}=2.5$ and the 50% most robust reference filaments. Different columns represent different redshift bins, with increasing redshift from left to right. Red (blue) lines refer to 3D $\\rightarrow$ 2D (2D $\\rightarrow$ 3D). The shaded region indicates the 16th–84th percentile range within each group. Expectation values are marked as short vertical lines above each panel, with values shown in the legend."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.31168v1/flowchart.png",
@@ -943,46 +1150,46 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.31286v1/Target-decision-tree.png",
+            "url": "https://arxiv.org/html/2610.31286v3/Target-decision-tree.png",
             "caption": "Illustration of the target list decision process, described in Section II ."
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v1/KeplerianElements.png",
+            "url": "https://arxiv.org/html/2610.31286v3/KeplerianElements.png",
             "caption": "Diagram of the coordinate system and orbital elements used in this analysis. The + x ^ +\\hat{x} and + y ^ +\\hat{y} directions form the sky plane and correspond to the +Decl and +R.A directions respectively. The + z ^ +\\hat{z} direction forms a right-handed coordinate system corresponding to towards the observer. (Note that this follows the direct imaging convention and opposite the typical RV convention of + z ^ +\\hat{z} being away from the observer). M ⊙ and m p denote the host star and planet respectively, with i , ω i,\\omega and Ω \\Omega describing the planet’s angle with respect to the sky plane and reference direction of +Decl ( + x ^ +\\hat{x} ). ν \\nu is the true anomaly describing the angle in the orbit plane of the planet past periastron at a given time. The black dot notes the location of the ascending node, where the planet transitions from behind to in front of the sky plane. Orbital parameters are further described in Table 1",
             "captionLatex": "Diagram of the coordinate system and orbital elements used in this analysis. The $+\\hat{x}$ and $+\\hat{y}$ directions form the sky plane and correspond to the +Decl and +R.A directions respectively. The $+\\hat{z}$ direction forms a right-handed coordinate system corresponding to towards the observer. (Note that this follows the direct imaging convention and opposite the typical RV convention of $+\\hat{z}$ being away from the observer). M ⊙ and m p denote the host star and planet respectively, with $i,\\omega$ and $\\Omega$ describing the planet’s angle with respect to the sky plane and reference direction of +Decl ( $+\\hat{x}$ ). $\\nu$ is the true anomaly describing the angle in the orbit plane of the planet past periastron at a given time. The black dot notes the location of the ascending node, where the planet transitions from behind to in front of the sky plane. Orbital parameters are further described in Table 1"
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v1/Lazuli-planets-lod-vs-fluxcont-variable-inc-alb.png",
+            "url": "https://arxiv.org/html/2610.31286v3/Lazuli-planets-lod-vs-fluxcont-variable-inc-alb.png",
             "caption": "Candidate targets from Exoplanet Archive in maximum projected skyplane separation vs planet-star flux ratio in Lambertian contrast. Markers correspond to the maximum separation given the mean literature inclination constraint, or at i = 60 ∘ i=60^{\\circ} if no inclination constraint, and at geometric albedo A g = 0.5 {}_{g}=0.5 , a Jupiter-like albedo. X-axis error bars correspond to max projected separation for i = 10 ∘ i=10^{\\circ} and i = 90 ∘ i=90^{\\circ} where no inclination constraint available. Y-axis error bars correspond to Lambertian contrast at A g = 0.1 {}_{g}=0.1 and A g = 0.7 {}_{g}=0.7 (Venus-like atmosphere). Markers are color coded by host star Gaia magnitude. Solid markers are for planets with host stars brighter than 5th magnitude; semi-transparent markers are for host stars brighter than 8th magnitude. Histograms show planets in bins of 0.05″ and 1 dex of contrast. The teal shaded region shows the estimated inner and outer working angle (3 λ / D \\lambda/D – 20 λ / D \\lambda/D at 0.63 μ \\mu m; 0.12 – 0.86″) and the target contrast limit 2 × 10 − 9 \\times 10^{-9} . The blue line marks the most optimistic Roman CGI contrast curve generated by corgietc [ 115 ] and retrieved from V. Bailey [8] at https://github.com/roman-corgi/DI-flux-ratio-plot/ . Takeaway: Lazuli’s detection region accesses planets slightly closer than Roman CGI given the larger primary mirror and potential to access shorter wavelength imaging; uncertainties on planet atmosphere and orbital elements move potential targets in and out of detection region.",
             "captionLatex": "Candidate targets from Exoplanet Archive in maximum projected skyplane separation vs planet-star flux ratio in Lambertian contrast. Markers correspond to the maximum separation given the mean literature inclination constraint, or at $i=60^{\\circ}$ if no inclination constraint, and at geometric albedo A ${}_{g}=0.5$ , a Jupiter-like albedo. X-axis error bars correspond to max projected separation for $i=10^{\\circ}$ and $i=90^{\\circ}$ where no inclination constraint available. Y-axis error bars correspond to Lambertian contrast at A ${}_{g}=0.1$ and A ${}_{g}=0.7$ (Venus-like atmosphere). Markers are color coded by host star Gaia magnitude. Solid markers are for planets with host stars brighter than 5th magnitude; semi-transparent markers are for host stars brighter than 8th magnitude. Histograms show planets in bins of 0.05″ and 1 dex of contrast. The teal shaded region shows the estimated inner and outer working angle (3 $\\lambda/D$ – 20 $\\lambda/D$ at 0.63 $\\mu$ m; 0.12 – 0.86″) and the target contrast limit 2 $\\times 10^{-9}$ . The blue line marks the most optimistic Roman CGI contrast curve generated by corgietc [ 115 ] and retrieved from V. Bailey [8] at https://github.com/roman-corgi/DI-flux-ratio-plot/ . Takeaway: Lazuli’s detection region accesses planets slightly closer than Roman CGI given the larger primary mirror and potential to access shorter wavelength imaging; uncertainties on planet atmosphere and orbital elements move potential targets in and out of detection region."
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v1/14Herb-completeness.png",
+            "url": "https://arxiv.org/html/2610.31286v3/14Herb-completeness.png",
             "caption": "Separation vs planet-star Lambertian contrast for the top two candidate target planets, 14 Her b and GJ 832 b, for A g = 0.5 {}_{g}=0.5 (left, purple) and A g = 0.1 − 0.7 {}_{g}=0.1-0.7 (right, orange) computed from orbital elements tabulated in Table 2 . Colormap traces density of orbit realizations described in Section II.4 . Orange (left) and purple (right) contours trace regions containing 68% (solid), 95% (dashed), and 99.7% (dotted) of orbit realizations. The top of each axis shows the fraction f f of points within the detection region, marked by the teal box. For 14 Her b the fraction is the same for the design (10 λ / D \\lambda/D ) and goal (20 λ / D \\lambda/D ) OWAs, but GJ 832 b is undetectable at the design OWA of 10 λ / D \\lambda/D",
             "captionLatex": "Separation vs planet-star Lambertian contrast for the top two candidate target planets, 14 Her b and GJ 832 b, for A ${}_{g}=0.5$ (left, purple) and A ${}_{g}=0.1-0.7$ (right, orange) computed from orbital elements tabulated in Table 2 . Colormap traces density of orbit realizations described in Section II.4 . Orange (left) and purple (right) contours trace regions containing 68% (solid), 95% (dashed), and 99.7% (dotted) of orbit realizations. The top of each axis shows the fraction $f$ of points within the detection region, marked by the teal box. For 14 Her b the fraction is the same for the design (10 $\\lambda/D$ ) and goal (20 $\\lambda/D$ ) OWAs, but GJ 832 b is undetectable at the design OWA of 10 $\\lambda/D$"
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v1/gammaCepb-completeness.png",
+            "url": "https://arxiv.org/html/2610.31286v3/gammaCepb-completeness.png",
             "caption": "Same as Figure 4 for the two top priority candidate targets without inclination constraints: γ \\gamma Cep b (top) and 47 UMa c (bottom). Left: Orbit simulation for A g = 0.5 {}_{g}=0.5 and i = 60 ∘ i=60^{\\circ} . Orbit simulation for A g = 0.1 − 0.7 {}_{g}=0.1-0.7 and inclination drawn from cos ⁡ i \\cos i on uniform distribution on [-1.0,1.0]. Takeaway: Both targets have a high percentage of orbit within the detection region, even with all unknowns folded in. However the lack of i i and Ω \\Omega would complicate observations and interpretation so these are not the top priority targets without those constraints.",
             "captionLatex": "Same as Figure 4 for the two top priority candidate targets without inclination constraints: $\\gamma$ Cep b (top) and 47 UMa c (bottom). Left: Orbit simulation for A ${}_{g}=0.5$ and $i=60^{\\circ}$ . Orbit simulation for A ${}_{g}=0.1-0.7$ and inclination drawn from $\\cos i$ on uniform distribution on [-1.0,1.0]. Takeaway: Both targets have a high percentage of orbit within the detection region, even with all unknowns folded in. However the lack of $i$ and $\\Omega$ would complicate observations and interpretation so these are not the top priority targets without those constraints."
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v1/star-cmd.png",
+            "url": "https://arxiv.org/html/2610.31286v3/star-cmd.png",
             "caption": "Properties of the selected targets and their host stars. Top left : Gaia color-magnitude diagram showing the effective temperature (colormap) and spectral type of host stars compared to a sample of Gaia sources [ 106 ] . Most targets orbit AFGK stars, with one (GJ 832 b) orbiting an M dwarf star. Top right : Host star R.A. and Decl. on an Aitoff projection color coded by distance. ϵ \\epsilon Eri is the closest system (3.2 pc) and HD 75302 is the furthest (30.3 pc). Middle : planet equilibrium temperature (T eq , left) and Earth-equivalent instellation flux (right) as a function of mass (circle markers) or M sin ⁡ i \\sin i (star markers), color coded by score. For planets without inclination estimates mass uncertainties span literature minimum mass uncertainty to maximum mass (M sin ⁡ i / sin ⁡ ( 10 ∘ ) \\sin i/\\sin(10^{\\circ}) ). Earth and Jupiter values are marked with teal lines; the magenta line marks the coldest effective temperatures of planets directly imaged to date. Most, but not all, gas giant planet targets are cooler and receive less stellar flux than Earth but more than Jupiter. Bottom : Orbital period (left) and star age (right) as a function of mass as above, color coded by score. On bottom left we show a vertical teal line at the mass of Neptune ( ∼ \\sim 0.05 M Jup ) and at 13 M Jup to illustrate that our targets are all likely gas giants. Many systems have periods shorter than a few years, meaning the planet will likely move significantly during a long observation. Reflected light direct imaging is decoupled from age, and our target list spans systems at all stages of evolution, with β \\beta Pic the youngest at ∼ \\sim 0.6 Gyr and HD 219134 the oldest at ∼ \\sim 11 Gyr.",
             "captionLatex": "Properties of the selected targets and their host stars. Top left : Gaia color-magnitude diagram showing the effective temperature (colormap) and spectral type of host stars compared to a sample of Gaia sources [ 106 ] . Most targets orbit AFGK stars, with one (GJ 832 b) orbiting an M dwarf star. Top right : Host star R.A. and Decl. on an Aitoff projection color coded by distance. $\\epsilon$ Eri is the closest system (3.2 pc) and HD 75302 is the furthest (30.3 pc). Middle : planet equilibrium temperature (T eq , left) and Earth-equivalent instellation flux (right) as a function of mass (circle markers) or M $\\sin i$ (star markers), color coded by score. For planets without inclination estimates mass uncertainties span literature minimum mass uncertainty to maximum mass (M $\\sin i/\\sin(10^{\\circ})$ ). Earth and Jupiter values are marked with teal lines; the magenta line marks the coldest effective temperatures of planets directly imaged to date. Most, but not all, gas giant planet targets are cooler and receive less stellar flux than Earth but more than Jupiter. Bottom : Orbital period (left) and star age (right) as a function of mass as above, color coded by score. On bottom left we show a vertical teal line at the mass of Neptune ( $\\sim$ 0.05 M Jup ) and at 13 M Jup to illustrate that our targets are all likely gas giants. Many systems have periods shorter than a few years, meaning the planet will likely move significantly during a long observation. Reflected light direct imaging is decoupled from age, and our target list spans systems at all stages of evolution, with $\\beta$ Pic the youngest at $\\sim$ 0.6 Gyr and HD 219134 the oldest at $\\sim$ 11 Gyr."
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v1/system_architecture.png",
+            "url": "https://arxiv.org/html/2610.31286v3/system_architecture.png",
             "caption": "Architectures of target systems. Selected targets are color coded by score, additional known bodies in the system are colored black, with semi-major axis on the x-axis. Planet-mass objects (M p < 13 {}_{p}<13 M Jup ) are shown by circles, stellar companions are marked with stars. Planet marker size corresponds to (minimum) mass. The optimistic habitable zone [ 70 , Eqn 4 & 5] for each host star is shown in teal. β \\beta Pic b & c, HD 160691 b, 47 UMa b, π \\pi Men b, υ \\upsilon And d, HD 216437 b, 7 CMa b & c, HD 10647 b γ \\gamma Cep b, and HD 192310 c are in their star’s HZ, while HD 114783 c, HD 164922 b, HD 128311 c, and HD 192310 c have interior smaller planets in the HZ.",
             "captionLatex": "Architectures of target systems. Selected targets are color coded by score, additional known bodies in the system are colored black, with semi-major axis on the x-axis. Planet-mass objects (M ${}_{p} M Jup ) are shown by circles, stellar companions are marked with stars. Planet marker size corresponds to (minimum) mass. The optimistic habitable zone [ 70 , Eqn 4 & 5] for each host star is shown in teal. $\\beta$ Pic b & c, HD 160691 b, 47 UMa b, $\\pi$ Men b, $\\upsilon$ And d, HD 216437 b, 7 CMa b & c, HD 10647 b $\\gamma$ Cep b, and HD 192310 c are in their star’s HZ, while HD 114783 c, HD 164922 b, HD 128311 c, and HD 192310 c have interior smaller planets in the HZ."
           },
           {
-            "url": "https://arxiv.org/html/2610.31286v1/jup-vs-m81.png",
+            "url": "https://arxiv.org/html/2610.31286v3/jup-vs-m81.png",
             "caption": "Left : Full-disk reflected light albedo spectrum of Jupiter (blue; E. Karkoschka 67 ) compared to a model Jupiter-like spectrum at 150 K from R. J. MacDonald et al. [81] . Complex hydrocarbon hazes in Jupiter’s atmosphere scatter blue light, suppressing Jupiter’s flux in a way not easily reflected in models. Right : broadband color-magnitude at 0.45 and 0.63 μ \\mu m, with error bars for S/N = 10 (thin) and 20 (thick). We computed the photometric uncertainty as σ = S / N × f \\sigma=\\rm{S/N}\\times f , where f is the planet-star flux contrast at the filter central wavelength. Hazes make the 0.45–0.63 μ \\mu m color redder than without, distinguishable at > 1 ​ σ >1\\sigma at S/N = 20. Takeaway : observing targets at wavelengths < < 0.5 μ \\mu m can probe the presence of hydrocarbon hazes outside the solar system, and is potentially distinguishable at moderate S/N.",
             "captionLatex": "Left : Full-disk reflected light albedo spectrum of Jupiter (blue; E. Karkoschka 67 ) compared to a model Jupiter-like spectrum at 150 K from R. J. MacDonald et al. [81] . Complex hydrocarbon hazes in Jupiter’s atmosphere scatter blue light, suppressing Jupiter’s flux in a way not easily reflected in models. Right : broadband color-magnitude at 0.45 and 0.63 $\\mu$ m, with error bars for S/N = 10 (thin) and 20 (thick). We computed the photometric uncertainty as $\\sigma=\\rm{S/N}\\times f$ , where f is the planet-star flux contrast at the filter central wavelength. Hazes make the 0.45–0.63 $\\mu$ m color redder than without, distinguishable at $>1\\sigma$ at S/N = 20. Takeaway : observing targets at wavelengths $<$ 0.5 $\\mu$ m can probe the presence of hydrocarbon hazes outside the solar system, and is potentially distinguishable at moderate S/N."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.31286v1/Target-decision-tree.png",
+        "thumbnailUrl": "https://arxiv.org/html/2610.31286v3/Target-decision-tree.png",
         "thumbnailAlt": "Illustration of the target list decision process, described in Section II .",
         "catchupDate": "2026-10-23"
       },
@@ -1005,48 +1212,46 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.31324v1/density_disruption_plane_t066.png",
-            "caption": "(a) ρ \\rho , 0.66 ​ t fb 0.66\\,t_{\\rm fb}",
-            "captionLatex": "(a) $\\rho$ , $0.66\\,t_{\\rm fb}$"
+            "url": "https://arxiv.org/html/2610.31324v1/winslow_both.svg",
+            "caption": "Equilibration test for the Winslow configuration with T mat ​ ( 0 ) = 20 ​ keV T_{\\rm mat}(0)=20\\,\\mathrm{keV} and T rad ​ ( 0 ) = 1 ​ keV T_{\\rm rad}(0)=1\\,\\mathrm{keV} , including Compton scattering and absorption–emission. Solid curves are the 64-group rich solutions with TOPS opacities, dashed curves are the independently integrated reference solutions, and dotted curves are the rich solutions with the analytic free–free opacity. Symbols are digitized data from Winslow [93] and McGraw et al. [60] .",
+            "captionLatex": "Equilibration test for the Winslow configuration with $T_{\\rm mat}(0)=20\\,\\mathrm{keV}$ and $T_{\\rm rad}(0)=1\\,\\mathrm{keV}$ , including Compton scattering and absorption–emission. Solid curves are the 64-group rich solutions with TOPS opacities, dashed curves are the independently integrated reference solutions, and dotted curves are the rich solutions with the analytic free–free opacity. Symbols are digitized data from Winslow [93] and McGraw et al. [60] ."
           },
           {
-            "url": "https://arxiv.org/html/2610.31324v1/density_disruption_plane_t090.png",
-            "caption": "(b) ρ \\rho , 0.90 ​ t fb 0.90\\,t_{\\rm fb}",
-            "captionLatex": "(b) $\\rho$ , $0.90\\,t_{\\rm fb}$"
+            "url": "https://arxiv.org/html/2610.31324v1/winslow_only_compton.svg",
+            "caption": "Equilibration test for the Winslow configuration with T mat ​ ( 0 ) = 20 ​ keV T_{\\rm mat}(0)=20\\,\\mathrm{keV} and T rad ​ ( 0 ) = 1 ​ keV T_{\\rm rad}(0)=1\\,\\mathrm{keV} , with Compton scattering and without absorption–emission. Solid curves are the 64-group rich solutions and dashed curves are the independently integrated reference solutions. Symbols are digitized data from Winslow [93] .",
+            "captionLatex": "Equilibration test for the Winslow configuration with $T_{\\rm mat}(0)=20\\,\\mathrm{keV}$ and $T_{\\rm rad}(0)=1\\,\\mathrm{keV}$ , with Compton scattering and without absorption–emission. Solid curves are the 64-group rich solutions and dashed curves are the independently integrated reference solutions. Symbols are digitized data from Winslow [93] ."
           },
           {
-            "url": "https://arxiv.org/html/2610.31324v1/density_disruption_plane_t111.png",
-            "caption": "(c) ρ \\rho , 1.11 ​ t fb 1.11\\,t_{\\rm fb}",
-            "captionLatex": "(c) $\\rho$ , $1.11\\,t_{\\rm fb}$"
+            "url": "https://arxiv.org/html/2610.31324v1/till.svg",
+            "caption": "Equilibration test for the hotter-radiation configuration with T mat ​ ( 0 ) = 1 ​ keV T_{\\rm mat}(0)=1\\,\\mathrm{keV} and T rad ​ ( 0 ) = 10 ​ keV T_{\\rm rad}(0)=10\\,\\mathrm{keV} . Solid curves are the 64-group rich solutions with TOPS opacities, dashed curves are the independently integrated reference solutions, and dotted curves are the rich solutions with the analytic free–free opacity. Symbols are digitized data from McGraw et al. [60] .",
+            "captionLatex": "Equilibration test for the hotter-radiation configuration with $T_{\\rm mat}(0)=1\\,\\mathrm{keV}$ and $T_{\\rm rad}(0)=10\\,\\mathrm{keV}$ . Solid curves are the 64-group rich solutions with TOPS opacities, dashed curves are the independently integrated reference solutions, and dotted curves are the rich solutions with the analytic free–free opacity. Symbols are digitized data from McGraw et al. [60] ."
           },
           {
-            "url": "https://arxiv.org/html/2610.31324v1/R_flow_t066.png",
-            "caption": "(a) t dyn / t spec t_{\\rm dyn}/t_{\\rm spec} , 0.66 ​ t fb 0.66\\,t_{\\rm fb}",
-            "captionLatex": "(a) $t_{\\rm dyn}/t_{\\rm spec}$ , $0.66\\,t_{\\rm fb}$"
+            "url": "https://arxiv.org/html/2610.31324v1/t50_r1.svg",
+            "caption": "(a) T mat ​ ( 0 ) = 50 ​ keV T_{\\rm mat}(0)=50\\,\\mathrm{keV} , T rad ​ ( 0 ) = 1 ​ keV T_{\\rm rad}(0)=1\\,\\mathrm{keV}",
+            "captionLatex": "(a) $T_{\\rm mat}(0)=50\\,\\mathrm{keV}$ , $T_{\\rm rad}(0)=1\\,\\mathrm{keV}$"
           },
           {
-            "url": "https://arxiv.org/html/2610.31324v1/R_flow_t090.png",
-            "caption": "(b) t dyn / t spec t_{\\rm dyn}/t_{\\rm spec} , 0.90 ​ t fb 0.90\\,t_{\\rm fb}",
-            "captionLatex": "(b) $t_{\\rm dyn}/t_{\\rm spec}$ , $0.90\\,t_{\\rm fb}$"
+            "url": "https://arxiv.org/html/2610.31324v1/t1_r50.svg",
+            "caption": "(b) T mat ​ ( 0 ) = 1 ​ keV T_{\\rm mat}(0)=1\\,\\mathrm{keV} , T rad ​ ( 0 ) = 50 ​ keV T_{\\rm rad}(0)=50\\,\\mathrm{keV}",
+            "captionLatex": "(b) $T_{\\rm mat}(0)=1\\,\\mathrm{keV}$ , $T_{\\rm rad}(0)=50\\,\\mathrm{keV}$"
           },
           {
-            "url": "https://arxiv.org/html/2610.31324v1/R_flow_t111.png",
-            "caption": "(c) t dyn / t spec t_{\\rm dyn}/t_{\\rm spec} , 1.11 ​ t fb 1.11\\,t_{\\rm fb}",
-            "captionLatex": "(c) $t_{\\rm dyn}/t_{\\rm spec}$ , $1.11\\,t_{\\rm fb}$"
+            "url": "https://arxiv.org/html/2610.31324v1/winslow_only_compton_spectrum.svg",
+            "caption": "(a) Radiation spectra"
           },
           {
-            "url": "https://arxiv.org/html/2610.31324v1/f_C_t066.png",
-            "caption": "(a) f C f_{C} , 0.66 ​ t fb 0.66\\,t_{\\rm fb}",
-            "captionLatex": "(a) $f_{C}$ , $0.66\\,t_{\\rm fb}$"
+            "url": "https://arxiv.org/html/2610.31324v1/winslow_only_compton_photon_number.svg",
+            "caption": "(b) Photon-number and total-energy drifts"
           },
           {
-            "url": "https://arxiv.org/html/2610.31324v1/f_C_t090.png",
-            "caption": "(b) f C f_{C} , 0.90 ​ t fb 0.90\\,t_{\\rm fb}",
-            "captionLatex": "(b) $f_{C}$ , $0.90\\,t_{\\rm fb}$"
+            "url": "https://arxiv.org/html/2610.31324v1/winslow_fixed_dt.svg",
+            "caption": "(a) T mat ​ ( 0 ) = 20 ​ keV T_{\\rm mat}(0)=20\\,\\mathrm{keV} , T rad ​ ( 0 ) = 1 ​ keV T_{\\rm rad}(0)=1\\,\\mathrm{keV}",
+            "captionLatex": "(a) $T_{\\rm mat}(0)=20\\,\\mathrm{keV}$ , $T_{\\rm rad}(0)=1\\,\\mathrm{keV}$"
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.31324v1/density_disruption_plane_t066.png",
-        "thumbnailAlt": "(a) ρ \\rho , 0.66 ​ t fb 0.66\\,t_{\\rm fb}",
+        "thumbnailUrl": "https://arxiv.org/html/2610.31324v1/winslow_both.svg",
+        "thumbnailAlt": "Equilibration test for the Winslow configuration with T mat ​ ( 0 ) = 20 ​ keV T_{\\rm mat}(0)=20\\,\\mathrm{keV} and T rad ​ ( 0 ) = 1 ​ keV T_{\\rm rad}(0)=1\\,\\mathrm{keV} , including Compton scattering and absorption–emission. Solid curves are the 64-group rich solutions with TOPS opacities, dashed c",
         "catchupDate": "2026-10-23"
       }
     ],
@@ -1127,9 +1332,25 @@
             "captionLatex": ": Graphical examples of the two one-dimensional functions $Z(\\lambda)$ and $\\Lambda(a)$ . The area below the curve is in both cases the marginal likelihood $Z_{\\texttt{ev}}$ . The marginal likelihood is generally expressed by a multi-dimensional integral, i.e., $Z_{\\texttt{ev}}=\\int_{\\Theta}\\ell(\\mathbf{y}|\\bm{\\theta})g(\\bm{\\theta})d\\bm{\\theta}$ ."
           },
           {
+            "url": "https://arxiv.org/html/2606.17916v2/Nested_1.svg",
+            "caption": "(a)"
+          },
+          {
+            "url": "https://arxiv.org/html/2606.17916v2/Nested_0.svg",
+            "caption": "(b)"
+          },
+          {
             "url": "https://arxiv.org/html/2606.17916v2/FigSuperLucaNS_2.png",
             "caption": ": Graphical representation of the adaptive quadrature scheme provided by the NS procedure, where the nodes ( a max ( i ) , λ min ( i ) ) (a_{\\texttt{max}}^{(i)},\\lambda_{\\texttt{min}}^{(i)}) , are automatically chosen by the algorithm. More precisely, in practice, the algorithm first chooses the value λ min ( i ) = Λ ⁡ ( a max ( i ) ) \\lambda_{\\texttt{min}}^{(i)}=\\Lambda(a_{\\texttt{max}}^{(i)}) and then estimate/approximate the corresponding value a max ( i ) a_{\\texttt{max}}^{(i)} , with a ^ i ≈ a max ( i ) \\widehat{a}_{i}\\approx a_{\\texttt{max}}^{(i)} as shown in Eq. ( 35 ).",
             "captionLatex": ": Graphical representation of the adaptive quadrature scheme provided by the NS procedure, where the nodes $(a_{\\texttt{max}}^{(i)},\\lambda_{\\texttt{min}}^{(i)})$ , are automatically chosen by the algorithm. More precisely, in practice, the algorithm first chooses the value $\\lambda_{\\texttt{min}}^{(i)}=\\Lambda(a_{\\texttt{max}}^{(i)})$ and then estimate/approximate the corresponding value $a_{\\texttt{max}}^{(i)}$ , with $\\widehat{a}_{i}\\approx a_{\\texttt{max}}^{(i)}$ as shown in Eq. ( 35 )."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.17916v2/FIG_approx_1.svg",
+            "caption": "Figure 5 from the paper"
+          },
+          {
+            "url": "https://arxiv.org/html/2606.17916v2/FIG_approx_2.svg",
+            "caption": "Figure 6 from the paper"
           },
           {
             "url": "https://arxiv.org/html/2606.17916v2/SUPER_FIG_LUCA_NS.png",
@@ -1159,7 +1380,47 @@
           "gr-qc",
           "astro-ph.IM"
         ],
-        "catchupDate": "2026-10-23"
+        "catchupDate": "2026-10-23",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2606.30594v2/ExampleWaveform.svg",
+            "caption": "The ( ℓ , m ) = ( 2 , 2 ) (\\ell,m)=(2,2) mode of the EOB, OOE and NIT waveforms (at various PA orders) for the case-study parameters ( q , p 0 , e 0 , ζ 0 ) = ( 1 , 33.92 , 0.75 , 0 ) (q,p_{0},e_{0},\\zeta_{0})=(1,33.92,0.75,0) (orbit-averaged frequency of 5 5 Hz) evolved until r = 4 ​ M r=4M . The left panels show the early and late inspiral, highlighting where the NIT dynamics (dashed orange) transition to the EOB dynamics (dashed green). The right panels show the ( ℓ , m ) = ( 2 , 2 ) (\\ell,m)=(2,2) phase difference between the EOB and OOE/NIT waveforms at each PA order accumulated throughout the inspiral.",
+            "captionLatex": "The $(\\ell,m)=(2,2)$ mode of the EOB, OOE and NIT waveforms (at various PA orders) for the case-study parameters $(q,p_{0},e_{0},\\zeta_{0})=(1,33.92,0.75,0)$ (orbit-averaged frequency of $5$ Hz) evolved until $r=4M$ . The left panels show the early and late inspiral, highlighting where the NIT dynamics (dashed orange) transition to the EOB dynamics (dashed green). The right panels show the $(\\ell,m)=(2,2)$ phase difference between the EOB and OOE/NIT waveforms at each PA order accumulated throughout the inspiral."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.30594v2/MismatchModelHistograms.svg",
+            "caption": "Histogram of EOB-OOE/NIT mismatch at different postadiabatic orders for M = 60 ​ M ⊙ M=60M_{\\odot} over q ∈ [ 1 , 96 ] q\\in[1,96] , e ∈ [ 0.1 , 0.85 ] e\\in[0.1,0.85] starting with an orbit-averaged frequency f 0 = 10 f_{0}=10 Hz. Mismatches use the O5 design sensitivity curve and a low-frequency cutoff of 10 Hz. Dashed vertical lines mark the median mismatch.",
+            "captionLatex": "Histogram of EOB-OOE/NIT mismatch at different postadiabatic orders for $M=60M_{\\odot}$ over $q\\in[1,96]$ , $e\\in[0.1,0.85]$ starting with an orbit-averaged frequency $f_{0}=10$ Hz. Mismatches use the O5 design sensitivity curve and a low-frequency cutoff of 10 Hz. Dashed vertical lines mark the median mismatch."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.30594v2/MismatchModelContours.svg",
+            "caption": "Contour plot of EOB-OOE/NIT mismatches at different postadiabatic orders for M = 60 ​ M ⊙ M=60M_{\\odot} over q ∈ [ 1 , 96 ] q\\in[1,96] , e ∈ [ 0.1 , 0.85 ] e\\in[0.1,0.85] starting with an orbit-averaged frequency f 0 = 10 f_{0}=10 Hz. Mismatches use the O5 design sensitivity curve and a low-frequency cutoff of 10 Hz. White regions are systems that begin after the NIT handover conditions are violated.",
+            "captionLatex": "Contour plot of EOB-OOE/NIT mismatches at different postadiabatic orders for $M=60M_{\\odot}$ over $q\\in[1,96]$ , $e\\in[0.1,0.85]$ starting with an orbit-averaged frequency $f_{0}=10$ Hz. Mismatches use the O5 design sensitivity curve and a low-frequency cutoff of 10 Hz. White regions are systems that begin after the NIT handover conditions are violated."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.30594v2/Mismatch2PAHistograms.svg",
+            "caption": "Histogram of the EOB-2PA NIT mismatch for four total masses. Mismatches use the O5 design sensitivity curve and a low-frequency cutoff of 10 Hz. Dashed vertical lines mark the median mismatch for each total mass."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.30594v2/Mismatch2PAContours.svg",
+            "caption": "Contour plot of the EOB-2PA NIT mismatch for four total masses. Mismatches use the O5 design sensitivity curve and a low-frequency cutoff of 10 Hz. White regions are systems that begin after the NIT handover conditions are violated."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.30594v2/SpeedupDynamics2PAHistograms.svg",
+            "caption": "Speed-up of the dynamics from using NIT rather than EOB dynamics for the parameters in Sec. VII.2 . The dashed vertical lines mark the median speedup for each total mass."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.30594v2/SpeedupTotal2PAHistograms.svg",
+            "caption": "Total speedup of the dynamics and waveform generation from using NIT rather than EOB dynamics for the parameters of Sec. VII.2 . The dashed vertical lines indicate the median speedup for each total mass."
+          },
+          {
+            "url": "https://arxiv.org/html/2606.30594v2/DynamicsWalltimevsMass_q1q3q10.svg",
+            "caption": "Dynamics walltime versus total mass for a system starting at periastron, with orbit-averaged initial frequency of 10 10 Hz and initial eccentricity of e 0 = 0.4 e_{0}=0.4 . We show the walltime of the EOB dynamics (blue), the NIT dynamics with the EOB transition to plunge (red), and NIT dynamics without the EOB transition to plunge (orange).",
+            "captionLatex": "Dynamics walltime versus total mass for a system starting at periastron, with orbit-averaged initial frequency of $10$ Hz and initial eccentricity of $e_{0}=0.4$ . We show the walltime of the EOB dynamics (blue), the NIT dynamics with the EOB transition to plunge (red), and NIT dynamics without the EOB transition to plunge (orange)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2606.30594v2/ExampleWaveform.svg",
+        "thumbnailAlt": "The ( ℓ , m ) = ( 2 , 2 ) (\\ell,m)=(2,2) mode of the EOB, OOE and NIT waveforms (at various PA orders) for the case-study parameters ( q , p 0 , e 0 , ζ 0 ) = ( 1 , 33.92 , 0.75 , 0 ) (q,p_{0},e_{0},\\zeta_{0})=(1,33.92,0.75,0) (orbit-averaged frequency of 5 5 Hz) evolved until r = 4 ​ M r=4M . The l"
       },
       {
         "absId": "2608.29295",
@@ -1239,9 +1500,32 @@
             "caption": ": TFMs interpolate physics but do not learn enough of it to extrapolate. A noiseless damped harmonic oscillator queried beyond the sampled range, against baselines. The oscillation is recovered where there is data and lost immediately outside it, though the TFM means still settle near the equilibrium the oscillator decays to, rather than holding the last observed value. Details and other models in App. A ."
           },
           {
+            "url": "https://arxiv.org/html/2609.02766v3/contamination.svg",
+            "caption": ": No detectable contamination from real-data pretraining. Difference in mean rank between datasets seen during pretraining and comparable unseen datasets, for (a) TabDPT and (b) Real-TabPFN-2.5. Negative values indicate better performance on the seen trained data. The shaded band spans the unexposed TFM anchors; both candidates fall inside it at every context size."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.02766v3/phyarena.svg",
+            "caption": ": The TFM lead on physics data survives tuning and ensembling. Mean rank within each stratum (lower is better). Details and per-model results in App. D –– TabPFN-3 leads throughout."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.02766v3/deterministic_limit_coverage.svg",
+            "caption": "(a) TFMs are calibrated with noise but underconfident without it. Fraction of in-domain test points inside each model’s 80% predictive interval (median over tasks), a calibrated model stays on the dotted line. At σ = 0.1 \\sigma{=}0.1 the TFMs sit near it beyond the smallest context, at σ = 0 \\sigma{=}0 their coverage climbs toward 100% as context grows, most strongly for the two TabPFN models.",
+            "captionLatex": "(a) TFMs are calibrated with noise but underconfident without it. Fraction of in-domain test points inside each model’s 80% predictive interval (median over tasks), a calibrated model stays on the dotted line. At $\\sigma{=}0.1$ the TFMs sit near it beyond the smallest context, at $\\sigma{=}0$ their coverage climbs toward 100% as context grows, most strongly for the two TabPFN models."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.02766v3/units.svg",
+            "caption": "(b) Dimensional structure leaves little trace on error. Median NMSE relative to the typical model on each task (below 1 is better), binned by the fraction of input variables left as dimensionless groups, n π / n vars n_{\\pi}/n_{\\mathrm{vars}} ; the n π = 0 n_{\\pi}{=}0 tasks are all pure power laws. Other models vary less than TabPFN-3 , whose lead is largest on the most reducible tasks.",
+            "captionLatex": "(b) Dimensional structure leaves little trace on error. Median NMSE relative to the typical model on each task (below 1 is better), binned by the fraction of input variables left as dimensionless groups, $n_{\\pi}/n_{\\mathrm{vars}}$ ; the $n_{\\pi}{=}0$ tasks are all pure power laws. Other models vary less than TabPFN-3 , whose lead is largest on the most reducible tasks."
+          },
+          {
             "url": "https://arxiv.org/html/2609.02766v3/dho_full.png",
             "caption": ": Predictive distributions of all four TFMs on a damped harmonic oscillator. Same setup as Fig. 1 : n = 200 n=200 noiseless samples over t ∈ [ 0 , 2 ] t\\in[0,2] (points), queried to t = 6 t=6 , against a Gaussian process (GP) and CatBoost. Color is the TFM predictive density; insets zoom an in-domain window at native scale. Inside the densely sampled range the correct interval is close to a point: the GP’s is effectively zero ( ∼ 10 − 5 {\\sim}10^{-5} , normalized), yet all three distributional TFMs report 0.010 0.010 ( TabICLv2 ) to 0.019 0.019 – 0.020 0.020 (the two TabPFN variants) — the uncertainty floor of § 3 , seen directly. Outside it, every model relaxes to a constant: TabICLv2 ’s density retains an oscillatory banding, TabDPT shows a partial oscillation before flattening, and CatBoost holds the last observed value. TabDPT emits no predictive distribution (§ 2 ) and is shown as a mean only.",
             "captionLatex": ": Predictive distributions of all four TFMs on a damped harmonic oscillator. Same setup as Fig. 1 : $n=200$ noiseless samples over $t\\in[0,2]$ (points), queried to $t=6$ , against a Gaussian process (GP) and CatBoost. Color is the TFM predictive density; insets zoom an in-domain window at native scale. Inside the densely sampled range the correct interval is close to a point: the GP’s is effectively zero ( ${\\sim}10^{-5}$ , normalized), yet all three distributional TFMs report $0.010$ ( TabICLv2 ) to $0.019$ – $0.020$ (the two TabPFN variants) — the uncertainty floor of § 3 , seen directly. Outside it, every model relaxes to a constant: TabICLv2 ’s density retains an oscillatory banding, TabDPT shows a partial oscillation before flattening, and CatBoost holds the last observed value. TabDPT emits no predictive distribution (§ 2 ) and is shown as a mean only."
+          },
+          {
+            "url": "https://arxiv.org/html/2609.02766v3/phyarena_full.svg",
+            "caption": ": Per-model results across all strata. The same ranks as Fig. 3 , unpacked into all 26 model–pipeline entities and split by pipeline: (a) library defaults, (b) tuned and (c) tuned with post-hoc ensembling. TFMs are drawn as solid lines, trained baselines as dashed. The six trained baselines appear in every panel; the four TFMs, which have no tuning, are repeated throughout as a fixed reference, at n est = 1 n_{\\mathrm{est}}{=}1 in (a) and n est = 8 n_{\\mathrm{est}}{=}8 in (b) and (c). Panels share a common rank axis, so vertical gaps are comparable across them. Cells falling below 80% task coverage are dropped rather than plotted.",
+            "captionLatex": ": Per-model results across all strata. The same ranks as Fig. 3 , unpacked into all 26 model–pipeline entities and split by pipeline: (a) library defaults, (b) tuned and (c) tuned with post-hoc ensembling. TFMs are drawn as solid lines, trained baselines as dashed. The six trained baselines appear in every panel; the four TFMs, which have no tuning, are repeated throughout as a fixed reference, at $n_{\\mathrm{est}}{=}1$ in (a) and $n_{\\mathrm{est}}{=}8$ in (b) and (c). Panels share a common rank axis, so vertical gaps are comparable across them. Cells falling below 80% task coverage are dropped rather than plotted."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2609.02766v3/dho.png",
@@ -1269,9 +1553,21 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2610.29333v2/figure1-framework.svg",
+            "caption": "Overview of the simesh analysis framework for three-dimensional Cartesian AMR data. Named field components and analysis geometries feed four application groups through the native AMR representation, independently of the simulation physics module. Field diagnostics include spatial derivatives and tensor quantities, while tracing supports flow and magnetic-topology analysis. The resulting fields and geometries can be reused in subsequent analysis steps."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.29333v2/figure2-software-architecture.svg",
+            "caption": "Native AMR representation and representative interfaces in simesh . Source supplies simulation fields, while independent geometry objects specify sampling positions, rays, or traced paths. Scientific applications combine these inputs through the native Mesh ; derived fields and geometries can be reused in later calculations."
+          },
+          {
             "url": "https://arxiv.org/html/2610.29333v2/figure3-native-amr-analysis.png",
             "caption": "Native AMR structure and ghost-cell reconstruction in simesh . (a) A slice at z = 5.052 ​ Mm z=5.052\\,\\mathrm{Mm} selected to visualize the AMR structure of the three-dimensional simulation of H. Wu et al. [30] , showing the current-density magnitude and corresponding leaf-block layout. (b) A two-dimensional section through 8 3 8^{3} -cell blocks. The three lower enlargements show coarse-to-fine, fine-to-coarse, and same-level transfers; filled markers denote native donor values and open markers denote receiving ghost-cell centers. Out-of-plane stencil values are omitted from this schematic.",
             "captionLatex": "Native AMR structure and ghost-cell reconstruction in simesh . (a) A slice at $z=5.052\\,\\mathrm{Mm}$ selected to visualize the AMR structure of the three-dimensional simulation of H. Wu et al. [30] , showing the current-density magnitude and corresponding leaf-block layout. (b) A two-dimensional section through $8^{3}$ -cell blocks. The three lower enlargements show coarse-to-fine, fine-to-coarse, and same-level transfers; filled markers denote native donor values and open markers denote receiving ghost-cell centers. Out-of-plane stencil values are omitted from this schematic."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.29333v2/enine-tracing-comparison.svg",
+            "caption": "Magnetic-field-line tracing performance for native AMR, Uniform L5, and Uniform L6. (a) Strong scaling relative to the one-worker median of each representation; the dashed line indicates ideal scaling. (b) Median wall time (blue, left axis) and peak process RSS (gold, right axis) at 32 workers, plotted on independent axes."
           },
           {
             "url": "https://arxiv.org/html/2610.29333v2/figure4-p16-field-current.png",
@@ -1294,10 +1590,12 @@
             "captionLatex": "Regional thermal diagnostics and synthetic observations from a magnetic eruption simulation. (a)–(b) Column emission measure and emission-measure-weighted temperature integrated through $y=-200$ to $200\\,\\mathrm{Mm}$ . (c) Volume emission measure per logarithmic temperature interval for R1 and R2. (d) AIA 211/193/171 Å RGB composite using independently scaled channels. (e) IRIS 1354 Å intensity with a warm color table. (f) EIS 192 Å intensity with a blue color table."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.29333v2/figure3-native-amr-analysis.png",
-        "thumbnailAlt": "Native AMR structure and ghost-cell reconstruction in simesh . (a) A slice at z = 5.052 ​ Mm z=5.052\\,\\mathrm{Mm} selected to visualize the AMR structure of the three-dimensional simulation of H. Wu et al. [30] , showing the current-density magnitude and corresponding leaf-block layout. (b) A two-di",
+        "thumbnailUrl": "https://arxiv.org/html/2610.29333v2/figure1-framework.svg",
+        "thumbnailAlt": "Overview of the simesh analysis framework for three-dimensional Cartesian AMR data. Named field components and analysis geometries feed four application groups through the native AMR representation, independently of the simulation physics module. Field diagnostics include spatial derivatives and ten",
         "catchupDate": "2026-10-23"
       }
     ]
-  }
+  },
+  "figuresGeneratedAt": "2026-12-22T23:41:26.484Z",
+  "figuresVersion": 2
 }

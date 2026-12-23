@@ -4,17 +4,18 @@
   "source": "arxiv-catchup",
   "category": "astro-ph.EP",
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T01:55:19.940Z",
+  "generatedAt": "2026-12-23T00:15:48.243Z",
   "figuresStatus": "complete",
+  "figuresVersion": 2,
   "figureCounts": {
-    "processed": 8,
-    "total": 8,
-    "found": 8
+    "processed": 19,
+    "total": 19,
+    "found": 19
   },
   "counts": {
-    "new": 7,
-    "cross": 1,
-    "repl": 2
+    "new": 14,
+    "cross": 2,
+    "repl": 5
   },
   "papersBySection": {
     "new": [
@@ -600,6 +601,540 @@
         "thumbnailUrl": "https://arxiv.org/html/2612.04659v1/fig_limbdark_sing_ssr_trend.png",
         "thumbnailAlt": "Absolute L 2 L^{2} error of the [ 28 ] three-parameter limb darkening profile when fit over the entire range of μ ∈ [ 0 , 1 ] \\mu\\in\\left[0,1\\right] , as a function of stellar effective temperature and surface gravity. Particularly at low T eff T_{\\text{eff}} , the L 2 L^{2} error is well above 1%. ",
         "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.05441",
+        "title": "Vertical wind shear hints at magnetically damped circulation on the ultra-hot Jupiter KELT-20b",
+        "summary": "We analyse one transit observation of the ultra-hot Jupiter KELT-20b (Teq = 2262 +- 73 K, Rp = 1.735 +0.070 -0.075 RJup) from the high-resolution spectrograph MAROON-X. The goal is to characterize both the chemical composition and the dynamics of its atmosphere. Key steps of the data reduction include telluric removal using molecfit, cross-correlation with template spectra, and Rossiter-McLaughlin effect correction with the StarRotator package. We also derive a new method that allows to map each detected species to their respective probed pressure layer in the atmosphere. We report the detection of Ca, Ca+, Cr, Fe, Fe+, K, Mg, Na, and V in the atmosphere of KELT-20b. We also tentatively detect Ni and Mn and report non detections of Ti, TiO, and VO. We separate Fe and Cr detections in two components, by selectively choosing the maximum line depth of our template spectra. We find Doppler shift velocities varying between species, with values ranging from v = -6 km/s to v = 0 km/s. We interpret this range of velocity as a vertical wind shear in the atmosphere of the exoplanet. We find that hydrodynamical models do not predict a decreasing velocity with altitude, and conclude that magnetic effects are likely the origin of this gradient. We compare the profile to two magnetic drag models and find that the vertical wind shear allows to constrain the vertical gradient of ionisation fraction and temperature. We do not detect TiO and VO, which might be the result of condensation mechanisms. The decreasing wind speed with altitude cannot be reproduced by hydrodynamics models and is likely due to magnetically damped atmospheric circulation. However, a quantitative comparison requires more advanced magnetohydrodynamics simulations of ultra-hot Jupiter atmospheres that can couple magnetic induction with other complex physical processes shaping their atmospheric circulation.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.05441",
+        "htmlUrl": "https://arxiv.org/html/2612.05441v1",
+        "authors": [
+          "V. De Lia",
+          "V. Parmentier",
+          "J. V. Seidel",
+          "R. Van Den Broeck",
+          "H. Beltz",
+          "B. Prinoth",
+          "T. D. Komacek",
+          "E. Rauscher",
+          "T. Hood",
+          "J. L. Bean",
+          "M. Brogi",
+          "A. Simonnin",
+          "L. Pino",
+          "S. K. Nugroho"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.05441v1/population_plot.svg",
+            "caption": ": Exoplanet population represented in the host star effective temperature-equilibrium temperature plane. KELT-20b is shown as a red diamond, while other ultra-hot Jupiters with transit detection of iron are shown as blue dots. This figure uses data from the NASA Exoplanet Archive ( Christiansen et al., 2025 ) (downloaded on 27 Oct 2026)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05441v1/reduction_process.png",
+            "caption": ": Reduction process of the MAROON-X data for a portion of the order 12 of the blue arm. Starting from the top, the first panel shows raw MAROON-X data. The second panel represents the data divided by the molecfit spectrum, thus removing telluric features. The third panel shows the telluric-corrected data divided by the master stellar spectrum, and subsequently divided by a second-order polynomial fit in order to further flatten the residual. We also apply a 7 ​ σ 7\\sigma clipping filter to remove outliers, and all data points where the telluric transmission is less than 95 % 95\\% have been flagged as NaN. Finally, the last panel shows the result of a similar procedure, but with the initial raw data divided by the residuals of the stellar spectrum modelled in StarRotator .",
+            "captionLatex": ": Reduction process of the MAROON-X data for a portion of the order 12 of the blue arm. Starting from the top, the first panel shows raw MAROON-X data. The second panel represents the data divided by the molecfit spectrum, thus removing telluric features. The third panel shows the telluric-corrected data divided by the master stellar spectrum, and subsequently divided by a second-order polynomial fit in order to further flatten the residual. We also apply a $7\\sigma$ clipping filter to remove outliers, and all data points where the telluric transmission is less than $95\\%$ have been flagged as NaN. Finally, the last panel shows the result of a similar procedure, but with the initial raw data divided by the residuals of the stellar spectrum modelled in StarRotator ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05441v1/spectrum_all_species.png",
+            "caption": ": Template spectra of 14 species generated with petitRADTRANS , assuming T = 2250 T=2250 K and chemical equilibrium. Starting from the top, first and second panels are respectively grouping ionized metals and alkali metals, which are species with very few absorption lines. In contrast, third and fourth panels respectively display metal atoms and molecules, whose chemical structure create dense line forests and absorption bands. Fe+ line depth is highly enhanced since its abundance is still low at the equilibrium temperature of the planet.",
+            "captionLatex": ": Template spectra of 14 species generated with petitRADTRANS , assuming $T=2250$ K and chemical equilibrium. Starting from the top, first and second panels are respectively grouping ionized metals and alkali metals, which are species with very few absorption lines. In contrast, third and fourth panels respectively display metal atoms and molecules, whose chemical structure create dense line forests and absorption bands. Fe+ line depth is highly enhanced since its abundance is still low at the equilibrium temperature of the planet."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05441v1/all_detected_species.png",
+            "caption": ": K p − v sys K_{p}-v_{\\mathrm{sys}} map for the nine chemical species detected at more than 5 ​ σ 5\\sigma (in green), and the two tentative detections (in blue). White lines intersect at the expected position of the planetary signal, if the atmosphere was not moving. All maps are normalised in σ \\sigma , using the standard deviation of points chosen from a sampling method such that correlated noise is minimized (App. B ). Finally, the colour bar in the bottom left corner is the estimated number of σ \\sigma .",
+            "captionLatex": ": $K_{p}-v_{\\mathrm{sys}}$ map for the nine chemical species detected at more than $5\\sigma$ (in green), and the two tentative detections (in blue). White lines intersect at the expected position of the planetary signal, if the atmosphere was not moving. All maps are normalised in $\\sigma$ , using the standard deviation of points chosen from a sampling method such that correlated noise is minimized (App. B ). Finally, the colour bar in the bottom left corner is the estimated number of $\\sigma$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05441v1/Fe_split_line_strength.png",
+            "caption": ": Detection of the two components of Fe after masking spectral lines by their respective strengths in the template. Left panels are computed using the full template, while middle and right panels isolate respectively the strong and weak spectral lines. Significant negative correlation structures in the middle panel correspond to residuals of RM effect. Top: K p − v sys K_{p}-v_{\\mathrm{sys}} maps of Fe. White lines indicate the expected position of the signal for a steady atmosphere. The colourbars at the top represent the estimated S/N. Bottom: CCF of Fe averaged in time for the entire transit, assuming the trajectory obtained for maximum detection. The CCFs are enveloped by the 1,2,3 σ \\sigma regions. Best Gaussian fits of the maxima are shown as blue (left) and red (right) solid curves. Both estimated v sys v_{\\mathrm{sys}} are shown as vertical dashed lines, and reported in all plots to guide the eye.",
+            "captionLatex": ": Detection of the two components of Fe after masking spectral lines by their respective strengths in the template. Left panels are computed using the full template, while middle and right panels isolate respectively the strong and weak spectral lines. Significant negative correlation structures in the middle panel correspond to residuals of RM effect. Top: $K_{p}-v_{\\mathrm{sys}}$ maps of Fe. White lines indicate the expected position of the signal for a steady atmosphere. The colourbars at the top represent the estimated S/N. Bottom: CCF of Fe averaged in time for the entire transit, assuming the trajectory obtained for maximum detection. The CCFs are enveloped by the 1,2,3 $\\sigma$ regions. Best Gaussian fits of the maxima are shown as blue (left) and red (right) solid curves. Both estimated $v_{\\mathrm{sys}}$ are shown as vertical dashed lines, and reported in all plots to guide the eye."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05441v1/V_calibration_example.svg",
+            "caption": ": Example of velocity-pressure calibration function. The simulated CCF of V is shown for two isothermal pressure-temperature profiles at T = 2500 T=2500 K (black) and T = 4000 T=4000 K (blue). We additionally show the calibration velocity profile (red line) injected into the petitRADTRANS model. This velocity profile is arbitrary and only aimed at calibrating the method. We verify that the choice of the profile does not affect the result.",
+            "captionLatex": ": Example of velocity-pressure calibration function. The simulated CCF of V is shown for two isothermal pressure-temperature profiles at $T=2500$ K (black) and $T=4000$ K (blue). We additionally show the calibration velocity profile (red line) injected into the petitRADTRANS model. This velocity profile is arbitrary and only aimed at calibrating the method. We verify that the choice of the profile does not affect the result."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05441v1/V_full_calibration.svg",
+            "caption": ": Estimation of the pressure probed by V. Top panel shows the pressure derived from the velocity-pressure calibration function for different temperatures of the isothermal profile. The range of probed pressure estimated in the rest of this work is the one reached inside the white area delimited by the two vertical dashed lines"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05441v1/Winds_pressure_profile.svg",
+            "caption": ": Wind speed as a function of the probed pressure for 5 species detected, and 2 double detections for Fe and Cr, in the transit observation of KELT-20b. The weak line Cr is shown in gray since it is a tentative detection. It is kept for complementarity with the strong line detection. The error on the velocity is the 3 ​ σ 3\\sigma fitting uncertainty, and the error on the pressure is the range probed when considering temperatures between 3000 K and 4000 K. The black dotted and dashed lines corresponds respectively to the root mean-square velocity at the limb from an hydrodynamical and constant drag GCM of a hypothetical exoplanet at T eq = 2200 T_{\\mathrm{eq}}=2200 K ( Roth et al., 2024 ) . The red and blue lines represent respectively examples of fitting curves using the energy balance model from Koll and Komacek (2018) (KK18), and the force balance model from Komacek and Showman (2016) (KS16).",
+            "captionLatex": ": Wind speed as a function of the probed pressure for 5 species detected, and 2 double detections for Fe and Cr, in the transit observation of KELT-20b. The weak line Cr is shown in gray since it is a tentative detection. It is kept for complementarity with the strong line detection. The error on the velocity is the $3\\sigma$ fitting uncertainty, and the error on the pressure is the range probed when considering temperatures between 3000 K and 4000 K. The black dotted and dashed lines corresponds respectively to the root mean-square velocity at the limb from an hydrodynamical and constant drag GCM of a hypothetical exoplanet at $T_{\\mathrm{eq}}=2200$ K ( Roth et al., 2024 ) . The red and blue lines represent respectively examples of fitting curves using the energy balance model from Koll and Komacek (2018) (KK18), and the force balance model from Komacek and Showman (2016) (KS16)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.05441v1/population_plot.svg",
+        "thumbnailAlt": ": Exoplanet population represented in the host star effective temperature-equilibrium temperature plane. KELT-20b is shown as a red diamond, while other ultra-hot Jupiters with transit detection of iron are shown as blue dots. This figure uses data from the NASA Exoplanet Archive ( Christiansen et a",
+        "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.05482",
+        "title": "Gaia Data Release 4: Physical properties of small Solar System bodies from G, BP, and RP photometry",
+        "summary": "The photometric data for small Solar System Objects (SSOs), in particular for asteroids, included in Gaia DR4 constitute an unprecedented source of information about these bodies. In this paper, we give an overview of SSO photometric data processing and validation techniques. We adopted a \"genetic\" algorithm to compute an inversion of asteroid photometric data in order to determine the physical parameters which determine the observed magnitudes, with some simplifications to minimize the time needed to process tens of thousands of objects. The validation is based also on an analysis of the behaviour of measured magnitudes as a function of the phase angle at the epochs of observations, and on the comparison of photometric inversion results with the evidence coming from decades of ground-based photometry of a statistically significant sample of objects. In addition, an analysis has been performed to test the agreement of Gaia photometric data against in situ data obtained by space probes on a couple of well-studied asteroids. The compatibility of photometric inversion results with asteroid families has also been checked. The results indicate that both the obtained phase - magnitude relations and the results of photometric inversion, with particular attention to the determination of the rotation period, are reliable in a very large interval of apparent magnitudes. The total number of photometric inversions obtained for numbered asteroids after applying a few acceptability criteria is 55510, including thousands of objects for which we have not yet any reliable information based on ground-based photometric data. Gaia DR4 photometric data mark a cornerstone in asteroid photometry, and will be the base for further studies aimed at understanding the current properties (including the geometric albedo) and general evolution of the asteroid population.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.05482",
+        "htmlUrl": "https://arxiv.org/html/2612.05482v2",
+        "authors": [
+          "A. Cellino",
+          "L. Galluccio",
+          "K. Muinonen",
+          "P. Tanga",
+          "A. Dell'Oro",
+          "F. De Angeli",
+          "T. Pauwels",
+          "A. Penttila",
+          "W. Roux",
+          "A. Barbier",
+          "C. Fouron",
+          "A. Polidoro"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.05482v2/NewFig1.png",
+            "caption": "Phase-magnitude data for the asteroids (2), (3), (5), (6), (8). As for the choice to mark a large region of this plot completely devoid of data, see text."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05482v2/NewFig2.png",
+            "caption": "Number of transits per object - average G G plot for a sample of 12709 12709 asteroids in different intervals of brightness (see text).",
+            "captionLatex": "Number of transits per object - average $G$ plot for a sample of $12709$ asteroids in different intervals of brightness (see text)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05482v2/NewFig3.svg",
+            "caption": "Histogram of phase-reduced magnitude data for asteroids numbered between ( 1 ) (1) and ( 5000 ) (5000) , between ( 50000 ) (50000) and ( 55000 ) (55000) and between ( 100000 ) (100000) and ( 105000 ) (105000) (see text).",
+            "captionLatex": "Histogram of phase-reduced magnitude data for asteroids numbered between $(1)$ and $(5000)$ , between $(50000)$ and $(55000)$ and between $(100000)$ and $(105000)$ (see text)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05482v2/NewFig4.png",
+            "caption": "Correlation vs. photometric slope plot for the same set of objects shown in Fig. 3"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05482v2/NewFitg5.svg",
+            "caption": "Histogram of the number of transits per object for the set of 55510 55510 numbered asteroids whose photometric inversions have been found to pass the preliminary acceptance filters (\"crit 1\", \"crit 2\" , \"crit 3\") described in the text.",
+            "captionLatex": "Histogram of the number of transits per object for the set of $55510$ numbered asteroids whose photometric inversions have been found to pass the preliminary acceptance filters (\"crit 1\", \"crit 2\" , \"crit 3\") described in the text."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05482v2/NewFitg6.svg",
+            "caption": "Histogram of the Δ ​ P ​ N ​ o ​ r ​ m \\Delta PNorm parameter (see text) for the set of 15980 15980 asteroids in common with the LCDB, whose photometric inversions have been found to pass the preliminary acceptance filters described in the text",
+            "captionLatex": "Histogram of the $\\Delta PNorm$ parameter (see text) for the set of $15980$ asteroids in common with the LCDB, whose photometric inversions have been found to pass the preliminary acceptance filters described in the text"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05482v2/NewFig7.svg",
+            "caption": "Histogram of the identification number (Id) of objects for the sample of 9733 asteroids in common with the DAMIT repository."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05482v2/NewFig8.svg",
+            "caption": "Histogram of the Δ ​ P ​ N ​ o ​ r ​ m D ​ A ​ M ​ I ​ T \\Delta PNorm_{DAMIT} parameter for a set of 9733 9733 Gaia-inverted asteroids in common with the DAMIT repository (see text).",
+            "captionLatex": "Histogram of the $\\Delta PNorm_{DAMIT}$ parameter for a set of $9733$ Gaia-inverted asteroids in common with the DAMIT repository (see text)."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.05482v2/NewFig1.png",
+        "thumbnailAlt": "Phase-magnitude data for the asteroids (2), (3), (5), (6), (8). As for the choice to mark a large region of this plot completely devoid of data, see text.",
+        "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.05655",
+        "title": "Composition and physical properties of 289P/Blanpain from 2024 Phoenicid meteor shower observations",
+        "summary": "The Jupiter-family comet 289P/Blanpain, parent body of the episodic Phoenicid meteor shower, is a candidate target of Japan's next-generation small-body sample return mission. The comet is nearly dormant, so Phoenicid meteors are currently the only direct probe of the material it shed. We characterize the activity, radiants, and orbits of the 2024 return of the shower and present the first spectra of Phoenicid meteors. Slitless video spectrographs were operated at two sites in Japan, and 92 Phoenicid orbits triangulated by the SonotaCo, CAMS, and Global Meteor Network were analyzed. Line intensities were measured by fitting the full Na I, Mg I, and Fe I multiplets with a baseline, after aligning the frames on the Na line. The activity peaked at solar longitude 227.395 deg (2024 November 9, 15:43 UT; sigma ~ 1.7 deg) from a radiant at RA ~ 6.9 deg, Dec ~ -5.4 deg with V_g ~ 11.1 km/s; the mean orbit and rapid radiant drifts indicate relatively recent ejecta of 289P/Blanpain. Two spectra were obtained: a triangulated Phoenicid (Saitama) and a single-station meteor (Ishigaki), whose angular velocity matches the Phoenicids but whose track does not point back to the 2024 radiant; it most likely originates from older, more dispersed ejecta. Both show Na I, Mg I, and Fe I lines only, with early Na release (significant at >=4 sigma). The integrated ratios, Na:Mg:Fe = 0.74:0.12:0.14 and 0.76:0.11:0.13, agree within their uncertainties and show no Na depletion. The beginning heights place most Phoenicids in groups Ib-IIa, with typical bulk densities of 1.3-1.7 g/cm^3. Phoenicid meteoroids are fragile aggregates without Na depletion, as expected for their perihelion distance. The results are consistent with 289P/Blanpain preserving primitive material, but meteor spectra at these low speeds cannot by themselves distinguish cometary from asteroidal material.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.05655",
+        "htmlUrl": "https://arxiv.org/html/2612.05655v1",
+        "authors": [
+          "Shinsuke Abe",
+          "Peter Jenniskens",
+          "Daiki Nobe",
+          "Takashi Sekiguchi",
+          "Hidekazu Hanayama",
+          "Shoma Araki",
+          "Shunsuke Goto",
+          "Eri Tatsumi",
+          "Seitaro Urakawa",
+          "Yuri Shimaki",
+          "Tatsuaki Okada",
+          "Jun-ichi Watanabe"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.05655v1/fig01_activity.svg",
+            "caption": "Activity profile of the 2024 Phoenicids from the CAMS and GMN triangulated meteors ( n = 92 n=92 ), in bins of 1 ∘ 1^{\\circ} of solar longitude. The red curve is a Gaussian fit with maximum at λ ⊙ = 227.395 ∘ \\lambda_{\\odot}=227.395^{\\circ} (dashed line), corresponding to 2024 November 9, 15:43 UT, and a width of σ = 1.7 ∘ \\sigma=1.7^{\\circ} . The top axis gives the corresponding date in 2024 November (UT).",
+            "captionLatex": "Activity profile of the 2024 Phoenicids from the CAMS and GMN triangulated meteors ( $n=92$ ), in bins of $1^{\\circ}$ of solar longitude. The red curve is a Gaussian fit with maximum at $\\lambda_{\\odot}=227.395^{\\circ}$ (dashed line), corresponding to 2024 November 9, 15:43 UT, and a width of $\\sigma=1.7^{\\circ}$ . The top axis gives the corresponding date in 2024 November (UT)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05655v1/fig02_radiant.png",
+            "caption": "Geocentric radiant distribution of the 31 triangulated 2024 Phoenicids listed in Table 1 , color-coded by geocentric velocity V g V_{\\rm g} (circles: CAMS; squares: SonotaCo). The open star marks the radiant predicted from the dust trails of 289P/Blanpain ( Rendtel, 2023 ) . The black plus and red circle with error bars give the mean radiant and standard deviation of the full sample and of the peak-activity subset ( λ ⊙ = 227 ∘ \\lambda_{\\odot}=227^{\\circ} – 228 ∘ 228^{\\circ} ), respectively; the marginal histograms show the corresponding RA and DEC distributions (light blue: all data; dark blue: peak subset).",
+            "captionLatex": "Geocentric radiant distribution of the 31 triangulated 2024 Phoenicids listed in Table 1 , color-coded by geocentric velocity $V_{\\rm g}$ (circles: CAMS; squares: SonotaCo). The open star marks the radiant predicted from the dust trails of 289P/Blanpain ( Rendtel, 2023 ) . The black plus and red circle with error bars give the mean radiant and standard deviation of the full sample and of the peak-activity subset ( $\\lambda_{\\odot}=227^{\\circ}$ – $228^{\\circ}$ ), respectively; the marginal histograms show the corresponding RA and DEC distributions (light blue: all data; dark blue: peak subset)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05655v1/fig03_time_series_ishigaki.svg",
+            "caption": "Time series of spectra of the candidate Phoenicid meteor observed from the Ishigakijima Astronomical Observatory on 2024 November 13, 13:54:38 UT. Emission lines of Na i , Mg i , and Fe i are detected from frame 9 ( t = 0.30 t=0.30 s) to frame 19 ( t = 0.63 t=0.63 s), showing clear spectral evolution along the trajectory. The spectra are response-corrected and aligned on Na i ; successive frames are offset by 10 units. Steps near 505 and 582 nm mark the change of color channel. The labels on the right give the frame number and, in parentheses, the time in seconds after the first detection of the meteor.",
+            "captionLatex": "Time series of spectra of the candidate Phoenicid meteor observed from the Ishigakijima Astronomical Observatory on 2024 November 13, 13:54:38 UT. Emission lines of Na i , Mg i , and Fe i are detected from frame 9 ( $t=0.30$ s) to frame 19 ( $t=0.63$ s), showing clear spectral evolution along the trajectory. The spectra are response-corrected and aligned on Na i ; successive frames are offset by 10 units. Steps near 505 and 582 nm mark the change of color channel. The labels on the right give the frame number and, in parentheses, the time in seconds after the first detection of the meteor."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05655v1/fig04_time_series_saitama.svg",
+            "caption": "Time series of spectra of the Phoenicid meteor observed from the Saitama site on 2024 November 12, 11:41:50 UT. Emission lines of Na i , Mg i , and Fe i are detected from frame 6 ( t = 0.20 t=0.20 s) to frame 12 ( t = 0.40 t=0.40 s). The spectra are corrected with the response derived from Rigel; successive frames are offset by 10 units. The labels on the right are as in Fig. 3 .",
+            "captionLatex": "Time series of spectra of the Phoenicid meteor observed from the Saitama site on 2024 November 12, 11:41:50 UT. Emission lines of Na i , Mg i , and Fe i are detected from frame 6 ( $t=0.20$ s) to frame 12 ( $t=0.40$ s). The spectra are corrected with the response derived from Rigel; successive frames are offset by 10 units. The labels on the right are as in Fig. 3 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05655v1/fig05_lightcurve_ishigaki.svg",
+            "caption": "Temporal evolution of the emission line intensities of the Ishigaki meteor, with 1 ​ σ 1\\sigma uncertainties. The gray curve is the zeroth-order (undispersed) light curve, scaled by 1/2. Emission of Na i rises ahead of Mg i and Fe i in the interval 0.3 < t < 0.5 0.3<t<0.5 s (early Na release); the (Mg+Fe)/Na ratio increases from 0.19 ± 0.05 0.19\\pm 0.05 (frames 9–14) to 0.61 ± 0.07 0.61\\pm 0.07 (frames 15–19). In the early ( t < 0.3 t<0.3 s) and late ( t > 0.63 t>0.63 s) phases the zeroth-order image is detected while no first-order emission lines are above the noise.",
+            "captionLatex": "Temporal evolution of the emission line intensities of the Ishigaki meteor, with $1\\sigma$ uncertainties. The gray curve is the zeroth-order (undispersed) light curve, scaled by 1/2. Emission of Na i rises ahead of Mg i and Fe i in the interval $0.3 0.63$ s) phases the zeroth-order image is detected while no first-order emission lines are above the noise."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05655v1/fig06_lightcurve_saitama.svg",
+            "caption": "Temporal evolution of the emission line intensities of the Saitama meteor, with 1 ​ σ 1\\sigma uncertainties. The gray curve is the zeroth-order light curve, as in Fig. 5 . Emission of Na i precedes that of Mg i and Fe i in the interval 0.2 < t < 0.3 0.2<t<0.3 s; the (Mg+Fe)/Na ratio increases from 0.14 ± 0.06 0.14\\pm 0.06 (frames 6–9) to 0.62 ± 0.10 0.62\\pm 0.10 (frames 10–12). At the resolution of this camera the Mg i and Fe i features overlap, so that their separation in individual frames is uncertain. As at Ishigaki, no first-order emission lines are detected in the early ( t < 0.2 t<0.2 s) and late ( t > 0.4 t>0.4 s) phases.",
+            "captionLatex": "Temporal evolution of the emission line intensities of the Saitama meteor, with $1\\sigma$ uncertainties. The gray curve is the zeroth-order light curve, as in Fig. 5 . Emission of Na i precedes that of Mg i and Fe i in the interval $0.2 i and Fe i features overlap, so that their separation in individual frames is uncertain. As at Ishigaki, no first-order emission lines are detected in the early ( $t 0.4$ s) phases."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05655v1/fig07_combined_ishigaki.svg",
+            "caption": "Combined emission spectrum of the Ishigaki meteor (candidate Phoenicid), integrated over 11 frames (frames 9–19) after alignment on Na i . The dotted curve is the fitted baseline, and the dashed curves show the fitted Na i 1, Mg i 2, and Fe i 15 multiplets (FWHM = 6.5 nm) added to it."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.05655v1/fig08_combined_saitama.svg",
+            "caption": "Combined emission spectrum of the Saitama Phoenicid, integrated over seven frames (frames 6–12). The dotted curve is the fitted baseline, and the dashed curves show the fitted Na i 1, Mg i 2, and Fe i 15 multiplets (FWHM = 11.7 nm) added to it. The response correction becomes unreliable beyond 640 nm."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.05655v1/fig01_activity.svg",
+        "thumbnailAlt": "Activity profile of the 2024 Phoenicids from the CAMS and GMN triangulated meteors ( n = 92 n=92 ), in bins of 1 ∘ 1^{\\circ} of solar longitude. The red curve is a Gaussian fit with maximum at λ ⊙ = 227.395 ∘ \\lambda_{\\odot}=227.395^{\\circ} (dashed line), corresponding to 2024 November 9, 15:43 UT, ",
+        "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.06151",
+        "title": "The Oxygen Fugacity Gradient of Rocky Worlds",
+        "summary": "Oxygen fugacity is a key controlling parameter in rocky bodies (Solar system planets and moons, and exoplanets), as it describes the oxidation state of their mantles and how this is chemically expressed as secondary or hybrid atmospheres. Yet, several fundamental aspects of its theoretical behavior have received insufficient attention in the exoplanet literature, which we elucidate using a toy model consisting only of iron and oxygen. Our toy model has two components: a structure model (for computing temperatures and pressures across the rocky body) and a thermodynamic model. Generally, temperature and pressure gradients exist across a mantle. Since the partitioning of oxygen between ferrous and ferric iron depends on temperature and pressure, a gradient of oxygen fugacity must exist across any mantle. Our fast, semi-analytical thermodynamic model is able to reproduce the oxygen fugacity gradients across the mantles of Earth, Mars and the Moon. By combining our toy model with atmospheric escape models of sub-Neptunes, we reduce the combined model to having essentially only one free parameter: the core mass fraction. Given the core mass fraction, the oxygen fugacity gradients across the mantles of our synthetic sub-Neptune population are calculated. The oxygen fugacities of sub-Neptunian mantle surfaces are predicted to exhibit considerable scatter primarily due to temperature variations. Generally, the oxygen fugacity between the core-mantle boundary and the surface of the mantle varies by about 6 orders of magnitude for sub-Neptunes, which has major consequences for predicting the outgassing chemistry correctly.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.06151",
+        "htmlUrl": "https://arxiv.org/html/2612.06151v1",
+        "authors": [
+          "Meng Tian",
+          "Kevin Heng",
+          "Fabrice Gaillard",
+          "Marie-Louise Lykke Nielsen",
+          "Stephen J. Mojzsis"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.06151v1/schematic.svg",
+            "caption": "Schematic of a rocky body considered in the current study. The parameters are the mass of the rocky body M M , its radius R R , the mass density of the core ρ c \\rho_{c} and the core mass fraction f f , as well as the temperature T s T_{s} and pressure P s P_{s} at the surface of the mantle. The radius of the core R c R_{c} , the mass density of the mantle ρ m \\rho_{m} and the pressure at the core-mantle boundary P CMB P_{\\rm CMB} may be calculated using a structure model (see text).",
+            "captionLatex": "Schematic of a rocky body considered in the current study. The parameters are the mass of the rocky body $M$ , its radius $R$ , the mass density of the core $\\rho_{c}$ and the core mass fraction $f$ , as well as the temperature $T_{s}$ and pressure $P_{s}$ at the surface of the mantle. The radius of the core $R_{c}$ , the mass density of the mantle $\\rho_{m}$ and the pressure at the core-mantle boundary $P_{\\rm CMB}$ may be calculated using a structure model (see text)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06151v1/P_CMB.svg",
+            "caption": "Difference between the pressures at the core-mantle boundary and surface of the mantle, as a function of the mass of a sub-Neptune. The mass-radius relation of [ 8 ] is used as an illustration. We assume M ≈ M p M\\approx M_{p} , R = 0.8 ​ R p R=0.8R_{p} and ρ c = 10 \\rho_{c}=10 g cm -3 .",
+            "captionLatex": "Difference between the pressures at the core-mantle boundary and surface of the mantle, as a function of the mass of a sub-Neptune. The mass-radius relation of [ 8 ] is used as an illustration. We assume $M\\approx M_{p}$ , $R=0.8R_{p}$ and $\\rho_{c}=10$ g cm -3 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06151v1/T_CMB.svg",
+            "caption": "Left panel: difference in temperature between the core-mantle boundary and the surface of the mantle for two different core mass fractions ( f = 0.3 f=0.3 and 0.7 0.7 ). The mass-radius relation of [ 8 ] is used as an illustration. Right panel: examples of mantle temperature-pressure profiles for M = 3.5 ​ M ⊕ M=3.5~M_{\\oplus} . In both panels, “K23” and “DKS” refer to the formulations of [ 23 ] (thick curves) and [ 11 ] (thin curves), respectively. For illustration, we assume T s = 3000 T_{s}=3000 K, P s = 1 P_{s}=1 GPa, M ≈ M p M\\approx M_{p} , R = 0.8 ​ R p R=0.8R_{p} and ρ c = 10 \\rho_{c}=10 g cm -3 .",
+            "captionLatex": "Left panel: difference in temperature between the core-mantle boundary and the surface of the mantle for two different core mass fractions ( $f=0.3$ and $0.7$ ). The mass-radius relation of [ 8 ] is used as an illustration. Right panel: examples of mantle temperature-pressure profiles for $M=3.5~M_{\\oplus}$ . In both panels, “K23” and “DKS” refer to the formulations of [ 23 ] (thick curves) and [ 11 ] (thin curves), respectively. For illustration, we assume $T_{s}=3000$ K, $P_{s}=1$ GPa, $M\\approx M_{p}$ , $R=0.8R_{p}$ and $\\rho_{c}=10$ g cm -3 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06151v1/fO2-contour.svg",
+            "caption": "Left panel: variation of the oxygen fugacity at the core-mantle boundary across temperature and pressure. Right panel: variation of the component of the oxygen fugacity, at the surface of the mantle, that does not depend on x x (see text for detailed explanation).",
+            "captionLatex": "Left panel: variation of the oxygen fugacity at the core-mantle boundary across temperature and pressure. Right panel: variation of the component of the oxygen fugacity, at the surface of the mantle, that does not depend on $x$ (see text for detailed explanation)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06151v1/benchmark.svg",
+            "caption": "Left panel: oxygen fugacity profiles calculated based on assuming various cold thermal profiles. Right panel: adiabatic temperature-pressure or thermal profiles corresponding to different assumed compositions (see text for details). The “cold” vs. “hot” profiles correspond to assumed surface temperatures of T s = 2100 T_{s}=2100 vs. 2500 K, respectively. In both panels, DKS13 and K23 refer to the formulations of [ 11 ] and [ 23 ] , respectively. Curves from [ 12 ] are reproduced for comparison. “MO” refers to “magma ocean”.",
+            "captionLatex": "Left panel: oxygen fugacity profiles calculated based on assuming various cold thermal profiles. Right panel: adiabatic temperature-pressure or thermal profiles corresponding to different assumed compositions (see text for details). The “cold” vs. “hot” profiles correspond to assumed surface temperatures of $T_{s}=2100$ vs. 2500 K, respectively. In both panels, DKS13 and K23 refer to the formulations of [ 11 ] and [ 23 ] , respectively. Curves from [ 12 ] are reproduced for comparison. “MO” refers to “magma ocean”."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06151v1/different-masses_pressure.svg",
+            "caption": "Examples of pressure (left panel), temperature (middle panel) and oxygen fugacity (right panel) profiles from the synthetic sub-Neptune population. For M = 2 ​ M ⊕ M=2M_{\\oplus} , we have 1.3 R ⊕ R_{\\oplus} , T s = 2689 T_{s}=2689 K and P s = 0.8 P_{s}=0.8 GPa. For M = 4 ​ M ⊕ M=4M_{\\oplus} , we have 1.5 ​ R ⊕ 1.5R_{\\oplus} , T s = 3042 T_{s}=3042 K and P s = 0.7 P_{s}=0.7 GPa. For M = 5 ​ M ⊕ M=5M_{\\oplus} , we have 1.6 ​ R ⊕ 1.6R_{\\oplus} , T s = 2989 T_{s}=2989 K and P s = 0.6 P_{s}=0.6 GPa. A core mass fraction of f = 0.3 f=0.3 is assumed.",
+            "captionLatex": "Examples of pressure (left panel), temperature (middle panel) and oxygen fugacity (right panel) profiles from the synthetic sub-Neptune population. For $M=2M_{\\oplus}$ , we have 1.3 $R_{\\oplus}$ , $T_{s}=2689$ K and $P_{s}=0.8$ GPa. For $M=4M_{\\oplus}$ , we have $1.5R_{\\oplus}$ , $T_{s}=3042$ K and $P_{s}=0.7$ GPa. For $M=5M_{\\oplus}$ , we have $1.6R_{\\oplus}$ , $T_{s}=2989$ K and $P_{s}=0.6$ GPa. A core mass fraction of $f=0.3$ is assumed."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06151v1/fO2_CMB.png",
+            "caption": "Oxygen fugacities at the core-mantle boundary (top row) and surface of the mantle (bottom row) for a synthetic population of sub-Neptunes as functions of the planetary mass. Top row: f O 2 CMB f_{\\rm O_{2}}^{\\rm CMB} versus planetary mass and displaying x x (top left panel) and f f (top right panel) in color. Bottom row: f O 2 surface f_{\\rm O_{2}}^{\\rm surface} versus planetary mass and displaying T s T_{s} (bottom left panel) and f f (bottom right panel) in color.",
+            "captionLatex": "Oxygen fugacities at the core-mantle boundary (top row) and surface of the mantle (bottom row) for a synthetic population of sub-Neptunes as functions of the planetary mass. Top row: $f_{\\rm O_{2}}^{\\rm CMB}$ versus planetary mass and displaying $x$ (top left panel) and $f$ (top right panel) in color. Bottom row: $f_{\\rm O_{2}}^{\\rm surface}$ versus planetary mass and displaying $T_{s}$ (bottom left panel) and $f$ (bottom right panel) in color."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06151v1/H_ratio_Ts.png",
+            "caption": "Ratio of fugacities if the oxygen fugacity at the core-mantle boundary (circles) vs. mantle surface (triangles) is used. The correct calculations use f O 2 f_{\\rm O_{2}} values associated with the latter. Top row: ratio of water to hydrogen fugacities. Bottom row: ratio of carbon dioxide to carbon monoxide fugacities. The left and right columns show the mantle surface temperature and core mass fraction in color, respectively. For comparison, we display the corresponding values for the Earth benchmark (see Section III.1 for details). In all of the panels, we have used Δ ​ IW ≡ log ⁡ f O 2 − IW \\Delta\\mbox{IW}\\equiv\\log{f_{\\rm O_{2}}}-\\mbox{IW} .",
+            "captionLatex": "Ratio of fugacities if the oxygen fugacity at the core-mantle boundary (circles) vs. mantle surface (triangles) is used. The correct calculations use $f_{\\rm O_{2}}$ values associated with the latter. Top row: ratio of water to hydrogen fugacities. Bottom row: ratio of carbon dioxide to carbon monoxide fugacities. The left and right columns show the mantle surface temperature and core mass fraction in color, respectively. For comparison, we display the corresponding values for the Earth benchmark (see Section III.1 for details). In all of the panels, we have used $\\Delta\\mbox{IW}\\equiv\\log{f_{\\rm O_{2}}}-\\mbox{IW}$ ."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.06151v1/schematic.svg",
+        "thumbnailAlt": "Schematic of a rocky body considered in the current study. The parameters are the mass of the rocky body M M , its radius R R , the mass density of the core ρ c \\rho_{c} and the core mass fraction f f , as well as the temperature T s T_{s} and pressure P s P_{s} at the surface of the mantle. The rad",
+        "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.06171",
+        "title": "Gaia Data Release 4 : Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets",
+        "summary": "Gaia DR4 delivers astrometric orbital solutions for 150 059 sources, mainly within 200 pc, with photocentric mass functions <0.5 M_sun, including 1088 two-Keplerian solutions. A significant fraction are spurious, and for planets and brown dwarfs the main false positives are \"twin binaries\", whose photocenter orbit mimics a low-mass companion. We designed orbit-quality statistics to select robust solutions and, for single-Keplerian systems with hosts near the main sequence, probabilistic criteria to distinguish dark from bright companions. We identify 1016 Gaia astrometric objects of interest (<30 M_Jup) and 2092 Gaia brown dwarf astrometric objects of interest (30-100 M_Jup). Among G9-M1.5 dwarfs with spectroscopic metallicities, a gold sample of 1800 companions below 120 M_Jup (within 200 pc, 300<=P<3000 d) includes 566 giant planets with M_2<13 M_Jup (553 new), for which twin binaries are essentially ruled out. The companion-mass distribution shows a broad brown-dwarf desert floor at 15-35 M_Jup, within which a host-metallicity transition at 23.1+/-1.2 M_Jup separates lower-mass companions around more metal-rich hosts from more massive ones. Among 730 robust two-Keplerian solutions, alignment is strongly favored and most mutual inclinations are below 60 deg; compact systems (period ratio <30) are more closely aligned, while at higher ratios a clear peak near 45 deg and a tentative one near 135 deg may be related to the von Zeipel-Lidov-Kozai effect. Joint fits of Gaia astrometry and RVS data reveal a likely, nearly coplanar ~20 M_Jup circumbinary planet in Gaia-14, and a stellar triple mimicking a circumbinary brown dwarf. Gaia favors a white dwarf for the companion of Kepler-1541 (validated as an Earth-sized planet); we identify a third planet in PDS 70, PDS 70 e (9.2 M_Jup, P=865 d), for which archival HARPS spectra reject a twin binary. Samples and criteria are in the Gaia archive.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.06171",
+        "htmlUrl": "https://arxiv.org/html/2612.06171v1",
+        "authors": [
+          "Gaia Collaboration",
+          "D. Ségransan",
+          "J.-B. Delisle",
+          "J. Sahlmann",
+          "T. Mazeh",
+          "B. Holl",
+          "C. Cantero Mitjans",
+          "F. Arenou",
+          "C. Babusiaux",
+          "A. Barbieri",
+          "M. Pinamonti",
+          "A. Sozzetti",
+          "A.G.A. Brown",
+          "A. Vallenari",
+          "J.H.J. de Bruijne",
+          "T. Prusti",
+          "J. Bakker",
+          "A. Barbier",
+          "M. Biermann",
+          "O.L. Creevey",
+          "C. Ducourant",
+          "D.W. Evans",
+          "L. Eyer",
+          "C. Jordi",
+          "S.A. Klioner",
+          "U. Lammers",
+          "L. Lindegren",
+          "X. Luri",
+          "F. Mignard",
+          "S. Randich",
+          "P. Sartoretti",
+          "R. Smiljanic",
+          "P. Tanga",
+          "D. Teyssier",
+          "N.A. Walton",
+          "C. Aerts",
+          "C.A.L. Bailer-Jones",
+          "U. Bastian",
+          "M. Cropper",
+          "R. Drimmel",
+          "A. Hutton",
+          "F. Jansen",
+          "D. Katz",
+          "M.G. Lattanzi",
+          "C. Nicolas",
+          "C. Soubiran",
+          "F. Thévenin",
+          "F. van Leeuwen",
+          "R. Andrae",
+          "M. Audard",
+          "R. Blomme",
+          "J. Castañeda",
+          "F. De Angeli",
+          "C. Fabricius",
+          "M. Fouesneau",
+          "Y. Frémat",
+          "L. Galluccio",
+          "A. Guerrier",
+          "U. Heiter",
+          "E. Masana",
+          "R. Messineo",
+          "K. Nienartowicz",
+          "F. Pailler",
+          "P. Panuzzo",
+          "W. Roux",
+          "G.M. Seabroke",
+          "R. Sordo",
+          "G. Gracia-Abril",
+          "A. Mora",
+          "J. Portell",
+          "M. Altmann",
+          "K. Benson",
+          "J. Berthier",
+          "P.W. Burgess",
+          "D. Busonero",
+          "G. Busso",
+          "H. Cánovas",
+          "J.M. Carrasco",
+          "B. Carry",
+          "A. Cellino",
+          "N. Cheek",
+          "G. Clementini",
+          "Y. Damerdji",
+          "M. Davidson",
+          "P. de Teodoro",
+          "L. Delchambre",
+          "A. Dell'Oro",
+          "E. Fraile Garcia",
+          "D. Garabato",
+          "P. García-Lario",
+          "N. Garralda Torres",
+          "P. Gavras",
+          "R. Haigron",
+          "N.C. Hambly",
+          "D.L. Harrison",
+          "D. Hatzidimitriou",
+          "J. Hernández",
+          "S.T. Hodgkin",
+          "S. Jamal",
+          "G. Jevardat de Fombelle"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.SR"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.06171v1/figures/sec2_selection/2-3_strict_selection/loose_strict_panels_K1A0_nocbar_notitle.jpg",
+            "caption": ": Effect of the statistical selection on K1A0. Columns show the published ( loose ) sample, the strict subset, and the excluded solutions. From top to bottom, the panels show photocentric mass function, cos ⁡ i \\cos i , and eccentricity as a function of orbital period. Each panel is normalized independently to highlight the distribution shapes rather than the relative numbers of sources.",
+            "captionLatex": ": Effect of the statistical selection on K1A0. Columns show the published ( loose ) sample, the strict subset, and the excluded solutions. From top to bottom, the panels show photocentric mass function, $\\cos i$ , and eccentricity as a function of orbital period. Each panel is normalized independently to highlight the distribution shapes rather than the relative numbers of sources."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06171v1/m2gaia_vs_m2true_family.svg",
+            "caption": ": Dark mass vs. true companion mass for five main-sequence primary spectral types based on the empirical mass-magnitude relation of Mamajek (2022) . Symbols mark represent G-band flux ratios at ℓ = f G , 2 / f G , 1 = 0.2 \\ell=f_{G,2}/f_{G,1}=0.2 , 0.5 0.5 , and 0.8 0.8 .",
+            "captionLatex": ": Dark mass vs. true companion mass for five main-sequence primary spectral types based on the empirical mass-magnitude relation of Mamajek (2022) . Symbols mark represent G-band flux ratios at $\\ell=f_{G,2}/f_{G,1}=0.2$ , $0.5$ , and $0.8$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06171v1/twin_populated_grp_cmd_dr4_K1A0_strict_v1_darklow_ridge_noinset_mt1_arc.png",
+            "caption": ": K1A0 strict CMD. The upper and the right-hand axes indicate approximate main-sequence spectral types and masses, respectively, from the empirical dwarf sequence ( Mamajek, 2022 ) . Left : 48 481 hosts selected with a dark mass ceiling of 120 ​ M Jup 120\\,M_{\\rm Jup} for spectral type earlier than M5.5 ( G − G RP < 1.38 G-G_{\\rm RP}<1.38 ) and of 80 ​ M Jup 80\\,M_{\\rm Jup} redward. Cyan marks the reference ridge and width, together with the stellar twin sequence (green). Right : Raw (top) and metallicity-conditioned (bottom) CMDs for the 4 513 G9-M1.5 hosts. Colors show metallicity in the upper panel and density in the lower.",
+            "captionLatex": ": K1A0 strict CMD. The upper and the right-hand axes indicate approximate main-sequence spectral types and masses, respectively, from the empirical dwarf sequence ( Mamajek, 2022 ) . Left : 48 481 hosts selected with a dark mass ceiling of $120\\,M_{\\rm Jup}$ for spectral type earlier than M5.5 ( $G-G_{\\rm RP} Right : Raw (top) and metallicity-conditioned (bottom) CMDs for the 4 513 G9-M1.5 hosts. Colors show metallicity in the upper panel and density in the lower."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06171v1/dr4_m2_vs_dmgcond_c052102_counttint_K1A0_strict_mhonly_m1100_T4.png",
+            "caption": ": Probabilistic classification of G9-M1.5 K1A0 strict hosts using metallicity-conditioned CMD residuals. Top : M 2 , dark M_{2,\\rm dark} vs. Δ ​ M G cond \\Delta M_{G}^{\\rm cond} . Red vertical lines mark the ridge ( 0 0 mag, solid) and equal-flux sequence ( − 0.753 -0.753 mag, dashed); the red horizontal line marks the adopted hydrogen-burning limit. Dashed black lines delimit T1-T4 at 120 120 , 240 240 , and 516 ​ M Jup 516\\,M_{\\rm Jup} . Bottom : Normalized residual distribution for T1 ( M 2 , dark < 120 ​ M Jup M_{2,\\rm dark}<120\\,M_{\\rm Jup} ; 4 493 4\\,493 hosts). The gray histogram is fitted by weighted dark (blue) and bright (red) Voigt components; their sum is shown in dashed black. The green curve gives P dark P_{\\rm dark} on the right-hand axis. Vertical dotted lines mark its 0.90 0.90 , 0.50 0.50 , and 0.10 0.10 crossings , at Δ ​ M G cond = − 0.27 \\Delta M_{G}^{\\rm cond}=-0.27 , − 0.42 -0.42 , and − 0.59 -0.59 mag.",
+            "captionLatex": ": Probabilistic classification of G9-M1.5 K1A0 strict hosts using metallicity-conditioned CMD residuals. Top : $M_{2,\\rm dark}$ vs. $\\Delta M_{G}^{\\rm cond}$ . Red vertical lines mark the ridge ( $0$ mag, solid) and equal-flux sequence ( $-0.753$ mag, dashed); the red horizontal line marks the adopted hydrogen-burning limit. Dashed black lines delimit T1-T4 at $120$ , $240$ , and $516\\,M_{\\rm Jup}$ . Bottom : Normalized residual distribution for T1 ( $M_{2,\\rm dark}"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06171v1/dr4_raw_tier_fits_c023044_all_cond_T1_arc.svg",
+            "caption": ": Metallicity-conditioned T1 mixtures for F0-G0 hosts ( top ) and G0-G9 hosts ( bottom ). Lines and colors are as in Fig. 4 . The bright component dominates both distributions, with fitted weights of 0.60 0.60 and 0.60 0.60 , respectively.",
+            "captionLatex": ": Metallicity-conditioned T1 mixtures for F0-G0 hosts ( top ) and G0-G9 hosts ( bottom ). Lines and colors are as in Fig. 4 . The bright component dominates both distributions, with fitted weights of $0.60$ and $0.60$ , respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06171v1/dr4_raw_tier_fits_c102138_all_T1_arc.svg",
+            "caption": ": Raw-residual T1 mixtures for 1.02 ≤ G − G RP < 1.38 1.02\\leq G-G_{\\rm RP}<1.38 ( top ) and G − G RP ≥ 1.38 G-G_{\\rm RP}\\geq 1.38 ( bottom ). Dotted horizontal lines mark the clamped score extrema; maxima are 0.72 and 0.82. The top panel also shows the single-star reference profile. The bright component dominates both samples. For M1.5–M5.5 hosts, the dark component is barely distinguishable. For M5.5 and later hosts, a clearer dark peak is visible, but the overlapping bright distribution still contributes substantial contamination. In neither range does any host satisfy both P dark > 0.5 P_{\\rm dark}>0.5 and C bright < 0.1 C_{\\rm bright}<0.1 , so neither contributes to the Gaia -ASOI or Gaia -BDASOI catalogs.",
+            "captionLatex": ": Raw-residual T1 mixtures for $1.02\\leq G-G_{\\rm RP} top ) and $G-G_{\\rm RP}\\geq 1.38$ ( bottom ). Dotted horizontal lines mark the clamped score extrema; maxima are 0.72 and 0.82. The top panel also shows the single-star reference profile. The bright component dominates both samples. For M1.5–M5.5 hosts, the dark component is barely distinguishable. For M5.5 and later hosts, a clearer dark peak is visible, but the overlapping bright distribution still contributes substantial contamination. In neither range does any host satisfy both $P_{\\rm dark}>0.5$ and $C_{\\rm bright} Gaia -ASOI or Gaia -BDASOI catalogs."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06171v1/dr4_m2_dark_pd50_s3_K1A0_strict_V6_m2max1p05_qdip_pmix_m1grp_P300t3000_arc.png",
+            "caption": ": Companion masses and mass ratios for 20 108 20\\,108 K1A0 strict systems with P dark ≥ 0.5 P_{\\rm dark}\\geq 0.5 , no C bright C_{\\rm bright} cut, 300 ≤ P < 3000 300\\leq P<3000 d, d ≤ 200 d\\leq 200 pc, and parallaxes significant at 5 ​ σ 5\\sigma . Companion masses are derived with M 1 M_{1} interpolated from the empirical dwarf sequence in G − G RP G-G_{\\rm RP} ( Mamajek, 2022 ) . Left : Dark mass M 2 , dark M_{2,\\rm dark} against host color. Shading marks the spectral ranges, with C bright C_{\\rm bright} indicated below. Horizontal lines mark the adopted mass divisions ( 13 13 and 78.5 ​ M Jup 78.5\\,M_{\\rm Jup} , the latter dashed) and the white-dwarf concentration ( 0.58 ​ M ⊙ 0.58\\,M_{\\odot} ). Right : Corresponding mass ratio q dark = M 2 , dark / M 1 q_{\\rm dark}=M_{2,\\rm dark}/M_{1} , shown up to 0.3 0.3 . The orange band marks the microlensing mass-ratio desert of Zhang (2025) , 0.02 ≲ q ≲ 0.05 0.02\\lesssim q\\lesssim 0.05 . In both panels, the dark-red line represents q dip = 0.0242 q_{\\rm dip}=0.0242 over G0-K9, where the split between the two densities is resolved. Its band spans 0.0232 − 0.0252 0.0232-0.0252 , with uncertainties derived from a bootstrap analysis.",
+            "captionLatex": ": Companion masses and mass ratios for $20\\,108$ K1A0 strict systems with $P_{\\rm dark}\\geq 0.5$ , no $C_{\\rm bright}$ cut, $300\\leq P ( Mamajek, 2022 ) . Left : Dark mass $M_{2,\\rm dark}$ against host color. Shading marks the spectral ranges, with $C_{\\rm bright}$ indicated below. Horizontal lines mark the adopted mass divisions ( $13$ and $78.5\\,M_{\\rm Jup}$ , the latter dashed) and the white-dwarf concentration ( $0.58\\,M_{\\odot}$ ). Right : Corresponding mass ratio $q_{\\rm dark}=M_{2,\\rm dark}/M_{1}$ , shown up to $0.3$ . The orange band marks the microlensing mass-ratio desert of Zhang (2025) , $0.02\\lesssim q\\lesssim 0.05$ . In both panels, the dark-red line represents $q_{\\rm dip}=0.0242$ over G0-K9, where the split between the two densities is resolved. Its band spans $0.0232-0.0252$ , with uncertainties derived from a bootstrap analysis."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06171v1/dr4_m2dmg_by_pdark_scond_cov_fraw_c052102_mhtint_cb01_purpart_notitle_pureA.png",
+            "caption": ": Metallicity-conditioned G9-M1.5 K1A0 strict hosts split into dark ( P dark ≥ 0.90 P_{\\rm dark}\\geq 0.90 and C bright < 0.1 C_{\\rm bright}<0.1 ; left ), intermediate (neither selected class; center ), and bright ( P dark ≤ 0.10 P_{\\rm dark}\\leq 0.10 ; right ) populations, before the period restriction defining the gold sample. Panels show dark mass against raw CMD residual. Cells give the median [ M / H ] [\\mathrm{M/H}] , or the mean for fewer than five hosts.",
+            "captionLatex": ": Metallicity-conditioned G9-M1.5 K1A0 strict hosts split into dark ( $P_{\\rm dark}\\geq 0.90$ and $C_{\\rm bright} left ), intermediate (neither selected class; center ), and bright ( $P_{\\rm dark}\\leq 0.10$ ; right ) populations, before the period restriction defining the gold sample. Panels show dark mass against raw CMD residual. Cells give the median $[\\mathrm{M/H}]$ , or the mean for fewer than five hosts."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.06171v1/figures/sec2_selection/2-3_strict_selection/loose_strict_panels_K1A0_nocbar_notitle.jpg",
+        "thumbnailAlt": ": Effect of the statistical selection on K1A0. Columns show the published ( loose ) sample, the strict subset, and the excluded solutions. From top to bottom, the panels show photocentric mass function, cos ⁡ i \\cos i , and eccentricity as a function of orbital period. Each panel is normalized indep",
+        "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.06266",
+        "title": "CLS-Gaia. II. Mutual Inclinations of Giant Planets",
+        "summary": "Along with the masses, eccentricities, and orbital spacings of extrasolar planets, mutual inclinations between orbits are key architectural features of planetary systems. They encode the exchange of angular momentum between stars, disks, and planets, constraining dynamics such as long-range migration, planet-planet scattering, and secular interactions. To date, mutual inclinations between giant planets in au-scale orbits have not been measured at the population level. As described in Paper I of this series, simultaneous fitting of radial velocities (RVs) and epoch astrometry breaks degeneracies in companion masses, orbital inclinations, and longitudes of ascending nodes, facilitating direct measurement of mutual inclinations. In this work, we applied the technique to Gaia-DR4 astrometry and RVs from the California Legacy Survey (CLS) --- a touchstone sample of bright stars and well-characterized planets studied over several decades. We measured the three-dimensional orbital architectures of 14 planetary systems and find that 13 of 16 giant-planet pairs have mutual inclinations that are consistent with flat, aligned architectures at $3\\sigma$. We used these measurements to assess the evidence for several population models of the mutual inclinations in planetary systems. A mixture of two Rayleigh distributions is preferred, with flat architectures with $\\sim$2$^\\circ$ dispersion in mutual inclination for roughly three quarters ($0.71^{+0.16}_{-0.18}$) of these systems, while the remainder have misalignments of ${\\sim}20^\\circ$. This result suggests that most systems of multiple giant planets evolved quiescently enough to preserve their primordial coplanarity, comparable to that of Jupiter and Saturn.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.06266",
+        "htmlUrl": "https://arxiv.org/html/2612.06266v1",
+        "authors": [
+          "Luke B. Handley",
+          "Andrew W. Howard",
+          "Aniket Sanghi",
+          "Dimitri Mawet",
+          "Lauren M. Weiss",
+          "Erik A. Petigura",
+          "Benjamin J. Fulton",
+          "Howard Isaacson",
+          "Steven Giacalone",
+          "Jack Foley"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.06266v1/rv_sky_panel_12661_combo.svg",
+            "caption": "Joint orbit fit to the two planets of HD 12661 using RVs from CLS and Gaia DR4 epoch astrometry. Left, top: nightly-binned RVs from HIRES before (green triangles) and after (blue squares) its 2004 detector upgrade and from APF (pink circles), with the instrumental offsets subtracted, and the maximum-posterior two-planet model (gray line). Error bars include the fitted jitter of each instrument. Left, bottom: residuals. Right: the orbit of the stellar photocenter on the sky relative to the barycenter, from the same model (black line), with 30 orbits drawn from the posterior (light blue). Each orange point is a Gaia transit (86 in total). The along-scan measurement constrains the position only along the scan direction, so each transit appears as a segment along that direction, with errors indicated and dashed lines connecting to the corresponding model orbit locations."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06266v1/orbit_3d_grid_real.svg",
+            "caption": "The architectures of giant CLS systems where mutual inclinations are well constrained. Yellow dots indicate the location of the host stars, with darker ellipses denoting the MAP planetary orbits. The coordinate system shown is anchored to the MAP solution of the outermost planets’ orbit to make mutual inclination more apparent when observed. Lighter ellipses indicate draws from the posterior. Colored dots indicate the location of pericenter for each orbit. Systems which are dynamically hotter ( 3 ​ σ 3\\sigma discrepant with 0 ∘ 0^{\\circ} ) are indicated with a red-orange palate. A key for deducing the literature name of each planet is given for both color conventions (bottom right). The Solar System is also shown in the bottom left with Jupiter and Saturn. HD 141399 has four giant planets that are prominent in the RVs, but only the planet pair d–e has a measured mutual inclination. Similarly, only the mutual inclination between planets c–d is measured for the 3-planet giant system orbiting HD 37124.",
+            "captionLatex": "The architectures of giant CLS systems where mutual inclinations are well constrained. Yellow dots indicate the location of the host stars, with darker ellipses denoting the MAP planetary orbits. The coordinate system shown is anchored to the MAP solution of the outermost planets’ orbit to make mutual inclination more apparent when observed. Lighter ellipses indicate draws from the posterior. Colored dots indicate the location of pericenter for each orbit. Systems which are dynamically hotter ( $3\\sigma$ discrepant with $0^{\\circ}$ ) are indicated with a red-orange palate. A key for deducing the literature name of each planet is given for both color conventions (bottom right). The Solar System is also shown in the bottom left with Jupiter and Saturn. HD 141399 has four giant planets that are prominent in the RVs, but only the planet pair d–e has a measured mutual inclination. Similarly, only the mutual inclination between planets c–d is measured for the 3-planet giant system orbiting HD 37124."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06266v1/mutual_inclination_grid_real.svg",
+            "caption": "Posterior distributions for reported planet-planet mutual inclinations ( Φ \\Phi ) from the CLS-Gaia sample. The isotropic prior is shown to emphasize how the measurements are data-dominated.",
+            "captionLatex": "Posterior distributions for reported planet-planet mutual inclinations ( $\\Phi$ ) from the CLS-Gaia sample. The isotropic prior is shown to emphasize how the measurements are data-dominated."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06266v1/params_vs_mutual_inc_real.png",
+            "caption": "Mutual inclinations as a function of our samples intrinsic properties. Measurements are shown as dumbbells connecting the values of the two planets between which the angle is measured. We differentiate planets which are near MMR and those which are not for consideration. In the top panel, a line corresponding to approximate AMD equipartition is shown (see Section VII.2 .)"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06266v1/ensemble_model_comparison_real.png",
+            "caption": "The CLS mutual inclinations Φ \\Phi presented in this work as a (gray) histogram. Note that the median of each planet pair’s mutual inclination measurement is shown, a positive definite quantity that is biased away from Φ = 0 \\Phi=0 by measurement uncertainty when that is the true value. Each model in Section VI is shown with the best fit hyperparameters from Table 3 . The mixture model of two Rayleigh components ( ℳ 4 \\mathcal{M}_{4} ) is the preferred model.",
+            "captionLatex": "The CLS mutual inclinations $\\Phi$ presented in this work as a (gray) histogram. Note that the median of each planet pair’s mutual inclination measurement is shown, a positive definite quantity that is biased away from $\\Phi=0$ by measurement uncertainty when that is the true value. Each model in Section VI is shown with the best fit hyperparameters from Table 3 . The mixture model of two Rayleigh components ( $\\mathcal{M}_{4}$ ) is the preferred model."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06266v1/nss_k2a0_mass_sep_comparison.png",
+            "caption": "A comparison between the sample properties of this work (blue) and the mutual inclination targets of Gaia Collaboration et al. [57] (K2A0, in which we use their ‘strict’ sample with quality cuts; gray). The top panel shows the period ratio between the inner and outer companion to the host star, which measures how compact (small values) or hierarchical (large values) the systems are. The bottom shows true planetary masses, and includes both the inner and outer companions at once."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.06266v1/rv_sky_panel_12661_combo.svg",
+        "thumbnailAlt": "Joint orbit fit to the two planets of HD 12661 using RVs from CLS and Gaia DR4 epoch astrometry. Left, top: nightly-binned RVs from HIRES before (green triangles) and after (blue squares) its 2004 detector upgrade and from APF (pink circles), with the instrumental offsets subtracted, and the maximum",
+        "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.06296",
+        "title": "Gaia DR4 Reveals the Coplanarity of Giant-Planet Pairs",
+        "summary": "Planetary systems that formed in a common plane can become misaligned through planet-planet scattering, secular interactions, and other dynamical disruptions. Although compact systems of small planets are known to be coplanar in general, much less is known about the geometry of systems with multiple giant planets. Here, we combine time-series astrometry from the Gaia mission's fourth data release with $15{,}000$ previously published radial-velocity measurements to constrain the mutual inclinations of $34$ giant-planet pairs. Giant planets are generally well-aligned: all $15$ planet pairs with measurement precision better than $10^\\circ$ have $i_\\mathrm{mut} < 25^\\circ$. The population-level distribution is well described by a truncated Gaussian with $\\sigma = 15^{+4\\circ}_{-3\\circ}$. Thus, despite the substantial eccentricities in many of these systems, giant-planet pairs tend to be well aligned, with lower mutual inclinations than predicted by some models of planet-planet scattering.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.06296",
+        "htmlUrl": "https://arxiv.org/html/2612.06296v1",
+        "authors": [
+          "Caleb Lammers",
+          "Juan I. Espinoza-Retamal",
+          "Joshua N. Winn"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.06296v1/imut_estimates.png",
+            "caption": "Predicted mutual-inclination precision from the combination of Gaia DR4 and RVs for known multiplanet systems. Each point represents a planet, with its expected single-point astrometric signal-to-noise ratio plotted against its orbital period. The red lines demarcate the approximate boundary above which an individual planet’s inclination can be measured within 40 ∘ 40^{\\circ} . The points connected by lines represent the 34 34 planet pairs in our sample, with colors indicating the predicted value of σ i mut \\sigma_{i_{\\mathrm{mut}}} using Equation 1 .",
+            "captionLatex": "Predicted mutual-inclination precision from the combination of Gaia DR4 and RVs for known multiplanet systems. Each point represents a planet, with its expected single-point astrometric signal-to-noise ratio plotted against its orbital period. The red lines demarcate the approximate boundary above which an individual planet’s inclination can be measured within $40^{\\circ}$ . The points connected by lines represent the $34$ planet pairs in our sample, with colors indicating the predicted value of $\\sigma_{i_{\\mathrm{mut}}}$ using Equation 1 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06296v1/sample_properties.png",
+            "caption": "Properties of the 34 34 -system sample, with other known planets shown in gray. The hosts are FGKM stars located within 80 80 pc. They host giant planets on AU \\mathrm{AU} -scale orbits, most of which exceed Jupiter’s mass. Their eccentricities range from near 0.0 0.0 to 0.8 0.8 . The proximity and low masses of the M dwarfs allow astrometric detection of lower-mass, shorter-period planets.",
+            "captionLatex": "Properties of the $34$ -system sample, with other known planets shown in gray. The hosts are FGKM stars located within $80$ pc. They host giant planets on $\\mathrm{AU}$ -scale orbits, most of which exceed Jupiter’s mass. Their eccentricities range from near $0.0$ to $0.8$ . The proximity and low masses of the M dwarfs allow astrometric detection of lower-mass, shorter-period planets."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06296v1/HD164604.png",
+            "caption": "HD 164604: Results of the joint fit to Gaia DR4 astrometry and literature RVs. (a) RV time series collected from the literature and the best-fit model. (b) Planet b’s phase-folded RVs, with planet c’s contribution removed. (c) Planet c’s phase-folded RVs. (d) Gaia ’s astrometric time series, visualized in the sky plane by projecting the along-scan residuals onto the best-fit orbital solution. (e) Along-scan astrometric measurements induced by planet b. (f) Along-scan astrometric measurements induced by planet c. (g) Constraints on the mutual inclination from the joint fit, and from Gaia alone. (h) and (i) Constraints on the planets’ masses and inclinations."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06296v1/imut_posteriors.png",
+            "caption": "Constraints on the mutual inclination i mut i_{\\mathrm{mut}} for each of the 34 34 giant planet pairs. Systems are ordered by uncertainty from the joint RV+Gaia fit. Red violins show the posteriors from our joint fits, and blue violins show posteriors from Gaia alone. Violin widths indicate posterior density. On its own, Gaia provides weak constraints for all but a few systems. The RV data usually provide huge gains. The median i mut i_{\\mathrm{mut}} precision across all systems was 12 ∘ 12^{\\circ} . For weakly constrained systems, the posteriors are similar to the uniform prior.",
+            "captionLatex": "Constraints on the mutual inclination $i_{\\mathrm{mut}}$ for each of the $34$ giant planet pairs. Systems are ordered by uncertainty from the joint RV+Gaia fit. Red violins show the posteriors from our joint fits, and blue violins show posteriors from Gaia alone. Violin widths indicate posterior density. On its own, Gaia provides weak constraints for all but a few systems. The RV data usually provide huge gains. The median $i_{\\mathrm{mut}}$ precision across all systems was $12^{\\circ}$ . For weakly constrained systems, the posteriors are similar to the uniform prior."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06296v1/hierarchical_PDF.png",
+            "caption": "Constraints on the i mut i_{\\mathrm{mut}} distribution from the hierarchical Bayesian analysis. Although the plot extends only to 90 ∘ 90^{\\circ} , mutual inclinations as high as 180 ∘ 180^{\\circ} could have been detected. The 34 34 -system sample is well described by a truncated Gaussian distribution with a scale parameter of about 15 ∘ 15^{\\circ} . The shaded region highlights the 1 ​ σ 1\\sigma credible interval. The 15 15 highest-precision measurements are shown in the black histogram. Predictions from the planet-planet scattering simulations of S. Chatterjee et al. [7] and C. Simbulan et al. [40] are shown as colored histograms. These simulations seem to predict too few aligned systems and too many misaligned systems.",
+            "captionLatex": "Constraints on the $i_{\\mathrm{mut}}$ distribution from the hierarchical Bayesian analysis. Although the plot extends only to $90^{\\circ}$ , mutual inclinations as high as $180^{\\circ}$ could have been detected. The $34$ -system sample is well described by a truncated Gaussian distribution with a scale parameter of about $15^{\\circ}$ . The shaded region highlights the $1\\sigma$ credible interval. The $15$ highest-precision measurements are shown in the black histogram. Predictions from the planet-planet scattering simulations of S. Chatterjee et al. [7] and C. Simbulan et al. [40] are shown as colored histograms. These simulations seem to predict too few aligned systems and too many misaligned systems."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.06296v1/imut_estimates.png",
+        "thumbnailAlt": "Predicted mutual-inclination precision from the combination of Gaia DR4 and RVs for known multiplanet systems. Each point represents a planet, with its expected single-point astrometric signal-to-noise ratio plotted against its orbital period. The red lines demarcate the approximate boundary above w",
+        "catchupDate": "2026-12-04"
       }
     ],
     "cross": [
@@ -737,9 +1272,202 @@
         "thumbnailUrl": "https://arxiv.org/html/2612.04802v1/figs/XP-example-spectra.png",
         "thumbnailAlt": "Illustrative examples of XP spectra sampled on the internal system used for Apsis processing with BP at short wavelengths and RP at long wavelengths. All XP spectra have been normalised by the integrated G G -band flux. Panel a : Stellar XP spectra of main-sequence dwarfs with negligible extinction ",
         "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.06265",
+        "title": "Neglecting mesoscale emission plumes underestimates aerosol-cloud-climate cooling",
+        "summary": "Stratocumulus are a major source of uncertainty for recent and future trends in aerosol-cloud-climate cooling because anthropogenic aerosols can modulate non-linear transitions in their radiative properties. Using a physics-informed, multiscale dynamical system that generalizes detailed simulation data, we show that such transitions are notably more sensitive to perturbations in initial than in boundary conditions. From recent satellite data, we estimate that stratocumulus initial conditions are perturbed by mesoscale plumes of anthropogenic aerosol in at least 3% of cases. Even for this lower bound, resolving mesoscale plume perturbations already doubles the aerosol-cloud-climate cooling of stratocumulus transitions as compared to previous estimates. Current methods for estimating aerosol-cloud-climate cooling do not resolve this disproportionate effect of mesoscale aerosol variability and therefore miss a notable contribution.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.06265",
+        "htmlUrl": "https://arxiv.org/html/2612.06265v1",
+        "authors": [
+          "Benjamin Hernandez",
+          "Johanna Mayer",
+          "Franziska Glassmeier"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.06265v1/Fig_1.png",
+            "caption": "Evolution of relative cloud radiative effect rCRE under Lagrangian advection as simulated by the multiscale dynamical system (Eq. 1 ) for the control case and perturbations by mesoscale aerosol plumes ( N ini + 100 N_{\\textrm{ini}}+100 %), to the aerosol background conditions ( S 0 + 10 S_{0}+10 %), and due to climate change (cloud feedback, L ¯ ​ ( t ) + 18 \\overline{L}(t)+18 %). Lines show the median evolution, shadings represents the 25th-75th quantiles over a representative ensemble. See Supplementary Information for details on model and setup.",
+            "captionLatex": "Evolution of relative cloud radiative effect rCRE under Lagrangian advection as simulated by the multiscale dynamical system (Eq. 1 ) for the control case and perturbations by mesoscale aerosol plumes ( $N_{\\textrm{ini}}+100$ %), to the aerosol background conditions ( $S_{0}+10$ %), and due to climate change (cloud feedback, $\\overline{L}(t)+18$ %). Lines show the median evolution, shadings represents the 25th-75th quantiles over a representative ensemble. See Supplementary Information for details on model and setup."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06265v1/Fig_2.svg",
+            "caption": "Non-linear sensitivity of stratocumulus cloud-radiative effect rCRE to perturbations as in Fig. 1 but of varied magnitude δ \\delta , with 0% corresponding to the control case. With δ ​ rCRE \\delta\\mathrm{rCRE} we indicate the percentage-change of 2-day mean rCRE compared to the control case. Points and line show the median response, shading represents the 25th-75th quantiles of the ensemble with initial cloud-droplet number of the control case is fixed to N ini control = 150 ​ cm − 3 N_{\\textrm{ini}}^{\\mathrm{control}}=150~\\mathrm{cm}^{-3} . See Supplementary Information for details.",
+            "captionLatex": "Non-linear sensitivity of stratocumulus cloud-radiative effect rCRE to perturbations as in Fig. 1 but of varied magnitude $\\delta$ , with 0% corresponding to the control case. With $\\delta\\mathrm{rCRE}$ we indicate the percentage-change of 2-day mean rCRE compared to the control case. Points and line show the median response, shading represents the 25th-75th quantiles of the ensemble with initial cloud-droplet number of the control case is fixed to $N_{\\textrm{ini}}^{\\mathrm{control}}=150~\\mathrm{cm}^{-3}$ . See Supplementary Information for details."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06265v1/Fig_3.png",
+            "caption": "Area fraction of anthropogenic aerosol plumes , f plume f_{\\textrm{plume}} , as function of relative longitudinal distance to the coast for three major stratocumulus decks (SEA: Southeast Atlantic, SEP: Southeast Pacific SEP, NEP: Northeast Pacific) from EarthCARE satellite data (see Supplementary Information for details). Points and solid lines show mean values with the corresponding standard deviation as shading for the individual decks, the black line their overall mean value. The horizontal dashed line indicates the value of f plume = 0.03 f_{\\textrm{plume}}=0.03 used in this study.",
+            "captionLatex": "Area fraction of anthropogenic aerosol plumes , $f_{\\textrm{plume}}$ , as function of relative longitudinal distance to the coast for three major stratocumulus decks (SEA: Southeast Atlantic, SEP: Southeast Pacific SEP, NEP: Northeast Pacific) from EarthCARE satellite data (see Supplementary Information for details). Points and solid lines show mean values with the corresponding standard deviation as shading for the individual decks, the black line their overall mean value. The horizontal dashed line indicates the value of $f_{\\textrm{plume}}=0.03$ used in this study."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06265v1/Fig_S1.svg",
+            "caption": "Figure S1: Emulator for cloud fraction C C as function of cloud-droplet number N N and liquid-water path L L as in GF19. The original region emulated by Glassmeier et al. [22] is highlighted by the red dashed line. Values outside this range were obtained by bilinear extrapolation to cover the full relevant N N – L L space. The simulated trajectories remain almost completely within the original emulated region.",
+            "captionLatex": "Figure S1: Emulator for cloud fraction $C$ as function of cloud-droplet number $N$ and liquid-water path $L$ as in GF19. The original region emulated by Glassmeier et al. [22] is highlighted by the red dashed line. Values outside this range were obtained by bilinear extrapolation to cover the full relevant $N$ – $L$ space. The simulated trajectories remain almost completely within the original emulated region."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06265v1/Fig_S2.svg",
+            "caption": "Figure S2: Same as in Fig. S1 but for cloud albedo A c A_{\\textrm{c}} .",
+            "captionLatex": "Figure S2: Same as in Fig. S1 but for cloud albedo $A_{\\textrm{c}}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06265v1/Fig_S3.svg",
+            "caption": "Figure S3: Same as in Fig. S1 but for the relative cloud radiative effect rCRE = C ⋅ A C \\textrm{rCRE}=C\\cdot A_{C} . Black line corresponds to the asymptotic liquid water path at the beginning of the evolution, L ini = L ¯ ​ ( t = 0 ) ​ f L ​ ( N ) L_{\\textrm{ini}}=\\overline{L}(t=0)f_{\\textrm{L}}(N) , for the control case, while the feedback one is shown in coral. Circles represent the starting point of the trajectories for N ini control = 150 ​ cm − 3 N_{\\mathrm{ini}}^{\\mathrm{control}}=150~\\mathrm{cm^{-3}} (background and control have the same initial condition).",
+            "captionLatex": "Figure S3: Same as in Fig. S1 but for the relative cloud radiative effect $\\textrm{rCRE}=C\\cdot A_{C}$ . Black line corresponds to the asymptotic liquid water path at the beginning of the evolution, $L_{\\textrm{ini}}=\\overline{L}(t=0)f_{\\textrm{L}}(N)$ , for the control case, while the feedback one is shown in coral. Circles represent the starting point of the trajectories for $N_{\\mathrm{ini}}^{\\mathrm{control}}=150~\\mathrm{cm^{-3}}$ (background and control have the same initial condition)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06265v1/Fig_S4.svg",
+            "caption": "Figure S4: Timeseries of (A) asymptotic liquid-water path L ¯ ​ ( t ) \\overline{L}(t) and (B) inversion height z ⁡ ( t ) z(t) for 2-day Lagrangian simulations, based on simulation output by Yamaguchi et al. [82] (non-precipitating trajectory). Solid lines correspond to the control (present day) case, whereas dashed lines corresponds to the perturbed-climate P2S case of Blossey et al. [9] (SST increased by 2 K and subsidence reduced by 11 % 11\\,\\% ), used for cloud-feedback experiments.",
+            "captionLatex": "Figure S4: Timeseries of (A) asymptotic liquid-water path $\\overline{L}(t)$ and (B) inversion height $z(t)$ for 2-day Lagrangian simulations, based on simulation output by Yamaguchi et al. [82] (non-precipitating trajectory). Solid lines correspond to the control (present day) case, whereas dashed lines corresponds to the perturbed-climate P2S case of Blossey et al. [9] (SST increased by 2 K and subsidence reduced by $11\\,\\%$ ), used for cloud-feedback experiments."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.06265v1/Fig_S5.svg",
+            "caption": "Figure S5: State-dependence of the relative change over the 2-day evolution δ ​ rCRE \\delta\\mathrm{rCRE} on the initial cloud-droplet number N ini control N_{\\mathrm{ini}}^{\\mathrm{control}} of the control case. Perturbation strengths are fixed to their typical values. Grey shading shows the N ini control N_{\\mathrm{ini}}^{\\mathrm{control}} range used in Fig. 1 and Tab. 1 . Points shows the median response, shading represents the 25th-75th quantiles.",
+            "captionLatex": "Figure S5: State-dependence of the relative change over the 2-day evolution $\\delta\\mathrm{rCRE}$ on the initial cloud-droplet number $N_{\\mathrm{ini}}^{\\mathrm{control}}$ of the control case. Perturbation strengths are fixed to their typical values. Grey shading shows the $N_{\\mathrm{ini}}^{\\mathrm{control}}$ range used in Fig. 1 and Tab. 1 . Points shows the median response, shading represents the 25th-75th quantiles."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.06265v1/Fig_1.png",
+        "thumbnailAlt": "Evolution of relative cloud radiative effect rCRE under Lagrangian advection as simulated by the multiscale dynamical system (Eq. 1 ) for the control case and perturbations by mesoscale aerosol plumes ( N ini + 100 N_{\\textrm{ini}}+100 %), to the aerosol background conditions ( S 0 + 10 S_{0}+10 %),",
+        "catchupDate": "2026-12-04"
       }
     ],
     "repl": [
+      {
+        "absId": "2512.13773",
+        "title": "Substantial hot Jupiter formation through galactic perturbations of old wide binary stars",
+        "summary": "The origin of hot Jupiters (HJ), giant planets with orbital period less than $10$ days, is still debated. Recent observations indicate that a significant fraction of them migrated inwards from their formation region late, via long-term high-eccentricity dynamical excitation followed by circularization induced by tidal dissipation. However, current high-eccentricity migration models can only account for $15-30\\%$ of the HJ population, overestimating the cold/hot Jupiter ratio by a factor of $\\sim 2-3$, and cannot explain the inferred high ratio of HJs formed after $2$ Gyr ($40\\pm15\\%)$. Here we use a dynamical model to show that wide binaries, with semi-major axis $\\ge 10^3\\ \\rm AU$, perturbed by the galactic tidal field produce $1.8 \\pm 0.14$ more HJs compared to isolated binary systems, accounting for $26-40\\%$ of the total observed population under conservative assumptions. In addition, this wide-binaries pathway is predominantly active in billion-year-old systems, helping to bridge the difference between modelled and observed HJ host-age distribution. We also find that $\\sim20\\%$ of the systems eject giant planets entirely, resolving the cold/hot Jupiter ratio discrepancy while seeding naturally the population of free-floating giant planets. Our results suggest that wide binaries emerge as important dynamical agents that reshape planetary demographics across billions of years. This hypothesis will be tested by forthcoming exoplanet and microlensing surveys.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2512.13773",
+        "htmlUrl": "https://arxiv.org/html/2512.13773v2",
+        "authors": [
+          "Evgeni Grishin",
+          "Jet Winter",
+          "Jaime A. Alvarado-Montes"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.GA",
+          "astro-ph.SR"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2512.13773v2/figure1.svg",
+            "caption": "Hierarchical wide three-body system perturbed by the galactic tide. The binary orbit is wide, typically above a 2 ≥ 10 3 ​ AU a_{2}\\geq 10^{3}\\ \\rm AU (green ellipse), and inclined with the galactic plane by an angle ι out \\iota_{\\rm out} . An inner binary giant planet (black ellipse) typically has initial semi-major axis a 1 ≳ 5 ​ AU a_{1}\\gtrsim 5\\ \\rm AU . The mutual inclination between the orbits is ι mut \\iota_{\\mathrm{mut}} .",
+            "captionLatex": "Hierarchical wide three-body system perturbed by the galactic tide. The binary orbit is wide, typically above $a_{2}\\geq 10^{3}\\ \\rm AU$ (green ellipse), and inclined with the galactic plane by an angle $\\iota_{\\rm out}$ . An inner binary giant planet (black ellipse) typically has initial semi-major axis $a_{1}\\gtrsim 5\\ \\rm AU$ . The mutual inclination between the orbits is $\\iota_{\\mathrm{mut}}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2512.13773v2/figure2.svg",
+            "caption": "Time evolution for regular and chaotic HJ formation pathways. Panels a., c. and e. on the left show the evolution of the mutual inclination, semi-major axis and pericentre, and the eccentricity of the regular orbit, respectively. Panels b. d. and f. on the right show the same, but for a chaotic orbit. The initial conditions for the regular orbit are a 1 = 5.82 ​ au a_{1}=5.82\\,\\mathrm{au} , a 2 = 1522.07 ​ au a_{2}=1522.07\\,\\mathrm{au} , e 1 = 0.15 e_{1}=0.15 , e 2 = 0.72 e_{2}=0.72 , i 1 ≈ 45.9 ∘ i_{1}\\approx 45.9^{\\circ} , i 2 ≈ 103.2 ∘ i_{2}\\approx 103.2^{\\circ} , ι mut ≈ 87.3 ∘ \\iota_{\\rm mut}\\approx 87.3^{\\circ} , ω 1 ≈ 59.7 ∘ \\omega_{1}\\approx 59.7^{\\circ} , ω 2 ≈ 118.6 ∘ \\omega_{2}\\approx 118.6^{\\circ} , Ω 1 ≈ 45.7 ∘ \\Omega_{1}\\approx 45.7^{\\circ} , Ω 2 ≈ 118.5 ∘ \\Omega_{2}\\approx 118.5^{\\circ} , m 1 = 1.15 ​ M ⊙ m_{1}=1.15\\,M_{\\odot} , and m 3 = 0.50 ​ M ⊙ m_{3}=0.50\\,M_{\\odot} . The initial conditions for the chaotic orbit are a 1 = 27.40 ​ au a_{1}=27.40\\,\\mathrm{au} , a 2 = 14540.34 ​ au a_{2}=14540.34\\,\\mathrm{au} , e 1 = 0.42 e_{1}=0.42 , e 2 = 0.89 e_{2}=0.89 ; inclinations i 1 ≈ 138.3 ∘ i_{1}\\approx 138.3^{\\circ} , i 2 ≈ 30.2 ∘ i_{2}\\approx 30.2^{\\circ} , ι mut ≈ 167.9 ∘ \\iota_{\\rm mut}\\approx 167.9^{\\circ} , ω 1 ≈ 261.7 ∘ \\omega_{1}\\approx 261.7^{\\circ} , ω 2 ≈ 192.4 ∘ \\omega_{2}\\approx 192.4^{\\circ} , Ω 1 ≈ 18.7 ∘ \\Omega_{1}\\approx 18.7^{\\circ} , Ω 2 ≈ 337.7 ∘ \\Omega_{2}\\approx 337.7^{\\circ} , m 1 = 0.66 ​ M ⊙ m_{1}=0.66\\,M_{\\odot} , m 3 = 0.65 ​ M ⊙ m_{3}=0.65\\,M_{\\odot} .",
+            "captionLatex": "Time evolution for regular and chaotic HJ formation pathways. Panels a., c. and e. on the left show the evolution of the mutual inclination, semi-major axis and pericentre, and the eccentricity of the regular orbit, respectively. Panels b. d. and f. on the right show the same, but for a chaotic orbit. The initial conditions for the regular orbit are $a_{1}=5.82\\,\\mathrm{au}$ , $a_{2}=1522.07\\,\\mathrm{au}$ , $e_{1}=0.15$ , $e_{2}=0.72$ , $i_{1}\\approx 45.9^{\\circ}$ , $i_{2}\\approx 103.2^{\\circ}$ , $\\iota_{\\rm mut}\\approx 87.3^{\\circ}$ , $\\omega_{1}\\approx 59.7^{\\circ}$ , $\\omega_{2}\\approx 118.6^{\\circ}$ , $\\Omega_{1}\\approx 45.7^{\\circ}$ , $\\Omega_{2}\\approx 118.5^{\\circ}$ , $m_{1}=1.15\\,M_{\\odot}$ , and $m_{3}=0.50\\,M_{\\odot}$ . The initial conditions for the chaotic orbit are $a_{1}=27.40\\,\\mathrm{au}$ , $a_{2}=14540.34\\,\\mathrm{au}$ , $e_{1}=0.42$ , $e_{2}=0.89$ ; inclinations $i_{1}\\approx 138.3^{\\circ}$ , $i_{2}\\approx 30.2^{\\circ}$ , $\\iota_{\\rm mut}\\approx 167.9^{\\circ}$ , $\\omega_{1}\\approx 261.7^{\\circ}$ , $\\omega_{2}\\approx 192.4^{\\circ}$ , $\\Omega_{1}\\approx 18.7^{\\circ}$ , $\\Omega_{2}\\approx 337.7^{\\circ}$ , $m_{1}=0.66\\,M_{\\odot}$ , $m_{3}=0.65\\,M_{\\odot}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2512.13773v2/figure3.png",
+            "caption": "Parameter space of disrupted and migrated systems. Panel a. shows the initial mutual inclination cos ⁡ ι mut \\cos\\iota_{\\rm mut} versus ℛ 0 \\mathcal{R}_{0} for the run with GT. Coloured circles represent migrated panels and faded squares represent disrupted planets. The colour-code is the total evolution time. Individual simulations in Figure 2 are also shown (stars). Panel b. shows the initial a 1 a_{1} - a 2 a_{2} parameter space for the simulations with GT, coloured by the initial mutual inclination between the orbits ( | cos ⁡ ι mut | |\\cos\\iota_{\\rm mut}| ). Panel c. shows the same but with GT turned off. Normalised histograms for migrated (thick lines) and disrupted (thin, transluscent lines) systems are overlaid with GT (solid blue, panel b) and without GT (dashed red, panel c).",
+            "captionLatex": "Parameter space of disrupted and migrated systems. Panel a. shows the initial mutual inclination $\\cos\\iota_{\\rm mut}$ versus $\\mathcal{R}_{0}$ for the run with GT. Coloured circles represent migrated panels and faded squares represent disrupted planets. The colour-code is the total evolution time. Individual simulations in Figure 2 are also shown (stars). Panel b. shows the initial $a_{1}$ - $a_{2}$ parameter space for the simulations with GT, coloured by the initial mutual inclination between the orbits ( $|\\cos\\iota_{\\rm mut}|$ ). Panel c. shows the same but with GT turned off. Normalised histograms for migrated (thick lines) and disrupted (thin, transluscent lines) systems are overlaid with GT (solid blue, panel b) and without GT (dashed red, panel c)."
+          },
+          {
+            "url": "https://arxiv.org/html/2512.13773v2/figure4.svg",
+            "caption": "Cumulative delay-time distributions of the simulations overlaid with stellar ages and fits. Green line indicates the occurrence rate fit from [ 17 ] . Black line indicates the HJ sample with known median stellar ages from the NASA exoplanet archive database , with 1- σ \\sigma measurement uncertainties represented by the gray shaded area. Dashed purple line shows the result of the secular chaos model [ 46 ] . Solid blue line indicates our model with GT while dashed red indicates our model without GT. Figure adapted with permission from ref. [ 46 ] , Oxford Univ. Press",
+            "captionLatex": "Cumulative delay-time distributions of the simulations overlaid with stellar ages and fits. Green line indicates the occurrence rate fit from [ 17 ] . Black line indicates the HJ sample with known median stellar ages from the NASA exoplanet archive database , with 1- $\\sigma$ measurement uncertainties represented by the gray shaded area. Dashed purple line shows the result of the secular chaos model [ 46 ] . Solid blue line indicates our model with GT while dashed red indicates our model without GT. Figure adapted with permission from ref. [ 46 ] , Oxford Univ. Press"
+          },
+          {
+            "url": "https://arxiv.org/html/2512.13773v2/ExtendedDataFigure1.svg",
+            "caption": "Extended Data Fig. 1: Example of time evolution of a representative system which represents octupole-level ZLK dynamics. The initial conditions are: semi-major axes a 1 = 5.25 ​ AU a_{1}=5.25\\,\\mathrm{AU} , a 2 = 1236.74 ​ AU a_{2}=1236.74\\,\\mathrm{AU} ; eccentricities e 1 = 0.29 e_{1}=0.29 , e 2 = 0.80 e_{2}=0.80 ; inclinations i 1 ≈ 48.1 ∘ i_{1}\\approx 48.1^{\\circ} , i 2 ≈ 107.3 ∘ i_{2}\\approx 107.3^{\\circ} , and mutual inclination ι mut ≈ 76.75 ∘ \\iota_{\\rm mut}\\approx 76.75^{\\circ} . The arguments of pericentre are ω 1 ≈ 12.8 ∘ \\omega_{1}\\approx 12.8^{\\circ} , ω 2 ≈ 210.7 ∘ \\omega_{2}\\approx 210.7^{\\circ} ; and the longitudes of ascending node are Ω 1 ≈ 117.5 ∘ \\Omega_{1}\\approx 117.5^{\\circ} , Ω 2 ≈ 170.5 ∘ \\Omega_{2}\\approx 170.5^{\\circ} . The masses are m 1 = 0.77 ​ M ⊙ m_{1}=0.77\\,M_{\\odot} , m 2 = M J m_{2}=M_{J} , and m 3 = 0.55 ​ M ⊙ m_{3}=0.55\\,M_{\\odot}",
+            "captionLatex": "Extended Data Fig. 1: Example of time evolution of a representative system which represents octupole-level ZLK dynamics. The initial conditions are: semi-major axes $a_{1}=5.25\\,\\mathrm{AU}$ , $a_{2}=1236.74\\,\\mathrm{AU}$ ; eccentricities $e_{1}=0.29$ , $e_{2}=0.80$ ; inclinations $i_{1}\\approx 48.1^{\\circ}$ , $i_{2}\\approx 107.3^{\\circ}$ , and mutual inclination $\\iota_{\\rm mut}\\approx 76.75^{\\circ}$ . The arguments of pericentre are $\\omega_{1}\\approx 12.8^{\\circ}$ , $\\omega_{2}\\approx 210.7^{\\circ}$ ; and the longitudes of ascending node are $\\Omega_{1}\\approx 117.5^{\\circ}$ , $\\Omega_{2}\\approx 170.5^{\\circ}$ . The masses are $m_{1}=0.77\\,M_{\\odot}$ , $m_{2}=M_{J}$ , and $m_{3}=0.55\\,M_{\\odot}$"
+          },
+          {
+            "url": "https://arxiv.org/html/2512.13773v2/ExtendedDataFigure2.svg",
+            "caption": "Extended Data Fig. 2: Mass-radius relations of HJs. Left: Mass-Radius distribution for HJ ( P < 10 ​ days P<10\\ \\rm days , red) and cold/warm Jupiters ( P > 10 ​ days P>10\\ \\rm days , blue). Right: CDFs of the data on the left panel. Dashed lines are the mean values and the shaded regions represent the 1 − σ 1-\\sigma confidence levels.",
+            "captionLatex": "Extended Data Fig. 2: Mass-radius relations of HJs. Left: Mass-Radius distribution for HJ ( $P 10\\ \\rm days$ , blue). Right: CDFs of the data on the left panel. Dashed lines are the mean values and the shaded regions represent the $1-\\sigma$ confidence levels."
+          },
+          {
+            "url": "https://arxiv.org/html/2512.13773v2/ExtendedDataFigure3.svg",
+            "caption": "Extended Data Fig. 3: Delay time distributions for late arrived HJ where the inspiral time is subtracted. Black line indicates the HJ sample with known median stellar ages from the NASA exoplanet archive database. Dashed purple line shows the result of the secular chaos model [ 33 ] Solid blue line indicates our model with GT."
+          },
+          {
+            "url": "https://arxiv.org/html/2512.13773v2/ExtendedDataFigure4.svg",
+            "caption": "Extended Data Fig. 4: Comparison of orbital evolution for a HD 80606b-like system with different dynamical friction parameters, f dyn = 0.00 f_{\\mathrm{dyn}}=0.00 (black solid lines) and f dyn = 0.03 f_{\\mathrm{dyn}}=0.03 (red dashed lines). The plots show inclination ( i i ), eccentricity ( e e ), semi-major axis ( a 1 a_{1} and pericenter q 1 q_{1} ), and argument of periapsis ( ω 1 / π \\omega_{1}/\\pi ) as functions of time. The close agreement indicates that moderate changes in f dyn f_{\\mathrm{dyn}} do not significantly affect the orbital evolution over the timescales of our simulations.",
+            "captionLatex": "Extended Data Fig. 4: Comparison of orbital evolution for a HD 80606b-like system with different dynamical friction parameters, $f_{\\mathrm{dyn}}=0.00$ (black solid lines) and $f_{\\mathrm{dyn}}=0.03$ (red dashed lines). The plots show inclination ( $i$ ), eccentricity ( $e$ ), semi-major axis ( $a_{1}$ and pericenter $q_{1}$ ), and argument of periapsis ( $\\omega_{1}/\\pi$ ) as functions of time. The close agreement indicates that moderate changes in $f_{\\mathrm{dyn}}$ do not significantly affect the orbital evolution over the timescales of our simulations."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2512.13773v2/figure1.svg",
+        "thumbnailAlt": "Hierarchical wide three-body system perturbed by the galactic tide. The binary orbit is wide, typically above a 2 ≥ 10 3 ​ AU a_{2}\\geq 10^{3}\\ \\rm AU (green ellipse), and inclined with the galactic plane by an angle ι out \\iota_{\\rm out} . An inner binary giant planet (black ellipse) typically has ",
+        "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2603.19803",
+        "title": "Three outstanding physical questions for K2-18 b and other temperate sub-Neptunes",
+        "summary": "Recent transmission spectra of the temperate sub-Neptune K2-18 b obtained with JWST have attracted significant attention. Debates have quickly arisen over the interpretation of the spectral data, particularly the recent MIRI observation where dimethyl sulfide (DMS) and dimethyl disulfide (DMDS) are claimed. Here we revisit K2-18 b as a case study to examine several key questions that are also broadly relevant to the temperate sub-Neptune population: i) Can the low water abundance be reconciled with water clouds driven by orbital eccentricity? ii) Are the observed and non-observed atmospheric compositions mutually consistent? iii) Is it kinetically possible to produce DMS under sub-Neptune conditions? To address these questions, we couple climate and photochemical models to obtain self-consistent climate-photochemistry states for K2-18 b with a moderate orbital eccentricity of 0.2, as suggested by radial-velocity measurements. In addition, we present new laboratory measurements of DMS and DMDS infrared opacities by HFML-FELIX and compile updated C$_2$H$_6$ (ethane) opacities that include weak overtone bands. Our results support a sub-Neptune interpretation without invoking DMS, and a high-metallicity envelope without enhanced deep water abundance.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2603.19803",
+        "htmlUrl": "https://arxiv.org/html/2603.19803v2",
+        "authors": [
+          "Shang-Min Tsai",
+          "Piero Ferrari",
+          "Mats Kuipers",
+          "Jacob Lustig-Yaeger",
+          "Arnav Agrawal",
+          "Sean Jordan",
+          "Bart Oostenrijk",
+          "Laura Pille",
+          "Sophia Vaughan",
+          "Edward W. Schwieterman",
+          "Laurens B. F. M. Waters"
+        ],
+        "categories": [
+          "astro-ph.EP"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2603.19803v2/TPs.svg",
+            "caption": "Temperature profiles of K2-18 b for different physical assumptions (see Section III.1 for details): (a) Thick atmosphere with instellation received at the semi-major axis (S ≈ \\approx 1.005; Benneke et al. 6 ). (b) Thick atmosphere with instellation received at apoastron, assuming e = 0.2 and no clouds. (c) Same as (b), but including H 2 ​ O \\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O} clouds. (d) Thin atmosphere with a 1-bar surface, adopting the same instellation and composition from (b). (e) Same as (d), but including H 2 ​ O \\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O} clouds. The condensation curve for H 2 ​ O \\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O} for a mixing ratio of 0.01 is shown as a black dotted line to illustrate the location of the water cloud deck.",
+            "captionLatex": "Temperature profiles of K2-18 b for different physical assumptions (see Section III.1 for details): (a) Thick atmosphere with instellation received at the semi-major axis (S $\\approx$ 1.005; Benneke et al. 6 ). (b) Thick atmosphere with instellation received at apoastron, assuming e = 0.2 and no clouds. (c) Same as (b), but including $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O}$ clouds. (d) Thin atmosphere with a 1-bar surface, adopting the same instellation and composition from (b). (e) Same as (d), but including $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O}$ clouds. The condensation curve for $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O}$ for a mixing ratio of 0.01 is shown as a black dotted line to illustrate the location of the water cloud deck."
+          },
+          {
+            "url": "https://arxiv.org/html/2603.19803v2/apo-TP.svg",
+            "caption": "The temperature and cloud profiles (top) and gas volume mixing ratios (bottom) for K2-18 b at apoastron in a sub-Neptune scenario. In the top panel, the calculation including H 2 ​ O \\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O} clouds is shown with a solid line, with the number density of clouds shown in blue. The temperature and H 2 ​ O \\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O} abundance profiles for the cloud-free case are shown in dashed lines in both panels for comparison. In the bottom panel, the error bars and arrows represent the joined 1- σ \\sigma ranges and 2- σ \\sigma upper limits adopted from multiple retrieval analysis (Table 1 ). For H 2 ​ O \\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O} , the thin line corresponds to [ 88 ] and the thick line corresponds to [ 66 ] , respectively.",
+            "captionLatex": "The temperature and cloud profiles (top) and gas volume mixing ratios (bottom) for K2-18 b at apoastron in a sub-Neptune scenario. In the top panel, the calculation including $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O}$ clouds is shown with a solid line, with the number density of clouds shown in blue. The temperature and $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O}$ abundance profiles for the cloud-free case are shown in dashed lines in both panels for comparison. In the bottom panel, the error bars and arrows represent the joined 1- $\\sigma$ ranges and 2- $\\sigma$ upper limits adopted from multiple retrieval analysis (Table 1 ). For $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O}$ , the thin line corresponds to [ 88 ] and the thick line corresponds to [ 66 ] , respectively."
+          },
+          {
+            "url": "https://arxiv.org/html/2603.19803v2/cloud_cycle.svg",
+            "caption": "The temperatures around water’s cold trap as a function of stellar irradiation normalized by Earth’s insolation. Simulations initialized from a cold state (from left to right) are shown in blue, while those initialized from a hot state (from right to left) are shown in orange. Circles indicate temperatures at 50 mbar, and the error bars represent the temperature range between 25 and 75 mbar, chosen to be near the cloud top region. The dashed line marks the onset of spontaneous water condensation and cloud formation, whereas the dotted line indicates the evaporation and dissipation of water clouds. The slash-line shaded region enclosed by the dashed and dotted lines corresponds to the bifurcation regime where two equilibrium solutions can exist."
+          },
+          {
+            "url": "https://arxiv.org/html/2603.19803v2/geo_albedo.svg",
+            "caption": "Top: Geometric albedo of the K2-18 b atmospheric model at apoastron, for the cloud-free case (blue) and with H 2 ​ O \\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O} clouds (orange) of medium particle radii 1 μ \\mu m (dashed), 10 μ \\mu m (solid; nominal case), and 100 μ \\mu m (dotted). Bottom: Corresponding transmission spectra for the cloud-free model (blue) and for a model with a gray cloud deck at a cloud-top pressure of 0.02 bar (orange).",
+            "captionLatex": "Top: Geometric albedo of the K2-18 b atmospheric model at apoastron, for the cloud-free case (blue) and with $\\text{H}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}\\text{O}$ clouds (orange) of medium particle radii 1 $\\mu$ m (dashed), 10 $\\mu$ m (solid; nominal case), and 100 $\\mu$ m (dotted). Bottom: Corresponding transmission spectra for the cloud-free model (blue) and for a model with a gray cloud deck at a cloud-top pressure of 0.02 bar (orange)."
+          },
+          {
+            "url": "https://arxiv.org/html/2603.19803v2/hycean-fix.svg",
+            "caption": "The atmospheric compositions of our cloudy Hycean model based on the temperature profile (e) in Figure 1 . The left panel shows the species whose abundances are fixed at the surface (see Section III.2.1 ). The right panel highlights the abundant carbon-bearing molecules under the assumed fixed abundances and Hycean conditions."
+          },
+          {
+            "url": "https://arxiv.org/html/2603.19803v2/hycean-fix-DMS.svg",
+            "caption": "Same as Figure 5 , but with DMS fixed at pressures between 1 and 10 − 3 10^{-3} bar. Sulfur byproducts are additionally shown in the rightmost panel.",
+            "captionLatex": "Same as Figure 5 , but with DMS fixed at pressures between 1 and $10^{-3}$ bar. Sulfur byproducts are additionally shown in the rightmost panel."
+          },
+          {
+            "url": "https://arxiv.org/html/2603.19803v2/sen-hycean-01bar.svg",
+            "caption": "Response of carbon and sulfur byproducts to varying imposed DMS abundances in the Hycean (top) and sub-Neptune (bottom) scenarios. The imposed near-surface (from 1 to 10 -3 bar) DMS abundance varies from 0 to 500 ppm in the Hycean scenario, and peak abundance of the imposed DMS profile varies from 0 to 5000 ppm in the sub-Neptune scenario. The dashed line in the top panel marks the 100 ppm detectability threshold for CS 2 \\text{CS}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}} . Note the different species plotted in the two panels.",
+            "captionLatex": "Response of carbon and sulfur byproducts to varying imposed DMS abundances in the Hycean (top) and sub-Neptune (bottom) scenarios. The imposed near-surface (from 1 to 10 -3 bar) DMS abundance varies from 0 to 500 ppm in the Hycean scenario, and peak abundance of the imposed DMS profile varies from 0 to 5000 ppm in the sub-Neptune scenario. The dashed line in the top panel marks the 100 ppm detectability threshold for $\\text{CS}{\\vphantom{\\text{X}}}_{\\smash[t]{\\text{2}}}$ . Note the different species plotted in the two panels."
+          },
+          {
+            "url": "https://arxiv.org/html/2603.19803v2/nep-nominal.svg",
+            "caption": "The atmospheric compositions of our cloudy sub-Neptune model based on the temperature profile (c) in Figure 1 , the same model as in Figure 2 . 100 × \\times solar metallicity is assumed (without fixing any boundary conditions). The left panel highlights the carbon-bearing molecules while the right panel highlights the sulfur-bearing molecules.",
+            "captionLatex": "The atmospheric compositions of our cloudy sub-Neptune model based on the temperature profile (c) in Figure 1 , the same model as in Figure 2 . 100 $\\times$ solar metallicity is assumed (without fixing any boundary conditions). The left panel highlights the carbon-bearing molecules while the right panel highlights the sulfur-bearing molecules."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2603.19803v2/TPs.svg",
+        "thumbnailAlt": "Temperature profiles of K2-18 b for different physical assumptions (see Section III.1 for details): (a) Thick atmosphere with instellation received at the semi-major axis (S ≈ \\approx 1.005; Benneke et al. 6 ). (b) Thick atmosphere with instellation received at apoastron, assuming e = 0.2 and no clo",
+        "catchupDate": "2026-12-04"
+      },
       {
         "absId": "2611.33945",
         "title": "Mass Spectral Evidence for Iron Sulfate in Venus' Cloud Aerosol",
@@ -757,6 +1485,62 @@
         "categories": [
           "astro-ph.EP"
         ],
+        "catchupDate": "2026-12-04"
+      },
+      {
+        "absId": "2612.02812",
+        "title": "How constant is solar radiation over the millennia",
+        "summary": "We investigate solar orbital motion effects on terrestrial environment solely imposed by gravitation of large planets, e.g. solar inertial motion. Total solar irradiance (TSI) produced by Sun is calculated for every century from 2000 BC to 4000 AD years using the official NASA ephemeris of Sun-Earth distances of the selected years. The annual (total for a year) TSI for each year and for differences of the annual TSI variations are calculated during the key phases of the solar and earth orbits. The important features derived are: a) decline of the annual TSI variations from 2000 BC to 4000 AD, similar to that reported by the temperature data served from the isotopes in the terrestrial biomass; b) indication to the annual TSI increases in 500-600 AD and 2800-2900 AD comprising Hallstatt cycle pf 2300-2400 years; c) key periods of annual TSI oscillations derived with a wavelet analysis (225, 350-500, 1024 years) are compatible with those derived from numerous observations; d) .close correlations (r~0.8) of the annual TSI variations with the terrestrial temperature variations during the Holocene from 2000 BC to 4000AD; e) the temperature variations are found to lag the annual TSI variations by 2.5-3.0 years; f) centennial differences in the annual TSI variations for January-June and January-August of each selected year detect regular drops of the annual TSI in the every fourth century. These drops resemble the occurrences of the grand solar minima in approximately 330-380 (350 in average) years derived with Principle Component Analysis from the eigen vectors of solar background magnetic field. These newly discovered features lend a strong support to the effects of the total solar irradiance defined by solar orbital motions on the terrestrial environment, in addition to solar activity considered, that requires urgent addressing in all terrestrial temperature models.",
+        "published": "2026-12-04T00:00:00.000Z",
+        "updated": null,
+        "link": "https://arxiv.org/abs/2612.02812",
+        "htmlUrl": "https://arxiv.org/html/2612.02812v2",
+        "authors": [
+          "V. Zharkova",
+          "I. Vasilieva"
+        ],
+        "categories": [
+          "astro-ph.EP",
+          "astro-ph.SR"
+        ],
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2612.02812v2/sim_large.jpg",
+            "caption": "Demonstration of a solar inertial motion imposed by the gravitation of large planets dragging the Sun from the ellipse focus (barycentre) closer to some parts of the Earth orbit ( Paluš et al., 2007 ) ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02812v2/sim2.jpg",
+            "caption": "Variations of a radius of solar inertial motion imposed by the gravitation of large planets depending on the configuration of solar system planets at different times ( Mackey, 2007 ) ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02812v2/se_data_comp.png",
+            "caption": "Annual TSI calculated from the two datasets: Horizon (blue) and PMO (red). For more details see section 2.1.2 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02812v2/TSI_wavelet.jpg",
+            "caption": "Top plot: The annual TSI derived from the Sun-Earth distances in the period of 2000BC - 4000AD provided by the official ephemeris in the datasets of Horizon and PMO (see section 2.1.2 for details)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02812v2/tsi_dif_1-3000ad.png",
+            "caption": "Close-up variations of the annual TSI ( W / m 2 W/m^{2} ) at the Earth heliocentric distance in the period of 0-4000 AD (top plot) and differences of the annual TSI ( W / m 2 W/m^{2} ) deposited in every century (bottom plot). The two vertical lines in the top plot indicate the maxima of Hallstatt’s cycle of 2300 years from 500-600 AD to 2800-2900 AD when the TSI differences in the bottom plot are maximal. The X-axis in the top plot gives a century factor , or a number of years if multiplied by 100 years, e.g. 5 means 500 years, 21 means 2100 years and so on.",
+            "captionLatex": "Close-up variations of the annual TSI ( $W/m^{2}$ ) at the Earth heliocentric distance in the period of 0-4000 AD (top plot) and differences of the annual TSI ( $W/m^{2}$ ) deposited in every century (bottom plot). The two vertical lines in the top plot indicate the maxima of Hallstatt’s cycle of 2300 years from 500-600 AD to 2800-2900 AD when the TSI differences in the bottom plot are maximal. The X-axis in the top plot gives a century factor , or a number of years if multiplied by 100 years, e.g. 5 means 500 years, 21 means 2100 years and so on."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02812v2/tsi_dif_1-2000-4000.png",
+            "caption": "Variations of differences of the annual TSI (( OPEN W / m 2 ) W/m^{2}) in the periods of 0-2000 AD (left column) and 0-4000 AD (right column) for the January-June of a given year (top row) and January-August of given years (bottom row).",
+            "captionLatex": "Variations of differences of the annual TSI (( $W/m^{2})$ in the periods of 0-2000 AD (left column) and 0-4000 AD (right column) for the January-June of a given year (top row) and January-August of given years (bottom row)."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02812v2/holocene_temperature.jpeg",
+            "caption": "Terrestrial temperature variations during the Holocene derived from Kaufman and Broadman (2023) ."
+          },
+          {
+            "url": "https://arxiv.org/html/2612.02812v2/TSI_Kaufman.jpg",
+            "caption": "Top plot: Wavelet analysis of the annual TSI deposition to Earth affected by S-E distances (left plot) and temperature variations ( Kaufman and Broadman, 2023 ) (right plot) in 6000 years. Bottom plot: Wavelet coherence analysis comparing the annual TSI and temperature variations. Dark parts show a correlation above 80%. The arrows indicate that the temperature variations lag the annual TSI variations by 2.5-3 years."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2612.02812v2/sim_large.jpg",
+        "thumbnailAlt": "Demonstration of a solar inertial motion imposed by the gravitation of large planets dragging the Sun from the ellipse focus (barycentre) closer to some parts of the Earth orbit ( Paluš et al., 2007 ) .",
         "catchupDate": "2026-12-04"
       },
       {
@@ -823,7 +1607,5 @@
         "catchupDate": "2026-12-04"
       }
     ]
-  },
-  "figuresGeneratedAt": "2026-12-22T23:28:46.650Z",
-  "figuresVersion": 2
+  }
 }

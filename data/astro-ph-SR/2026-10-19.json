@@ -9,7 +9,7 @@
   "figureCounts": {
     "processed": 25,
     "total": 25,
-    "found": 22
+    "found": 24
   },
   "counts": {
     "new": 14,
@@ -48,6 +48,10 @@
           {
             "url": "https://arxiv.org/html/2610.22406v1/figures/almab7natural_lba_updated.png",
             "caption": "Natural-weighted ALMA B7 image of Apep in colour with white contours from the 2-GHz emission detected with the LBA ( Marcote et al., 2021 ) . Contour levels are 0.3, 0.93, 2.81, 5.95, 10.35 and 16 mJy beam -1 . The position of the WC and WN stars are the same as in Fig. 1 ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22406v1/SEDs_Mdot.svg",
+            "caption": "Broadband cm-to-submm SED of Apep . The observational data points are the same as in del Palacio et al. (2022) , with the addition of the low-resolution ALMA points from this work (Sect. 2 ). We model the SED for different values of the WN star mass-loss rate, as indicated in the colour bar. Dotted lines show the total free–free from the stellar winds, the dashed line the synchrotron component from the CWR, and solid lines are the sum of both."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.22406v1/apep_B6_B7_compare.png",
@@ -180,6 +184,11 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2610.22707v1/comparison_ccf_170603004601078.svg",
+            "caption": ": Top: Detection of binarity through the cross-correlation function (CCF) as a function of radial velocity for a candidate spectrum. Bottom: The same binary spectrum with lines fit using our binary model. Dotted lines show the same H α H_{\\alpha} line shifted due to the relative motion of the two stars. sobject_ID : 170603004601078.",
+            "captionLatex": ": Top: Detection of binarity through the cross-correlation function (CCF) as a function of radial velocity for a candidate spectrum. Bottom: The same binary spectrum with lines fit using our binary model. Dotted lines show the same $H_{\\alpha}$ line shifted due to the relative motion of the two stars. sobject_ID : 170603004601078."
+          },
+          {
             "url": "https://arxiv.org/html/2610.22707v1/figures/teff_vs_vsini_binned_2.png",
             "caption": ": Distribution of projected rotational velocity ( v ​ sin ⁡ i v\\sin i ) as a function of effective temperature ( T eff T_{\\mathrm{eff}} ) for GALAH stars with T eff < 7500 ​ K T_{\\mathrm{eff}}<7500\\,\\mathrm{K} . The background histogram shows the density of all stars in the sample. Red points indicate the median v ​ sin ⁡ i v\\sin i in constant bins of 10,000 stars, with vertical dashed lines marking the bin edges. Red region highlight stars above the 90th percentile of v ​ sin ⁡ i v\\sin i within each bin. We take these to be the high v ​ sin ⁡ i v\\sin i outliers described by the 4th criterion in Section 2.2 . We note that the plateau of points at 40 ​ km ​ s − 1 40\\,\\mathrm{km\\,s^{-1}} arises due to GALAH DR4 neural networks being trained only below this region, causing the model to clip or underestimate higher rotational velocities above this range.",
             "captionLatex": ": Distribution of projected rotational velocity ( $v\\sin i$ ) as a function of effective temperature ( $T_{\\mathrm{eff}}$ ) for GALAH stars with $T_{\\mathrm{eff}} 2.2 . We note that the plateau of points at $40\\,\\mathrm{km\\,s^{-1}}$ arises due to GALAH DR4 neural networks being trained only below this region, causing the model to clip or underestimate higher rotational velocities above this range."
@@ -203,23 +212,18 @@
             "captionLatex": ": Comparison of $\\chi^{2}$ values from fits to the same spectra, as obtained using our PSO model and the parameters from Traven et al. (2020) . For the latter, $\\chi^{2}$ values are computed by evaluating their published parameters with our forward model. Our fits yield lower $\\chi^{2}$ values, though this likely reflects differences in modelling approach rather than improved agreement with ground truth. As noted by Buder et al. (2025) , we find $\\chi^{2}$ values are consistently less than 1 due to overestimated uncertainties leading to smaller normalized residuals in the fit."
           },
           {
-            "url": "https://arxiv.org/html/2610.22707v1/delta_parameters_teff_logg_space.png",
-            "caption": ": Smoothed differences between resolved and unresolved stellar parameters in the unresolved T eff T_{\\mathrm{eff}} – log ⁡ g \\log g space. Panels show differences for T eff T_{\\mathrm{eff}} (a), log ⁡ g \\log g (b), [Fe/H] (c), and age (d). Solar-like isochrones (Age = 4.5 Gyr, [Fe/H] = 0) are shown as dashed lines.",
-            "captionLatex": ": Smoothed differences between resolved and unresolved stellar parameters in the unresolved $T_{\\mathrm{eff}}$ – $\\log g$ space. Panels show differences for $T_{\\mathrm{eff}}$ (a), $\\log g$ (b), [Fe/H] (c), and age (d). Solar-like isochrones (Age = 4.5 Gyr, [Fe/H] = 0) are shown as dashed lines."
+            "url": "https://arxiv.org/html/2610.22707v1/boxplot_traven_comparison_narrow_column.svg",
+            "caption": ": A comparison of parameters between this study and Traven et al. (2020) . We use the parameters fitted by Traven et al. (2017) for mutually analysed spectra as inputs to our binary model, enabling a direct comparison of performance and validation of our method. The most discrepant parameters are [Fe/H], log ⁡ g \\log g (for the secondary component), and an apparent systematic offset of − 100 -100 K in T eff T_{\\text{eff}} . When restricting the comparison to spectra that our model fits better, we find that T eff T_{\\text{eff}} is the primary driver of improved fit quality, with differences of around − 300 -300 K in these cases. These differences observed between parameter values may be due to differences in the underlying modelling approaches rather than reflecting true discrepancies in the physical properties of the stars. However we note that T eff T_{\\text{eff}} is a particularly influential parameter in synthetic spectra fitting.",
+            "captionLatex": ": A comparison of parameters between this study and Traven et al. (2020) . We use the parameters fitted by Traven et al. (2017) for mutually analysed spectra as inputs to our binary model, enabling a direct comparison of performance and validation of our method. The most discrepant parameters are [Fe/H], $\\log g$ (for the secondary component), and an apparent systematic offset of $-100$ K in $T_{\\text{eff}}$ . When restricting the comparison to spectra that our model fits better, we find that $T_{\\text{eff}}$ is the primary driver of improved fit quality, with differences of around $-300$ K in these cases. These differences observed between parameter values may be due to differences in the underlying modelling approaches rather than reflecting true discrepancies in the physical properties of the stars. However we note that $T_{\\text{eff}}$ is a particularly influential parameter in synthetic spectra fitting."
           },
           {
-            "url": "https://arxiv.org/html/2610.22707v1/figures/delta_FeH_T_Logg.png",
-            "caption": ": Differences in stellar parameters between unresolved and resolved binary model fits, shown as a function of the primary component’s value from the binary fit. Each panel displays the difference (unresolved-star − - resolved binary star) for [Fe/H], T eff T_{\\mathrm{eff}} , and log ⁡ g \\log g , respectively, plotted against the corresponding parameter value for the primary star. Point density is indicated by colour.",
-            "captionLatex": ": Differences in stellar parameters between unresolved and resolved binary model fits, shown as a function of the primary component’s value from the binary fit. Each panel displays the difference (unresolved-star $-$ resolved binary star) for [Fe/H], $T_{\\mathrm{eff}}$ , and $\\log g$ , respectively, plotted against the corresponding parameter value for the primary star. Point density is indicated by colour."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.22707v1/figures/mass_ratio_vs_feh_2.png",
-            "caption": ": Distribution of [Fe/H] as a function of mass ratio M 1 M 2 \\frac{M_{1}}{M_{2}} . A linear fit (red dashed line) shows that equal-mass systems tend to have lower [Fe/H] values, or systems with lower [Fe/H] values preferentially have equal masses.",
-            "captionLatex": ": Distribution of [Fe/H] as a function of mass ratio $\\frac{M_{1}}{M_{2}}$ . A linear fit (red dashed line) shows that equal-mass systems tend to have lower [Fe/H] values, or systems with lower [Fe/H] values preferentially have equal masses."
+            "url": "https://arxiv.org/html/2610.22707v1/rv_diff_histogram.svg",
+            "caption": ": The difference between the RV fit by the GALAH single-star model and by our analysis (RV GALAH {}_{\\text{GALAH}} - RV 1 ). The distribution is sharply peaked at zero, with the vast majority of values falling within ± 10 ​ km ​ s − 1 \\pm 10\\,\\mathrm{km\\,s^{-1}} (the 1 ​ σ 1\\sigma interval), indicating that in most cases the single-star fit adopts the RV of one of the binary components.",
+            "captionLatex": ": The difference between the RV fit by the GALAH single-star model and by our analysis (RV ${}_{\\text{GALAH}}$ - RV 1 ). The distribution is sharply peaked at zero, with the vast majority of values falling within $\\pm 10\\,\\mathrm{km\\,s^{-1}}$ (the $1\\sigma$ interval), indicating that in most cases the single-star fit adopts the RV of one of the binary components."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.22707v1/figures/teff_vs_vsini_binned_2.png",
-        "thumbnailAlt": ": Distribution of projected rotational velocity ( v ​ sin ⁡ i v\\sin i ) as a function of effective temperature ( T eff T_{\\mathrm{eff}} ) for GALAH stars with T eff < 7500 ​ K T_{\\mathrm{eff}}<7500\\,\\mathrm{K} . The background histogram shows the density of all stars in the sample. Red points indica",
+        "thumbnailUrl": "https://arxiv.org/html/2610.22707v1/comparison_ccf_170603004601078.svg",
+        "thumbnailAlt": ": Top: Detection of binarity through the cross-correlation function (CCF) as a function of radial velocity for a candidate spectrum. Bottom: The same binary spectrum with lines fit using our binary model. Dotted lines show the same H α H_{\\alpha} line shifted due to the relative motion of the two st",
         "catchupDate": "2026-10-19"
       },
       {
@@ -373,6 +377,31 @@
             "url": "https://arxiv.org/html/2610.23142v1/figure1.png",
             "caption": ": Spectral Fisher-information geometry for the representative T eff = 3800 ​ K T_{\\rm eff}=3800\\,{\\rm K} , log ⁡ g = 0.0 \\log g=0.0 , ξ = 3 ​ km ​ s − 1 \\xi=3\\,{\\rm km\\,s^{-1}} , and [ Z ] = 0.0 [Z]=0.0 model at R = 2000 R=2000 and S / N = 200 {\\rm S/N}=200 per pixel. Panel (a) shows the correlations derived from the inverse spectral Fisher matrix, panel (b) gives the eigenvalues relative to that of the strongest mode, and panel (c) shows the eigenvector components in the scaled coordinates defined in Appendix B.1 . All panels refer to the spectral matrix before addition of the gravity prior, and the eigenmodes are ordered from the strongest to the weakest.",
             "captionLatex": ": Spectral Fisher-information geometry for the representative $T_{\\rm eff}=3800\\,{\\rm K}$ , $\\log g=0.0$ , $\\xi=3\\,{\\rm km\\,s^{-1}}$ , and $[Z]=0.0$ model at $R=2000$ and ${\\rm S/N}=200$ per pixel. Panel (a) shows the correlations derived from the inverse spectral Fisher matrix, panel (b) gives the eigenvalues relative to that of the strongest mode, and panel (c) shows the eigenvector components in the scaled coordinates defined in Appendix B.1 . All panels refer to the spectral matrix before addition of the gravity prior, and the eigenmodes are ordered from the strongest to the weakest."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23142v1/figure2.svg",
+            "caption": ": Cumulative metallicity information across the extended J J -band interval. The curves show the median cumulative raw information (blue) and nuisance-orthogonal information (orange) for [ Z ] [Z] across the six atmospheric nodes, while the shaded regions span their full ranges. Each curve is normalised by its total over 1.155 1.155 – 1.340 ​ μ ​ m 1.340\\,\\mu{\\rm m} ; the dashed line marks 1.22 ​ μ ​ m 1.22\\,\\mu{\\rm m} , the grey region denotes the excluded Mg i interval, and the dotted lines indicate selected Mg i and Al i features and the blended region near 1.243 ​ μ ​ m 1.243\\,\\mu{\\rm m}",
+            "captionLatex": ": Cumulative metallicity information across the extended $J$ -band interval. The curves show the median cumulative raw information (blue) and nuisance-orthogonal information (orange) for $[Z]$ across the six atmospheric nodes, while the shaded regions span their full ranges. Each curve is normalised by its total over $1.155$ – $1.340\\,\\mu{\\rm m}$ ; the dashed line marks $1.22\\,\\mu{\\rm m}$ , the grey region denotes the excluded Mg i interval, and the dotted lines indicate selected Mg i and Al i features and the blended region near $1.243\\,\\mu{\\rm m}$"
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23142v1/figure3.svg",
+            "caption": ": Metallicity recovery from ten paired noise realisations using the standard, Gazak-like, and exact-Gazak continuum treatments at T eff = 3800 T_{\\rm eff}=3800 K, log ⁡ g = 0.0 \\log g=0.0 , ξ = 3 \\xi=3 km s -1 , and S / N = 200 \\mathrm{S/N}=200 per pixel. Panels (a) and (b) show [ Z ] in = 0.0 [Z]_{\\rm in}=0.0 and − 0.5 -0.5 , respectively, and the horizontal line marks exact recovery.",
+            "captionLatex": ": Metallicity recovery from ten paired noise realisations using the standard, Gazak-like, and exact-Gazak continuum treatments at $T_{\\rm eff}=3800$ K, $\\log g=0.0$ , $\\xi=3$ km s -1 , and $\\mathrm{S/N}=200$ per pixel. Panels (a) and (b) show $[Z]_{\\rm in}=0.0$ and $-0.5$ , respectively, and the horizontal line marks exact recovery."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23142v1/figure4.svg",
+            "caption": ": Metallicity recovery in the CNO cross-grid experiment. The columns show mocks generated with the solar, mild, and heavy mixtures, and the rows show [ Z ] in = 0.0 [Z]_{\\rm in}=0.0 and − 0.5 -0.5 ; black circles, blue squares, and orange triangles denote fits with the solar, mild, and heavy grids, respectively. Filled symbols mark matched mixtures, open symbols mark mismatches, and the grey bar in panel (c) gives the median 68% posterior interval for the 54 fits.",
+            "captionLatex": ": Metallicity recovery in the CNO cross-grid experiment. The columns show mocks generated with the solar, mild, and heavy mixtures, and the rows show $[Z]_{\\rm in}=0.0$ and $-0.5$ ; black circles, blue squares, and orange triangles denote fits with the solar, mild, and heavy grids, respectively. Filled symbols mark matched mixtures, open symbols mark mismatches, and the grey bar in panel (c) gives the median 68% posterior interval for the 54 fits."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23142v1/figure5.svg",
+            "caption": ": Raw and nuisance-orthogonal information densities for the representative T eff = 3800 ​ K T_{\\rm eff}=3800\\,{\\rm K} , log ⁡ g = 0.0 \\log g=0.0 , ξ = 3 ​ km ​ s − 1 \\xi=3\\,{\\rm km\\,s^{-1}} , and [ Z ] = 0.0 [Z]=0.0 node. Each panel gives the information per three pixels as a percentage of the corresponding total raw information; the annotation reports the independent-information fraction η α \\eta_{\\alpha} .",
+            "captionLatex": ": Raw and nuisance-orthogonal information densities for the representative $T_{\\rm eff}=3800\\,{\\rm K}$ , $\\log g=0.0$ , $\\xi=3\\,{\\rm km\\,s^{-1}}$ , and $[Z]=0.0$ node. Each panel gives the information per three pixels as a percentage of the corresponding total raw information; the annotation reports the independent-information fraction $\\eta_{\\alpha}$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23142v1/figure_6.svg",
+            "caption": ": Global comparison between the observed spectra and the preferred model spectra for the Per OB1 sample. Black and colour lines show the observations and models, respectively, in the Y Y , J J , and K K bands. Only the retained pixels in the extended J J -band interval contributed to the inference; the Y Y - and K K -band models are posterior predictions. The spectra are shifted vertically and ordered by identifier, with both observations of BD+59 372 shown separately.",
+            "captionLatex": ": Global comparison between the observed spectra and the preferred model spectra for the Per OB1 sample. Black and colour lines show the observations and models, respectively, in the $Y$ , $J$ , and $K$ bands. Only the retained pixels in the extended $J$ -band interval contributed to the inference; the $Y$ - and $K$ -band models are posterior predictions. The spectra are shifted vertically and ordered by identifier, with both observations of BD+59 372 shown separately."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2610.23142v1/figure1.png",
@@ -422,45 +451,44 @@
         ],
         "figures": [
           {
-            "url": "https://arxiv.org/html/2610.23326v1/Figures/Gage_maps.png",
-            "caption": ": Spatial distribution of the GAGE survey fields (B1 to B15) in Galactic coordinates. The B2 field targeted in this work is highlighted as a filled blue mosaic near the center ( l ≈ 0 ∘ l\\approx 0^{\\circ} , b ≈ − 6 ∘ b\\approx-6^{\\circ} ). The background consists of a 2MASS color composite image of the Galactic bulge region.",
-            "captionLatex": ": Spatial distribution of the GAGE survey fields (B1 to B15) in Galactic coordinates. The B2 field targeted in this work is highlighted as a filled blue mosaic near the center ( $l\\approx 0^{\\circ}$ , $b\\approx-6^{\\circ}$ ). The background consists of a 2MASS color composite image of the Galactic bulge region."
+            "url": "https://arxiv.org/html/2610.23326v2/Figures/Gage_maps.png",
+            "caption": ": Spatial distribution of the GAGE survey fields (B1 to B15) in Galactic coordinates. The B2 field targeted in this work is highlighted as a filled blue mosaic near the centre ( l ≈ 0 ∘ l\\approx 0^{\\circ} , b ≈ − 6 ∘ b\\approx-6^{\\circ} ). The background consists of a 2MASS colour composite image of the Galactic bulge region.",
+            "captionLatex": ": Spatial distribution of the GAGE survey fields (B1 to B15) in Galactic coordinates. The B2 field targeted in this work is highlighted as a filled blue mosaic near the centre ( $l\\approx 0^{\\circ}$ , $b\\approx-6^{\\circ}$ ). The background consists of a 2MASS colour composite image of the Galactic bulge region."
           },
           {
-            "url": "https://arxiv.org/html/2610.23326v1/Figures/snr_log.png",
-            "caption": ": Distribution between GLS power peak vs. normalized GLS Power SNR. Gray points represent the analyzed sources, based on our initial selection. Open green squares indicate all the known OGLE IV variables in the field. Peach circles highlight the OGLE IV variables that with our data show high-quality light curves. The solid black line denotes the threshold used as our final selection boundary, and it marks the 15th percentile distribution in this plane."
+            "url": "https://arxiv.org/html/2610.23326v2/Figures/snr_log.png",
+            "caption": ": Distribution between GLS power peak vs normalised GLS power_SNR. Grey points represent the analysed sources, based on our initial selection. Open green squares indicate all the known OGLE IV variables in the field. Peach circles highlight the OGLE IV variables that with our data show high-quality light curves. The solid black line denotes the threshold used as our final selection boundary, and it marks the 15th percentile distribution in this plane."
           },
           {
-            "url": "https://arxiv.org/html/2610.23326v1/Figures/204537r_lcv.png",
-            "caption": ": Sample phased light curves in the r r –band. Panels a to c, show High-Quality detections identified during the visual inspection. Panel d shows a marginal detection of an OGLE IV ECL excluded from the final sample due to insufficient phase coverage, as described in the text.",
-            "captionLatex": ": Sample phased light curves in the $r$ –band. Panels a to c, show High-Quality detections identified during the visual inspection. Panel d shows a marginal detection of an OGLE IV ECL excluded from the final sample due to insufficient phase coverage, as described in the text."
+            "url": "https://arxiv.org/html/2610.23326v2/Figures/204537r_lcv.png",
+            "caption": ": Sample phased light curves in the r r band. Panels (a) to (c): High-quality detections identified during visual inspection. Panel (d): Marginal detection of an OGLE IV ECL excluded from the final sample due to insufficient phase coverage, as described in the text.",
+            "captionLatex": ": Sample phased light curves in the $r$ band. Panels (a) to (c): High-quality detections identified during visual inspection. Panel (d): Marginal detection of an OGLE IV ECL excluded from the final sample due to insufficient phase coverage, as described in the text."
           },
           {
-            "url": "https://arxiv.org/html/2610.23326v1/Figures/map_scale_clusters.png",
-            "caption": ": Spatial distribution of the B2 variables. The gray features represents the footprint of the observed field, while the black points highlight the GAGE variable stars detected using our algorithm. A 30 ′ 30^{\\prime} scale bar is provided for reference. The distinct overdensity of sources in the lower-left region of the diagram corresponds to variable members belonging to the globular clusters NGC 6558 and NGC 6569 which are highlighted with green and red, respectively.",
-            "captionLatex": ": Spatial distribution of the B2 variables. The gray features represents the footprint of the observed field, while the black points highlight the GAGE variable stars detected using our algorithm. A $30^{\\prime}$ scale bar is provided for reference. The distinct overdensity of sources in the lower-left region of the diagram corresponds to variable members belonging to the globular clusters NGC 6558 and NGC 6569 which are highlighted with green and red, respectively."
+            "url": "https://arxiv.org/html/2610.23326v2/Figures/map_scale_clusters.png",
+            "caption": ": Spatial distribution of the B2 variables. The grey features represent the footprint of the observed field, while the black points highlight the GAGE variable stars detected using our algorithm. A 30 ′ 30^{\\prime} scale bar is provided for reference. The distinct overdensity of sources in the lower-left region of the diagram corresponds to variable members belonging to the globular clusters NGC 6558 and NGC 6569, which are highlighted in green and red, respectively.",
+            "captionLatex": ": Spatial distribution of the B2 variables. The grey features represent the footprint of the observed field, while the black points highlight the GAGE variable stars detected using our algorithm. A $30^{\\prime}$ scale bar is provided for reference. The distinct overdensity of sources in the lower-left region of the diagram corresponds to variable members belonging to the globular clusters NGC 6558 and NGC 6569, which are highlighted in green and red, respectively."
           },
           {
-            "url": "https://arxiv.org/html/2610.23326v1/Figures/Validation_Feature_Significance.png",
-            "caption": ": Gini Importance scores computed from the optimized Random Forest classifier ( N est = 4000 N_{\\rm est}=4000 ), ranking the relative leverage of the 25 input features extracted from our multi-band ( u , g , r , i , z u,g,r,i,z ) light curve pipeline. The primary pulsation period dominates the classification with a weight of ∼ \\sim 29%, driving the primary separation between major variability classes. Calibrated redder passbands ( z z , i i , r r ) and u u –band amplitude ( a ​ m ​ p ​ _ ​ u amp\\_u ) form the secondary decision tier to maintain stability against heavy differential extinction. High-order structural parameters, color indices, and amplitude ratios function as fine-tuned, localized phase separators to break degeneracies in narrow boundary regimes. Summary classifier metrics (OOB accuracy = 96.17%) and training sample sizes ( N = 1,097 N=1,097 , exclusively including ECL, DSCT, RRab, and RRc; excluding Cepheids and LPVs) are detailed in the inset box.",
-            "captionLatex": ": Gini Importance scores computed from the optimized Random Forest classifier ( $N_{\\rm est}=4000$ ), ranking the relative leverage of the 25 input features extracted from our multi-band ( $u,g,r,i,z$ ) light curve pipeline. The primary pulsation period dominates the classification with a weight of $\\sim$ 29%, driving the primary separation between major variability classes. Calibrated redder passbands ( $z$ , $i$ , $r$ ) and $u$ –band amplitude ( $amp\\_u$ ) form the secondary decision tier to maintain stability against heavy differential extinction. High-order structural parameters, color indices, and amplitude ratios function as fine-tuned, localized phase separators to break degeneracies in narrow boundary regimes. Summary classifier metrics (OOB accuracy = 96.17%) and training sample sizes ( $N=1,097$ , exclusively including ECL, DSCT, RRab, and RRc; excluding Cepheids and LPVs) are detailed in the inset box."
+            "url": "https://arxiv.org/html/2610.23326v2/Figures/Validation_Feature_Significance.png",
+            "caption": ": Gini importance scores computed from the optimised random forest classifier ( N est = 4000 N_{\\rm est}=4000 ), ranking the relative leverage of the 25 input features extracted from our multi-band ( u , g , r , i , z u,g,r,i,z ) light curve pipeline. The primary pulsation period dominates the classification with a weight of ∼ \\sim 29%, driving the primary separation between major variability classes. Calibrated redder passbands ( z z , i i , r r ) and u u –band amplitude ( a ​ m ​ p ​ _ ​ u amp\\_u ) form the secondary decision tier to maintain stability against heavy differential extinction. High-order structural parameters, colour indices, and amplitude ratios function as fine-tuned localised phase separators to break degeneracies in narrow boundary regimes. Summary classifier metrics (OOB accuracy = 96.17%) and training sample sizes ( N = 1,097 N=1,097 , exclusively including ECL, DSCT, RRab, and RRc stars; excluding Cepheids and LPVs) are detailed in the inset box.",
+            "captionLatex": ": Gini importance scores computed from the optimised random forest classifier ( $N_{\\rm est}=4000$ ), ranking the relative leverage of the 25 input features extracted from our multi-band ( $u,g,r,i,z$ ) light curve pipeline. The primary pulsation period dominates the classification with a weight of $\\sim$ 29%, driving the primary separation between major variability classes. Calibrated redder passbands ( $z$ , $i$ , $r$ ) and $u$ –band amplitude ( $amp\\_u$ ) form the secondary decision tier to maintain stability against heavy differential extinction. High-order structural parameters, colour indices, and amplitude ratios function as fine-tuned localised phase separators to break degeneracies in narrow boundary regimes. Summary classifier metrics (OOB accuracy = 96.17%) and training sample sizes ( $N=1,097$ , exclusively including ECL, DSCT, RRab, and RRc stars; excluding Cepheids and LPVs) are detailed in the inset box."
           },
           {
-            "url": "https://arxiv.org/html/2610.23326v1/Figures/Classifier_Confusion.png",
-            "caption": ": Confusion matrix evaluated on the independent OGLE IV cross-matched validation sample ( N = 3,464 N=3,464 ).",
-            "captionLatex": ": Confusion matrix evaluated on the independent OGLE IV cross-matched validation sample ( $N=3,464$ )."
+            "url": "https://arxiv.org/html/2610.23326v2/Figures/Classifier_Confusion.png",
+            "caption": ": Confusion matrix evaluated on the independent OGLE IV cross-matched validation sample (N = 3,464)."
           },
           {
-            "url": "https://arxiv.org/html/2610.23326v1/Figures/44384_multiband_lc.png",
+            "url": "https://arxiv.org/html/2610.23326v2/Figures/44384_multiband_lc.png",
             "caption": "Figure 7 from the paper"
           },
           {
-            "url": "https://arxiv.org/html/2610.23326v1/Figures/415076_multiband_lc.png",
+            "url": "https://arxiv.org/html/2610.23326v2/Figures/415076_multiband_lc.png",
             "caption": "Figure 8 from the paper"
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.23326v1/Figures/Gage_maps.png",
-        "thumbnailAlt": ": Spatial distribution of the GAGE survey fields (B1 to B15) in Galactic coordinates. The B2 field targeted in this work is highlighted as a filled blue mosaic near the center ( l ≈ 0 ∘ l\\approx 0^{\\circ} , b ≈ − 6 ∘ b\\approx-6^{\\circ} ). The background consists of a 2MASS color composite image of t",
+        "thumbnailUrl": "https://arxiv.org/html/2610.23326v2/Figures/Gage_maps.png",
+        "thumbnailAlt": ": Spatial distribution of the GAGE survey fields (B1 to B15) in Galactic coordinates. The B2 field targeted in this work is highlighted as a filled blue mosaic near the centre ( l ≈ 0 ∘ l\\approx 0^{\\circ} , b ≈ − 6 ∘ b\\approx-6^{\\circ} ). The background consists of a 2MASS colour composite image of ",
         "catchupDate": "2026-10-19"
       },
       {
@@ -560,6 +588,23 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2610.23636v1/spatial_distribution.svg",
+            "caption": "Spatial distribution of the stars analysed in this work. Symbols and colours represent spectra obtained with different spectrographs. Blue circles denote stars with Hectospec spectra obtained in this work, while black dots correspond to Hectospec observations from Hsu et al. (2012) . Red, green, and magenta dots represent stars observed with spectrographs at the SPMO, MDMO, and FLWO observatories, respectively. The large dashed rectangle marks the studied region that includes the ONC, and the large open circles indicate the Hectospec fields analysed in this work (yellow) and those from Hsu et al. (2012, ; gray) , who studied the low-mass stellar population in L1641."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23636v1/SpT_vs_EWHa.svg",
+            "caption": "Logarithm of the H α \\alpha equivalent width as a function of spectral type. We identify 341 accretors (red), 423 non-accretors (green) and 112 WC stars (blue). The dotted and dashed lines indicate the classification boundaries defined by Briceño et al. (2019) for TTS.",
+            "captionLatex": "Logarithm of the H $\\alpha$ equivalent width as a function of spectral type. We identify 341 accretors (red), 423 non-accretors (green) and 112 WC stars (blue). The dotted and dashed lines indicate the classification boundaries defined by Briceño et al. (2019) for TTS."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23636v1/Figure3_reproduced.svg",
+            "caption": "Comparison between the spectral types derived in this work and those reported in previous studies: H 1997 and H 2013 ( Hillenbrand, 1997 ; Hillenbrand et al., 2013 ) , DaRio 2012 ( Da Rio et al., 2012 ) , Fang 2017 and Fang 2021 ( Fang et al., 2017 ; Fang et al., 2021 ) , DaRio 2016 ( Da Rio et al., 2016 ) , Kounkel 2018 ( Kounkel et al., 2018 ) and Sprague 2022 ( Sprague et al., 2022 ) . Vertical error bars represent the uncertainties associated with our spectral type classification. The solid line indicates the one-to-one relation. For most stars, the spectral types derived in this work agree with those reported in the literature within the uncertainties."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23636v1/PLX_vs_PM.svg",
+            "caption": "Parallaxes versus proper-motion modulus for Gaia DR3 sources that satisfy the astrometric quality criterion described in Section 3.2 (grey dots). Red circles represent stars from the main sample analysed in this work, while blue circles indicate spectroscopically identified TTS (spec_flag = TTS, CTTS, WTTS, or CWTTS). The blue lines mark the kinematic selection region"
+          },
+          {
             "url": "https://arxiv.org/html/2610.23636v1/AV_comparison.png",
             "caption": "Comparison between extinction estimates derived using nominal filter wavelengths and those obtained using effective wavelengths that account for the intrinsic SED of the source and the filter transmission curves. The one-to-one relation is shown for reference (dashed line). The colour bar indicates the effective temperature of the sources."
           },
@@ -576,28 +621,10 @@
           {
             "url": "https://arxiv.org/html/2610.23636v1/age_corner_std.png",
             "caption": "Comparison of stellar ages derived with the MassAge code using different non-magnetic evolutionary models. Each panel compares a pair of models, with the one-to-one relation shown for reference. Stellar ages are expressed in Myr. The abbreviations denote the evolutionary models adopted: Pa = PARSEC ( Marigo et al., 2017 ) , Mi = MIST ( Dotter, 2016 ) , SF = Siess et al. (2000) , Pi = Pisa ( Tognelli et al., 2011 ) , Ba = Baraffe et al. (2002) ; Baraffe et al. (2015) , and S00 = Somers et al. (2020) without stellar spots. The colour of each point indicates the stellar masses from S00, as shown by the colour bar."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.23636v1/age_corner_mag.png",
-            "caption": "Comparison of stellar ages derived with the MassAge code using evolutionary models that incorporate magnetic fields or stellar spots. Each panel compares a pair of models, with the one-to-one relation shown for reference. Stellar ages are expressed in Myr. The abbreviations denote the evolutionary models adopted: Fs = Feiden (2016) non-magnetic model, Fm = Feiden (2016) magnetic model, S00 = Somers et al. (2020) without stellar spots, and S34, S51, and S84 = Somers et al. (2020) models with 34%, 51%, and 85% spot coverage, respectively. The colour of each point indicates the stellar masses from S00, as shown by the colour bar."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.23636v1/IRAC_classification.png",
-            "caption": "Colour-magnitude diagrams used to identify stars with infrared excesses at 5.8 and 8.0 µm. YSOs from Megeath et al. (2016) are shown as black dots. Stars in the main sample are shown as blue open circles, and bona fide T Tauri stars, which constitute a subset of the main sample, are highlighted with red open circles. The photospheric limits (black solid lines) were derived from Gaussian fits to the K-[3.6], K-[4.5], K-[5.8], and K-[8.0] colour distributions. The lower limits for CII objects from Luhman et al. (2010) (dotted lines) and the CII/CI boundaries corresponding to a flat SED (dashed-dotted lines) are also shown."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.23636v1/Km8p0_vs_Km24_0p3_and_0p5Msun_1Myr_DAGA.png",
-            "caption": "Synthetic colors for grids of disc models, for central stars with masses 0.3 M ⊙ \\mathrm{M}_{\\odot} (squares) and a 0.5 M ⊙ \\mathrm{M}_{\\odot} (circles). The colour bar indicates the ϵ \\epsilon settling parameter and the size of the symbol represents the value of z big z_{\\mathrm{big}} . Vertical lines are the same as in Figure 11 .",
-            "captionLatex": "Synthetic colors for grids of disc models, for central stars with masses 0.3 $\\mathrm{M}_{\\odot}$ (squares) and a 0.5 $\\mathrm{M}_{\\odot}$ (circles). The colour bar indicates the $\\epsilon$ settling parameter and the size of the symbol represents the value of $z_{\\mathrm{big}}$ . Vertical lines are the same as in Figure 11 ."
-          },
-          {
-            "url": "https://arxiv.org/html/2610.23636v1/median_SED_ONC_Taurus_SigmaOri_Mauco16_normH_with_model_grid.png",
-            "caption": "Median SEDs of the ONC (blue), Taurus, from Esplin and Luhman (2019) (red), and σ \\sigma Ori from Maucó et al. (2016) (green). The shaded regions indicate the corresponding interquartile ranges. The diamonds and vertical bars represent the synthetic median SED and its interquartile range, respectively, obtained from a grid of disc models spanning a range of inclinations, dust-settling parameters, and mass accretion rates (see text for details). The dotted line shows the photospheric SED of an M4 star from Kenyon and Hartmann (1995) , included as a visual reference to illustrate the infrared excesses.",
-            "captionLatex": "Median SEDs of the ONC (blue), Taurus, from Esplin and Luhman (2019) (red), and $\\sigma$ Ori from Maucó et al. (2016) (green). The shaded regions indicate the corresponding interquartile ranges. The diamonds and vertical bars represent the synthetic median SED and its interquartile range, respectively, obtained from a grid of disc models spanning a range of inclinations, dust-settling parameters, and mass accretion rates (see text for details). The dotted line shows the photospheric SED of an M4 star from Kenyon and Hartmann (1995) , included as a visual reference to illustrate the infrared excesses."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2610.23636v1/AV_comparison.png",
-        "thumbnailAlt": "Comparison between extinction estimates derived using nominal filter wavelengths and those obtained using effective wavelengths that account for the intrinsic SED of the source and the filter transmission curves. The one-to-one relation is shown for reference (dashed line). The colour bar indicates ",
+        "thumbnailUrl": "https://arxiv.org/html/2610.23636v1/spatial_distribution.svg",
+        "thumbnailAlt": "Spatial distribution of the stars analysed in this work. Symbols and colours represent spectra obtained with different spectrographs. Blue circles denote stars with Hectospec spectra obtained in this work, while black dots correspond to Hectospec observations from Hsu et al. (2012) . Red, green, and",
         "catchupDate": "2026-10-19"
       },
       {
@@ -734,7 +761,50 @@
         "categories": [
           "astro-ph.SR"
         ],
-        "catchupDate": "2026-10-19"
+        "catchupDate": "2026-10-19",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.23852v1/SNe_flash_classification.svg",
+            "caption": ": Early-time spectra of all flash-spectroscopic classes (see Sect. 3 ) in the region where flash features appear. Class 1 (blue) shows intense He ii and N iii emission; class 2 (light blue) displays only intense He ii but lacks N iii ; class 3 (green) presents weak He ii emission; ledge (orange) exhibits a broad, asymmetric emission feature in the 4400-4800 Å range (shaded area); and non-flash (red) does not show any of these features. All spectra are normalised by fitting the continuum between 4000 and 6200 Å with a fourth-degree Legendre polynomial, excluding the 4400-4900 Å region to avoid the spectral features. Vertical lines mark the position of the most prominent flash-ionisation features. Each spectrum is labelled with the SN name, phase relative to the first-light epoch, and first-light uncertainty."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23852v1/LC_class_all_SNe.svg",
+            "caption": ": Left to right, top to bottom: Light curves in u / U u/U , B B , g g , V V , r r , and i i bands, corrected only for MW extinction. Line colours represent the SNe flash-spectroscopic classification of the SNe (see Sect. 3 ): ‘class 1+2’ (blue), ‘class 3’ (green), ‘ledge’ (orange), and ‘non-flash’ (red). Solid and dashed lines show SNe from the POISE and literature samples, respectively. ‘Non-classified’ SNe (grey) are displayed for completeness. Class 1+2 SNe are consistently brighter across all bands. In contrast, SNe II showing only a ledge-like feature have luminosities comparable to those SNe II without flash features.",
+            "captionLatex": ": Left to right, top to bottom: Light curves in $u/U$ , $B$ , $g$ , $V$ , $r$ , and $i$ bands, corrected only for MW extinction. Line colours represent the SNe flash-spectroscopic classification of the SNe (see Sect. 3 ): ‘class 1+2’ (blue), ‘class 3’ (green), ‘ledge’ (orange), and ‘non-flash’ (red). Solid and dashed lines show SNe from the POISE and literature samples, respectively. ‘Non-classified’ SNe (grey) are displayed for completeness. Class 1+2 SNe are consistently brighter across all bands. In contrast, SNe II showing only a ledge-like feature have luminosities comparable to those SNe II without flash features."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23852v1/rise_peak_mag_all_SNe.svg",
+            "caption": ": Peak absolute magnitude vs. time to peak in u / U u/U , B B , g g , V V , r r , and i i bands (left to right, top to bottom). Class 1+2 (blue), class 3 (green), ledge (orange), and non-flash SNe (red) are shown for the POISE (circles) and literature (triangles) samples. Fainter markers without black edges indicate upper and lower limits for time to peak and absolute magnitude, respectively. Non-classified SNe (grey) are included for completeness. The shaded ellipses are centred on the weighted mean of each parameter for class 1+2 (blue), ledge (orange), and non-flash SNe (red), with widths corresponding to 1 σ \\sigma and 2 σ \\sigma weighted standard deviation (from darker to lighter tones). Class 1+2 SNe exhibit brighter peak magnitudes than non-flash and ledge SNe, while class 3 SNe are mixed with the other classes. In the bluer bands (i.e. uBgV ), class 1+2 SNe present slightly longer rise times on average than non-flash SNe, whereas in the redder bands (i.e. r r and i i ) this trend reverses.",
+            "captionLatex": ": Peak absolute magnitude vs. time to peak in $u/U$ , $B$ , $g$ , $V$ , $r$ , and $i$ bands (left to right, top to bottom). Class 1+2 (blue), class 3 (green), ledge (orange), and non-flash SNe (red) are shown for the POISE (circles) and literature (triangles) samples. Fainter markers without black edges indicate upper and lower limits for time to peak and absolute magnitude, respectively. Non-classified SNe (grey) are included for completeness. The shaded ellipses are centred on the weighted mean of each parameter for class 1+2 (blue), ledge (orange), and non-flash SNe (red), with widths corresponding to 1 $\\sigma$ and 2 $\\sigma$ weighted standard deviation (from darker to lighter tones). Class 1+2 SNe exhibit brighter peak magnitudes than non-flash and ledge SNe, while class 3 SNe are mixed with the other classes. In the bluer bands (i.e. uBgV ), class 1+2 SNe present slightly longer rise times on average than non-flash SNe, whereas in the redder bands (i.e. $r$ and $i$ ) this trend reverses."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23852v1/tr_vs_tg.svg",
+            "caption": ": Comparison of epoch of maximum light (time to peak) in g g band vs. r r band (left panel) and i i band (right panel). Class 1+2 (blue), class 3 (green), ledge (orange), and non-flash SNe (red) from the POISE (circles) and literature (triangles) samples. Fainter markers without black edges represent SNe with at least one upper limit in either bands. Non-classified SNe (grey) are plotted for completeness. Dashed lines represent separate linear fits obtained via Monte Carlo simulations for class 1+2 (blue), non-flash (red), and non-flash + ledge SNe (orange), with the shaded regions showing the 1 σ \\sigma range of the fits. The fitted parameter values are given in each panel.",
+            "captionLatex": ": Comparison of epoch of maximum light (time to peak) in $g$ band vs. $r$ band (left panel) and $i$ band (right panel). Class 1+2 (blue), class 3 (green), ledge (orange), and non-flash SNe (red) from the POISE (circles) and literature (triangles) samples. Fainter markers without black edges represent SNe with at least one upper limit in either bands. Non-classified SNe (grey) are plotted for completeness. Dashed lines represent separate linear fits obtained via Monte Carlo simulations for class 1+2 (blue), non-flash (red), and non-flash + ledge SNe (orange), with the shaded regions showing the 1 $\\sigma$ range of the fits. The fitted parameter values are given in each panel."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23852v1/color_curves_4indices_all_SNe_mean_curve.svg",
+            "caption": ": From left to right, top to bottom: Early-time, MW-extinction-corrected ( g − r g-r ), ( B − V B-V ), ( g − i g-i ), and ( u − g u-g ) colour curves for class 1+2 (blue), class 3 (green), ledge (orange), and non-flash SNe (red). Non-classified SNe (grey) are included for completeness. The data points for each SN are connected by dashed lines for the POISE sample and by dotted lines for the literature sample. The solid lines show the weighted mean colour curve for each group, with the shaded regions indicating the 1 σ \\sigma uncertainty, accounting for both the dispersion and measurement uncertainties. Vertical lines mark the phases of 10 and 20 days. Class 1+2 SNe are, on average, bluer than non-flash SNe in all colours, while class 3 and ledge are spread between the two groups.",
+            "captionLatex": ": From left to right, top to bottom: Early-time, MW-extinction-corrected ( $g-r$ ), ( $B-V$ ), ( $g-i$ ), and ( $u-g$ ) colour curves for class 1+2 (blue), class 3 (green), ledge (orange), and non-flash SNe (red). Non-classified SNe (grey) are included for completeness. The data points for each SN are connected by dashed lines for the POISE sample and by dotted lines for the literature sample. The solid lines show the weighted mean colour curve for each group, with the shaded regions indicating the 1 $\\sigma$ uncertainty, accounting for both the dispersion and measurement uncertainties. Vertical lines mark the phases of 10 and 20 days. Class 1+2 SNe are, on average, bluer than non-flash SNe in all colours, while class 3 and ledge are spread between the two groups."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23852v1/combined_2022ffg_g-r.svg",
+            "caption": ": Example of colour-curve parameters measured in ( g-r ) for SN 2022ffg (class 1, i.e. showing intense emission lines of He ii and N iii in early spectroscopy). The colour-curve minimum ( t min t_{\\mathrm{min}} , yellow star) is shown together with an example of the Legendre-polynomial fit (dashed yellow line). The ( g − r g-r ) colours at 10 days (red cross) and 20 days (blue cross) are also shown. The median colour-curve slopes c ​ s 0 cs_{0} and c ​ s 1 cs_{1} from the Monte Carlo realisations are represented in red and blue, respectively. The green star corresponds to the phase and colour of the break ( t break t_{\\mathrm{break}} ) with its uncertainties. The c ​ s 0 cs_{0} fit starts after the colour minimum. This SN exhibits a flattening after the break, a behaviour typical of class 1+2 SNe.",
+            "captionLatex": ": Example of colour-curve parameters measured in ( g-r ) for SN 2022ffg (class 1, i.e. showing intense emission lines of He ii and N iii in early spectroscopy). The colour-curve minimum ( $t_{\\mathrm{min}}$ , yellow star) is shown together with an example of the Legendre-polynomial fit (dashed yellow line). The ( $g-r$ ) colours at 10 days (red cross) and 20 days (blue cross) are also shown. The median colour-curve slopes $cs_{0}$ and $cs_{1}$ from the Monte Carlo realisations are represented in red and blue, respectively. The green star corresponds to the phase and colour of the break ( $t_{\\mathrm{break}}$ ) with its uncertainties. The $cs_{0}$ fit starts after the colour minimum. This SN exhibits a flattening after the break, a behaviour typical of class 1+2 SNe."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23852v1/color20d_gr_vs_peakmag_g_reddening-vector.svg",
+            "caption": ": ( g − r g-r ) colour at 20 days after first light vs. peak absolute g g -band magnitude. Class 1+2 (blue), class 3 (green), ledge (orange), and non-flash SNe (red) are shown for the POISE (circles) and the literature (triangles) samples. Fainter markers without black edges represent SNe with upper limits on their peak absolute magnitudes. Non-classified SNe (grey) are plotted for completeness. The shaded ellipses indicate the weighted mean values of both parameters for each group and their 1 σ \\sigma , 2 σ \\sigma , and 3 σ \\sigma regions (from darker to lighter tones) for class 1+2 (blue), ledge (orange), and non-flash SNe (red). Class 1+2 SNe are, on average, more luminous and bluer than non-flash SNe, while class 3 and ledge SNe lie between the two groups in both parameters. The black arrow shows the reddening vector for A V = 1 A_{V}=1 mag, adopting the extinction law of Schlafly and Finkbeiner (2011) with R V = 3.1 R_{V}=3.1 .",
+            "captionLatex": ": ( $g-r$ ) colour at 20 days after first light vs. peak absolute $g$ -band magnitude. Class 1+2 (blue), class 3 (green), ledge (orange), and non-flash SNe (red) are shown for the POISE (circles) and the literature (triangles) samples. Fainter markers without black edges represent SNe with upper limits on their peak absolute magnitudes. Non-classified SNe (grey) are plotted for completeness. The shaded ellipses indicate the weighted mean values of both parameters for each group and their 1 $\\sigma$ , 2 $\\sigma$ , and 3 $\\sigma$ regions (from darker to lighter tones) for class 1+2 (blue), ledge (orange), and non-flash SNe (red). Class 1+2 SNe are, on average, more luminous and bluer than non-flash SNe, while class 3 and ledge SNe lie between the two groups in both parameters. The black arrow shows the reddening vector for $A_{V}=1$ mag, adopting the extinction law of Schlafly and Finkbeiner (2011) with $R_{V}=3.1$ ."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.23852v1/color_curves_g--r_all_SNe_breaks.svg",
+            "caption": ": Top: ( g − r g-r ) colour curves shifted to the phase and colour of the break for class 1+2 (blue), class 3 (green), ledge (orange), and non-flash SNe (red). The circles represent the data points of all SNe, while the solid lines show the weighted mean colour curve for the gold sample of each group, with the shaded regions indicating the 1 σ \\sigma uncertainty, accounting for both the dispersion and measurement uncertainties. The black dashed line illustrates a slope equal to the average of c ​ s 0 cs_{0} and c ​ s 1 cs_{1} of all SNe in the gold sample. The red error bar in the top-left corner indicates the typical 1 ​ σ 1\\sigma photometric uncertainty of the individual data points. Bottom: c ​ s 0 cs_{0} vs. c ​ s 1 cs_{1} for the ( g − r g-r ) colour for the gold (solid markers with black edges) and complete (shaded markers) samples. Circles and triangles indicate SNe from the POISE and literature samples, respectively. The ellipses are centred on the weighted mean value of each parameter for each group, and their widths represent 1 σ \\sigma , 2 σ \\sigma , and 3 σ \\sigma weighted standard deviation (from darker to lighter tones), computed using the gold sample only. Class 1+2 SNe show, on average, steeper c ​ s 0 cs_{0} and shallower c ​ s 1 cs_{1} than ledge, class 3, and non-flash SNe. Class 3 SNe are equally distributed around the other classes.",
+            "captionLatex": ": Top: ( $g-r$ ) colour curves shifted to the phase and colour of the break for class 1+2 (blue), class 3 (green), ledge (orange), and non-flash SNe (red). The circles represent the data points of all SNe, while the solid lines show the weighted mean colour curve for the gold sample of each group, with the shaded regions indicating the 1 $\\sigma$ uncertainty, accounting for both the dispersion and measurement uncertainties. The black dashed line illustrates a slope equal to the average of $cs_{0}$ and $cs_{1}$ of all SNe in the gold sample. The red error bar in the top-left corner indicates the typical $1\\sigma$ photometric uncertainty of the individual data points. Bottom: $cs_{0}$ vs. $cs_{1}$ for the ( $g-r$ ) colour for the gold (solid markers with black edges) and complete (shaded markers) samples. Circles and triangles indicate SNe from the POISE and literature samples, respectively. The ellipses are centred on the weighted mean value of each parameter for each group, and their widths represent 1 $\\sigma$ , 2 $\\sigma$ , and 3 $\\sigma$ weighted standard deviation (from darker to lighter tones), computed using the gold sample only. Class 1+2 SNe show, on average, steeper $cs_{0}$ and shallower $cs_{1}$ than ledge, class 3, and non-flash SNe. Class 3 SNe are equally distributed around the other classes."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.23852v1/SNe_flash_classification.svg",
+        "thumbnailAlt": ": Early-time spectra of all flash-spectroscopic classes (see Sect. 3 ) in the region where flash features appear. Class 1 (blue) shows intense He ii and N iii emission; class 2 (light blue) displays only intense He ii but lacks N iii ; class 3 (green) presents weak He ii emission; ledge (orange) exh"
       }
     ],
     "cross": [
@@ -1028,7 +1098,49 @@
           "astro-ph.GA",
           "astro-ph.SR"
         ],
-        "catchupDate": "2026-10-19"
+        "catchupDate": "2026-10-19",
+        "figures": [
+          {
+            "url": "https://arxiv.org/html/2610.22946v1/timeseries_cluster_mass_luminous_alt.svg",
+            "caption": "Evolution of total cluster mass (top) and luminous ( G < 20 G<20 ) cluster mass (bottom) for all simulations. The grey areas mark the 47 total cluster mass estimate and the luminous cluster mass estimate (calculated by taking the sum of all observed cluster members). The vertical dotted line marks the estimated age of M67 at 4 Gyr.",
+            "captionLatex": "Evolution of total cluster mass (top) and luminous ( $G 47 total cluster mass estimate and the luminous cluster mass estimate (calculated by taking the sum of all observed cluster members). The vertical dotted line marks the estimated age of M67 at 4 Gyr."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22946v1/timeseries_halfmass_radius_luminous.svg",
+            "caption": "Evolution of half-mass radius over time for all models, considering only luminous ( G < 20 G<20 ) systems. The grey area marks the observational radius estimate calculated using cluster member masses from 47 . The vertical dotted line marks the estimated age of M67 at 4 Gyr.",
+            "captionLatex": "Evolution of half-mass radius over time for all models, considering only luminous ( $G 47 . The vertical dotted line marks the estimated age of M67 at 4 Gyr."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22946v1/timeseries_core_radius.svg",
+            "caption": "Rolling average of nbody density core radius of simulations over time for all simulations. The vertical dotted line marks the estimated age of M67 at 4 Gyr."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22946v1/surface_brightness_profile_gaia_M67-5_4000.svg",
+            "caption": "Surface brightness profiles for M67-5 at 4 Gyr (red circles) and 47 cluster members (grey squares). The surface brightness is measured in Gaia G G mag per square arcsecond and only objects G < 20 G<20 are included in the calculation. Error bars for each annulus are calculated by dividing the annulus into eight equal sectors and taking the standard deviation of the surface brightness of each sector. Both the observed and model data points are fitted with an Elson et al. (1987) model (solid lines); this is a three-parameter model G ( r ) = G 0 ( 1 + r 2 / a 2 ) − γ / 2 G(r)=G_{0}(1+r^{2}/a^{2})^{-\\gamma/2} , where G 0 G_{0} is the central brightness, and a a is related to the core radius by r c = a ​ ( 2 γ / 2 − 1 ) 1 / 2 r_{\\mathrm{c}}=a(2^{\\gamma/2}-1)^{1/2} . A core radius of 0.9 pc was derived this way for both the observed and model data points.",
+            "captionLatex": "Surface brightness profiles for M67-5 at 4 Gyr (red circles) and 47 cluster members (grey squares). The surface brightness is measured in Gaia $G$ mag per square arcsecond and only objects $G Elson et al. (1987) model (solid lines); this is a three-parameter model $G(r)=G_{0}(1+r^{2}/a^{2})^{-\\gamma/2}$ , where $G_{0}$ is the central brightness, and $a$ is related to the core radius by $r_{\\mathrm{c}}=a(2^{\\gamma/2}-1)^{1/2}$ . A core radius of 0.9 pc was derived this way for both the observed and model data points."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22946v1/timeseries_binary_fraction_alt.svg",
+            "caption": "Evolution of binary fraction (top), main sequence binary fraction (middle), and observable main sequence binary fraction (similar to fig. 7 of Geller et al. 2013 , including binaries with M > 0.9 M>0.9 M ⊙ and P < 10 4 P<10^{4} d; bottom) over time for all simulations.",
+            "captionLatex": "Evolution of binary fraction (top), main sequence binary fraction (middle), and observable main sequence binary fraction (similar to fig. 7 of Geller et al. 2013 , including binaries with $M>0.9$ M ⊙ and $P<10^{4}$ d; bottom) over time for all simulations."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22946v1/timeseries_binding_energy_average.svg",
+            "caption": "Evolution of the hard-soft threshold binding energy of each simulation, defined here as the average kinetic energy of the cluster (top), and evolution of hard binary fraction – the fraction of binaries that are hard (bottom)."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22946v1/spatial_projected_M67-1.svg",
+            "caption": "Projected 2D spatial distribution of M67-1 at 4 Gyr in the nbody coordinate system. The Galactic centre is located in the negative x x direction, and the direction of motion of the cluster is in the positive y y direction. Lighter markers indicate higher spatial density.",
+            "captionLatex": "Projected 2D spatial distribution of M67-1 at 4 Gyr in the nbody coordinate system. The Galactic centre is located in the negative $x$ direction, and the direction of motion of the cluster is in the positive $y$ direction. Lighter markers indicate higher spatial density."
+          },
+          {
+            "url": "https://arxiv.org/html/2610.22946v1/spatial_projected_radec_alt_M67-1.svg",
+            "caption": "Projected 2D spatial distribution of M67-1 at 4 Gyr (left) and 47 Gaia members (right). Only cluster members with G < 20 G<20 are shown. The simulated cluster’s frame has been rotated by M67’s galactocentric coordinates l = 215 . ∘ 68 l=215\\aas@@fstack{\\circ}68 , b = 31 . ∘ 93 b=31\\aas@@fstack{\\circ}93 ( Bonatto & Bica, 2003 ) to simulate the observed plane of M67. In both plots, a lighter shade indicates higher spatial density.",
+            "captionLatex": "Projected 2D spatial distribution of M67-1 at 4 Gyr (left) and 47 Gaia members (right). Only cluster members with $G ( Bonatto & Bica, 2003 ) to simulate the observed plane of M67. In both plots, a lighter shade indicates higher spatial density."
+          }
+        ],
+        "thumbnailUrl": "https://arxiv.org/html/2610.22946v1/timeseries_cluster_mass_luminous_alt.svg",
+        "thumbnailAlt": "Evolution of total cluster mass (top) and luminous ( G < 20 G<20 ) cluster mass (bottom) for all simulations. The grey areas mark the 47 total cluster mass estimate and the luminous cluster mass estimate (calculated by taking the sum of all observed cluster members). The vertical dotted line marks t"
       },
       {
         "absId": "2610.23581",
@@ -1142,6 +1254,10 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2604.22605v3/Fig1.svg",
+            "caption": "The evolution of the luminosity and effective surface temperature (HR diagrams) of the model RSGs."
+          },
+          {
             "url": "https://arxiv.org/html/2604.22605v3/Fig2.png",
             "caption": "The luminosity and effective surface temperature of the model RSGs at the point of collapse."
           },
@@ -1159,27 +1275,22 @@
             "caption": "The evolution of the central temperature and density for all models."
           },
           {
+            "url": "https://arxiv.org/html/2604.22605v3/Fig6.svg",
+            "caption": "The compactness ξ 2.5 \\xi_{2.5} as a function of time before collapse for all models.",
+            "captionLatex": "The compactness $\\xi_{2.5}$ as a function of time before collapse for all models."
+          },
+          {
             "url": "https://arxiv.org/html/2604.22605v3/Fig7.png",
             "caption": "The compactness ξ 2.5 \\xi_{2.5} at the point of collapse for all models.",
             "captionLatex": "The compactness $\\xi_{2.5}$ at the point of collapse for all models."
           },
           {
-            "url": "https://arxiv.org/html/2604.22605v3/Fig9.png",
-            "caption": "The convective regions (top panel), core electron fraction (second panel), mass fractions (third panel), compactness (fourth panel), and neutrino luminosity (bottom panel) as a function of time before collapse for the 15 M ⊙ {\\rm M}_{\\odot} , η = 0.8 \\eta=0.8 and “core only” overshooting model. In the top panel, convective regions are shown in blue, and radiative regions are shown in white.",
-            "captionLatex": "The convective regions (top panel), core electron fraction (second panel), mass fractions (third panel), compactness (fourth panel), and neutrino luminosity (bottom panel) as a function of time before collapse for the 15 ${\\rm M}_{\\odot}$ , $\\eta=0.8$ and “core only” overshooting model. In the top panel, convective regions are shown in blue, and radiative regions are shown in white."
-          },
-          {
-            "url": "https://arxiv.org/html/2604.22605v3/Fig10.png",
-            "caption": "The core mass fraction of ten selected isotopes for all models. For each isotope, the symbols shifted leftwards indicate the abundance at 100 hours before collapse, the central set the abundances 10 hours before collapse, and the right-shifted symbols the abundance at 1 hour before collapse."
-          },
-          {
-            "url": "https://arxiv.org/html/2604.22605v3/Fig11.png",
-            "caption": "The total neutrino emission spectra, including both beta and pair processes, for all of the RSG models. The earliest time (100 hours pre-collapse) is unshifted, while later times are shifted upward by a multiplicative factor of 10 3 10^{3} (10 hours pre-collapse) and 10 6 10^{6} (1 hour pre-collapse). Each row contains a different mass (12, 15, 18, and 20 M ⊙ {\\rm M}_{\\odot} from top to bottom), while columns are separated into ν e \\nu_{e} , ν ¯ e \\bar{\\nu}_{e} , ν x \\nu_{x} and ν ¯ x \\bar{\\nu}_{x} from left to right.",
-            "captionLatex": "The total neutrino emission spectra, including both beta and pair processes, for all of the RSG models. The earliest time (100 hours pre-collapse) is unshifted, while later times are shifted upward by a multiplicative factor of $10^{3}$ (10 hours pre-collapse) and $10^{6}$ (1 hour pre-collapse). Each row contains a different mass (12, 15, 18, and 20 ${\\rm M}_{\\odot}$ from top to bottom), while columns are separated into $\\nu_{e}$ , $\\bar{\\nu}_{e}$ , $\\nu_{x}$ and $\\bar{\\nu}_{x}$ from left to right."
+            "url": "https://arxiv.org/html/2604.22605v3/Fig8.svg",
+            "caption": "The core electron fraction for all models as a function of the time before collapse."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2604.22605v3/Fig2.png",
-        "thumbnailAlt": "The luminosity and effective surface temperature of the model RSGs at the point of collapse.",
+        "thumbnailUrl": "https://arxiv.org/html/2604.22605v3/Fig1.svg",
+        "thumbnailAlt": "The evolution of the luminosity and effective surface temperature (HR diagrams) of the model RSGs.",
         "catchupDate": "2026-10-19"
       },
       {
@@ -1206,6 +1317,16 @@
             "captionLatex": "A moment of particularly good seeing in the observed region. Top : Red wing at + $1.2\\text{\\,}\\mathrm{\\text{Å}}$ from the Ca ii 8542 Å line centre. The white rectangle shows a quiet patch of the observation and is the region we later use to compare our inversion with the STiC inversion. Bottom : Ca ii 8542 Å line centre. The images were taken at 2014-06-24T09:15 and are cropped to $48\\aas@@fstack{\\prime\\prime}7\\times 48\\arcsec$ ."
           },
           {
+            "url": "https://arxiv.org/html/2608.26629v2/avg_spectrum.svg",
+            "caption": "Average Ca ii 8542 Å spectrum from the observations and the simulation. The blue line is taken from the FTS atlas. The black lines represent the synthetic spectra: the dashed line is averaged over the non-degraded spectra, and the solid line is averaged over the spectra degraded to the SST spatial and spectral resolution. The green line is the mean spectrum from the SST observation. All spectra are normalised by the local continuum at λ 0 + 1.2 Å \\lambda_{0}+$1.2\\text{\\,}\\mathrm{\\text{Å}}$ , which corresponds to the last wavelength point of the SST observation.",
+            "captionLatex": "Average Ca ii 8542 Å spectrum from the observations and the simulation. The blue line is taken from the FTS atlas. The black lines represent the synthetic spectra: the dashed line is averaged over the non-degraded spectra, and the solid line is averaged over the spectra degraded to the SST spatial and spectral resolution. The green line is the mean spectrum from the SST observation. All spectra are normalised by the local continuum at $\\lambda_{0}+$1.2\\text{\\,}\\mathrm{\\text{Å}}$$ , which corresponds to the last wavelength point of the SST observation."
+          },
+          {
+            "url": "https://arxiv.org/html/2608.26629v2/MAE.svg",
+            "caption": "MAE for the BiSPEC inversion of the temperature ( T T ) and line-of-sight velocity applied to the enhanced network simulation for nearest neighbour interpolation and the k k -NN medoid. The MAE is normalised with the mean of each quantity per each optical depth.",
+            "captionLatex": "MAE for the BiSPEC inversion of the temperature ( $T$ ) and line-of-sight velocity applied to the enhanced network simulation for nearest neighbour interpolation and the $k$ -NN medoid. The MAE is normalised with the mean of each quantity per each optical depth."
+          },
+          {
             "url": "https://arxiv.org/html/2608.26629v2/sim_comp_medoid_cityblock.png",
             "caption": "Comparison between the enhanced network simulation (original) and the BiSPEC inversion at log ⁡ τ 500 = − 1.8 \\log\\tau_{500}=-1.8 . The difference is taken as the original value minus the value of the inversion, and the relative difference for temperature is normalised by the ground truth value. In the line-of-sight velocity, negative (positive) values correspond to upflows (downflows) in the atmosphere.",
             "captionLatex": "Comparison between the enhanced network simulation (original) and the BiSPEC inversion at $\\log\\tau_{500}=-1.8$ . The difference is taken as the original value minus the value of the inversion, and the relative difference for temperature is normalised by the ground truth value. In the line-of-sight velocity, negative (positive) values correspond to upflows (downflows) in the atmosphere."
@@ -1221,23 +1342,13 @@
             "captionLatex": "Mean of the absolute relative error computed between the $k$ closest neighbours and the observation shown in Fig. 1 . Top row : Wavelength-averaged relative error of the fitted spectra. The crosses show the locations of the worst (red) and typical (pink) fitted pixels in the field of view. Bottom row : Spectra with the worst and typical fits. The worst fit has a mean relative error of 9.4%, and the typical fit lies at the median value of the mean relative error of 1.5%. Solid black lines show the observed spectra in the marked pixels, and the coloured lines show the synthetic spectra used in the inversion of the pixels. The dashed black lines show the average spectrum from the observation."
           },
           {
+            "url": "https://arxiv.org/html/2608.26629v2/inversion_deviation.svg",
+            "caption": "Spread of the inverted quantities compared with the spread of the same quantities in the simulation. The solid blue lines show the median of the absolute deviation over all inverted pixels, and the shaded blue regions show the area between the 16th and 84th percentiles of the absolute deviation. The dash-dotted black lines show the median absolute deviation of each quantity over all simulation columns, and the hashed grey regions show the area between the 16th and 84th percentiles of the simulation’s absolute deviation. Relative values were obtained by normalising by the median quantity at each optical depth. Top : Relative uncertainty in temperature. Bottom : Absolute uncertainty in the line-of-sight velocity."
+          },
+          {
             "url": "https://arxiv.org/html/2608.26629v2/heating.png",
             "caption": "Estimated chromospheric heating in the field of view shown in Fig. 1 . The chromospheric heating is the sum of the dissipative viscous and Joule heating processes integrated over the column-mass range 1 × 10 − 1 kg ​ m − 2 to 1 × 10 − 3 kg ​ m − 2 1\\text{\\times}{10}^{-1}\\text{\\,}\\mathrm{k}\\mathrm{g}\\,\\mathrm{m}^{-2}1\\text{\\times}{10}^{-3}\\text{\\,}\\mathrm{k}\\mathrm{g}\\,\\mathrm{m}^{-2} . Top : Histogram showing the distribution of uncertainties in our inferred heating. Bottom : Inferred chromospheric heating in the field of view. The letters (A, B, and C) highlight three bright blue grains with elevated heating.",
             "captionLatex": "Estimated chromospheric heating in the field of view shown in Fig. 1 . The chromospheric heating is the sum of the dissipative viscous and Joule heating processes integrated over the column-mass range $1\\text{\\times}{10}^{-1}\\text{\\,}\\mathrm{k}\\mathrm{g}\\,\\mathrm{m}^{-2}1\\text{\\times}{10}^{-3}\\text{\\,}\\mathrm{k}\\mathrm{g}\\,\\mathrm{m}^{-2}$ . Top : Histogram showing the distribution of uncertainties in our inferred heating. Bottom : Inferred chromospheric heating in the field of view. The letters (A, B, and C) highlight three bright blue grains with elevated heating."
-          },
-          {
-            "url": "https://arxiv.org/html/2608.26629v2/tseries.png",
-            "caption": "Inversion of events A and C marked in Fig. 8 . Top : Spectrograms from the observation. Middle : Time–distance evolution of the temperature. Bottom : Time–distance evolution of the line-of-sight velocity. Δ ​ t = 0 \\Delta t=0 corresponds to the same time as the frame at 2014-06-24T09:15. The sign of velocities follows the same convention as in Fig. 5 .",
-            "captionLatex": "Inversion of events A and C marked in Fig. 8 . Top : Spectrograms from the observation. Middle : Time–distance evolution of the temperature. Bottom : Time–distance evolution of the line-of-sight velocity. $\\Delta t=0$ corresponds to the same time as the frame at 2014-06-24T09:15. The sign of velocities follows the same convention as in Fig. 5 ."
-          },
-          {
-            "url": "https://arxiv.org/html/2608.26629v2/temp_comparison.png",
-            "caption": "Comparison between STiC and BiSPEC temperature inversions. The inversions are performed on the smaller patch shown in Fig. 1 . Top row : Inverted temperatures from a few selected pixels, which are marked with crosses in the bottom row. Bottom row : Inverted temperature obtained with STiC (left) and BiSPEC (right) at log ⁡ τ 500 = − 2 \\log\\tau_{500}=-2 . The depth at which we compare is marked on the x x -axis of the top plot.",
-            "captionLatex": "Comparison between STiC and BiSPEC temperature inversions. The inversions are performed on the smaller patch shown in Fig. 1 . Top row : Inverted temperatures from a few selected pixels, which are marked with crosses in the bottom row. Bottom row : Inverted temperature obtained with STiC (left) and BiSPEC (right) at $\\log\\tau_{500}=-2$ . The depth at which we compare is marked on the $x$ -axis of the top plot."
-          },
-          {
-            "url": "https://arxiv.org/html/2608.26629v2/vlos_comparison.png",
-            "caption": "Same as Fig. 10 but for line-of-sight velocity. Positive values (red) correspond to downflows, and negative values (blue) to upflows."
           }
         ],
         "thumbnailUrl": "https://arxiv.org/html/2608.26629v2/observation.png",
@@ -1263,6 +1374,26 @@
         ],
         "figures": [
           {
+            "url": "https://arxiv.org/html/2511.11796v2/densityProfile.svg",
+            "caption": "Density profiles as functions of radius (left) and enclosed baryonic mass (right) for all of the considered SN models roughly some 10 ms after core bounce when the shock has reached a radius of ∼ \\sim 100 km and an enclosed mass of ∼ \\sim 1.3 M ⊙ . The vertical lines in the inset depict the location of the (C+O)/He composition interface for a selected set of models.",
+            "captionLatex": "Density profiles as functions of radius (left) and enclosed baryonic mass (right) for all of the considered SN models roughly some 10 ms after core bounce when the shock has reached a radius of $\\sim$ 100 km and an enclosed mass of $\\sim$ 1.3 M ⊙ . The vertical lines in the inset depict the location of the (C+O)/He composition interface for a selected set of models."
+          },
+          {
+            "url": "https://arxiv.org/html/2511.11796v2/ExpEnergy_Rshock.svg",
+            "caption": "Evolution of the diagnostic (explosion) energies E exp E_{\\mathrm{exp}} (left; as defined in the main text) and of the angle-averaged shock radii (right) for all computed 3D SN models versus post-bounce time. The evolution in the left panel is followed until the remapping time t map = 2.5 ​ s t_{\\mathrm{map}}=2.5\\,\\mathrm{s} , after which the diagnostic energies have effectively reached their terminal values. In the right panel, the shock expansion is displayed only until 1 s after bounce for better visibility.",
+            "captionLatex": "Evolution of the diagnostic (explosion) energies $E_{\\mathrm{exp}}$ (left; as defined in the main text) and of the angle-averaged shock radii (right) for all computed 3D SN models versus post-bounce time. The evolution in the left panel is followed until the remapping time $t_{\\mathrm{map}}=2.5\\,\\mathrm{s}$ , after which the diagnostic energies have effectively reached their terminal values. In the right panel, the shock expansion is displayed only until 1 s after bounce for better visibility."
+          },
+          {
+            "url": "https://arxiv.org/html/2511.11796v2/Nimass_comp.svg",
+            "caption": "Evolution of the mass of Ni 56 {{}^{\\makebox[7.97226pt][r]{$\\scriptstyle 56$}}_{\\makebox[7.97226pt][r]{$\\scriptstyle$}}\\mathrm{Ni}} plus 50% of tracer X 56 {{}^{\\makebox[7.97226pt][r]{$\\scriptstyle 56$}}_{\\makebox[7.97226pt][r]{$\\scriptstyle$}}\\mathrm{X}} (left) and only Ni 56 {{}^{\\makebox[7.97226pt][r]{$\\scriptstyle 56$}}_{\\makebox[7.97226pt][r]{$\\scriptstyle$}}\\mathrm{Ni}} (right) in our 3D SN models. While Ni 56 {{}^{\\makebox[7.97226pt][r]{$\\scriptstyle 56$}}_{\\makebox[7.97226pt][r]{$\\scriptstyle$}}\\mathrm{Ni}} is predominantly synthesized during the first 0.5 s and plateaus after that (right panel), minor amounts of X 56 {{}^{\\makebox[7.97226pt][r]{$\\scriptstyle 56$}}_{\\makebox[7.97226pt][r]{$\\scriptstyle$}}\\mathrm{X}} are produced for at least one second longer.",
+            "captionLatex": "Evolution of the mass of ${{}^{\\makebox[7.97226pt][r]{$\\scriptstyle 56$}}_{\\makebox[7.97226pt][r]{$\\scriptstyle$}}\\mathrm{Ni}}$ plus 50% of tracer ${{}^{\\makebox[7.97226pt][r]{$\\scriptstyle 56$}}_{\\makebox[7.97226pt][r]{$\\scriptstyle$}}\\mathrm{X}}$ (left) and only ${{}^{\\makebox[7.97226pt][r]{$\\scriptstyle 56$}}_{\\makebox[7.97226pt][r]{$\\scriptstyle$}}\\mathrm{Ni}}$ (right) in our 3D SN models. While ${{}^{\\makebox[7.97226pt][r]{$\\scriptstyle 56$}}_{\\makebox[7.97226pt][r]{$\\scriptstyle$}}\\mathrm{Ni}}$ is predominantly synthesized during the first 0.5 s and plateaus after that (right panel), minor amounts of ${{}^{\\makebox[7.97226pt][r]{$\\scriptstyle 56$}}_{\\makebox[7.97226pt][r]{$\\scriptstyle$}}\\mathrm{X}}$ are produced for at least one second longer."
+          },
+          {
+            "url": "https://arxiv.org/html/2511.11796v2/burning_threshold_check.svg",
+            "caption": "Diagnostic explosion energy (left) and masses of 56 Ni as well as 56 Ni plus 50 % 50\\% of tracer 56 X (right) as functions of time in model SW26.2 for different threshold temperatures where the NSE description for the nuclear composition is replaced by the use of our small α \\alpha -network, which is applied at temperatures below 8 GK in our standard treatment. The final yields do not sensitively depend on the choice of the threshold temperature between 5.5 GK and 8 GK.",
+            "captionLatex": "Diagnostic explosion energy (left) and masses of 56 Ni as well as 56 Ni plus $50\\%$ of tracer 56 X (right) as functions of time in model SW26.2 for different threshold temperatures where the NSE description for the nuclear composition is replaced by the use of our small $\\alpha$ -network, which is applied at temperatures below 8 GK in our standard treatment. The final yields do not sensitively depend on the choice of the threshold temperature between 5.5 GK and 8 GK."
+          },
+          {
             "url": "https://arxiv.org/html/2511.11796v2/Ni_dep.png",
             "caption": "Correlations of the amount of produced NiCoFe0.5X at t map = 2.5 ​ s t_{\\mathrm{map}}=2.5\\,\\mathrm{s} with the (diagnostic) explosion energy E exp E_{\\mathrm{exp}} (left panel), compactness ξ 2.5 \\xi_{\\mathrm{2.5}} (middle panel), and the product of both (right panel). The grey lines denote linear fits of the points, and the grey-shaded bands are the 1 σ \\sigma scatter regions. Note that the fit in the left panel does not include the outlier model SW19.8.",
             "captionLatex": "Correlations of the amount of produced NiCoFe0.5X at $t_{\\mathrm{map}}=2.5\\,\\mathrm{s}$ with the (diagnostic) explosion energy $E_{\\mathrm{exp}}$ (left panel), compactness $\\xi_{\\mathrm{2.5}}$ (middle panel), and the product of both (right panel). The grey lines denote linear fits of the points, and the grey-shaded bands are the 1 $\\sigma$ scatter regions. Note that the fit in the left panel does not include the outlier model SW19.8."
@@ -1281,30 +1412,10 @@
             "url": "https://arxiv.org/html/2511.11796v2/images/HS19_8/hs19_8_0_0055.png",
             "caption": "Isosurfaces of the NiCoFe0.5X mass fraction containing 96 % 96\\% of the total mass of NiCoFe0.5X at t = t map = 2.5 ​ s t=t_{\\mathrm{map}}=2.5\\,\\mathrm{s} , colour-coded with the radial velocity, for our six models in the HM-HE category with its reference case SW26.2 (lower left panel) and model SW19.8 with a shell-merger progenitor (upper left panel). The mass fraction is typically X NiCoFe0 ​ .5 ​ X ≈ 0.11 X_{\\mathrm{NiCoFe0.5X}}\\approx 0.11 for all the models.",
             "captionLatex": "Isosurfaces of the NiCoFe0.5X mass fraction containing $96\\%$ of the total mass of NiCoFe0.5X at $t=t_{\\mathrm{map}}=2.5\\,\\mathrm{s}$ , colour-coded with the radial velocity, for our six models in the HM-HE category with its reference case SW26.2 (lower left panel) and model SW19.8 with a shell-merger progenitor (upper left panel). The mass fraction is typically $X_{\\mathrm{NiCoFe0.5X}}\\approx 0.11$ for all the models."
-          },
-          {
-            "url": "https://arxiv.org/html/2511.11796v2/A1_vns.png",
-            "caption": "Normalized dipole amplitude A 1 A_{1} of the radial momentum of NiCoFe0.5X plotted against NS kick velocity v PNS v_{\\mathrm{PNS}} for our 13 models. The colors of the filled circles encode the ZAMS masses of the progenitors using the same color map as in Fig. 5 . The dashed line indicates the linear least-squares fit and the grey shaded region is the constant ± 1 ​ σ \\pm 1\\sigma band of the summed (RMS) fit residuals.",
-            "captionLatex": "Normalized dipole amplitude $A_{1}$ of the radial momentum of NiCoFe0.5X plotted against NS kick velocity $v_{\\mathrm{PNS}}$ for our 13 models. The colors of the filled circles encode the ZAMS masses of the progenitors using the same color map as in Fig. 5 . The dashed line indicates the linear least-squares fit and the grey shaded region is the constant $\\pm 1\\sigma$ band of the summed (RMS) fit residuals."
-          },
-          {
-            "url": "https://arxiv.org/html/2511.11796v2/images/HS13_1/hs13_1_1_0055.png",
-            "caption": "Time evolution of mass-fraction isosurfaces of NiCoFe0.5X that contain 96% of the total mass of NiCoFe0.5X. The mass fractions typically lie in the interval 0.006 ≲ X NiCoFe0 ​ .5 ​ X ≲ 0.10 0.006\\lesssim X_{\\mathrm{NiCoFe0.5X}}\\lesssim 0.10 . The 3D plots are given for the representative models SW13.1, SW18.2, and SW26.2 (left, middle, and right column, respectively). The orientation, i.e., viewing direction, is the same as in Figs. 6 – 8 . Colours show the radial velocities of the material in units of 1000 ​ km ​ s − 1 1000\\,\\mathrm{km\\,s^{-1}} . The four selected times correspond to the time when the SN shock crosses the (C+O)/He interface, t CO t_{\\mathrm{CO}} (top row), approximately to the times when it crosses the He/H interface, t He t_{\\mathrm{He}} (second row), and when the maximum of the shock passes the surface of the star, t sb , 1 t_{\\mathrm{sb,1}} (third row), and to the end of the simulations at 10 ​ d 10\\,\\mathrm{d} (bottom row). Model SW13.1 is the most asymmetric one with the most extended RTI fingers after 10 days, whereas the ejecta of the most massive model end up with a less extreme deformation. The action of the reverse shocks is visible by bluish patches ahead of deep-red surface regions in the two rightmost panels of the third row, and the bluish region behind the red tips of the RT-fingers in the left plot of the same row.",
-            "captionLatex": "Time evolution of mass-fraction isosurfaces of NiCoFe0.5X that contain 96% of the total mass of NiCoFe0.5X. The mass fractions typically lie in the interval $0.006\\lesssim X_{\\mathrm{NiCoFe0.5X}}\\lesssim 0.10$ . The 3D plots are given for the representative models SW13.1, SW18.2, and SW26.2 (left, middle, and right column, respectively). The orientation, i.e., viewing direction, is the same as in Figs. 6 – 8 . Colours show the radial velocities of the material in units of $1000\\,\\mathrm{km\\,s^{-1}}$ . The four selected times correspond to the time when the SN shock crosses the (C+O)/He interface, $t_{\\mathrm{CO}}$ (top row), approximately to the times when it crosses the He/H interface, $t_{\\mathrm{He}}$ (second row), and when the maximum of the shock passes the surface of the star, $t_{\\mathrm{sb,1}}$ (third row), and to the end of the simulations at $10\\,\\mathrm{d}$ (bottom row). Model SW13.1 is the most asymmetric one with the most extended RTI fingers after 10 days, whereas the ejecta of the most massive model end up with a less extreme deformation. The action of the reverse shocks is visible by bluish patches ahead of deep-red surface regions in the two rightmost panels of the third row, and the bluish region behind the red tips of the RT-fingers in the left plot of the same row."
-          },
-          {
-            "url": "https://arxiv.org/html/2511.11796v2/images/HS19_8/hs19_8_1_0055.png",
-            "caption": "Isosurfaces of mass fraction of NiCoFe0.5X containing 96 % 96\\% of the total mass of NiCoFe0.5X for model SW19.8. The displayed times are selected analogue to Fig. 14 and the sequence runs from top left to bottom right. The colour coding represents the radial velocity. The orientation, i.e., viewing direction, is the same as in Fig. 8 . The mass fractions of the first three images of the sequence lie in the range 0.007 < X NiCOFe0 ​ .5 ​ X < 0.08 0.007<X_{\\mathrm{NiCOFe0.5X}}<0.08 , and for the last image at 10 d the mass fraction is X NiCOFe0 ​ .5 ​ X ≈ 0.007 X_{\\mathrm{NiCOFe0.5X}}\\approx 0.007",
-            "captionLatex": "Isosurfaces of mass fraction of NiCoFe0.5X containing $96\\%$ of the total mass of NiCoFe0.5X for model SW19.8. The displayed times are selected analogue to Fig. 14 and the sequence runs from top left to bottom right. The colour coding represents the radial velocity. The orientation, i.e., viewing direction, is the same as in Fig. 8 . The mass fractions of the first three images of the sequence lie in the range $0.007<X_{\\mathrm{NiCOFe0.5X}}<0.08$ , and for the last image at 10 d the mass fraction is $X_{\\mathrm{NiCOFe0.5X}}\\approx 0.007$"
-          },
-          {
-            "url": "https://arxiv.org/html/2511.11796v2/images/shock_surface/w12_5_x.png",
-            "caption": "Isosurface of the NiCoFe0.5X mass fraction that contains 96% of the total ejecta mass of NiCoFe0.5X, colour-coded with the radial velocity at time t sb , 2 t_{\\mathrm{sb,2}} for model WH12.5. The cyan surface depicts the location of the forward shock. Note that the viewing angle is chosen such that the largest asymmetries are well captured.",
-            "captionLatex": "Isosurface of the NiCoFe0.5X mass fraction that contains 96% of the total ejecta mass of NiCoFe0.5X, colour-coded with the radial velocity at time $t_{\\mathrm{sb,2}}$ for model WH12.5. The cyan surface depicts the location of the forward shock. Note that the viewing angle is chosen such that the largest asymmetries are well captured."
           }
         ],
-        "thumbnailUrl": "https://arxiv.org/html/2511.11796v2/Ni_dep.png",
-        "thumbnailAlt": "Correlations of the amount of produced NiCoFe0.5X at t map = 2.5 ​ s t_{\\mathrm{map}}=2.5\\,\\mathrm{s} with the (diagnostic) explosion energy E exp E_{\\mathrm{exp}} (left panel), compactness ξ 2.5 \\xi_{\\mathrm{2.5}} (middle panel), and the product of both (right panel). The grey lines denote linear f",
+        "thumbnailUrl": "https://arxiv.org/html/2511.11796v2/densityProfile.svg",
+        "thumbnailAlt": "Density profiles as functions of radius (left) and enclosed baryonic mass (right) for all of the considered SN models roughly some 10 ms after core bounce when the shock has reached a radius of ∼ \\sim 100 km and an enclosed mass of ∼ \\sim 1.3 M ⊙ . The vertical lines in the inset depict the location",
         "catchupDate": "2026-10-19"
       },
       {
@@ -1372,5 +1483,7 @@
         "catchupDate": "2026-10-19"
       }
     ]
-  }
+  },
+  "figuresGeneratedAt": "2026-12-22T23:43:20.081Z",
+  "figuresVersion": 2
 }
